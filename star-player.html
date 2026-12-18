@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>STAR Player 4.0 Pure — مشغل الوسائط للكمبيوتر | Dr Mohamed Moustafa (DMM)</title>
+  <link rel="icon" type="image/png" href="./assets/star-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body data-page="star-pc" data-title-i18n="starPcPageTitle">
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./index.html" aria-label="DMM Home">
+        <div class="brand-mark">DMM</div>
+        <div class="brand-text">
+          <span class="brand-title" dir="ltr" data-i18n="brandTitle">Dr Mohamed Moustafa (DMM)</span>
+          <span class="brand-sub" data-i18n="brandSub">مركز تحميل وتحديث البرامج الرسمي</span>
+        </div>
+      </a>
+
+      <nav class="topbar-actions">
+        <a class="nav-link" href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <a class="nav-link" href="./mdm.html" data-i18n="navMdm">Magic Download</a>
+        <a class="nav-link is-active" href="./star-player.html" data-i18n="navStarPc">STAR Player</a>
+        <a class="nav-link" href="./star-studio.html" data-i18n="navStarAndroid">STAR Studio</a>
+        <a class="nav-link" href="https://github.com/drmohamedmustafa7-svg" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button id="langToggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <span>/</span>
+        <span>STAR Player 4.0 Pure</span>
+      </nav>
+
+      <section class="product-hero">
+        <div class="product-info-card">
+          <div class="card-badges" style="justify-content: flex-start;">
+            <span class="badge platform-badge" data-i18n="win64">للكمبيوتر (ويندوز)</span>
+            <span class="badge pure-badge" data-i18n="pureBadge">Pure Edition</span>
+            <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي مدمج</span>
+            <span class="version-pill" id="star-pc-version">v4.0.0</span>
+          </div>
+
+          <div class="product-title-group">
+            <div class="app-icon-wrap star-glow">
+              <img src="./assets/star-logo.png" alt="STAR Player Logo" />
+            </div>
+            <div>
+              <h1 data-i18n="starPcHeroTitle">STAR Player 4.0 Pure</h1>
+              <p class="product-subtitle" data-i18n="starPcHeroSub">مشغل وسائط فائق السرعة بواجهة Direct2D عصرية ومحرك libmpv الأصلي لتشغيل الأفلام والصوتيات والراديو بسلاسة تامة.</p>
+            </div>
+          </div>
+
+          <div class="release-box">
+            <div class="release-meta">
+              <span id="star-pc-date">2026-12-18</span>
+              <span id="star-pc-size">63.1 MB</span>
+            </div>
+            <p class="release-notes" id="star-pc-notes">الإصدار النقي 4.0 للكمبيوتر مع محرك libmpv ونظام التحديث التلقائي.</p>
+          </div>
+
+          <div class="card-actions">
+            <a id="star-pc-primary-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" data-i18n="downloadSetupWin">تحميل للكمبيوتر</a>
+          </div>
+
+          <div class="hash-row">
+            <code class="hash-text" id="star-pc-hash">SHA-256: —</code>
+            <button class="copy-btn" type="button" data-copy-target="star-pc-hash" data-i18n="copy">نسخ</button>
+          </div>
+        </div>
+
+        <div class="product-media-frame" data-lightbox-src="./assets/screens/star-pc-1.png" data-lightbox-cap-i18n="starPcCap1">
+          <img src="./assets/screens/star-pc-1.png" alt="STAR Player 4.0 Pure Main UI" />
+          <span class="zoom-hint" data-i18n="zoomHint">اضغط للتكبير</span>
+        </div>
+      </section>
+    </div>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="galleryTitle">لقطات من داخل البرنامج</h2>
+          <p data-i18n="gallerySub">اضغط على أي صورة لعرضها بالحجم الكامل.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/star-pc-1.png" data-lightbox-cap-i18n="starPcCap1">
+            <div class="gallery-thumb">
+              <img src="./assets/screens/star-pc-1.png" alt="STAR Player Welcome UI" loading="lazy" />
+            </div>
+            <div class="gallery-caption" data-i18n="starPcCap1">واجهة التشغيل الرئيسية مع الثيم الداكن وشريط التحكم</div>
+          </button>
+
+          <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/star-pc-2.png" data-lightbox-cap-i18n="starPcCap2">
+            <div class="gallery-thumb">
+              <img src="./assets/screens/star-pc-2.png" alt="STAR Player Radio Library" loading="lazy" />
+            </div>
+            <div class="gallery-caption" data-i18n="starPcCap2">جناح Studio Wing لإدارة قوائم التشغيل والوسائط والراديو</div>
+          </button>
+
+          <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/star-pc-3.png" data-lightbox-cap-i18n="starPcCap3">
+            <div class="gallery-thumb">
+              <img src="./assets/screens/star-pc-3.png" alt="STAR Player Downloads & Offline Files" loading="lazy" />
+            </div>
+            <div class="gallery-caption" data-i18n="starPcCap3">النوافذ الحوارية المصممة بـ Direct2D ومعادل الصوت</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="featuresTitle">أبرز المميزات</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🎞️</div>
+            <h3 data-i18n="starPcFeat1T">محرك libmpv قوي</h3>
+            <p data-i18n="starPcFeat1D">يشغّل كافة صيغ الفيديو والصوت حتى 4K HDR مع تسريع العتاد HW Accel بدون أي كودك خارجي.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">✨</div>
+            <h3 data-i18n="starPcFeat2T">نسخة Pure النظيفة</h3>
+            <p data-i18n="starPcFeat2D">مصممة للتشغيل الشخصي والمحلي والراديو ومحطات M3U8 الافتراضية بخفة وخصوصية كاملة.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎚️</div>
+            <h3 data-i18n="starPcFeat3T">معادل صوت ومؤثرات</h3>
+            <p data-i18n="starPcFeat3D">معادل صوت احترافي 10 باند، وضع ليلي Night Mode، ورفع صوت آمن حتى 200%.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🩺</div>
+            <h3 data-i18n="starPcFeat4T">أداة Video Doctor</h3>
+            <p data-i18n="starPcFeat4D">يفحص ملفات الفيديو التالفة أو المتقطعة ويصلحها بأمان في خطوة واحدة.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🖼️</div>
+            <h3 data-i18n="starPcFeat5T">تحكم كامل ووضع PiP</h3>
+            <p data-i18n="starPcFeat5D">صورة داخل صورة PiP، وضع مصغّر للصوتيات، لقطات شاشة فورية، وتحميل من الروابط.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔄</div>
+            <h3 data-i18n="starPcFeat6T">تحديث تلقائي بضغطة</h3>
+            <p data-i18n="starPcFeat6D">ينبّهك عند توفر نسخة جديدة ويحمّل المثبت ويتحقق من SHA-256 ثم يحدّث نفسه تلقائياً.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="guideTitle">شرح الاستخدام خطوة بخطوة</h2>
+        </div>
+
+        <div class="guide-steps">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3 data-i18n="starPcGuide1T">1. التثبيت السلس</h3>
+            <p data-i18n="starPcGuide1D">افتح ملف التثبيت بعد التحميل — إذا كنت تستخدم إصداراً سابقاً 3.x فسيتم الترقية في نفس المسار مع الحفاظ على إعداداتك.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3 data-i18n="starPcGuide2T">2. فتح الملفات والمجلدات</h3>
+            <p data-i18n="starPcGuide2D">اسحب أي فيديو أو مجلد لداخل النافذة، أو استخدم قائمة File لفتح ملفات أو روابط بث مباشر.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3 data-i18n="starPcGuide3T">3. ضبط الصوت والصورة</h3>
+            <p data-i18n="starPcGuide3D">اضغط N لتفعيل الوضع الليلي أو افتح المعادل والترجمة والتأثيرات من القوائم العلوية.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <h3 data-i18n="starPcGuide4T">4. التحقق من التحديثات</h3>
+            <p data-i18n="starPcGuide4D">البرنامج يفحص التحديثات تلقائياً عند التشغيل، ويمكنك أيضاً فتح Help -> Check for Updates في أي وقت.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="shortcutsTitle">أهم اختصارات لوحة المفاتيح</h2>
+        </div>
+        <div class="shortcuts-grid">
+          <div class="shortcut-card"><kbd class="kbd">Space</kbd><span data-i18n="scSpace">تشغيل / إيقاف مؤقت</span></div>
+          <div class="shortcut-card"><kbd class="kbd">F / Double Click</kbd><span data-i18n="scF">ملء الشاشة Fullscreen</span></div>
+          <div class="shortcut-card"><kbd class="kbd">M</kbd><span data-i18n="scM">كتم / تشغيل الصوت</span></div>
+          <div class="shortcut-card"><kbd class="kbd">N</kbd><span data-i18n="scN">تبديل الوضع الليلي Night Mode</span></div>
+          <div class="shortcut-card"><kbd class="kbd">F7</kbd><span data-i18n="scF7">فتح / إخفاء جناح Studio</span></div>
+          <div class="shortcut-card"><kbd class="kbd">F9 / P</kbd><span data-i18n="scF9">فتح / إخفاء قائمة التشغيل</span></div>
+          <div class="shortcut-card"><kbd class="kbd">F5</kbd><span data-i18n="scF5">فتح الإعدادات والتفضيلات</span></div>
+          <div class="shortcut-card"><kbd class="kbd">Z / X / C</kbd><span data-i18n="scZ">تحديد نقطة التكرار A-B Loop</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="faqTitle">الأسئلة الشائعة والمتطلبات</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="starPcFaq1Q">ما هو إصدار Pure Edition؟</summary>
+            <p data-i18n="starPcFaq1A">النسخة النقية تحتوي على مشغل الوسائط الكامل ومحطات الراديو الأساسية وقوائمك المحلية بدون أي سيرفرات مدمجة.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="starPcFaq2Q">هل التحديث التلقائي يحذف إعداداتي وقوائمي؟</summary>
+            <p data-i18n="starPcFaq2A">لا، يتم التحديث في نفس المجلد وتبقى كافة الإعدادات وقوائم التشغيل كما هي.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="otherAppsTitle">برامج أخرى من Dr Mohamed Moustafa (DMM)</h2>
+        </div>
+        <div class="related-apps">
+          <a class="related-card" href="./mdm.html">
+            <img src="./assets/mdm-logo.png" alt="Magic Download Manager" />
+            <div>
+              <strong>Magic Download Manager 10.2</strong>
+              <span data-i18n="mdmDesc">مدير تحميل فائق السرعة مكتوب بـ C++ يدعم التحميل المتعدد الأجزاء وتكامل المتصفحات.</span>
+            </div>
+          </a>
+          <a class="related-card" href="./star-studio.html">
+            <img src="./assets/star-logo.png" alt="STAR Studio" />
+            <div>
+              <strong>STAR Studio 7.0 Pure (Android)</strong>
+              <span data-i18n="starAndroidDesc">مشغل الوسائط الشامل للهواتف وشاشات Android TV وواجهة السيارة.</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong dir="ltr">Dr Mohamed Moustafa (DMM)</strong> — <span data-i18n="footerCopy">جميع الحقوق محفوظة</span></div>
+      <div class="footer-links">
+        <a href="https://github.com/drmohamedmustafa7-svg" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <a href="mailto:drmohamedmustafa7@gmail.com">drmohamedmustafa7@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

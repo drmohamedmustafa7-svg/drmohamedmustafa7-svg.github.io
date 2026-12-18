@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Magic Download Manager 10.2 — التحميل والشرح الرسمي | Dr Mohamed Moustafa (DMM)</title>
+  <link rel="icon" type="image/png" href="./assets/mdm-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body data-page="mdm" data-title-i18n="mdmPageTitle">
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./index.html" aria-label="DMM Home">
+        <div class="brand-mark">DMM</div>
+        <div class="brand-text">
+          <span class="brand-title" dir="ltr" data-i18n="brandTitle">Dr Mohamed Moustafa (DMM)</span>
+          <span class="brand-sub" data-i18n="brandSub">مركز تحميل وتحديث البرامج الرسمي</span>
+        </div>
+      </a>
+
+      <nav class="topbar-actions">
+        <a class="nav-link" href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <a class="nav-link is-active" href="./mdm.html" data-i18n="navMdm">Magic Download</a>
+        <a class="nav-link" href="./star-player.html" data-i18n="navStarPc">STAR Player</a>
+        <a class="nav-link" href="./star-studio.html" data-i18n="navStarAndroid">STAR Studio</a>
+        <a class="nav-link" href="https://github.com/drmohamedmustafa7-svg" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button id="langToggle" class="lang-btn" type="button">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <span>/</span>
+        <span>Magic Download Manager</span>
+      </nav>
+
+      <section class="product-hero">
+        <div class="product-info-card">
+          <div class="card-badges" style="justify-content: flex-start;">
+            <span class="badge platform-badge" data-i18n="win64">للكمبيوتر (ويندوز)</span>
+            <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي مدمج</span>
+            <span class="version-pill" id="mdm-version">v10.2.0</span>
+          </div>
+
+          <div class="product-title-group">
+            <div class="app-icon-wrap mdm-glow">
+              <img src="./assets/mdm-logo.png" alt="Magic Download Manager Logo" />
+            </div>
+            <div>
+              <h1 data-i18n="mdmHeroTitle">Magic Download Manager</h1>
+              <p class="product-subtitle" data-i18n="mdmHeroSub">مدير التحميل الذكي مكتوب بلغة C++20 الصافية لتسريع التحميل وتنظيم الملفات والتقاط الفيديوهات من المتصفح.</p>
+            </div>
+          </div>
+
+          <div class="release-box">
+            <div class="release-meta">
+              <span id="mdm-date">2026-12-18</span>
+              <span id="mdm-size">68.7 MB</span>
+            </div>
+            <p class="release-notes" id="mdm-notes">الإصدار الرسمي 10.2 مع نظام التحديث التلقائي المدمج وتكامل المتصفحات.</p>
+          </div>
+
+          <div class="card-actions">
+            <a id="mdm-primary-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" data-i18n="downloadSetup">تحميل للكمبيوتر (النسخة الكاملة)</a>
+            <div class="secondary-links">
+              <a id="mdm-lite-btn" class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer" data-i18n="liteSetup">النسخة الخفيفة</a>
+              <a id="mdm-portable-btn" class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer" data-i18n="portableZip">نسخة محمولة (بدون تثبيت)</a>
+            </div>
+          </div>
+
+          <div class="hash-row">
+            <code class="hash-text" id="mdm-hash">SHA-256: —</code>
+            <button class="copy-btn" type="button" data-copy-target="mdm-hash" data-i18n="copy">نسخ</button>
+          </div>
+        </div>
+
+        <div class="product-media-frame" data-lightbox-src="./assets/screens/mdm-hero.png" data-lightbox-cap-i18n="mdmCap1">
+          <img src="./assets/screens/mdm-hero.png" alt="Magic Download Manager 10.2 Showcase" />
+          <span class="zoom-hint" data-i18n="zoomHint">اضغط للتكبير</span>
+        </div>
+      </section>
+    </div>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="galleryTitle">لقطات من داخل البرنامج</h2>
+          <p data-i18n="gallerySub">اضغط على أي صورة لعرضها بالحجم الكامل.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/mdm-1.png" data-lightbox-cap-i18n="mdmCap1">
+            <div class="gallery-thumb">
+              <img src="./assets/screens/mdm-1.png" alt="MDM Dark UI" loading="lazy" />
+            </div>
+            <div class="gallery-caption" data-i18n="mdmCap1">الواجهة الرئيسية الحديثة وإدارة المهام والفئات</div>
+          </button>
+
+          <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/mdm-2.png" data-lightbox-cap-i18n="mdmCap2">
+            <div class="gallery-thumb">
+              <img src="./assets/screens/mdm-2.png" alt="MDM Details Progress" loading="lazy" />
+            </div>
+            <div class="gallery-caption" data-i18n="mdmCap2">إضافة تحميل جديدة ومراقبة السرعة والتقسيم المتعدد</div>
+          </button>
+
+          <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/mdm-3.png" data-lightbox-cap-i18n="mdmCap3">
+            <div class="gallery-thumb">
+              <img src="./assets/screens/mdm-3.png" alt="MDM Arabic RTL UI" loading="lazy" />
+            </div>
+            <div class="gallery-caption" data-i18n="mdmCap3">التكامل المباشر مع المتصفحات والتقاط قوائم الفيديو</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="featuresTitle">أبرز المميزات</h2>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3 data-i18n="mdmFeat1T">تسريع متعدد الأجزاء</h3>
+            <p data-i18n="mdmFeat1D">يقسّم الملف لأجزاء متوازية ذكية مع تعويض تلقائي للبطء وإعادة المحاولة بدون فقدان التقدم.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎬</div>
+            <h3 data-i18n="mdmFeat2T">التقاط فيديو HLS / DASH</h3>
+            <p data-i18n="mdmFeat2D">يدعم تحميل البثوث وقوائم M3U8 و MPD ودمج الصوت والفيديو عبر FFmpeg و yt-dlp.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🌐</div>
+            <h3 data-i18n="mdmFeat3T">إضافات متصفح جاهزة</h3>
+            <p data-i18n="mdmFeat3D">يتكامل مع Chrome و Edge و Brave و Opera و Firefox عبر Native Messaging بدون تعقيد.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🚀</div>
+            <h3 data-i18n="mdmFeat4T">خفيف وسريع جداً</h3>
+            <p data-i18n="mdmFeat4D">تطبيق Win32 أصلي خالي من الـ bloat — يستهلك أقل من 15 ميجا رام فقط.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">📅</div>
+            <h3 data-i18n="mdmFeat5T">جدولة وتحميل دفعات</h3>
+            <p data-i18n="mdmFeat5D">أنشئ طوابير تحميل مجدولة وحدّد سرعة قصوى أو أضف روابط متعددة من الحافظة بضغطة.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔄</div>
+            <h3 data-i18n="mdmFeat6T">تحديث تلقائي آمن</h3>
+            <p data-i18n="mdmFeat6D">يفحص التحديثات عند التشغيل ويتحقق من بصمة SHA-256 قبل تشغيل المثبت الصامت.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="guideTitle">شرح الاستخدام خطوة بخطوة</h2>
+        </div>
+
+        <div class="guide-steps">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3 data-i18n="mdmGuide1T">1. التثبيت أو التشغيل المحمول</h3>
+            <p data-i18n="mdmGuide1D">حمّل ملف التثبيت وثبّته بضغطتين، أو استخدم النسخة المحمولة للتشغيل المباشر من أي فلاشة.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3 data-i18n="mdmGuide2T">2. ربط إضافة المتصفح</h3>
+            <p data-i18n="mdmGuide2D">أثناء التثبيت أو من قائمة الأدوات في البرنامج، فعّل الإضافة على Edge/Chrome/Firefox ليظهر زر التحميل فوق الفيديوهات.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3 data-i18n="mdmGuide3T">3. التحميل وإدارة الطوابير</h3>
+            <p data-i18n="mdmGuide3D">انسخ أي رابط ملف أو فيديو ليظهر تلقائياً، أو اضغط Add URL واختر التصنيف ومجلد الحفظ.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <h3 data-i18n="mdmGuide4T">4. التحديث التلقائي</h3>
+            <p data-i18n="mdmGuide4D">عند إصدار أي نسخة جديدة على GitHub سيظهر لك إشعار داخل البرنامج — اضغط Yes ليتم التحميل والتحديث فوراً.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="faqTitle">الأسئلة الشائعة والمتطلبات</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="mdmFaq1Q">ما الفرق بين النسخة الكاملة والنسخة الخفيفة؟</summary>
+            <p data-i18n="mdmFaq1A">النسخة الكاملة تحتوي على أدوات مدمجة جاهزة لتحميل فيديوهات المواقع، بينما النسخة الخفيفة صغيرة الحجم (3.8 MB) ومناسبة لتحميل الملفات المباشرة.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="mdmFaq2Q">ما هي متطلبات التشغيل؟</summary>
+            <p data-i18n="mdmFaq2A">يعمل على Windows 10 و Windows 11 (64 بت) بدون الحاجة لأي برامج إضافية.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="mdmFaq3Q">ماذا لو ظهرت رسالة Windows SmartScreen عند التشغيل؟</summary>
+            <p data-i18n="mdmFaq3A">لأن الملفات مستقلة بدون شهادة مدفوعة، اضغط More info ثم Run anyway — ويمكنك مطابقة بصمة SHA-256 الموجودة هنا للتأكد التام.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="otherAppsTitle">برامج أخرى من Dr Mohamed Moustafa (DMM)</h2>
+        </div>
+        <div class="related-apps">
+          <a class="related-card" href="./star-player.html">
+            <img src="./assets/star-logo.png" alt="STAR Player" />
+            <div>
+              <strong>STAR Player 4.0 Pure (PC)</strong>
+              <span data-i18n="starPcDesc">مشغل وسائط احترافي للكمبيوتر بواجهة Direct2D فائقة السلاسة ومحرك libmpv.</span>
+            </div>
+          </a>
+          <a class="related-card" href="./star-studio.html">
+            <img src="./assets/star-logo.png" alt="STAR Studio" />
+            <div>
+              <strong>STAR Studio 7.0 Pure (Android)</strong>
+              <span data-i18n="starAndroidDesc">مشغل الوسائط الشامل للهواتف وشاشات Android TV وواجهة السيارة.</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong dir="ltr">Dr Mohamed Moustafa (DMM)</strong> — <span data-i18n="footerCopy">جميع الحقوق محفوظة</span></div>
+      <div class="footer-links">
+        <a href="https://github.com/drmohamedmustafa7-svg" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <a href="mailto:drmohamedmustafa7@gmail.com">drmohamedmustafa7@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>
