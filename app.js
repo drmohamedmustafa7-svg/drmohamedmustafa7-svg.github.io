@@ -3,7 +3,7 @@
 
   const I18N = {
     ar: {
-      brandTitle: "Dr Mohamed Moustafa (DMM)",
+      brandTitle: "د. محمد مصطفى (DMM)",
       brandSub: "مركز تحميل وتحديث البرامج الرسمي",
       navHome: "الرئيسية",
       navMdm: "Magic Download",
@@ -15,7 +15,7 @@
       openDetails: "الصور والشرح والتفاصيل",
       directDownload: "تحميل للكمبيوتر",
       heroBadge: "بوابة التحميل الرسمية — إصدارات محدثة تلقائياً",
-      heroTitle: "برامج Dr Mohamed Moustafa (DMM)",
+      heroTitle: "برامج د. محمد مصطفى (DMM)",
       heroDesc:
         "حمّل أحدث الإصدارات الرسمية من Magic Download Manager و STAR Player و STAR Studio مباشرة. كل برنامج له صفحة شرح كاملة بالصور، ومزوّد بنظام تحديث تلقائي يوصلك آخر نسخة فوراً.",
       heroExplore: "استعرض البرامج",
@@ -56,7 +56,7 @@
       howHeading: "كيف يعمل التحديث التلقائي؟",
       howSubheading: "للمستخدمين: لا داعي للبحث عن نسخ جديدة أو حذف البرنامج القديم وإعادة تثبيته يدوياً.",
       step1Title: "فحص تلقائي عند التشغيل",
-      step1Desc: "عند فتح أي برنامج من برامج Dr Mohamed Moustafa (DMM)، يتحقق بهدوء في الخلفية من وجود إصدار أحدث دون أي تأثير على سرعة الفتح.",
+      step1Desc: "عند فتح أي برنامج من برامج د. محمد مصطفى (DMM)، يتحقق بهدوء في الخلفية من وجود إصدار أحدث دون أي تأثير على سرعة الفتح.",
       step2Title: "إشعار وملاحظات الإصدار",
       step2Desc: "عند توفر تحديث جديد، تظهر لك نافذة واضحة برقم النسخة الجديدة وأهم المميزات وحجم الملف.",
       step3Title: "تحميل وتثبيت آمن بضغطة",
@@ -69,10 +69,10 @@
       featuresTitle: "أبرز المميزات",
       guideTitle: "شرح الاستخدام خطوة بخطوة",
       faqTitle: "الأسئلة الشائعة والمتطلبات",
-      otherAppsTitle: "برامج أخرى من Dr Mohamed Moustafa (DMM)",
+      otherAppsTitle: "برامج أخرى من د. محمد مصطفى (DMM)",
 
       // MDM Page
-      mdmPageTitle: "Magic Download Manager 10.2 — التحميل والشرح الرسمي | Dr Mohamed Moustafa (DMM)",
+      mdmPageTitle: "Magic Download Manager 10.2 — التحميل والشرح الرسمي | د. محمد مصطفى (DMM)",
       mdmHeroTitle: "Magic Download Manager",
       mdmHeroSub: "مدير التحميل الذكي مكتوب بلغة C++20 الصافية لتسريع التحميل وتنظيم الملفات والتقاط الفيديوهات من المتصفح.",
       mdmCap1: "الواجهة الرئيسية الحديثة وإدارة المهام والفئات",
@@ -106,7 +106,7 @@
       mdmFaq3A: "لأن الملفات مستقلة بدون شهادة مدفوعة، اضغط More info ثم Run anyway — ويمكنك مطابقة بصمة SHA-256 الموجودة هنا للتأكد التام.",
 
       // STAR Player PC Page
-      starPcPageTitle: "STAR Player 4.0 Pure — مشغل الوسائط للكمبيوتر | Dr Mohamed Moustafa (DMM)",
+      starPcPageTitle: "STAR Player 4.0 Pure — مشغل الوسائط للكمبيوتر | د. محمد مصطفى (DMM)",
       starPcHeroTitle: "STAR Player 4.0 Pure",
       starPcHeroSub: "مشغل وسائط فائق السرعة بواجهة Direct2D عصرية ومحرك libmpv الأصلي لتشغيل الأفلام والصوتيات والراديو بسلاسة تامة.",
       starPcCap1: "واجهة التشغيل الرئيسية مع الثيم الداكن وشريط التحكم",
@@ -147,7 +147,7 @@
       starPcFaq2A: "لا، يتم التحديث في نفس المجلد وتبقى كافة الإعدادات وقوائم التشغيل كما هي.",
 
       // STAR Studio Android Page
-      starAndPageTitle: "STAR Studio 7.0 Pure — للأندرويد والـ TV والسيارة | Dr Mohamed Moustafa (DMM)",
+      starAndPageTitle: "STAR Studio 7.0 Pure — للأندرويد والـ TV والسيارة | د. محمد مصطفى (DMM)",
       starAndHeroTitle: "STAR Studio 7.0 Pure",
       starAndHeroSub: "استوديو الوسائط الشامل لأجهزة الأندرويد وشاشات التلفاز Android TV وواجهة السيارة مع التحديث التلقائي من داخل التطبيق.",
       starAndCap1: "واجهة الهاتف والتابلت مع مشغل الفيديو ومحلل الصوت",
