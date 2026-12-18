@@ -1,0 +1,13 @@
+{
+    "app_id":  "magic-download-manager",
+    "name":  "Magic Download Manager",
+    "version":  "10.2.0",
+    "release_date":  "2026-12-18",
+    "url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/mdm-v10.2.0/MagicDownloadManager-v10.2-Cpp-Setup.exe",
+    "sha256":  "98af37283b508c5a6c1a1aab351f2edd4399d5358b355860c6541d60a3e5c3c9",
+    "size_mb":  68.7,
+    "lite_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/mdm-v10.2.0/MagicDownloadManager-v10.2-Cpp-Lite-Setup.exe",
+    "portable_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/mdm-v10.2.0/MagicDownloadManager-v10.2-Cpp-Portable.zip",
+    "notes_ar":  "الإصدار الرسمي 10.2 مع نظام التحديث التلقائي المدمج وتكامل المتصفحات.",
+    "notes_en":  "Official v10.2 release with built-in automatic updates and browser integration."
+}

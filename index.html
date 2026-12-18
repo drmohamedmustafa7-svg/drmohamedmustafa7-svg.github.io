@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DMM — مركز تحميل وتحديث البرامج الرسمي</title>
+  <meta name="description" content="الموقع الرسمي لبرامج DMM: Magic Download Manager و STAR Player 4.0 Pure و STAR Studio 7.0 Pure للأندرويد والكمبيوتر مع التحديث التلقائي." />
+  <link rel="icon" type="image/png" href="./assets/star-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css" />
+</head>
+<body>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="#top" aria-label="DMM Home">
+        <div class="brand-mark">DMM</div>
+        <div class="brand-text">
+          <span class="brand-title" data-i18n="brandTitle">مركز برامج DMM</span>
+          <span class="brand-sub" data-i18n="brandSub">Dr. Mohamed Moustafa</span>
+        </div>
+      </a>
+
+      <nav class="topbar-actions">
+        <a class="nav-link" href="#apps" data-i18n="navApps">البرامج</a>
+        <a class="nav-link" href="#autoupdate" data-i18n="navAutoUpdate">التحديث التلقائي</a>
+        <a class="nav-link" href="https://github.com/drmohamedmustafa7-svg" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch Language">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-pill">
+          <span class="pulse-dot"></span>
+          <span data-i18n="heroBadge">بوابة التحميل الرسمية — إصدارات محدثة تلقائياً</span>
+        </div>
+        <h1 class="hero-title" data-i18n="heroTitle">برامج DMM للكمبيوتر والأندرويد</h1>
+        <p class="hero-desc" data-i18n="heroDesc">
+          حمّل أحدث الإصدارات الرسمية من Magic Download Manager و STAR Player و STAR Studio مباشرة.
+          كل برنامج مزوّد بنظام تحديث تلقائي مدمج يوصلك آخر نسخة فوراً بدون أي خطوات يدوية.
+        </p>
+        <div class="hero-stats">
+          <div class="stat-chip">
+            <strong data-i18n="statApps">3 تطبيقات رسمية</strong>
+            <span data-i18n="statAppsSub">ويندوز x64 وأندرويد</span>
+          </div>
+          <div class="stat-chip">
+            <strong data-i18n="statVerify">فحص SHA-256</strong>
+            <span data-i18n="statVerifySub">تحقق تلقائي من سلامة الملفات</span>
+          </div>
+          <div class="stat-chip">
+            <strong data-i18n="statAuto">تحديث تلقائي مدمج</strong>
+            <span data-i18n="statAutoSub">إشعار وتثبيت بضغطة واحدة</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="apps" class="apps-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="appsHeading">التطبيقات المتاحة للتحميل</h2>
+          <p data-i18n="appsSubheading">يتم جلب أرقام الإصدارات وروابط التحميل والـ SHA-256 مباشرة من ملفات التحديث الرسمية.</p>
+        </div>
+
+        <div class="cards-grid">
+          <!-- Card 1: Magic Download Manager -->
+          <article class="app-card card-mdm" data-app="mdm">
+            <div class="card-top">
+              <div class="app-icon-wrap mdm-glow">
+                <img src="./assets/mdm-logo.png" alt="Magic Download Manager Logo" onerror="this.style.display='none'" />
+              </div>
+              <div class="card-badges">
+                <span class="badge platform-badge" data-i18n="win64">Windows x64</span>
+                <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي مدمج</span>
+              </div>
+            </div>
+
+            <div class="card-title-row">
+              <h3>Magic Download Manager</h3>
+              <span class="version-pill" id="mdm-version">v10.2.0</span>
+            </div>
+
+            <p class="card-desc" data-i18n="mdmDesc">
+              مدير تحميل فائق السرعة مكتوب بـ C++ يدعم التحميل المتعدد الأجزاء، قوائم الفيديو HLS/DASH، وتكامل إضافات المتصفحات.
+            </p>
+
+            <div class="release-box">
+              <div class="release-meta">
+                <span id="mdm-date">2026-12-18</span>
+                <span id="mdm-size">— MB</span>
+              </div>
+              <p class="release-notes" id="mdm-notes">الإصدار الرسمي 10.2 مع نظام التحديث التلقائي المدمج وتكامل المتصفحات.</p>
+            </div>
+
+            <div class="card-actions">
+              <a id="mdm-primary-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="downloadSetup">تحميل المثبت (Setup)</span>
+              </a>
+              <div class="secondary-links">
+                <a id="mdm-lite-btn" class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer" data-i18n="liteSetup">نسخة Lite</a>
+                <a id="mdm-portable-btn" class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer" data-i18n="portableZip">نسخة محمولة ZIP</a>
+              </div>
+            </div>
+
+            <div class="hash-row">
+              <code class="hash-text" id="mdm-hash">SHA-256: —</code>
+              <button class="copy-btn" type="button" data-copy-target="mdm-hash" data-i18n="copy">نسخ</button>
+            </div>
+          </article>
+
+          <!-- Card 2: STAR Player 4.0 Pure -->
+          <article class="app-card card-star-pc" data-app="star-player-pc">
+            <div class="card-top">
+              <div class="app-icon-wrap star-glow">
+                <img src="./assets/star-logo.png" alt="STAR Player Logo" />
+              </div>
+              <div class="card-badges">
+                <span class="badge platform-badge" data-i18n="win64">Windows x64</span>
+                <span class="badge pure-badge" data-i18n="pureBadge">Pure Edition</span>
+                <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي مدمج</span>
+              </div>
+            </div>
+
+            <div class="card-title-row">
+              <h3>STAR Player Pure</h3>
+              <span class="version-pill" id="star-pc-version">v4.0.0</span>
+            </div>
+
+            <p class="card-desc" data-i18n="starPcDesc">
+              مشغل وسائط احترافي للكمبيوتر بواجهة Direct2D فائقة السلاسة ومحرك libmpv لتشغيل كل الصيغ والراديو والقنوات بدقة عالية.
+            </p>
+
+            <div class="release-box">
+              <div class="release-meta">
+                <span id="star-pc-date">2026-12-18</span>
+                <span id="star-pc-size">— MB</span>
+              </div>
+              <p class="release-notes" id="star-pc-notes">الإصدار النقي 4.0 للكمبيوتر مع محرك libmpv ونظام التحديث التلقائي.</p>
+            </div>
+
+            <div class="card-actions">
+              <a id="star-pc-primary-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="downloadSetupWin">تحميل مثبت ويندوز (Setup.exe)</span>
+              </a>
+            </div>
+
+            <div class="hash-row">
+              <code class="hash-text" id="star-pc-hash">SHA-256: —</code>
+              <button class="copy-btn" type="button" data-copy-target="star-pc-hash" data-i18n="copy">نسخ</button>
+            </div>
+          </article>
+
+          <!-- Card 3: STAR Studio 7.0 Pure Android -->
+          <article class="app-card card-star-android" data-app="star-studio-android">
+            <div class="card-top">
+              <div class="app-icon-wrap android-glow">
+                <img src="./assets/star-logo.png" alt="STAR Studio Logo" />
+              </div>
+              <div class="card-badges">
+                <span class="badge platform-badge" data-i18n="androidTv">Android &amp; TV</span>
+                <span class="badge pure-badge" data-i18n="pureBadge">Pure Edition</span>
+                <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي مدمج</span>
+              </div>
+            </div>
+
+            <div class="card-title-row">
+              <h3>STAR Studio Pure</h3>
+              <span class="version-pill" id="star-android-version">v7.0</span>
+            </div>
+
+            <p class="card-desc" data-i18n="starAndroidDesc">
+              مشغل الوسائط الشامل للهواتف وشاشات Android TV وواجهة السيارة مع Media3 + FFmpeg ونظام التحديث المباشر من داخل التطبيق.
+            </p>
+
+            <div class="release-box">
+              <div class="release-meta">
+                <span id="star-android-date">2026-12-18</span>
+                <span id="star-android-size">— MB</span>
+              </div>
+              <p class="release-notes" id="star-android-notes">الإصدار النقي 7.0 للأندرويد (الهواتف والشاشات) مع نظام التحديث التلقائي.</p>
+            </div>
+
+            <div class="card-actions">
+              <a id="star-android-arm64-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="downloadArm64">تحميل APK (ARM64 — موصى به للهواتف)</span>
+              </a>
+              <div class="secondary-links single-col">
+                <a id="star-android-uni-btn" class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer">
+                  <span data-i18n="downloadUniversal">تحميل النسخة الشاملة (Universal APK)</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="hash-row">
+              <code class="hash-text" id="star-android-hash-arm64">ARM64 SHA-256: —</code>
+              <button class="copy-btn" type="button" data-copy-target="star-android-hash-arm64" data-i18n="copy">نسخ</button>
+            </div>
+            <div class="hash-row">
+              <code class="hash-text" id="star-android-hash-uni">Universal SHA-256: —</code>
+              <button class="copy-btn" type="button" data-copy-target="star-android-hash-uni" data-i18n="copy">نسخ</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="autoupdate" class="how-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="howHeading">كيف يعمل التحديث التلقائي؟</h2>
+          <p data-i18n="howSubheading">للمستخدمين: لا داعي للبحث عن نسخ جديدة أو حذف البرنامج القديم وإعادة تثبيته يدوياً.</p>
+        </div>
+
+        <div class="steps-grid">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3 data-i18n="step1Title">فحص تلقائي عند التشغيل</h3>
+            <p data-i18n="step1Desc">عند فتح أي برنامج من برامج DMM، يتحقق بهدوء في الخلفية من وجود إصدار أحدث دون أي تأثير على سرعة الفتح.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3 data-i18n="step2Title">إشعار وملاحظات الإصدار</h3>
+            <p data-i18n="step2Desc">عند توفر تحديث جديد، تظهر لك نافذة واضحة برقم النسخة الجديدة وأهم المميزات وحجم الملف.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3 data-i18n="step3Title">تحميل وتثبيت آمن بضغطة</h3>
+            <p data-i18n="step3Desc">يتم تحميل التحديث والتحقق من بصمة SHA-256 تلقائياً ثم تثبيته مع الحفاظ على كافة إعداداتك وبياناتك.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>DMM</strong> — <span data-i18n="footerCopy">جميع الحقوق محفوظة لـ Dr. Mohamed Moustafa</span>
+      </div>
+      <div class="footer-links">
+        <a href="https://github.com/drmohamedmustafa7-svg" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <a href="mailto:drmohamedmustafa7@gmail.com">drmohamedmustafa7@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js"></script>
+</body>
+</html>

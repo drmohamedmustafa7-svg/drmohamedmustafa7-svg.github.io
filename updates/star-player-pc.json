@@ -1,0 +1,12 @@
+{
+    "app_id":  "star-player-pc",
+    "name":  "STAR Player Pure",
+    "version":  "4.0.0",
+    "release_date":  "2026-12-18",
+    "download_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v4.0/STAR_Player_4.0_Pure_Setup.exe",
+    "url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v4.0/STAR_Player_4.0_Pure_Setup.exe",
+    "sha256":  "a5c2f6c1b662ec687ae1c17fb2ab6cb0fc477a5e82261d93fa9a2f59441f24c4",
+    "size_mb":  63.1,
+    "notes_ar":  "الإصدار النقي 4.0 للكمبيوتر مع محرك libmpv ونظام التحديث التلقائي.",
+    "notes_en":  "STAR Player 4.0 Pure for Windows with libmpv engine and built-in auto-updater."
+}

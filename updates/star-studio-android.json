@@ -1,0 +1,14 @@
+{
+    "app_id":  "star-studio-android",
+    "name":  "STAR Studio Pure",
+    "version":  "7.0",
+    "release_date":  "2026-12-18",
+    "apk_arm64_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-studio-v7.0/STAR_Studio_v7.0_Pure_arm64.apk",
+    "sha256_arm64":  "3c3580334659edf0b07d59e7765b6a057e604889fde6fc7f746350fe1968e570",
+    "size_arm64_mb":  67,
+    "apk_universal_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-studio-v7.0/STAR_Studio_v7.0_Pure_Universal.apk",
+    "sha256_universal":  "c851c74e9590ee82953c1d0287a746afbc316df07624784df3ec21edbbd2e823",
+    "size_universal_mb":  176.1,
+    "notes_ar":  "الإصدار النقي 7.0 للأندرويد (الهواتف والشاشات) مع نظام التحديث التلقائي.",
+    "notes_en":  "STAR Studio 7.0 Pure for Android phones \u0026 TVs with built-in auto-updater."
+}
