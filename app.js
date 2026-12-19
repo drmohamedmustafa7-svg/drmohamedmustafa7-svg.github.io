@@ -337,25 +337,25 @@
       notes_en: "Latest official Magic Download Manager release with built-in automatic updates and browser integration."
     },
     starPc: {
-      version: "4.0.0",
-      release_date: "2026-12-18",
-      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v4.0/STAR_Player_4.0_Pure_Setup.exe",
-      sha256: "a5c2f6c1b662ec687ae1c17fb2ab6cb0fc477a5e82261d93fa9a2f59441f24c4",
+      version: "7.1",
+      release_date: "2026-12-19",
+      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.1/STAR_Player_v7.1_Setup.exe",
+      sha256: "aed67479b1776f74a614b0dd95fd0e2467bbacc202e713737e21c019aef3c881",
       size_mb: 63.1,
-      notes_ar: "أحدث إصدار من Star Player للكمبيوتر مع محرك libmpv ونظام التحديث التلقائي.",
-      notes_en: "Star Player for Windows PC with libmpv engine and built-in auto-updater."
+      notes_ar: "تحديث Star Player 7.1 الموحد للكمبيوتر: اسم وهوية موحدة، ترقية سلسة فوق الإصدارات السابقة، وتحسينات الأداء والتحديث التلقائي.",
+      notes_en: "Star Player 7.1 unified Windows PC release with seamless in-place upgrade, performance improvements, and built-in auto-updater."
     },
     starAndroid: {
-      version: "7.0",
-      release_date: "2026-12-18",
-      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-studio-v7.0/STAR_Studio_v7.0_Pure_arm64.apk",
-      sha256_arm64: "3c3580334659edf0b07d59e7765b6a057e604889fde6fc7f746350fe1968e570",
-      size_arm64_mb: 67,
-      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-studio-v7.0/STAR_Studio_v7.0_Pure_Universal.apk",
-      sha256_universal: "c851c74e9590ee82953c1d0287a746afbc316df07624784df3ec21edbbd2e823",
+      version: "7.1",
+      release_date: "2026-12-19",
+      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.1/STAR_Player_v7.1_arm64.apk",
+      sha256_arm64: "7f1d2b823073be7741ea13f1c68c21f0f65d2704019944e0311ec1cae9ab7267",
+      size_arm64_mb: 67.1,
+      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.1/STAR_Player_v7.1_Universal.apk",
+      sha256_universal: "0af9ab468200cea9cc8c5d412c6b56a4f94a19c8376661e3e923a9968e2e631b",
       size_universal_mb: 176.1,
-      notes_ar: "أحدث إصدار من Star Player للموبايل والشاشات مع نظام التحديث التلقائي.",
-      notes_en: "Star Player for Android phones & TVs with built-in auto-updater."
+      notes_ar: "تحديث Star Player 7.1 الموحد للموبايل والشاشات: ترقية سلسة فوق الإصدار السابق بدون حذف البيانات، وتحسينات الأداء والتحديث التلقائي.",
+      notes_en: "Star Player 7.1 unified Android & TV release with seamless in-place upgrade, performance improvements, and built-in auto-updater."
     }
   };
 
