@@ -64,15 +64,15 @@ switch ($App) {
     "star-player-pc" {
         $obj = [ordered]@{
             app_id       = "star-player-pc"
-            name         = "STAR Player Pure"
+            name         = "Star Player"
             version      = $Version
             release_date = $today
             download_url = "$BaseDownload/$($main.Name)"
             url          = "$BaseDownload/$($main.Name)"
             sha256       = $main.Sha256
             size_mb      = $main.SizeMB
-            notes_ar     = $(if ($NotesAr) { $NotesAr } else { "الإصدار النقي $Version للكمبيوتر مع محرك libmpv ونظام التحديث التلقائي." })
-            notes_en     = $(if ($NotesEn) { $NotesEn } else { "STAR Player $Version Pure for Windows with libmpv engine and built-in auto-updater." })
+            notes_ar     = $(if ($NotesAr) { $NotesAr } else { "أحدث إصدار من Star Player ($Version) للكمبيوتر مع محرك libmpv ونظام التحديث التلقائي." })
+            notes_en     = $(if ($NotesEn) { $NotesEn } else { "Star Player $Version for Windows PC with libmpv engine and built-in auto-updater." })
         }
         $outPath = Join-Path $UpdatesDir "star-player-pc.json"
     }
@@ -80,7 +80,7 @@ switch ($App) {
         $uni = if ($UniversalPath -and (Test-Path -LiteralPath $UniversalPath)) { Get-FileStats $UniversalPath } else { $null }
         $obj = [ordered]@{
             app_id            = "star-studio-android"
-            name              = "STAR Studio Pure"
+            name              = "Star Player"
             version           = $Version
             release_date      = $today
             apk_arm64_url     = "$BaseDownload/$($main.Name)"
@@ -89,8 +89,8 @@ switch ($App) {
             apk_universal_url = $(if ($uni) { "$BaseDownload/$($uni.Name)" } else { "" })
             sha256_universal  = $(if ($uni) { $uni.Sha256 } else { "" })
             size_universal_mb = $(if ($uni) { $uni.SizeMB } else { 0 })
-            notes_ar          = $(if ($NotesAr) { $NotesAr } else { "الإصدار النقي $Version للأندرويد (الهواتف والشاشات) مع نظام التحديث التلقائي." })
-            notes_en          = $(if ($NotesEn) { $NotesEn } else { "STAR Studio $Version Pure for Android phones & TVs with built-in auto-updater." })
+            notes_ar          = $(if ($NotesAr) { $NotesAr } else { "أحدث إصدار من Star Player ($Version) للموبايل والشاشات مع نظام التحديث التلقائي." })
+            notes_en          = $(if ($NotesEn) { $NotesEn } else { "Star Player $Version for Android phones & TVs with built-in auto-updater." })
         }
         $outPath = Join-Path $UpdatesDir "star-studio-android.json"
     }

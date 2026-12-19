@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>د. محمد مصطفى (DMM) — مركز تحميل وتحديث البرامج الرسمي</title>
-  <meta name="description" content="الموقع الرسمي لبرامج د. محمد مصطفى (DMM): Magic Download Manager و STAR Player 4.0 Pure و STAR Studio 7.0 Pure للأندرويد والكمبيوتر مع الصور والشرح والتحديث التلقائي." />
+  <meta name="description" content="الموقع الرسمي لبرامج د. محمد مصطفى (DMM): Star Player (للكمبيوتر والموبايل والشاشات) و Magic Download Manager مع الصور الواقعية والشرح والتحديث التلقائي." />
   <link rel="icon" type="image/png" href="./assets/star-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=3" />
+  <link rel="stylesheet" href="./style.css?v=5" />
 </head>
 <body data-page="home" data-title-i18n="brandTitle">
   <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
@@ -28,9 +28,8 @@
 
       <nav class="topbar-actions">
         <a class="nav-link is-active" href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <a class="nav-link" href="./star-player.html" data-i18n="navStar">Star Player</a>
         <a class="nav-link" href="./mdm.html" data-i18n="navMdm">Magic Download</a>
-        <a class="nav-link" href="./star-player.html" data-i18n="navStarPc">STAR Player</a>
-        <a class="nav-link" href="./star-studio.html" data-i18n="navStarAndroid">STAR Studio</a>
         <a class="nav-link" href="https://github.com/drmohamedmustafa7-svg" target="_blank" rel="noopener noreferrer">GitHub</a>
         <button id="langToggle" class="lang-btn" type="button" aria-label="Switch Language">EN</button>
       </nav>
@@ -46,8 +45,8 @@
         </div>
         <h1 class="hero-title" data-i18n="heroTitle">برامج د. محمد مصطفى (DMM)</h1>
         <p class="hero-desc" data-i18n="heroDesc">
-          حمّل أحدث الإصدارات الرسمية من Magic Download Manager و STAR Player و STAR Studio مباشرة.
-          كل برنامج له صفحة شرح كاملة بالصور، ومزوّد بنظام تحديث تلقائي يوصلك آخر نسخة فوراً.
+          حمّل أحدث الإصدارات الرسمية من Star Player (للكمبيوتر والموبايل والشاشات) و Magic Download Manager مباشرة.
+          كل برنامج مزوّد بصفحة شرح كاملة بالصور ونظام تحديث تلقائي مدمج.
         </p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#apps" data-i18n="heroExplore">استعرض البرامج</a>
@@ -55,8 +54,8 @@
         </div>
         <div class="hero-stats">
           <div class="stat-chip">
-            <strong data-i18n="statApps">3 تطبيقات رسمية</strong>
-            <span data-i18n="statAppsSub">للكمبيوتر والهواتف والشاشات</span>
+            <strong data-i18n="statApps">تطبيقات DMM الرسمية</strong>
+            <span data-i18n="statAppsSub">للكمبيوتر، الموبايل، والشاشات</span>
           </div>
           <div class="stat-chip">
             <strong data-i18n="statVerify">فحص SHA-256</strong>
@@ -74,11 +73,57 @@
       <div class="container">
         <div class="section-head">
           <h2 data-i18n="appsHeading">التطبيقات المتاحة للتحميل</h2>
-          <p data-i18n="appsSubheading">اضغط على أي برنامج لعرض الصور، المميزات، وطريقة الاستخدام خطوة بخطوة.</p>
+          <p data-i18n="appsSubheading">اضغط على أي برنامج لعرض الصور الواقعية، المميزات، واختيار النسخة المناسبة لجهازك.</p>
         </div>
 
         <div class="cards-grid">
-          <!-- Card 1: Magic Download Manager -->
+          <!-- Card 1: Unified Star Player (3 Editions) -->
+          <article class="app-card" data-app="star-player">
+            <a class="card-preview-link" href="./star-player.html">
+              <img class="card-preview-img" src="./assets/screens/star-mobile-1.jpg" alt="Star Player Preview" loading="lazy" />
+              <span class="card-preview-overlay" data-i18n="openStarDetails">الصور والشرح والـ 3 إصدارات</span>
+            </a>
+
+            <div class="card-body">
+              <div class="card-top">
+                <div class="app-icon-wrap star-glow">
+                  <img src="./assets/star-logo.png" alt="Star Player Logo" />
+                </div>
+                <div class="card-badges">
+                  <span class="badge platform-badge" data-i18n="allPlatforms">ويندوز وأندرويد وشاشات</span>
+                  <span class="badge editions-badge" data-i18n="editionsBadge">3 إصدارات رسمية</span>
+                  <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي مدمج</span>
+                </div>
+              </div>
+
+              <div class="card-title-row">
+                <h3>Star Player</h3>
+                <span class="version-pill" id="star-unified-version">—</span>
+              </div>
+
+              <p class="card-desc" data-i18n="starUnifiedDesc">
+                مشغل الوسائط الموحد للكمبيوتر والموبايل وشاشات Android TV والسيارة — تطبيق واحد بـ 3 إصدارات تناسب كل جهاز مع مزامنة ونسخ احتياطي موحد.
+              </p>
+
+              <div class="mini-tags">
+                <span class="mini-tag" data-i18n="starTag1">ويندوز + أندرويد + TV</span>
+                <span class="mini-tag" data-i18n="starTag2">فيديو وصوت وراديو</span>
+                <span class="mini-tag" data-i18n="starTag3">نسخ احتياطي موحد</span>
+              </div>
+
+              <div class="card-actions">
+                <a class="btn btn-primary" href="./star-player.html" data-i18n="openStarDetails">الصور والشرح والـ 3 إصدارات</a>
+              </div>
+
+              <div class="home-editions-list">
+                <a id="star-pc-primary-btn" class="btn btn-secondary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="quickPc">نسخة الكمبيوتر (ويندوز)</a>
+                <a id="star-android-arm64-btn" class="btn btn-ghost is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="quickLite">الموبايل الحديث لايت</a>
+                <a id="star-android-uni-btn" class="btn btn-ghost is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="quickAll">جميع الموبايلات والشاشات</a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Card 2: Magic Download Manager -->
           <article class="app-card" data-app="mdm">
             <a class="card-preview-link" href="./mdm.html">
               <img class="card-preview-img" src="./assets/screens/mdm-hero.png" alt="Magic Download Manager Preview" loading="lazy" />
@@ -98,7 +143,7 @@
 
               <div class="card-title-row">
                 <h3>Magic Download Manager</h3>
-                <span class="version-pill" id="mdm-version">v10.2.0</span>
+                <span class="version-pill" id="mdm-version">—</span>
               </div>
 
               <p class="card-desc" data-i18n="mdmDesc">
@@ -113,128 +158,20 @@
 
               <div class="release-box">
                 <div class="release-meta">
-                  <span id="mdm-date">2026-12-18</span>
-                  <span id="mdm-size">68.7 MB</span>
+                  <span id="mdm-date">—</span>
+                  <span id="mdm-size">—</span>
                 </div>
-                <p class="release-notes" id="mdm-notes">الإصدار الرسمي 10.2 مع نظام التحديث التلقائي المدمج وتكامل المتصفحات.</p>
+                <p class="release-notes" id="mdm-notes">—</p>
               </div>
 
               <div class="card-actions">
                 <a class="btn btn-primary" href="./mdm.html" data-i18n="openDetails">الصور والشرح والتفاصيل</a>
-                <a id="mdm-primary-btn" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" data-i18n="directDownload">تحميل للكمبيوتر</a>
+                <a id="mdm-primary-btn" class="btn btn-secondary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="directDownload">تحميل للكمبيوتر</a>
               </div>
 
               <div class="hash-row">
                 <code class="hash-text" id="mdm-hash">SHA-256: —</code>
                 <button class="copy-btn" type="button" data-copy-target="mdm-hash" data-i18n="copy">نسخ</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 2: STAR Player 4.0 Pure -->
-          <article class="app-card" data-app="star-player-pc">
-            <a class="card-preview-link" href="./star-player.html">
-              <img class="card-preview-img" src="./assets/screens/star-pc-1.png" alt="STAR Player 4.0 Pure Preview" loading="lazy" />
-              <span class="card-preview-overlay" data-i18n="openDetails">الصور والشرح والتفاصيل</span>
-            </a>
-
-            <div class="card-body">
-              <div class="card-top">
-                <div class="app-icon-wrap star-glow">
-                  <img src="./assets/star-logo.png" alt="STAR Player Logo" />
-                </div>
-                <div class="card-badges">
-                  <span class="badge platform-badge" data-i18n="win64">للكمبيوتر (ويندوز)</span>
-                  <span class="badge pure-badge" data-i18n="pureBadge">Pure Edition</span>
-                  <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي مدمج</span>
-                </div>
-              </div>
-
-              <div class="card-title-row">
-                <h3>STAR Player Pure</h3>
-                <span class="version-pill" id="star-pc-version">v4.0.0</span>
-              </div>
-
-              <p class="card-desc" data-i18n="starPcDesc">
-                مشغل وسائط احترافي للكمبيوتر بواجهة Direct2D فائقة السلاسة ومحرك libmpv لتشغيل كل الصيغ والراديو والقنوات بدقة عالية.
-              </p>
-
-              <div class="mini-tags">
-                <span class="mini-tag" data-i18n="starPcTag1">محرك libmpv</span>
-                <span class="mini-tag" data-i18n="starPcTag2">معادل صوت 10 باند</span>
-                <span class="mini-tag" data-i18n="starPcTag3">Video Doctor</span>
-              </div>
-
-              <div class="release-box">
-                <div class="release-meta">
-                  <span id="star-pc-date">2026-12-18</span>
-                  <span id="star-pc-size">63.1 MB</span>
-                </div>
-                <p class="release-notes" id="star-pc-notes">الإصدار النقي 4.0 للكمبيوتر مع محرك libmpv ونظام التحديث التلقائي.</p>
-              </div>
-
-              <div class="card-actions">
-                <a class="btn btn-primary" href="./star-player.html" data-i18n="openDetails">الصور والشرح والتفاصيل</a>
-                <a id="star-pc-primary-btn" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" data-i18n="downloadSetupWin">تحميل للكمبيوتر</a>
-              </div>
-
-              <div class="hash-row">
-                <code class="hash-text" id="star-pc-hash">SHA-256: —</code>
-                <button class="copy-btn" type="button" data-copy-target="star-pc-hash" data-i18n="copy">نسخ</button>
-              </div>
-            </div>
-          </article>
-
-          <!-- Card 3: STAR Studio 7.0 Pure Android -->
-          <article class="app-card" data-app="star-studio-android">
-            <a class="card-preview-link" href="./star-studio.html">
-              <img class="card-preview-img" src="./assets/screens/star-android-1.jpg" alt="STAR Studio 7.0 Pure Preview" loading="lazy" />
-              <span class="card-preview-overlay" data-i18n="openDetails">الصور والشرح والتفاصيل</span>
-            </a>
-
-            <div class="card-body">
-              <div class="card-top">
-                <div class="app-icon-wrap android-glow">
-                  <img src="./assets/star-logo.png" alt="STAR Studio Logo" />
-                </div>
-                <div class="card-badges">
-                  <span class="badge platform-badge" data-i18n="androidTv">أندرويد وشاشات</span>
-                  <span class="badge pure-badge" data-i18n="pureBadge">Pure Edition</span>
-                  <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي مدمج</span>
-                </div>
-              </div>
-
-              <div class="card-title-row">
-                <h3>STAR Studio Pure</h3>
-                <span class="version-pill" id="star-android-version">v7.0</span>
-              </div>
-
-              <p class="card-desc" data-i18n="starAndroidDesc">
-                مشغل الوسائط الشامل للهواتف وشاشات Android TV وواجهة السيارة مع Media3 + FFmpeg ونظام التحديث المباشر من داخل التطبيق.
-              </p>
-
-              <div class="mini-tags">
-                <span class="mini-tag" data-i18n="starAndTag1">هاتف + TV + سيارة</span>
-                <span class="mini-tag" data-i18n="starAndTag2">تحميل من 1000+ موقع</span>
-                <span class="mini-tag" data-i18n="starAndTag3">نسخ احتياطي موحد</span>
-              </div>
-
-              <div class="release-box">
-                <div class="release-meta">
-                  <span id="star-android-date">2026-12-18</span>
-                  <span id="star-android-size">67.0 MB</span>
-                </div>
-                <p class="release-notes" id="star-android-notes">الإصدار النقي 7.0 للأندرويد (الهواتف والشاشات) مع نظام التحديث التلقائي.</p>
-              </div>
-
-              <div class="card-actions">
-                <a class="btn btn-primary" href="./star-studio.html" data-i18n="openDetails">الصور والشرح والتفاصيل</a>
-                <a id="star-android-arm64-btn" class="btn btn-secondary" href="#" target="_blank" rel="noopener noreferrer" data-i18n="downloadArm64">تحميل للهواتف الحديثة (موصى به)</a>
-              </div>
-
-              <div class="hash-row">
-                <code class="hash-text" id="star-android-hash-arm64">للهواتف الحديثة SHA-256: —</code>
-                <button class="copy-btn" type="button" data-copy-target="star-android-hash-arm64" data-i18n="copy">نسخ</button>
               </div>
             </div>
           </article>
@@ -283,6 +220,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js?v=4"></script>
+  <script src="./app.js?v=5"></script>
 </body>
 </html>

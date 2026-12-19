@@ -3,12 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Magic Download Manager 10.2 — التحميل والشرح الرسمي | د. محمد مصطفى (DMM)</title>
+  <title>Magic Download Manager — التحميل والشرح الرسمي | د. محمد مصطفى (DMM)</title>
   <link rel="icon" type="image/png" href="./assets/mdm-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=3" />
+  <link rel="stylesheet" href="./style.css?v=5" />
 </head>
 <body data-page="mdm" data-title-i18n="mdmPageTitle">
   <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
@@ -27,11 +27,10 @@
 
       <nav class="topbar-actions">
         <a class="nav-link" href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <a class="nav-link" href="./star-player.html" data-i18n="navStar">Star Player</a>
         <a class="nav-link is-active" href="./mdm.html" data-i18n="navMdm">Magic Download</a>
-        <a class="nav-link" href="./star-player.html" data-i18n="navStarPc">STAR Player</a>
-        <a class="nav-link" href="./star-studio.html" data-i18n="navStarAndroid">STAR Studio</a>
         <a class="nav-link" href="https://github.com/drmohamedmustafa7-svg" target="_blank" rel="noopener noreferrer">GitHub</a>
-        <button id="langToggle" class="lang-btn" type="button">EN</button>
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch Language">EN</button>
       </nav>
     </div>
   </header>
@@ -49,7 +48,7 @@
           <div class="card-badges" style="justify-content: flex-start;">
             <span class="badge platform-badge" data-i18n="win64">للكمبيوتر (ويندوز)</span>
             <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي مدمج</span>
-            <span class="version-pill" id="mdm-version">v10.2.0</span>
+            <span class="version-pill" id="mdm-version">—</span>
           </div>
 
           <div class="product-title-group">
@@ -64,17 +63,17 @@
 
           <div class="release-box">
             <div class="release-meta">
-              <span id="mdm-date">2026-12-18</span>
-              <span id="mdm-size">68.7 MB</span>
+              <span id="mdm-date">—</span>
+              <span id="mdm-size">—</span>
             </div>
-            <p class="release-notes" id="mdm-notes">الإصدار الرسمي 10.2 مع نظام التحديث التلقائي المدمج وتكامل المتصفحات.</p>
+            <p class="release-notes" id="mdm-notes">—</p>
           </div>
 
           <div class="card-actions">
-            <a id="mdm-primary-btn" class="btn btn-primary" href="#" target="_blank" rel="noopener noreferrer" data-i18n="downloadSetup">تحميل للكمبيوتر (النسخة الكاملة)</a>
+            <a id="mdm-primary-btn" class="btn btn-primary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="downloadSetup">تحميل للكمبيوتر (النسخة الكاملة)</a>
             <div class="secondary-links">
-              <a id="mdm-lite-btn" class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer" data-i18n="liteSetup">النسخة الخفيفة</a>
-              <a id="mdm-portable-btn" class="btn btn-ghost" href="#" target="_blank" rel="noopener noreferrer" data-i18n="portableZip">نسخة محمولة (بدون تثبيت)</a>
+              <a id="mdm-lite-btn" class="btn btn-ghost is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="liteSetup">النسخة الخفيفة</a>
+              <a id="mdm-portable-btn" class="btn btn-ghost is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="portableZip">نسخة محمولة (بدون تثبيت)</a>
             </div>
           </div>
 
@@ -85,7 +84,7 @@
         </div>
 
         <div class="product-media-frame" data-lightbox-src="./assets/screens/mdm-hero.png" data-lightbox-cap-i18n="mdmCap1">
-          <img src="./assets/screens/mdm-hero.png" alt="Magic Download Manager 10.2 Showcase" />
+          <img src="./assets/screens/mdm-hero.png" alt="Magic Download Manager Showcase" />
           <span class="zoom-hint" data-i18n="zoomHint">اضغط للتكبير</span>
         </div>
       </section>
@@ -94,7 +93,7 @@
     <section class="page-section">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="galleryTitle">لقطات من داخل البرنامج</h2>
+          <h2 data-i18n="galleryTitle">لقطات واقعية من داخل البرنامج</h2>
           <p data-i18n="gallerySub">اضغط على أي صورة لعرضها بالحجم الكامل.</p>
         </div>
 
@@ -167,7 +166,7 @@
     <section class="page-section">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="guideTitle">شرح الاستخدام خطوة بخطوة</h2>
+          <h2 data-i18n="guideTitle">شرح التثبيت والاستخدام</h2>
         </div>
 
         <div class="guide-steps">
@@ -223,19 +222,12 @@
         <div class="section-head">
           <h2 data-i18n="otherAppsTitle">برامج أخرى من د. محمد مصطفى (DMM)</h2>
         </div>
-        <div class="related-apps">
+        <div class="related-apps single-card">
           <a class="related-card" href="./star-player.html">
-            <img src="./assets/star-logo.png" alt="STAR Player" />
+            <img src="./assets/star-logo.png" alt="Star Player" />
             <div>
-              <strong>STAR Player 4.0 Pure (PC)</strong>
-              <span data-i18n="starPcDesc">مشغل وسائط احترافي للكمبيوتر بواجهة Direct2D فائقة السلاسة ومحرك libmpv.</span>
-            </div>
-          </a>
-          <a class="related-card" href="./star-studio.html">
-            <img src="./assets/star-logo.png" alt="STAR Studio" />
-            <div>
-              <strong>STAR Studio 7.0 Pure (Android)</strong>
-              <span data-i18n="starAndroidDesc">مشغل الوسائط الشامل للهواتف وشاشات Android TV وواجهة السيارة.</span>
+              <strong>Star Player</strong>
+              <span data-i18n="starUnifiedDesc">مشغل الوسائط الموحد للكمبيوتر والموبايل وشاشات Android TV والسيارة — تطبيق واحد بـ 3 إصدارات تناسب كل جهاز مع مزامنة ونسخ احتياطي موحد.</span>
             </div>
           </a>
         </div>
@@ -254,6 +246,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js?v=4"></script>
+  <script src="./app.js?v=5"></script>
 </body>
 </html>
