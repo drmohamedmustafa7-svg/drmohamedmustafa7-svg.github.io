@@ -23,7 +23,8 @@
    - Consistent emerald-green `NEW` dot/badge on Playlists, Categories, Movies, Series, and Episodes across all display modes (`Grid`, `List`, `Cinema`, `Panorama`/`Large`, `Small`, `Tiny`).
 
 3. **Dedicated Recently Added Section (Android & Desktop)**
-   - Collects newly discovered Movies, Series, and Episodes from all playlists using indexed database queries and lazy image loading.
+   - Collects newly discovered content from all playlists using indexed database queries and lazy image loading.
+   - Desktop dynamically shows type filter chips for **Channels (Live TV), Movies, Series, Episodes, and Radio** based on what was actually added (with live counts), plus fixed popup filter dropdown stability and anchoring.
    - Combined filters: Content Type × Status (`NEW` / `REVIEWED` / `ALL`) × Playlist × Category.
    - Sorting by actual discovery timestamp (`Newest First` / `Oldest First`).
 
@@ -56,8 +57,8 @@
 | --- | --- | --- | --- |
 | `STAR_Player_v7.2_arm64.apk` | Android 64-bit (recommended) | 67.11 MB (70,369,945 bytes) | `290e82b9230daaae7f065d0b6d93c91a4229fbe932d1395d0ab027e22fa08541` |
 | `STAR_Player_v7.2_Universal.apk` | Android Universal (`arm64-v8a`, `armeabi-v7a`, `x86_64`) | 176.17 MB (184,729,468 bytes) | `4eace809097891ec8b4da5a9ae9523363369c90923457dccc39b083c8806d2d5` |
-| `STAR_Player_v7.2_Setup.exe` | Windows x64 Installer | 63.18 MB (66,250,045 bytes) | `ce5b5fb9922f2c4e05ecf0cf08888a722b388ac74ac955798e450a354b71488d` |
-| `STAR_Player_v7.2_Portable.zip` | Windows x64 Portable | 74.37 MB (77,986,152 bytes) | `4dc9efd8da3b6908bf181a43cfbff030e0809cca7bd94bf4b65e3c5702214794` |
+| `STAR_Player_v7.2_Setup.exe` | Windows x64 Installer | 63.18 MB (66,252,018 bytes) | `a66e3b42a23fe21e282244ca9443a4bcfc93936e6a3994a26d5d999fa49acd5c` |
+| `STAR_Player_v7.2_Portable.zip` | Windows x64 Portable | 74.38 MB (77,990,641 bytes) | `aae415b54e8b139e8e481716ec7bcfce2e6ec4c01cf5b20d185bed67b6e85a8e` |
 
 ---
 

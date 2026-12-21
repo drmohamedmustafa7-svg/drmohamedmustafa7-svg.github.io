@@ -337,25 +337,25 @@
       notes_en: "Latest official Magic Download Manager release with built-in automatic updates and browser integration."
     },
     starPc: {
-      version: "7.1",
-      release_date: "2026-12-19",
-      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.1/STAR_Player_v7.1_Setup.exe",
-      sha256: "aed67479b1776f74a614b0dd95fd0e2467bbacc202e713737e21c019aef3c881",
-      size_mb: 63.1,
-      notes_ar: "تحديث Star Player 7.1 الموحد للكمبيوتر: اسم وهوية موحدة، ترقية سلسة فوق الإصدارات السابقة، وتحسينات الأداء والتحديث التلقائي.",
-      notes_en: "Star Player 7.1 unified Windows PC release with seamless in-place upgrade, performance improvements, and built-in auto-updater."
+      version: "7.2",
+      release_date: "2026-12-21",
+      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.2/STAR_Player_v7.2_Setup.exe",
+      sha256: "a66e3b42a23fe21e282244ca9443a4bcfc93936e6a3994a26d5d999fa49acd5c",
+      size_mb: 63.2,
+      notes_ar: "تحديث Star Player 7.2 للكمبيوتر: توحيد المزامنة وتقارير المحتوى الجديد، التتبع المستمر (جديد/تمت المراجعة)، قسم المضاف حديثاً مع فلترة ديناميكية لكل الأنواع (قنوات، أفلام، مسلسلات، حلقات، راديو) وإصلاح ثبات قوائم الفلاتر وتنسيق زر الترتيب، التصدير الانتقائي لحسابات Xtream، ترتيب القوائم وتواريخ الانتهاء، وتوحيد نجمة المفضلة أعلى اليسار.",
+      notes_en: "Star Player 7.2 for Windows PC: unified IPTV sync & reports, persistent NEW/REVIEWED tracking, Recently Added with dynamic type filtering (Channels, Movies, Series, Episodes, Radio), fixed filter dropdowns & responsive sort button, selective Xtream TXT export, playlist sorting & expiry management, and unified top-left Favorite star."
     },
     starAndroid: {
-      version: "7.1",
-      release_date: "2026-12-19",
-      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.1/STAR_Player_v7.1_arm64.apk",
-      sha256_arm64: "7f1d2b823073be7741ea13f1c68c21f0f65d2704019944e0311ec1cae9ab7267",
+      version: "7.2",
+      release_date: "2026-12-21",
+      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.2/STAR_Player_v7.2_arm64.apk",
+      sha256_arm64: "290e82b9230daaae7f065d0b6d93c91a4229fbe932d1395d0ab027e22fa08541",
       size_arm64_mb: 67.1,
-      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.1/STAR_Player_v7.1_Universal.apk",
-      sha256_universal: "0af9ab468200cea9cc8c5d412c6b56a4f94a19c8376661e3e923a9968e2e631b",
-      size_universal_mb: 176.1,
-      notes_ar: "تحديث Star Player 7.1 الموحد للموبايل والشاشات: ترقية سلسة فوق الإصدار السابق بدون حذف البيانات، وتحسينات الأداء والتحديث التلقائي.",
-      notes_en: "Star Player 7.1 unified Android & TV release with seamless in-place upgrade, performance improvements, and built-in auto-updater."
+      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.2/STAR_Player_v7.2_Universal.apk",
+      sha256_universal: "4eace809097891ec8b4da5a9ae9523363369c90923457dccc39b083c8806d2d5",
+      size_universal_mb: 176.2,
+      notes_ar: "تحديث Star Player 7.2 للأندرويد والشاشات: توحيد المزامنة وتقارير المحتوى الجديد، التتبع المستمر (جديد/تمت المراجعة)، قسم المضاف حديثاً، التصدير الانتقائي لحسابات Xtream، ترتيب القوائم وتواريخ الانتهاء، إعادة وضع العرض إلى Fit تلقائياً عند تغيير الاتجاه بدون انقطاع، نقل زر الثلاث نقاط في الراديو بجانب الاسم، وتوحيد نجمة المفضلة أعلى اليسار.",
+      notes_en: "Star Player 7.2 for Android & TV: unified IPTV sync & new-content reports, persistent NEW/REVIEWED tracking, Recently Added section, selective Xtream TXT export, playlist sorting & expiry management, seamless Fit reset on orientation change, Radio menu moved next to station name, and unified top-left Favorite star."
     }
   };
 
