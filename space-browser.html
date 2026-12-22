@@ -87,11 +87,11 @@
       <div class="container">
         <div class="section-head">
           <h2 data-i18n="spaceEditionsTitle">اختر نسختك من Space Browser</h2>
-          <p data-i18n="spaceEditionsSub">ثلاث نسخ رسمية تمنحك نفس الهدوء والخصوصية على مكتبك، أو في جيبك، أو من أي فلاشة.</p>
+          <p data-i18n="spaceEditionsSub">ثلاث نسخ رسمية تغطي جميع أجهزتك: الكمبيوتر (ويندوز)، والهواتف الحديثة، وجميع الهواتف الأخرى والتابلت.</p>
         </div>
 
         <div class="editions-grid">
-          <!-- Edition 1: Windows PC -->
+          <!-- Edition 1: Windows PC (Setup + Portable) -->
           <article class="edition-card">
             <div class="edition-head">
               <div class="edition-icon" aria-hidden="true">💻</div>
@@ -110,6 +110,7 @@
 
             <div class="edition-footer">
               <a id="space-primary-btn" class="btn btn-primary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="edPcBtn">تحميل نسخة الكمبيوتر</a>
+              <a id="space-portable-btn" class="btn btn-secondary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="portableZip">تحميل النسخة المحمولة</a>
               <div class="hash-row">
                 <code class="hash-text" id="space-hash">SHA-256: —</code>
                 <button class="copy-btn" type="button" data-copy-target="space-hash" data-i18n="copy">نسخ</button>
@@ -117,17 +118,17 @@
             </div>
           </article>
 
-          <!-- Edition 2: Android Companion (Featured) -->
+          <!-- Edition 2: Modern Phones (arm64-v8a, Featured) -->
           <article class="edition-card is-featured">
             <div class="edition-head">
               <div class="edition-icon" aria-hidden="true">📱</div>
               <div class="card-badges">
-                <span class="badge auto-badge" data-i18n="mobileBadge">للموبايل</span>
+                <span class="badge auto-badge" data-i18n="recommendedBadge">موصى به</span>
                 <span class="version-pill" id="space-apk-version">—</span>
               </div>
             </div>
-            <h3 data-i18n="spaceEdApkTitle">نسخة الموبايل (أندرويد)</h3>
-            <p class="edition-sub" data-i18n="spaceEdApkSub">تصفح هادئ بلا إعلانات على هاتفك مع مزامنة آمنة مع الكمبيوتر وإرسال الفيديو مباشرة إلى Star Player.</p>
+            <h3 data-i18n="spaceEdApkTitle">للهواتف الحديثة</h3>
+            <p class="edition-sub" data-i18n="spaceEdApkSub">تطبيق الأندرويد المخصّص للهواتف الحديثة بأعلى أداء وأقل استهلاك للمساحة والبطارية مع دعم الإضافات الحقيقية.</p>
 
             <div class="release-box">
               <div class="release-meta">
@@ -138,7 +139,7 @@
             </div>
 
             <div class="edition-footer">
-              <a id="space-apk-btn" class="btn btn-primary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="spaceAndroidBtn">تحميل نسخة الموبايل (أندرويد)</a>
+              <a id="space-apk-btn" class="btn btn-primary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="spaceAndroidBtn">تحميل للهواتف الحديثة</a>
               <div class="hash-row">
                 <code class="hash-text" id="space-apk-hash">SHA-256: —</code>
                 <button class="copy-btn" type="button" data-copy-target="space-apk-hash" data-i18n="copy">نسخ</button>
@@ -146,28 +147,28 @@
             </div>
           </article>
 
-          <!-- Edition 3: Portable Windows -->
+          <!-- Edition 3: All Other Phones & Tablets (Universal) -->
           <article class="edition-card">
             <div class="edition-head">
-              <div class="edition-icon" aria-hidden="true">🎒</div>
-              <span class="version-pill" id="space-port-version">—</span>
+              <div class="edition-icon" aria-hidden="true">📲</div>
+              <span class="version-pill" id="space-apk-uni-version">—</span>
             </div>
-            <h3 data-i18n="spaceEdPortTitle">النسخة المحمولة للكمبيوتر</h3>
-            <p class="edition-sub" data-i18n="spaceEdPortSub">احمل متصفحك وإعداداتك في فلاشة وشغّله على أي جهاز ويندوز فوراً بدون تثبيت أو ترك أثر.</p>
+            <h3 data-i18n="spaceEdUniTitle">لجميع الهواتف الأخرى والتابلت</h3>
+            <p class="edition-sub" data-i18n="spaceEdUniSub">النسخة الشاملة التي تعمل على جميع الهواتف والأجهزة اللوحية (التابلت) وجميع المعالجات بدون استثناء.</p>
 
             <div class="release-box">
               <div class="release-meta">
-                <span id="space-port-date">—</span>
-                <span id="space-port-size">—</span>
+                <span id="space-apk-uni-date">—</span>
+                <span id="space-apk-uni-size">—</span>
               </div>
-              <p class="release-notes" id="space-port-notes">—</p>
+              <p class="release-notes" id="space-apk-uni-notes">—</p>
             </div>
 
             <div class="edition-footer">
-              <a id="space-portable-btn" class="btn btn-secondary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="portableZip">تحميل النسخة المحمولة</a>
+              <a id="space-apk-uni-btn" class="btn btn-secondary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="spaceUniBtn">تحميل لجميع الهواتف والتابلت</a>
               <div class="hash-row">
-                <code class="hash-text" id="space-port-hash">SHA-256: —</code>
-                <button class="copy-btn" type="button" data-copy-target="space-port-hash" data-i18n="copy">نسخ</button>
+                <code class="hash-text" id="space-apk-uni-hash">SHA-256: —</code>
+                <button class="copy-btn" type="button" data-copy-target="space-apk-uni-hash" data-i18n="copy">نسخ</button>
               </div>
             </div>
           </article>

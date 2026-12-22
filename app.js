@@ -54,6 +54,7 @@
       quickSpaceAndroid: "نسخة الموبايل (أندرويد)",
       quickModern: "للهواتف الحديثة",
       quickAll: "جميع الهواتف والشاشات",
+      quickAllTablets: "لجميع الهواتف والتابلت",
 
       // Home Card Benefits Copy
       spaceCardDesc:
@@ -96,14 +97,17 @@
       spaceHeroTitle: "Space Browser",
       spaceHeroSub: "متصفح صُمم ليحمي وقتك وتركيزك وخصوصيتك — يفتح المواقع بسرعة بدون إعلانات مزعجة، ينظّم حساباتك وملفاتك بذكاء، ويتكامل مع موبايلك ومشغل Star Player ومدير التحميل.",
       spaceEditionsTitle: "اختر نسختك من Space Browser",
-      spaceEditionsSub: "ثلاث نسخ رسمية تمنحك نفس الهدوء والخصوصية على مكتبك، أو في جيبك، أو من أي فلاشة.",
+      spaceEditionsSub: "ثلاث نسخ رسمية تغطي جميع أجهزتك: الكمبيوتر (ويندوز)، والهواتف الحديثة، وجميع الهواتف الأخرى والتابلت.",
       spaceEdPcTitle: "نسخة الكمبيوتر (ويندوز)",
       spaceEdPcSub: "التجربة الكاملة لسطح المكتب — سرعة عالية، تنظيم للمهام، وتكامل مباشر مع Star Player و Magic Download.",
-      spaceEdApkTitle: "نسخة الموبايل (أندرويد)",
-      spaceEdApkSub: "تصفح هادئ بلا إعلانات على هاتفك مع مزامنة آمنة مع الكمبيوتر وإرسال الفيديو مباشرة إلى Star Player.",
+      spaceEdApkTitle: "للهواتف الحديثة",
+      spaceEdApkSub: "تطبيق الأندرويد المخصّص للهواتف الحديثة بأعلى أداء وأقل استهلاك للمساحة والبطارية مع دعم الإضافات الحقيقية.",
+      spaceEdUniTitle: "لجميع الهواتف الأخرى والتابلت",
+      spaceEdUniSub: "النسخة الشاملة التي تعمل على جميع الهواتف والأجهزة اللوحية (التابلت) وجميع المعالجات بدون استثناء.",
       spaceEdPortTitle: "النسخة المحمولة للكمبيوتر",
       spaceEdPortSub: "احمل متصفحك وإعداداتك في فلاشة وشغّله على أي جهاز ويندوز فوراً بدون تثبيت أو ترك أثر.",
-      spaceAndroidBtn: "تحميل نسخة الموبايل (أندرويد)",
+      spaceAndroidBtn: "تحميل للهواتف الحديثة",
+      spaceUniBtn: "تحميل لجميع الهواتف والتابلت",
       spaceCap1: "واجهة هادئة ومريحة تركز على المحتوى فقط مع حماية مفعّلة",
       spaceCapMob: "نسخة الموبايل: تصفح نظيف بلا إعلانات وزر مباشر للتشغيل في Star Player",
       spaceCap2: "تحكم بسيط وواضح في خصوصيتك وتوفير استهلاك الجهاز",
@@ -122,7 +126,7 @@
       spaceFeat6T: "مفضلاتك معك في كل مكان بأمان",
       spaceFeat6D: "زامِن بياناتك بين الكمبيوتر والموبايل بعبارة سرية خاصة بك وحدك — لا أحد غيرك يستطيع قراءتها.",
       spaceGuide1T: "1. اختر النسخة المناسبة لجهازك",
-      spaceGuide1D: "حمّل نسخة ويندوز للكمبيوتر، أو النسخة المحمولة للفلاشة، أو تطبيق الأندرويد لهاتفك.",
+      spaceGuide1D: "حمّل نسخة الكمبيوتر (ويندوز)، أو نسخة الهواتف الحديثة، أو النسخة الشاملة لجميع الهواتف الأخرى والتابلت.",
       spaceGuide2T: "2. انقل بياناتك بسهولة",
       spaceGuide2D: "يمكنك استيراد مفضلاتك وإضافاتك من متصفحك القديم خلال ثوانٍ لتشعر وكأنك في مكانك المعتاد.",
       spaceGuide3T: "3. اربط موبايلك بالكمبيوتر",
@@ -279,6 +283,7 @@
       quickSpaceAndroid: "Android Phone Edition",
       quickModern: "Modern Phones",
       quickAll: "All Phones & TVs",
+      quickAllTablets: "All Phones & Tablets",
 
       spaceCardDesc:
         "Reclaim calm, fast browsing — true privacy with zero ads or tracking, plus encrypted sync between PC and phone.",
@@ -317,14 +322,17 @@
       spaceHeroTitle: "Space Browser",
       spaceHeroSub: "Built to protect your time, focus, and privacy — loads pages fast without distracting ads, organizes your accounts effortlessly, and connects seamlessly with Star Player and Magic Download.",
       spaceEditionsTitle: "Choose Your Space Browser Edition",
-      spaceEditionsSub: "Three official editions delivering the same calm privacy on your desk, in your pocket, or from any USB drive.",
+      spaceEditionsSub: "Three official editions covering every device: Windows PC, Modern Phones, and All Other Phones & Tablets.",
       spaceEdPcTitle: "Windows PC Edition",
       spaceEdPcSub: "The complete desktop experience — fast performance, organized workflows, and 1-click Star Player & MDM handoff.",
-      spaceEdApkTitle: "Android Phone Edition",
-      spaceEdApkSub: "Clean, ad-free browsing on your phone with encrypted sync to PC and direct handoff to Star Player.",
+      spaceEdApkTitle: "Modern Phones",
+      spaceEdApkSub: "Optimized Android edition for modern phones delivering top speed, lower download size, and full live extensions.",
+      spaceEdUniTitle: "All Phones & Tablets",
+      spaceEdUniSub: "Universal Android build compatible with all other phones, tablets, and architectures without exception.",
       spaceEdPortTitle: "Portable Windows Edition",
       spaceEdPortSub: "Carry your browser on a USB drive and launch anywhere on Windows without installing or leaving traces.",
-      spaceAndroidBtn: "Download Android Edition",
+      spaceAndroidBtn: "Download for Modern Phones",
+      spaceUniBtn: "Download for All Phones & Tablets",
       spaceCap1: "Calm, uncluttered interface focused purely on content with protection active",
       spaceCapMob: "Android edition: clean ad-free browsing with direct Play in Star Player pill",
       spaceCap2: "Clear, simple controls over privacy and device performance",
@@ -343,7 +351,7 @@
       spaceFeat6T: "Your Bookmarks Everywhere, Encrypted",
       spaceFeat6D: "Sync between PC and Android using a private recovery phrase only you hold — nobody else can read it.",
       spaceGuide1T: "1. Pick Your Device Edition",
-      spaceGuide1D: "Download Windows PC for desktop, Portable for USB drives, or Android for your phone.",
+      spaceGuide1D: "Download Windows PC for desktop, Modern Phones for newer Android devices, or Universal for all other phones and tablets.",
       spaceGuide2T: "2. Bring Your Data Over",
       spaceGuide2D: "Import bookmarks and familiar extensions from your previous browser in seconds.",
       spaceGuide3T: "3. Link Your Phone Securely",
@@ -453,19 +461,23 @@
   // Offline/file:// fallback only — live fetch from ./updates/*.json always takes priority.
   const FALLBACK_MANIFESTS = {
     space: {
-      version: "2.6.0",
+      version: "2.7.0",
+      apk_version: "2.7.0",
       release_date: "2026-12-22",
-      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Setup.exe",
-      portable_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Portable.zip",
-      apk_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Android.apk",
-      sha256: "59fddb48e5732ee53d929b338e1271aeb23030e40e90738f17b50e02b614e8e7",
-      portable_sha256: "cefcc242905ef5e62435fc537d23451903605725ea33302a9c3fb9adf02b174d",
-      apk_sha256: "bd7528d1d656456899dda2fed00e3619e95801997cf11c8a7e36d83cafd5071d",
+      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Setup.exe",
+      portable_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Portable.zip",
+      apk_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Android.apk",
+      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Android_Universal.apk",
+      sha256: "3b65cb48e0f38c42f9c8afe19a46892ac99ac0b5eda2732f1621bee6a42f6d3d",
+      portable_sha256: "01f2dae6896e7801712fce96595e7a07647902a237a5a647a210d7d254e4c038",
+      apk_sha256: "6804f6dd5136db0ce3b2dd7d82c0ec56babc519cfa0e39b40d76ba08fb20ee89",
+      apk_universal_sha256: "8b5a37f3924635c7797782daec994442bf28f28645b84199b9647c66e44d281f",
       size_mb: 3.2,
       portable_size_mb: 1.36,
-      apk_size_mb: 180.14,
-      notes_ar: "الإصدار 2.6 الموحد للكمبيوتر والأندرويد: صور وأيقونات حقيقية للإضافات + أزرار Popup والإعدادات + تلميحات التثبيت، إصلاح كامل لشريط الإشعارات والساعة على أندرويد 15، محرك GeckoView 136 للأندرويد مع دعم إضافات حقيقية (.xpi) مثل uBlock Origin و Dark Reader، واجهة احترافية مثل Chrome و Edge Mobile، مركز إعدادات شامل بـ 6 أقسام، ونظام تحديث تلقائي مدمج لكل من الكمبيوتر والموبايل.",
-      notes_en: "Space Browser 2.6 Unified PC & Android Release: Real extension icons, popup & options actions, toolbar hover tooltips, Android 15 edge-to-edge status-bar fix, Mozilla GeckoView 136 Android engine with real .xpi WebExtensions (uBlock Origin, Dark Reader, SponsorBlock, etc.), Chrome/Edge Mobile UI, comprehensive 6-section Settings Center, and built-in SHA-256 auto-updater on BOTH PC and Android."
+      apk_size_mb: 180.23,
+      apk_universal_size_mb: 476.44,
+      notes_ar: "الإصدار 2.7 الموحد (كمبيوتر + هواتف حديثة + جميع الهواتف والتابلت): إصلاح كامل للوضع الفاتح والداكن والتلقائي، إضافة تبديل اللغة العربية والإنجليزية الفوري (RTL/LTR)، متجر إضافات حي احترافي مثل Edge مدعوم بـ Mozilla Add-ons v5 بأيقونات وتقييمات وبحث وتصنيفات، تفعيل كامل للإضافات داخل GeckoView 136، دعم نوافذ Alert/Confirm/Select ورفع الملفات والأذونات، حجب متتبعات AdBlock، وتحديث سلس للجميع.",
+      notes_en: "Space Browser 2.7 Unified Release (Windows PC + Modern Phones + All Phones & Tablets): Full Light/Dark/Auto theme support on Android (including system bars), instant Arabic/English language switching with RTL/LTR flipping, Edge-style live Extensions Store powered by Mozilla Add-ons v5 API (real icons, ratings, categories, live search), complete GeckoView 136 WebExtension lifecycle wiring, JS/file/permission dialogs, active AdBlock filtering, and seamless upgrades."
     },
     mdm: {
       version: "10.2.0",
@@ -479,25 +491,25 @@
       notes_en: "Latest official Magic Download Manager release with built-in automatic updates and browser integration."
     },
     starPc: {
-      version: "7.3",
+      version: "7.4",
       release_date: "2026-12-22",
-      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_Setup.exe",
-      sha256: "0ed6f50b484a18b6c3f2a8dc156cdef54ad1705e932e86167b13e2013c4c1238",
+      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.4/STAR_Player_v7.4_Setup.exe",
+      sha256: "8b9b694a406b185c27454119575c392fe8c44b964284e0e7fa52b97edf0fc131",
       size_mb: 63.2,
-      notes_ar: "إصدار Star Player 7.3 للكمبيوتر: التحكم في المزامنة التلقائية، إلغاء المزامنة الفعلي، حذف التصنيفات محلياً، فحص مرايا HLS، وفتح التفاصيل أولاً.",
-      notes_en: "Star Player 7.3 for Windows PC: Auto-sync control, real sync cancellation, local category deletion, HLS mirror probe, details-first Recently Added, and smart Back navigation."
+      notes_ar: "إصدار Star Player 7.4 للكمبيوتر: نظام المزامنة اليومية الذكية (مرة يومياً + استكمال الجلسات غير المكتملة)، لصق بضغطة واحدة في كل الحقول، مدير التصنيفات المحلي، ترتيب 5 أوضاع للمضاف حديثاً، وتحديث صور معالج التثبيت إلى v7.4.",
+      notes_en: "Star Player 7.4 for Windows PC: Smart Daily Resync (once per calendar day + resume interrupted sessions), 1-click Paste in every Xtream field, local category bulk delete/restore, 5-mode SQL Recently Added sorting, and refreshed v7.4 installer graphics."
     },
     starAndroid: {
-      version: "7.3",
+      version: "7.4",
       release_date: "2026-12-22",
-      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_arm64.apk",
-      sha256_arm64: "e31b261cf5d91c7d22d902c318db42690c4d91fa90b47f206db523467b893285",
-      size_arm64_mb: 67.1,
-      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_Universal.apk",
-      sha256_universal: "342e5d86fb482fefe45a0fdc61b1ae3ebd1fb99b5be5435a7ec0b6b9d72f0414",
-      size_universal_mb: 176.2,
-      notes_ar: "إصدار Star Player 7.3 للأندرويد والشاشات: إصلاح تحديد الكل كمقروء ودعم كل الأنواع في المضاف حديثاً، ترتيب الاشتراك غير المحدود، إلغاء المزامنة الفعلي، فحص مرايا HLS، ودعم Android TV.",
-      notes_en: "Star Player 7.3 for Android & TV: Fixed Mark All Reviewed & Recently Added, Unlimited expiry sorting, real sync cancellation, HLS mirror probe, and Android TV support."
+      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.4/STAR_Player_v7.4_arm64.apk",
+      sha256_arm64: "bb1e316227faa52e6604c0c1148293d46c13d75bb12625b69f6f703b6d9b2be3",
+      size_arm64_mb: 67.2,
+      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.4/STAR_Player_v7.4_Universal.apk",
+      sha256_universal: "bfda043f7862a804a69379161bc7c3b685b8e6f82d500b29b2b976d54380540b",
+      size_universal_mb: 176.3,
+      notes_ar: "إصدار Star Player 7.4 للأندرويد والشاشات: نظام المزامنة اليومية الذكية مع استكمال الجلسات، لصق بضغطة واحدة في كل حقول Xtream، حذف/استعادة التصنيفات محلياً، فتح تفاصيل الفيلم والمسلسل كاملة من المضاف حديثاً، ودعم بانر Android TV.",
+      notes_en: "Star Player 7.4 for Android & TV: Smart Daily Resync with session resume, 1-click Paste across all Xtream inputs, local category bulk delete/restore, full movie/series detail views from Recently Added, and Android TV banner support."
     }
   };
 
@@ -597,26 +609,34 @@
     setText("space-version", spVer);
     setText("space-pc-version", spVer);
     setText("space-apk-version", spVer);
+    setText("space-apk-uni-version", spVer);
     setText("space-port-version", spVer);
     setText("space-date", spDate);
     setText("space-apk-date", spDate);
+    setText("space-apk-uni-date", spDate);
     setText("space-port-date", spDate);
     setText("space-size", formatSize(sp.size_mb));
     setText("space-apk-size", formatSize(sp.apk_size_mb));
+    setText("space-apk-uni-size", formatSize(sp.apk_universal_size_mb));
     setText("space-port-size", formatSize(sp.portable_size_mb));
     setText("space-notes", spNotes);
     setText("space-apk-notes", currentLang === "ar"
-      ? "تطبيق الأندرويد الاحترافي بمحرك GeckoView 136: إضافات حقيقية (.xpi) مثل uBlock Origin و Dark Reader بأيقوناتها، واجهة مثل Chrome و Edge Mobile، إعدادات شاملة بـ 6 أقسام، وتحديث تلقائي مدمج."
-      : "Pro Android browser powered by GeckoView 136: real .xpi WebExtensions (uBlock Origin, Dark Reader, etc.) with icons, Chrome/Edge Mobile UI, 6-section Settings Center, and built-in auto-updater.");
+      ? "للهواتف الحديثة (أعلى سرعة وأقل حجم): وضع فاتح/داكن/تلقائي، لغة عربية/إنجليزية (RTL/LTR)، متجر إضافات حي مثل Edge، وتحديث تلقائي مدمج."
+      : "Optimized for modern Android phones: Light/Dark/Auto theme, Arabic/English (RTL/LTR), live Edge-style Extensions Store, and built-in auto-updater.");
+    setText("space-apk-uni-notes", currentLang === "ar"
+      ? "النسخة الشاملة لجميع الهواتف الأخرى والتابلت (كل المعالجات) بنفس المزايا الكاملة ومتجر الإضافات الحي والتحديث التلقائي."
+      : "Universal build for all other Android phones & tablets (all architectures) with full live Extensions Store and built-in auto-updater.");
     setText("space-port-notes", currentLang === "ar"
       ? "نفس سرعة وخصوصية نسخة الكمبيوتر في ملف مضغوط يعمل من أي مجلد أو فلاشة بدون تثبيت."
       : "The same speed and privacy as Windows Setup in a zip archive ready to run anywhere without installing.");
     setText("space-hash", `SHA-256: ${sp.sha256 || "—"}`);
     setText("space-apk-hash", `SHA-256: ${sp.apk_sha256 || "—"}`);
+    setText("space-apk-uni-hash", `SHA-256: ${sp.apk_universal_sha256 || "—"}`);
     setText("space-port-hash", `SHA-256: ${sp.portable_sha256 || "—"}`);
     setHref("space-primary-btn", sp.download_url || sp.url);
     setHref("space-portable-btn", sp.portable_url);
     setHref("space-apk-btn", sp.apk_url);
+    setHref("space-apk-uni-btn", sp.apk_universal_url);
 
     // Magic Download Manager
     const m = manifests.mdm || FALLBACK_MANIFESTS.mdm;
