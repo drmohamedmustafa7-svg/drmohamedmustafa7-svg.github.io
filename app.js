@@ -453,19 +453,19 @@
   // Offline/file:// fallback only — live fetch from ./updates/*.json always takes priority.
   const FALLBACK_MANIFESTS = {
     space: {
-      version: "2.5.0",
+      version: "2.6.0",
       release_date: "2026-12-22",
-      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Setup.exe",
-      portable_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Portable.zip",
-      apk_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Android.apk",
-      sha256: "d839d5613ede8787120bf81c87f2db41f9c84642460822cb172d20623a28dfb9",
-      portable_sha256: "3da166f6f66a576a2be1539c614a8453ea65c6e625875e258759ce1eb8fc8f08",
-      apk_sha256: "a118c529d93e1745a225e14ba786f8a93307c1c36d6dfc8cf7ad297ab9924f7a",
+      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Setup.exe",
+      portable_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Portable.zip",
+      apk_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Android.apk",
+      sha256: "59fddb48e5732ee53d929b338e1271aeb23030e40e90738f17b50e02b614e8e7",
+      portable_sha256: "cefcc242905ef5e62435fc537d23451903605725ea33302a9c3fb9adf02b174d",
+      apk_sha256: "bd7528d1d656456899dda2fed00e3619e95801997cf11c8a7e36d83cafd5071d",
       size_mb: 3.2,
-      portable_size_mb: 1.35,
-      apk_size_mb: 10.24,
-      notes_ar: "الإصدار 2.5 من Space Browser: تصفح أسرع بلا إعلانات عربية أو عالمية، تنظيم أسهل بالتبويبات الرأسية ومساحات العمل، خزنة كلمات مرور مشفّرة، ذكاء اصطناعي خاص، ومزامنة 24 كلمة مع تطبيق الأندرويد.",
-      notes_en: "Space Browser 2.5: Cleaner ad-free browsing, organized vertical tabs & workspaces, encrypted Space Vault, Private AI, and 24-word E2EE sync with Android."
+      portable_size_mb: 1.36,
+      apk_size_mb: 180.14,
+      notes_ar: "الإصدار 2.6 الموحد للكمبيوتر والأندرويد: صور وأيقونات حقيقية للإضافات + أزرار Popup والإعدادات + تلميحات التثبيت، إصلاح كامل لشريط الإشعارات والساعة على أندرويد 15، محرك GeckoView 136 للأندرويد مع دعم إضافات حقيقية (.xpi) مثل uBlock Origin و Dark Reader، واجهة احترافية مثل Chrome و Edge Mobile، مركز إعدادات شامل بـ 6 أقسام، ونظام تحديث تلقائي مدمج لكل من الكمبيوتر والموبايل.",
+      notes_en: "Space Browser 2.6 Unified PC & Android Release: Real extension icons, popup & options actions, toolbar hover tooltips, Android 15 edge-to-edge status-bar fix, Mozilla GeckoView 136 Android engine with real .xpi WebExtensions (uBlock Origin, Dark Reader, SponsorBlock, etc.), Chrome/Edge Mobile UI, comprehensive 6-section Settings Center, and built-in SHA-256 auto-updater on BOTH PC and Android."
     },
     mdm: {
       version: "10.2.0",
@@ -606,8 +606,8 @@
     setText("space-port-size", formatSize(sp.portable_size_mb));
     setText("space-notes", spNotes);
     setText("space-apk-notes", currentLang === "ar"
-      ? "تطبيق الأندرويد المرافق مع حجب الإعلانات العربية والعالمية، المزامنة المشفّرة بـ 24 كلمة، وزر التشغيل المباشر في Star Player."
-      : "Android companion app with Arabic & global ad blocking, 24-word E2EE sync, and direct Play in Star Player handoff.");
+      ? "تطبيق الأندرويد الاحترافي بمحرك GeckoView 136: إضافات حقيقية (.xpi) مثل uBlock Origin و Dark Reader بأيقوناتها، واجهة مثل Chrome و Edge Mobile، إعدادات شاملة بـ 6 أقسام، وتحديث تلقائي مدمج."
+      : "Pro Android browser powered by GeckoView 136: real .xpi WebExtensions (uBlock Origin, Dark Reader, etc.) with icons, Chrome/Edge Mobile UI, 6-section Settings Center, and built-in auto-updater.");
     setText("space-port-notes", currentLang === "ar"
       ? "نفس سرعة وخصوصية نسخة الكمبيوتر في ملف مضغوط يعمل من أي مجلد أو فلاشة بدون تثبيت."
       : "The same speed and privacy as Windows Setup in a zip archive ready to run anywhere without installing.");
