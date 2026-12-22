@@ -1,0 +1,18 @@
+﻿{
+    "app_id":  "space-browser",
+    "name":  "Space Browser",
+    "version":  "2.5.0",
+    "release_date":  "2026-12-22",
+    "download_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Setup.exe",
+    "url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Setup.exe",
+    "portable_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Portable.zip",
+    "apk_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Android.apk",
+    "sha256":  "d839d5613ede8787120bf81c87f2db41f9c84642460822cb172d20623a28dfb9",
+    "portable_sha256":  "3da166f6f66a576a2be1539c614a8453ea65c6e625875e258759ce1eb8fc8f08",
+    "apk_sha256":  "a118c529d93e1745a225e14ba786f8a93307c1c36d6dfc8cf7ad297ab9924f7a",
+    "size_mb":  3.2,
+    "portable_size_mb":  1.35,
+    "apk_size_mb":  10.24,
+    "notes_ar":  "الإصدار 2.5 الكامل من Space Browser: محرك Space Shield v2 ببنية Radix Trie (50,000+ قاعدة + القائمة العربية Liste AR + تصفح منسي + ترقية HTTPS + Sec-GPC + DoH + حماية WebRTC والبصمة)، التبويبات الرأسية RTL/LTR + مجموعات التبويبات + مساحات عمل معزولة، Split View v2 قابل للسحب + الشريط الجانبي السريع (WhatsApp/Telegram/Notes/AI)، حارس الأداء والبطارية + وضع القراءة F9 + تصوير الصفحة الكاملة، استوديو الميديا HLS/DASH + محمّل 4 اتصالات + خزنة Space Vault المشفرة (AES-256-GCM + DPAPI + فحص التسريب) + مساعد Private AI + مزامنة مشفّرة 24 كلمة + QR + قنوات Stable/Beta وتراجع آمن + تطبيق Android المرافق.",
+    "notes_en":  "Space Browser 2.5 Full Release: Radix Trie Space Shield v2 (50K+ rules + Arabic Liste AR + Forgetful Browsing + HTTPS Upgrade + Sec-GPC + DoH + WebRTC \u0026 Fingerprint Guard), RTL/LTR Vertical Tabs + Tab Groups + Isolated Multi-Account Workspaces, draggable Split View v2 + Quick Sidebar (WhatsApp/Telegram/Notes/AI), Performance Guard + Reader Mode F9 + Full-Page Screenshot, HLS/DASH Media Studio + 4-connection Segmented Downloader + Space Vault (AES-256-GCM + DPAPI + HIBP k-Anonymity) + Private AI (Ollama/BYOK) + 24-word E2EE Sync with QR + Stable/Beta channels \u0026 Rollback + Android companion app."
+}

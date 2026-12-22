@@ -4,12 +4,12 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Star Player — للكمبيوتر والموبايل والشاشات | د. محمد مصطفى (DMM)</title>
-  <meta name="description" content="صفحة التحميل الرسمية لبرنامج Star Player — تطبيق واحد بـ 3 إصدارات للكمبيوتر، الموبايل الحديث لايت، وجميع الموبايلات والأجهزة والشاشات مع صور واقعية وتحديث تلقائي." />
+  <meta name="description" content="صفحة التحميل الرسمية لبرنامج Star Player — مشاهدة واستماع مريح في مكان واحد مع 3 إصدارات للكمبيوتر، للهواتف الحديثة، ولجميع الهواتف والشاشات." />
   <link rel="icon" type="image/png" href="./assets/star-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css?v=5" />
+  <link rel="stylesheet" href="./style.css?v=6" />
 </head>
 <body data-page="star-player" data-title-i18n="starPageTitle">
   <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
@@ -28,6 +28,7 @@
 
       <nav class="topbar-actions">
         <a class="nav-link" href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <a class="nav-link" href="./space-browser.html" data-i18n="navSpace">Space Browser</a>
         <a class="nav-link is-active" href="./star-player.html" data-i18n="navStar">Star Player</a>
         <a class="nav-link" href="./mdm.html" data-i18n="navMdm">Magic Download</a>
         <a class="nav-link" href="https://github.com/drmohamedmustafa7-svg" target="_blank" rel="noopener noreferrer">GitHub</a>
@@ -47,9 +48,9 @@
       <section class="product-hero">
         <div class="product-info-card">
           <div class="card-badges" style="justify-content: flex-start;">
-            <span class="badge platform-badge" data-i18n="allPlatforms">ويندوز وأندرويد وشاشات</span>
+            <span class="badge platform-badge" data-i18n="allPlatforms">كمبيوتر وموبايل وشاشات</span>
             <span class="badge editions-badge" data-i18n="editionsBadge">3 إصدارات رسمية</span>
-            <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي مدمج</span>
+            <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي</span>
             <span class="version-pill" id="star-unified-version">—</span>
           </div>
 
@@ -59,12 +60,18 @@
             </div>
             <div>
               <h1 data-i18n="starHeroTitle">Star Player</h1>
-              <p class="product-subtitle" data-i18n="starHeroSub">برنامج واحد موحد لتشغيل الفيديو والصوتيات والراديو والقنوات على الكمبيوتر، الموبايل، شاشات Android TV، والسيارة — مع 3 إصدارات تناسب جهازك وتحديث تلقائي مدمج.</p>
+              <p class="product-subtitle" data-i18n="starHeroSub">تجربة مشاهدة واستماع مريحة تجمع لك الفيديو والصوتيات والراديو والقنوات في تطبيق واحد على الكمبيوتر والموبايل والشاشة والسيارة — مع حفظ بياناتك وتحديث تلقائي مستمر.</p>
             </div>
           </div>
 
+          <ul class="benefit-list">
+            <li data-i18n="starBen1">شغّل أي فيديو أو صوت أو راديو فوراً دون الحاجة لبرامج إضافية</li>
+            <li data-i18n="starBen2">تحكم مريح في الموبايل، ريموت الشاشة، وأزرار كبيرة للسيارة</li>
+            <li data-i18n="starBen3">انقل قوائمك ومفضلاتك بين أجهزتك بنسخة احتياطية واحدة</li>
+          </ul>
+
           <div class="card-actions">
-            <a class="btn btn-primary" href="#editions" data-i18n="chooseEditionBtn">اختر إصدارك وحمّل الآن</a>
+            <a class="btn btn-primary" href="#editions" data-i18n="chooseEditionBtn">اختر نسختك وحمّل الآن</a>
             <a class="btn btn-secondary" href="#gallery" data-i18n="galleryBtn">شاهد الصور</a>
           </div>
         </div>
@@ -80,7 +87,7 @@
       <div class="container">
         <div class="section-head">
           <h2 data-i18n="editionsTitle">اختر نسختك من Star Player</h2>
-          <p data-i18n="editionsSub">برنامج واحد بـ 3 إصدارات رسمية — حمل النسخة المناسبة لجهازك مباشرة.</p>
+          <p data-i18n="editionsSub">برنامج واحد بـ 3 إصدارات رسمية — حمل النسخة المناسبة لجهازك مباشرة واستمتع بتجربة مستقرة.</p>
         </div>
 
         <div class="editions-grid">
@@ -91,7 +98,7 @@
               <span class="version-pill" id="star-pc-version">—</span>
             </div>
             <h3 data-i18n="edPcTitle">نسخة الكمبيوتر (ويندوز)</h3>
-            <p class="edition-sub" data-i18n="edPcSub">تثبيت مباشر لويندوز 10 و 11 بمحرك libmpv وواجهة Direct2D فائقة السرعة.</p>
+            <p class="edition-sub" data-i18n="edPcSub">استمتع بصورة فائقة الوضوح وصوت نقي وسرعة استجابة مذهلة على ويندوز 10 و 11.</p>
 
             <div class="release-box">
               <div class="release-meta">
@@ -110,7 +117,7 @@
             </div>
           </article>
 
-          <!-- Edition 2: Modern Phones Lite (Featured) -->
+          <!-- Edition 2: Modern Phones (Featured) -->
           <article class="edition-card is-featured">
             <div class="edition-head">
               <div class="edition-icon" aria-hidden="true">📱</div>
@@ -119,21 +126,21 @@
                 <span class="version-pill" id="star-android-version">—</span>
               </div>
             </div>
-            <h3 data-i18n="edLiteTitle">الموبايل الحديث لايت</h3>
-            <p class="edition-sub" data-i18n="edLiteSub">نسخة خفيفة وسريعة مخصصة لأغلب هواتف الأندرويد الحديثة مع كامل المميزات.</p>
+            <h3 data-i18n="edModernTitle">للهواتف الحديثة</h3>
+            <p class="edition-sub" data-i18n="edModernSub">حجم أصغر وتشغيل أسرع مُحسَّن لأغلب هواتف الأندرويد الحديثة مع كامل المميزات.</p>
 
             <div class="release-box">
               <div class="release-meta">
                 <span id="star-android-date">—</span>
-                <span id="star-android-size-lite">—</span>
+                <span id="star-android-size-modern">—</span>
               </div>
               <p class="release-notes" id="star-android-notes">—</p>
             </div>
 
             <div class="edition-footer">
-              <a id="star-android-arm64-btn" class="btn btn-primary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="edLiteBtn">تحميل للموبايل الحديث لايت</a>
+              <a id="star-android-arm64-btn" class="btn btn-primary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="edModernBtn">تحميل للهواتف الحديثة</a>
               <div class="hash-row">
-                <code class="hash-text" id="star-android-hash-arm64">لايت SHA-256: —</code>
+                <code class="hash-text" id="star-android-hash-arm64">الحديثة SHA-256: —</code>
                 <button class="copy-btn" type="button" data-copy-target="star-android-hash-arm64" data-i18n="copy">نسخ</button>
               </div>
             </div>
@@ -145,8 +152,8 @@
               <div class="edition-icon" aria-hidden="true">📺</div>
               <span class="version-pill" id="star-android-version-all">—</span>
             </div>
-            <h3 data-i18n="edAllTitle">جميع الموبايلات والأجهزة</h3>
-            <p class="edition-sub" data-i18n="edAllSub">النسخة الشاملة لجميع الهواتف والأجهزة الأقدم وشاشات Android TV والسيارة.</p>
+            <h3 data-i18n="edAllTitle">جميع الهواتف والشاشات</h3>
+            <p class="edition-sub" data-i18n="edAllSub">النسخة الشاملة لتشغيل مضمون على جميع الهواتف والأجهزة الأقدم وشاشات Android TV والسيارة.</p>
 
             <div class="release-box">
               <div class="release-meta">
@@ -157,7 +164,7 @@
             </div>
 
             <div class="edition-footer">
-              <a id="star-android-uni-btn" class="btn btn-secondary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="edAllBtn">تحميل لجميع الأجهزة والشاشات</a>
+              <a id="star-android-uni-btn" class="btn btn-secondary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="edAllBtn">تحميل لجميع الهواتف والشاشات</a>
               <div class="hash-row">
                 <code class="hash-text" id="star-android-hash-uni">شاملة SHA-256: —</code>
                 <button class="copy-btn" type="button" data-copy-target="star-android-hash-uni" data-i18n="copy">نسخ</button>
@@ -181,21 +188,21 @@
             <div class="gallery-thumb">
               <img src="./assets/screens/star-mobile-1.jpg" alt="Star Player Mobile Video Library" loading="lazy" />
             </div>
-            <div class="gallery-caption" data-i18n="starMobCap1">مكتبة الفيديو والتشغيل على الموبايل بواجهة داكنة حديثة</div>
+            <div class="gallery-caption" data-i18n="starMobCap1">وصول سريع لمكتبتك ومشاهدة مريحة للعين بواجهة داكنة</div>
           </button>
 
           <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/star-mobile-2.jpg" data-lightbox-cap-i18n="starMobCap2">
             <div class="gallery-thumb">
               <img src="./assets/screens/star-mobile-2.jpg" alt="Star Player Mobile Audio & EQ" loading="lazy" />
             </div>
-            <div class="gallery-caption" data-i18n="starMobCap2">استوديو الصوت والراديو ومعادل الصوت الـ 10 باند على الموبايل</div>
+            <div class="gallery-caption" data-i18n="starMobCap2">صوت نقي وتخصيص كامل للراديو والموسيقى في جيبك</div>
           </button>
 
           <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/star-mobile-3.jpg" data-lightbox-cap-i18n="starMobCap3">
             <div class="gallery-thumb">
               <img src="./assets/screens/star-mobile-3.jpg" alt="Star Player Phone and Android TV" loading="lazy" />
             </div>
-            <div class="gallery-caption" data-i18n="starMobCap3">تجربة موحدة على الموبايل وشاشات Android TV والسيارة</div>
+            <div class="gallery-caption" data-i18n="starMobCap3">نفس التجربة المألوفة على هاتفك وتلفازك وفي سيارتك</div>
           </button>
         </div>
 
@@ -205,21 +212,21 @@
             <div class="gallery-thumb">
               <img src="./assets/screens/star-pc-1.png" alt="Star Player Desktop Main UI" loading="lazy" />
             </div>
-            <div class="gallery-caption" data-i18n="starPcCap1">واجهة الكمبيوتر الرئيسية بمحرك libmpv وشريط التحكم</div>
+            <div class="gallery-caption" data-i18n="starPcCap1">مشاهدة سينمائية سلسة وتحكم كامل بلمسة واحدة على الكمبيوتر</div>
           </button>
 
           <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/star-pc-2.png" data-lightbox-cap-i18n="starPcCap2">
             <div class="gallery-thumb">
               <img src="./assets/screens/star-pc-2.png" alt="Star Player Desktop Radio Library" loading="lazy" />
             </div>
-            <div class="gallery-caption" data-i18n="starPcCap2">مكتبة الراديو والوسائط على الكمبيوتر بتصميم عصري</div>
+            <div class="gallery-caption" data-i18n="starPcCap2">اكتشف قنوات الراديو والمحتوى الصوتي المفضل بسهولة</div>
           </button>
 
           <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/star-pc-3.png" data-lightbox-cap-i18n="starPcCap3">
             <div class="gallery-thumb">
               <img src="./assets/screens/star-pc-3.png" alt="Star Player Desktop Offline Downloads" loading="lazy" />
             </div>
-            <div class="gallery-caption" data-i18n="starPcCap3">إدارة التحميلات والملفات المحفوظة للمشاهدة بدون إنترنت</div>
+            <div class="gallery-caption" data-i18n="starPcCap3">استمتع بملفاتك المحفوظة في أي وقت بدون إنترنت</div>
           </button>
         </div>
       </div>
@@ -228,39 +235,39 @@
     <section class="page-section">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="featuresTitle">أبرز المميزات</h2>
+          <h2 data-i18n="benefitsHeadingStar">لماذا يفضل المستخدمون Star Player؟</h2>
         </div>
 
         <div class="features-grid">
           <div class="feature-card">
             <div class="feature-icon">🎞️</div>
-            <h3 data-i18n="starFeat1T">محرك تشغيل قوي للكل</h3>
-            <p data-i18n="starFeat1D">libmpv على الكمبيوتر و Media3 + FFmpeg على الموبايل لتشغيل كل صيغ الفيديو والصوت بسلاسة عالية.</p>
+            <h3 data-i18n="starFeat1T">يشغّل كل شيء دون عناء</h3>
+            <p data-i18n="starFeat1D">لا مزيد من رسائل "صيغة غير مدعومة" — افتح أي فيديو أو ملف صوت أو بث مباشر بسلاسة فائقة.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">📦</div>
-            <h3 data-i18n="starFeat2T">3 إصدارات لجهازك</h3>
-            <p data-i18n="starFeat2D">نسخة ويندوز كاملة، ونسخة موبايل لايت خفيفة للهواتف الحديثة، ونسخة شاملة لكل الأجهزة والشاشات.</p>
+            <h3 data-i18n="starFeat2T">النسخة المثالية لكل جهاز تملكه</h3>
+            <p data-i18n="starFeat2D">اختر نسخة الكمبيوتر لويندوز، أو نسخة الهواتف الحديثة لحجم أخف وأسرع، أو النسخة الشاملة لجميع الهواتف والشاشات.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">🎚️</div>
-            <h3 data-i18n="starFeat3T">استوديو صوت ومعادل</h3>
-            <p data-i18n="starFeat3D">معادل صوت 10 باند، وضع ليلي، تشغيل في الخلفية، ووضع صورة داخل صورة PiP.</p>
+            <h3 data-i18n="starFeat3T">تجربة صوت وصورة على مزاجك</h3>
+            <p data-i18n="starFeat3D">اضبط الصوت كما تحب، استمع في الخلفية أثناء استخدام تطبيقات أخرى، وتابع المشاهدة في نافذة صغيرة.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">📺</div>
-            <h3 data-i18n="starFeat4T">هاتف + تلفاز + سيارة</h3>
-            <p data-i18n="starFeat4D">واجهة لمس مريحة للهواتف، ودعم كامل للريموت على Android TV، ووضع قيادة بأزرار كبيرة.</p>
+            <h3 data-i18n="starFeat4T">راحة تامة في البيت وعلى الطريق</h3>
+            <p data-i18n="starFeat4D">تصميم مريح للمس على الموبايل، ودعم سهل لريموت التلفاز، وأزرار واضحة وكبيرة لقيادة آمنة.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">☁️</div>
-            <h3 data-i18n="starFeat5T">نسخ احتياطي موحد</h3>
-            <p data-i18n="starFeat5D">انقل قوائمك وإعداداتك بسهولة بين الكمبيوتر والموبايل بملفات النسخ الاحتياطي الموحدة.</p>
+            <h3 data-i18n="starFeat5T">مفضلاتك لا تضيع أبداً</h3>
+            <p data-i18n="starFeat5D">انقل قوائمك وإعداداتك المفضلة بين الكمبيوتر والموبايل بملف احتياطي واحد خلال ثوانٍ.</p>
           </div>
           <div class="feature-card">
             <div class="feature-icon">🔄</div>
-            <h3 data-i18n="starFeat6T">تحديث تلقائي آمن</h3>
-            <p data-i18n="starFeat6D">فحص تلقائي للتحديثات وتحقق من بصمة SHA-256 وتثبيت مباشر فوق نسختك بدون فقدان بيانات.</p>
+            <h3 data-i18n="starFeat6T">محدّث دائماً بدون مجهود</h3>
+            <p data-i18n="starFeat6D">يتحقق من التحديثات الجديدة ويثبّتها بأمان فوق نسختك الحالية بدون مسح أي إعدادات أو قوائم.</p>
           </div>
         </div>
       </div>
@@ -269,14 +276,14 @@
     <section class="page-section">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="guideTitle">شرح التثبيت والاستخدام</h2>
+          <h2 data-i18n="guideTitle">ابدأ في دقيقة واحدة</h2>
         </div>
 
         <div class="guide-steps">
           <div class="step-card">
             <div class="step-num">1</div>
             <h3 data-i18n="starGuide1T">1. اختر الإصدار المناسب</h3>
-            <p data-i18n="starGuide1D">للكمبيوتر حمّل نسخة ويندوز. للهواتف الحديثة حمّل لايت، وللشاشات والأجهزة الأقدم حمّل النسخة الشاملة.</p>
+            <p data-i18n="starGuide1D">للكمبيوتر حمّل نسخة ويندوز. للهواتف الحديثة اختر نسخة الهواتف الحديثة، وللشاشات والأجهزة الأقدم اختر جميع الهواتف والشاشات.</p>
           </div>
           <div class="step-card">
             <div class="step-num">2</div>
@@ -291,7 +298,7 @@
           <div class="step-card">
             <div class="step-num">4</div>
             <h3 data-i18n="starGuide4T">4. استقبال التحديثات تلقائياً</h3>
-            <p data-i18n="starGuide4D">يظهر إشعار التحديث تلقائياً عند التشغيل، أو يدوياً من الإعدادات / قائمة Help في أي وقت.</p>
+            <p data-i18n="starGuide4D">يظهر إشعار التحديث تلقائياً عند التشغيل، أو يدوياً من الإعدادات في أي وقت.</p>
           </div>
         </div>
       </div>
@@ -318,12 +325,12 @@
     <section class="page-section">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="faqTitle">الأسئلة الشائعة والمتطلبات</h2>
+          <h2 data-i18n="faqTitle">الأسئلة الشائعة</h2>
         </div>
         <div class="faq-list">
           <details class="faq-item" open>
-            <summary data-i18n="starFaq1Q">ما الفرق بين نسخة الموبايل لايت ونسخة جميع الموبايلات والأجهزة؟</summary>
-            <p data-i18n="starFaq1A">النسخة اللايت أصغر حجماً ومناسبة لأغلب هواتف الأندرويد الحديثة، أما النسخة الشاملة فتعمل على جميع الهواتف والأجهزة الأقدم وشاشات Android TV والسيارة.</p>
+            <summary data-i18n="starFaq1Q">ما الفرق بين نسخة الهواتف الحديثة ونسخة جميع الهواتف والشاشات؟</summary>
+            <p data-i18n="starFaq1A">نسخة الهواتف الحديثة أصغر حجماً ومُحسَّنة لأغلب هواتف الأندرويد الحديثة مع كامل المميزات، أما نسخة جميع الهواتف والشاشات فتعمل على كل الهواتف والأجهزة الأقدم وشاشات Android TV والسيارة.</p>
           </details>
           <details class="faq-item">
             <summary data-i18n="starFaq2Q">هل نسخة الكمبيوتر والموبايل بنفس المميزات والبيانات؟</summary>
@@ -342,12 +349,19 @@
         <div class="section-head">
           <h2 data-i18n="otherAppsTitle">برامج أخرى من د. محمد مصطفى (DMM)</h2>
         </div>
-        <div class="related-apps single-card">
+        <div class="related-apps">
+          <a class="related-card" href="./space-browser.html">
+            <img src="./assets/space-logo.png" alt="Space Browser" />
+            <div>
+              <strong>Space Browser</strong>
+              <span data-i18n="spaceCardDesc">استعد هدوء تصفحك وسرعة جهازك — خصوصية كاملة بدون إعلانات أو تتبع، مع مزامنة آمنة بين الكمبيوتر والموبايل.</span>
+            </div>
+          </a>
           <a class="related-card" href="./mdm.html">
             <img src="./assets/mdm-logo.png" alt="Magic Download Manager" />
             <div>
               <strong>Magic Download Manager</strong>
-              <span data-i18n="mdmDesc">مدير تحميل فائق السرعة مكتوب بـ C++ يدعم التحميل المتعدد الأجزاء، قوائم الفيديو HLS/DASH، وتكامل إضافات المتصفحات.</span>
+              <span data-i18n="mdmDesc">اختصر وقت الانتظار وحمّل ملفاتك وفيديوهاتك بأقصى سرعة خطك — بدون انقطاع أو ضياع ما تم تحميله.</span>
             </div>
           </a>
         </div>
@@ -366,6 +380,6 @@
   </footer>
 
   <div id="toast" class="toast" role="status" aria-live="polite"></div>
-  <script src="./app.js?v=5"></script>
+  <script src="./app.js?v=7"></script>
 </body>
 </html>

@@ -6,113 +6,178 @@
       brandTitle: "د. محمد مصطفى (DMM)",
       brandSub: "مركز تحميل وتحديث البرامج الرسمي",
       navHome: "الرئيسية",
+      navSpace: "Space Browser",
       navStar: "Star Player",
       navMdm: "Magic Download",
       copy: "نسخ",
       copied: "تم النسخ!",
       zoomHint: "اضغط للتكبير",
-      openDetails: "الصور والشرح والتفاصيل",
-      openStarDetails: "الصور والشرح والـ 3 إصدارات",
-      directDownload: "تحميل للكمبيوتر",
-      chooseEditionBtn: "اختر إصدارك وحمّل الآن",
-      galleryBtn: "شاهد الصور",
       loadingLabel: "جارٍ جلب أحدث إصدار...",
-      heroBadge: "بوابة التحميل الرسمية — إصدارات محدثة تلقائياً",
-      heroTitle: "برامج د. محمد مصطفى (DMM)",
-      heroDesc:
-        "حمّل أحدث الإصدارات الرسمية من Star Player (للكمبيوتر والموبايل والشاشات) و Magic Download Manager مباشرة. كل برنامج مزوّد بصفحة شرح كاملة بالصور ونظام تحديث تلقائي مدمج.",
-      heroExplore: "استعرض البرامج",
-      heroHow: "كيف يعمل التحديث التلقائي؟",
-      statApps: "تطبيقات DMM الرسمية",
-      statAppsSub: "للكمبيوتر، الموبايل، والشاشات",
-      statVerify: "فحص SHA-256",
-      statVerifySub: "تحقق تلقائي من سلامة الملفات",
-      statAuto: "تحديث تلقائي مدمج",
-      statAutoSub: "إشعار وتثبيت بضغطة واحدة",
-      appsHeading: "التطبيقات المتاحة للتحميل",
-      appsSubheading: "اضغط على أي برنامج لعرض الصور الواقعية، المميزات، واختيار النسخة المناسبة لجهازك.",
-      win64: "للكمبيوتر (ويندوز)",
-      allPlatforms: "ويندوز وأندرويد وشاشات",
-      editionsBadge: "3 إصدارات رسمية",
-      recommendedBadge: "موصى به",
-      autoBadge: "تحديث تلقائي مدمج",
-      mdmDesc:
-        "مدير تحميل فائق السرعة مكتوب بـ C++ يدعم التحميل المتعدد الأجزاء، قوائم الفيديو HLS/DASH، وتكامل إضافات المتصفحات.",
-      mdmTag1: "تسريع متعدد الأجزاء",
-      mdmTag2: "إضافات المتصفحات",
-      mdmTag3: "التقاط الفيديو",
-      starUnifiedDesc:
-        "مشغل الوسائط الموحد للكمبيوتر والموبايل وشاشات Android TV والسيارة — تطبيق واحد بـ 3 إصدارات تناسب كل جهاز مع مزامنة ونسخ احتياطي موحد.",
-      starTag1: "ويندوز + أندرويد + TV",
-      starTag2: "فيديو وصوت وراديو",
-      starTag3: "نسخ احتياطي موحد",
-      downloadSetup: "تحميل للكمبيوتر (النسخة الكاملة)",
-      liteSetup: "النسخة الخفيفة",
-      portableZip: "نسخة محمولة (بدون تثبيت)",
-      edPcTitle: "نسخة الكمبيوتر (ويندوز)",
-      edPcSub: "تثبيت مباشر لويندوز 10 و 11 بمحرك libmpv وواجهة Direct2D فائقة السرعة.",
-      edPcBtn: "تحميل نسخة الكمبيوتر",
-      edLiteTitle: "الموبايل الحديث لايت",
-      edLiteSub: "نسخة خفيفة وسريعة مخصصة لأغلب هواتف الأندرويد الحديثة مع كامل المميزات.",
-      edLiteBtn: "تحميل للموبايل الحديث لايت",
-      edAllTitle: "جميع الموبايلات والأجهزة",
-      edAllSub: "النسخة الشاملة لجميع الهواتف والأجهزة الأقدم وشاشات Android TV والسيارة.",
-      edAllBtn: "تحميل لجميع الأجهزة والشاشات",
-      quickPc: "نسخة الكمبيوتر (ويندوز)",
-      quickLite: "الموبايل الحديث لايت",
-      quickAll: "جميع الموبايلات والشاشات",
-      howHeading: "كيف يعمل التحديث التلقائي؟",
-      howSubheading: "للمستخدمين: لا داعي للبحث عن نسخ جديدة أو حذف البرنامج القديم وإعادة تثبيته يدوياً.",
-      step1Title: "فحص تلقائي عند التشغيل",
-      step1Desc: "عند فتح أي برنامج من برامج د. محمد مصطفى (DMM)، يتحقق بهدوء في الخلفية من وجود إصدار أحدث دون أي تأثير على سرعة الفتح.",
-      step2Title: "إشعار وملاحظات الإصدار",
-      step2Desc: "عند توفر تحديث جديد، تظهر لك نافذة واضحة برقم النسخة الجديدة وأهم المميزات وحجم الملف.",
-      step3Title: "تحميل وتثبيت آمن بضغطة",
-      step3Desc: "يتم تحميل التحديث والتحقق من بصمة SHA-256 تلقائياً ثم تثبيته مع الحفاظ على كافة إعداداتك وبياناتك.",
       footerCopy: "جميع الحقوق محفوظة",
 
-      // Shared Product Page Strings
-      editionsTitle: "اختر نسختك من Star Player",
-      editionsSub: "برنامج واحد بـ 3 إصدارات رسمية — حمل النسخة المناسبة لجهازك مباشرة.",
+      // Home Hero & Benefits Strip
+      heroBadge: "بوابة التحميل الرسمية — إصدارات محدثة تلقائياً",
+      heroTitle: "تصفح بلا إعلانات، مشاهدة بلا حدود، وتحميل بأقصى سرعة",
+      heroDesc:
+        "ثلاثة برامج متكاملة صُممت لتوفر وقتك وتحمي خصوصيتك وتمنحك تجربة يومية أسهل وأهدأ على الكمبيوتر والموبايل والشاشات — مع تحديث تلقائي يريحك من البحث اليدوي.",
+      heroExplore: "اختر برنامجك وابدأ",
+      heroHow: "كيف يصلك التحديث تلقائياً؟",
+      ben1Title: "خصوصية وهدوء تام",
+      ben1Desc: "وداعاً للإعلانات والنوافذ المزعجة والتتبع بدون إذنك.",
+      ben2Title: "توفير الوقت والإنترنت",
+      ben2Desc: "تحميل أسرع وتصفح أخف يوفر باقتك ويحافظ على بطارية جهازك.",
+      ben3Title: "كل أجهزتك متصلة بسهولة",
+      ben3Desc: "ابدأ على الكمبيوتر وكمّل على الموبايل أو الشاشة بدون تعقيد.",
+      ben4Title: "أمان وتحديث بلا مجهود",
+      ben4Desc: "كل نسخة مفحوصة ومؤمّنة وتصل إليك تلقائياً دون فقدان بياناتك.",
+      appsHeading: "ثلاثة برامج تعمل معاً لراحتك",
+      appsSubheading: "افتح صفحة أي برنامج لتتعرف كيف يسهّل يومك، وتشاهد الصور الواقعية، وتختار النسخة المناسبة لجهازك.",
+
+      // Badges & Common Actions
+      win64: "للكمبيوتر (ويندوز)",
+      spacePlatforms: "ويندوز وأندرويد",
+      allPlatforms: "كمبيوتر وموبايل وشاشات",
+      editionsBadge: "3 إصدارات رسمية",
+      recommendedBadge: "موصى به",
+      mobileBadge: "للموبايل",
+      autoBadge: "تحديث تلقائي",
+      openSpaceDetails: "اكتشف الفوائد والنسخ",
+      openStarDetails: "الصور والشرح والـ 3 إصدارات",
+      openDetails: "اكتشف الفوائد والتحميل",
+      directDownload: "تحميل للكمبيوتر",
+      chooseEditionBtn: "اختر نسختك وحمّل الآن",
+      galleryBtn: "شاهد الصور",
+      downloadSetup: "تحميل للكمبيوتر (النسخة الكاملة)",
+      compactSetup: "نسخة الملفات المباشرة",
+      portableZip: "تحميل النسخة المحمولة",
+      quickPc: "نسخة الكمبيوتر (ويندوز)",
+      quickSpaceAndroid: "نسخة الموبايل (أندرويد)",
+      quickModern: "للهواتف الحديثة",
+      quickAll: "جميع الهواتف والشاشات",
+
+      // Home Card Benefits Copy
+      spaceCardDesc:
+        "استعد هدوء تصفحك وسرعة جهازك — خصوصية كاملة بدون إعلانات أو تتبع، مع مزامنة آمنة بين الكمبيوتر والموبايل.",
+      spaceBen1: "صفحات أنظف وأسرع بدون إعلانات عربية أو عالمية مزعجة",
+      spaceBen2: "افصل حسابات العمل والحياة الشخصية بسهولة بدون تسجيل خروج",
+      spaceBen3: "كلمات مرورك وذكاء اصطناعي خاص تحت سيطرتك وحدك",
+      starUnifiedDesc:
+        "مشاهدة واستماع مريح لكل محتواك في مكان واحد — على الكمبيوتر والموبايل والشاشات والسيارة بدون تقطيع.",
+      starBen1: "شغّل أي فيديو أو صوت أو راديو فوراً دون الحاجة لبرامج إضافية",
+      starBen2: "تحكم مريح في الموبايل، ريموت الشاشة، وأزرار كبيرة للسيارة",
+      starBen3: "انقل قوائمك ومفضلاتك بين أجهزتك بنسخة احتياطية واحدة",
+      mdmDesc:
+        "اختصر وقت الانتظار وحمّل ملفاتك وفيديوهاتك بأقصى سرعة خطك — بدون انقطاع أو ضياع ما تم تحميله.",
+      mdmBen1: "أنهِ تحميلاتك الكبيرة بسرعة مضاعفة واستكمل من حيث توقفت",
+      mdmBen2: "احفظ فيديوهات الإنترنت بجودتها الكاملة بضغطة واحدة",
+      mdmBen3: "خفيف على جهازك ويوفر مواردك أثناء العمل والألعاب",
+
+      // Auto-Update Section
+      howHeading: "كيف تستفيد من التحديث التلقائي؟",
+      howSubheading: "وداعاً للبحث عن روابط جديدة أو إعادة التثبيت من الصفر — كل تحسين جديد يصل إليك بأمان.",
+      step1Title: "راحة بال بمجرد الفتح",
+      step1Desc: "عند فتح أي برنامج من برامج د. محمد مصطفى (DMM)، يطمئن بهدوء في الخلفية إن كان هناك تحسين أحدث دون إبطاء جهازك.",
+      step2Title: "وضوح كامل قبل التحديث",
+      step2Desc: "تظهر لك رسالة واضحة تخبرك ما الجديد وحجم الملف لتقرر التحديث في الوقت المناسب لك.",
+      step3Title: "ترقية آمنة تحفظ كل بياناتك",
+      step3Desc: "يتم التحقق من سلامة الملف تلقائياً وتثبيته فوق نسختك الحالية مع بقاء كل إعداداتك وقوائمك كما هي.",
+
+      // Shared Product Section Titles
       galleryTitle: "لقطات واقعية من داخل البرنامج",
       gallerySub: "اضغط على أي صورة لعرضها بالحجم الكامل.",
       galleryMobileHead: "صور نسخة الموبايل والشاشات (Android & TV)",
       galleryPcHead: "صور نسخة الكمبيوتر (Windows PC)",
-      featuresTitle: "أبرز المميزات",
-      guideTitle: "شرح التثبيت والاستخدام",
-      faqTitle: "الأسئلة الشائعة والمتطلبات",
+      guideTitle: "ابدأ في دقيقة واحدة",
+      faqTitle: "الأسئلة الشائعة",
       otherAppsTitle: "برامج أخرى من د. محمد مصطفى (DMM)",
 
-      // Unified Star Player Page
+      // Space Browser Page
+      spacePageTitle: "Space Browser — تصفح أسرع وأهدأ وأكثر خصوصية | د. محمد مصطفى (DMM)",
+      spaceHeroTitle: "Space Browser",
+      spaceHeroSub: "متصفح صُمم ليحمي وقتك وتركيزك وخصوصيتك — يفتح المواقع بسرعة بدون إعلانات مزعجة، ينظّم حساباتك وملفاتك بذكاء، ويتكامل مع موبايلك ومشغل Star Player ومدير التحميل.",
+      spaceEditionsTitle: "اختر نسختك من Space Browser",
+      spaceEditionsSub: "ثلاث نسخ رسمية تمنحك نفس الهدوء والخصوصية على مكتبك، أو في جيبك، أو من أي فلاشة.",
+      spaceEdPcTitle: "نسخة الكمبيوتر (ويندوز)",
+      spaceEdPcSub: "التجربة الكاملة لسطح المكتب — سرعة عالية، تنظيم للمهام، وتكامل مباشر مع Star Player و Magic Download.",
+      spaceEdApkTitle: "نسخة الموبايل (أندرويد)",
+      spaceEdApkSub: "تصفح هادئ بلا إعلانات على هاتفك مع مزامنة آمنة مع الكمبيوتر وإرسال الفيديو مباشرة إلى Star Player.",
+      spaceEdPortTitle: "النسخة المحمولة للكمبيوتر",
+      spaceEdPortSub: "احمل متصفحك وإعداداتك في فلاشة وشغّله على أي جهاز ويندوز فوراً بدون تثبيت أو ترك أثر.",
+      spaceAndroidBtn: "تحميل نسخة الموبايل (أندرويد)",
+      spaceCap1: "واجهة هادئة ومريحة تركز على المحتوى فقط مع حماية مفعّلة",
+      spaceCapMob: "نسخة الموبايل: تصفح نظيف بلا إعلانات وزر مباشر للتشغيل في Star Player",
+      spaceCap2: "تحكم بسيط وواضح في خصوصيتك وتوفير استهلاك الجهاز",
+      spaceCap3: "أمان كلمات مرورك ونقل بياناتك بين أجهزتك بدون وسطاء",
+      benefitsHeading: "كيف يغيّر Space Browser تجربتك اليومية؟",
+      spaceFeat1T: "راحة عينيك وباقة الإنترنت",
+      spaceFeat1D: "يمنع الإعلانات العربية والعالمية والنوافذ المنبثقة قبل ظهورها، فتفتح الصفحات فوراً وتوفر استهلاك الإنترنت والبطارية.",
+      spaceFeat2T: "تركيز أعلى وتنظيم بلا فوضى",
+      spaceFeat2D: "رتّب عملك في تبويبات رأسية واضحة، وافتح أكثر من حساب بدون تسجيل خروج، واعرض صفحتين جنباً إلى جنب لإنجاز أسرع.",
+      spaceFeat3T: "أمان تام لحساباتك وكلمات مرورك",
+      spaceFeat3D: "احفظ كلمات مرورك مشفّرة على جهازك، أنشئ كلمات قوية بضغطة، واعرف إن كانت أي كلمة قد تسرّبت قبل أن تتعرض للخطر.",
+      spaceFeat4T: "افهم وأنجز أسرع بمساعدك الخاص",
+      spaceFeat4D: "لخّص المقالات الطويلة وترجم أي نص محدد فوراً — على جهازك مباشرة أو بمفتاحك الخاص دون مشاركة بياناتك مع وسطاء.",
+      spaceFeat5T: "مشاهدة وتحميل بضغطة واحدة",
+      spaceFeat5D: "بمجرد تشغيل أي فيديو على صفحة، يتيح لك إرساله فوراً إلى Star Player للمشاهدة المريحة أو Magic Download لحفظه بأقصى سرعة.",
+      spaceFeat6T: "مفضلاتك معك في كل مكان بأمان",
+      spaceFeat6D: "زامِن بياناتك بين الكمبيوتر والموبايل بعبارة سرية خاصة بك وحدك — لا أحد غيرك يستطيع قراءتها.",
+      spaceGuide1T: "1. اختر النسخة المناسبة لجهازك",
+      spaceGuide1D: "حمّل نسخة ويندوز للكمبيوتر، أو النسخة المحمولة للفلاشة، أو تطبيق الأندرويد لهاتفك.",
+      spaceGuide2T: "2. انقل بياناتك بسهولة",
+      spaceGuide2D: "يمكنك استيراد مفضلاتك وإضافاتك من متصفحك القديم خلال ثوانٍ لتشعر وكأنك في مكانك المعتاد.",
+      spaceGuide3T: "3. اربط موبايلك بالكمبيوتر",
+      spaceGuide3D: "امسح رمز QR أو استخدم عبارة الاسترداد السرية لتصل مفضلاتك وكلمات مرورك لهاتفك مشفّرة بالكامل.",
+      spaceGuide4T: "4. استمتع بالتحديثات التلقائية",
+      spaceGuide4D: "عند توفر تحسينات جديدة يخبرك المتصفح تلقائياً ويحدّث نفسه بأمان مع بقاء كل بياناتك.",
+      spaceFaq1Q: "هل بياناتي وكلمات مروري مرسلة لأي سيرفر خارجي؟",
+      spaceFaq1A: "أبداً — كل شيء محفوظ ومشفّر على جهازك، وحتى عند تفعيل المزامنة بين الكمبيوتر والموبايل تبقى البيانات مشفّرة بعبارتك السرية وحدك.",
+      spaceFaq2Q: "هل يقبل إضافات Chrome المألوفة؟",
+      spaceFaq2A: "نعم، يعمل بمحرك ويب حديث متوافق مع أغلب إضافات المتجر ومواقع الويب المعقدة مثل يوتيوب ومنصات الدراسة والعمل.",
+      spaceFaq3Q: "ما الفرق بين نسخة الكمبيوتر والنسخة المحمولة؟",
+      spaceFaq3A: "نسخة الكمبيوتر تُثبَّت كمتصفحك الأساسي مع التحديث التلقائي، أما المحمولة فتعمل من أي مجلد أو فلاشة بدون تثبيت.",
+
+      // Star Player Page (NO لايت / Lite!)
       starPageTitle: "Star Player — للكمبيوتر والموبايل والشاشات | د. محمد مصطفى (DMM)",
       starHeroTitle: "Star Player",
-      starHeroSub: "برنامج واحد موحد لتشغيل الفيديو والصوتيات والراديو والقنوات على الكمبيوتر، الموبايل، شاشات Android TV، والسيارة — مع 3 إصدارات تناسب جهازك وتحديث تلقائي مدمج.",
-      starMobCap1: "مكتبة الفيديو والتشغيل على الموبايل بواجهة داكنة حديثة",
-      starMobCap2: "استوديو الصوت والراديو ومعادل الصوت الـ 10 باند على الموبايل",
-      starMobCap3: "تجربة موحدة على الموبايل وشاشات Android TV والسيارة",
-      starPcCap1: "واجهة الكمبيوتر الرئيسية بمحرك libmpv وشريط التحكم",
-      starPcCap2: "مكتبة الراديو والوسائط على الكمبيوتر بتصميم عصري",
-      starPcCap3: "إدارة التحميلات والملفات المحفوظة للمشاهدة بدون إنترنت",
-      starFeat1T: "محرك تشغيل قوي للكل",
-      starFeat1D: "libmpv على الكمبيوتر و Media3 + FFmpeg على الموبايل لتشغيل كل صيغ الفيديو والصوت بسلاسة عالية.",
-      starFeat2T: "3 إصدارات لجهازك",
-      starFeat2D: "نسخة ويندوز كاملة، ونسخة موبايل لايت خفيفة للهواتف الحديثة، ونسخة شاملة لكل الأجهزة والشاشات.",
-      starFeat3T: "استوديو صوت ومعادل",
-      starFeat3D: "معادل صوت 10 باند، وضع ليلي، تشغيل في الخلفية، ووضع صورة داخل صورة PiP.",
-      starFeat4T: "هاتف + تلفاز + سيارة",
-      starFeat4D: "واجهة لمس مريحة للهواتف، ودعم كامل للريموت على Android TV، ووضع قيادة بأزرار كبيرة.",
-      starFeat5T: "نسخ احتياطي موحد",
-      starFeat5D: "انقل قوائمك وإعداداتك بسهولة بين الكمبيوتر والموبايل بملفات النسخ الاحتياطي الموحدة.",
-      starFeat6T: "تحديث تلقائي آمن",
-      starFeat6D: "فحص تلقائي للتحديثات وتحقق من بصمة SHA-256 وتثبيت مباشر فوق نسختك بدون فقدان بيانات.",
+      starHeroSub: "تجربة مشاهدة واستماع مريحة تجمع لك الفيديو والصوتيات والراديو والقنوات في تطبيق واحد على الكمبيوتر والموبايل والشاشة والسيارة — مع حفظ بياناتك وتحديث تلقائي مستمر.",
+      editionsTitle: "اختر نسختك من Star Player",
+      editionsSub: "برنامج واحد بـ 3 إصدارات رسمية — حمل النسخة المناسبة لجهازك مباشرة واستمتع بتجربة مستقرة.",
+      edPcTitle: "نسخة الكمبيوتر (ويندوز)",
+      edPcSub: "استمتع بصورة فائقة الوضوح وصوت نقي وسرعة استجابة مذهلة على ويندوز 10 و 11.",
+      edPcBtn: "تحميل نسخة الكمبيوتر",
+      edModernTitle: "للهواتف الحديثة",
+      edModernSub: "حجم أصغر وتشغيل أسرع مُحسَّن لأغلب هواتف الأندرويد الحديثة مع كامل المميزات.",
+      edModernBtn: "تحميل للهواتف الحديثة",
+      edAllTitle: "جميع الهواتف والشاشات",
+      edAllSub: "النسخة الشاملة لتشغيل مضمون على جميع الهواتف والأجهزة الأقدم وشاشات Android TV والسيارة.",
+      edAllBtn: "تحميل لجميع الهواتف والشاشات",
+      starMobCap1: "وصول سريع لمكتبتك ومشاهدة مريحة للعين بواجهة داكنة",
+      starMobCap2: "صوت نقي وتخصيص كامل للراديو والموسيقى في جيبك",
+      starMobCap3: "نفس التجربة المألوفة على هاتفك وتلفازك وفي سيارتك",
+      starPcCap1: "مشاهدة سينمائية سلسة وتحكم كامل بلمسة واحدة على الكمبيوتر",
+      starPcCap2: "اكتشف قنوات الراديو والمحتوى الصوتي المفضل بسهولة",
+      starPcCap3: "استمتع بملفاتك المحفوظة في أي وقت بدون إنترنت",
+      benefitsHeadingStar: "لماذا يفضل المستخدمون Star Player؟",
+      starFeat1T: "يشغّل كل شيء دون عناء",
+      starFeat1D: "لا مزيد من رسائل \"صيغة غير مدعومة\" — افتح أي فيديو أو ملف صوت أو بث مباشر بسلاسة فائقة.",
+      starFeat2T: "النسخة المثالية لكل جهاز تملكه",
+      starFeat2D: "اختر نسخة الكمبيوتر لويندوز، أو نسخة الهواتف الحديثة لحجم أخف وأسرع، أو النسخة الشاملة لجميع الهواتف والشاشات.",
+      starFeat3T: "تجربة صوت وصورة على مزاجك",
+      starFeat3D: "اضبط الصوت كما تحب، استمع في الخلفية أثناء استخدام تطبيقات أخرى، وتابع المشاهدة في نافذة صغيرة.",
+      starFeat4T: "راحة تامة في البيت وعلى الطريق",
+      starFeat4D: "تصميم مريح للمس على الموبايل، ودعم سهل لريموت التلفاز، وأزرار واضحة وكبيرة لقيادة آمنة.",
+      starFeat5T: "مفضلاتك لا تضيع أبداً",
+      starFeat5D: "انقل قوائمك وإعداداتك المفضلة بين الكمبيوتر والموبايل بملف احتياطي واحد خلال ثوانٍ.",
+      starFeat6T: "محدّث دائماً بدون مجهود",
+      starFeat6D: "يتحقق من التحديثات الجديدة ويثبّتها بأمان فوق نسختك الحالية بدون مسح أي إعدادات أو قوائم.",
       starGuide1T: "1. اختر الإصدار المناسب",
-      starGuide1D: "للكمبيوتر حمّل نسخة ويندوز. للهواتف الحديثة حمّل لايت، وللشاشات والأجهزة الأقدم حمّل النسخة الشاملة.",
+      starGuide1D: "للكمبيوتر حمّل نسخة ويندوز. للهواتف الحديثة اختر نسخة الهواتف الحديثة، وللشاشات والأجهزة الأقدم اختر جميع الهواتف والشاشات.",
       starGuide2T: "2. التثبيت على الكمبيوتر",
       starGuide2D: "افتح ملف التثبيت بعد التحميل — يتم التحديث فوق أي إصدار سابق مع الحفاظ على إعداداتك وقوائمك.",
       starGuide3T: "3. التثبيت على الموبايل أو الشاشة",
       starGuide3D: "افتح الملف المحمّل واضغط تثبيت، واسمح بالتثبيت من مصادر غير معروفة عند الطلب لأول مرة.",
       starGuide4T: "4. استقبال التحديثات تلقائياً",
-      starGuide4D: "يظهر إشعار التحديث تلقائياً عند التشغيل، أو يدوياً من الإعدادات / قائمة Help في أي وقت.",
+      starGuide4D: "يظهر إشعار التحديث تلقائياً عند التشغيل، أو يدوياً من الإعدادات في أي وقت.",
       shortcutsTitle: "أهم اختصارات لوحة المفاتيح (الكمبيوتر)",
       scSpace: "تشغيل / إيقاف مؤقت",
       scF: "ملء الشاشة Fullscreen",
@@ -122,156 +187,217 @@
       scF9: "فتح / إخفاء قائمة التشغيل",
       scF5: "فتح الإعدادات والتفضيلات",
       scZ: "تحديد نقطة التكرار A-B Loop",
-      starFaq1Q: "ما الفرق بين نسخة الموبايل لايت ونسخة جميع الموبايلات والأجهزة؟",
-      starFaq1A: "النسخة اللايت أصغر حجماً ومناسبة لأغلب هواتف الأندرويد الحديثة، أما النسخة الشاملة فتعمل على جميع الهواتف والأجهزة الأقدم وشاشات Android TV والسيارة.",
+      starFaq1Q: "ما الفرق بين نسخة الهواتف الحديثة ونسخة جميع الهواتف والشاشات؟",
+      starFaq1A: "نسخة الهواتف الحديثة أصغر حجماً ومُحسَّنة لأغلب هواتف الأندرويد الحديثة مع كامل المميزات، أما نسخة جميع الهواتف والشاشات فتعمل على كل الهواتف والأجهزة الأقدم وشاشات Android TV والسيارة.",
       starFaq2Q: "هل نسخة الكمبيوتر والموبايل بنفس المميزات والبيانات؟",
       starFaq2A: "نعم، هما إصداران لبرنامج Star Player الموحد، ويمكنك نقل قوائم التشغيل والإعدادات والمفضلات بينهما بملف نسخ احتياطي واحد.",
       starFaq3Q: "هل التحديث التلقائي يحذف إعداداتي أو يطلب مسح التطبيق؟",
       starFaq3A: "أبداً — سواء على الويندوز أو الأندرويد يتم التحديث فوق النسخة الحالية مباشرة مع بقاء كل بياناتك وإعداداتك كما هي.",
 
       // MDM Page
-      mdmPageTitle: "Magic Download Manager — التحميل والشرح الرسمي | د. محمد مصطفى (DMM)",
+      mdmPageTitle: "Magic Download Manager — تحميل أسرع وتنظيم أذكى | د. محمد مصطفى (DMM)",
       mdmHeroTitle: "Magic Download Manager",
-      mdmHeroSub: "مدير التحميل الذكي مكتوب بلغة C++20 الصافية لتسريع التحميل وتنظيم الملفات والتقاط الفيديوهات من المتصفح.",
-      mdmCap1: "الواجهة الرئيسية الحديثة وإدارة المهام والفئات",
-      mdmCap2: "إضافة تحميل جديدة ومراقبة السرعة والتقسيم المتعدد",
-      mdmCap3: "التكامل المباشر مع المتصفحات والتقاط قوائم الفيديو",
-      mdmFeat1T: "تسريع متعدد الأجزاء",
-      mdmFeat1D: "يقسّم الملف لأجزاء متوازية ذكية مع تعويض تلقائي للبطء وإعادة المحاولة بدون فقدان التقدم.",
-      mdmFeat2T: "التقاط فيديو HLS / DASH",
-      mdmFeat2D: "يدعم تحميل البثوث وقوائم M3U8 و MPD ودمج الصوت والفيديو عبر FFmpeg و yt-dlp.",
-      mdmFeat3T: "إضافات متصفح جاهزة",
-      mdmFeat3D: "يتكامل مع Chrome و Edge و Brave و Opera و Firefox عبر Native Messaging بدون تعقيد.",
-      mdmFeat4T: "خفيف وسريع جداً",
-      mdmFeat4D: "تطبيق Win32 أصلي خالي من الـ bloat — يستهلك أقل من 15 ميجا رام فقط.",
-      mdmFeat5T: "جدولة وتحميل دفعات",
-      mdmFeat5D: "أنشئ طوابير تحميل مجدولة وحدّد سرعة قصوى أو أضف روابط متعددة من الحافظة بضغطة.",
-      mdmFeat6T: "تحديث تلقائي آمن",
-      mdmFeat6D: "يفحص التحديثات عند التشغيل ويتحقق من بصمة SHA-256 قبل تشغيل المثبت الصامت.",
+      mdmHeroSub: "استفد من كامل سرعة الإنترنت لديك وحمّل ملفاتك وفيديوهاتك في وقت أقل وبأعلى استقرار — مع استكمال تلقائي عند انقطاع الشبكة.",
+      mdmCap1: "تابع كل تحميلاتك ونظّم ملفاتك في مجلدات واضحة تلقائياً",
+      mdmCap2: "راقب السرعة الفعلية واستمتع بتحميل أسرع وأكثر ثباتاً",
+      mdmCap3: "التقط الفيديوهات من متصفحك بضغطة واحدة واحفظها بجودتها",
+      benefitsHeadingMdm: "ماذا يوفّر لك Magic Download Manager؟",
+      mdmFeat1T: "وقت انتظار أقل بكثير",
+      mdmFeat1D: "يقسم الملفات بذكاء ليصل بك لأقصى سرعة خط الإنترنت، ويعوّض تلقائياً عن أي اتصال بطيء.",
+      mdmFeat2T: "احتفظ بفيديوهاتك للمشاهدة لاحقاً",
+      mdmFeat2D: "احفظ الفيديوهات والبثوث بأعلى جودة وصوت متكامل لتشاهدها في أي وقت بدون إنترنت.",
+      mdmFeat3T: "يعمل مع متصفحك المفضل فوراً",
+      mdmFeat3D: "يتكامل بسلاسة مع Space Browser و Chrome و Edge و Brave و Firefox دون أي خطوات معقدة.",
+      mdmFeat4T: "خفيف لا يبطئ جهازك أبداً",
+      mdmFeat4D: "يعمل بهدوء في الخلفية بأقل استهلاك للذاكرة حتى أثناء اللعب أو العمل على برامج ثقيلة.",
+      mdmFeat5T: "جدول تحميلاتك كما يناسبك",
+      mdmFeat5D: "اترك الملفات الكبيرة تتحمل ليلاً، وحدّد سرعة قصوى حتى لا يؤثر التحميل على تصفحك اليومي.",
+      mdmFeat6T: "محدّث وآمن تلقائياً",
+      mdmFeat6D: "يصلك إشعار بكل نسخة جديدة مع فحص سلامة تلقائي وتحديث مباشر يحفظ قائمة تحميلاتك.",
       mdmGuide1T: "1. التثبيت أو التشغيل المحمول",
-      mdmGuide1D: "حمّل ملف التثبيت وثبّته بضغطتين، أو استخدم النسخة المحمولة للتشغيل المباشر من أي فلاشة.",
-      mdmGuide2T: "2. ربط إضافة المتصفح",
-      mdmGuide2D: "أثناء التثبيت أو من قائمة الأدوات في البرنامج، فعّل الإضافة على Edge/Chrome/Firefox ليظهر زر التحميل فوق الفيديوهات.",
-      mdmGuide3T: "3. التحميل وإدارة الطوابير",
-      mdmGuide3D: "انسخ أي رابط ملف أو فيديو ليظهر تلقائياً، أو اضغط Add URL واختر التصنيف ومجلد الحفظ.",
-      mdmGuide4T: "4. التحديث التلقائي",
-      mdmGuide4D: "عند إصدار أي نسخة جديدة على GitHub سيظهر لك إشعار داخل البرنامج — اضغط Yes ليتم التحميل والتحديث فوراً.",
-      mdmFaq1Q: "ما الفرق بين النسخة الكاملة والنسخة الخفيفة؟",
-      mdmFaq1A: "النسخة الكاملة تحتوي على أدوات مدمجة جاهزة لتحميل فيديوهات المواقع، بينما النسخة الخفيفة صغيرة الحجم (3.8 MB) ومناسبة لتحميل الملفات المباشرة.",
+      mdmGuide1D: "حمّل النسخة الكاملة وثبّتها بضغطتين، أو استخدم النسخة المحمولة للتشغيل المباشر من أي فلاشة.",
+      mdmGuide2T: "2. اربط متصفحك",
+      mdmGuide2D: "فعّل الإضافة على متصفحك ليظهر زر التحميل فوق الفيديوهات ويلتقط روابط الملفات تلقائياً.",
+      mdmGuide3T: "3. حمّل بأقصى سرعة",
+      mdmGuide3D: "انسخ أي رابط ليبدأ فوراً، ونظّم ملفاتك في تصنيفات واضحة أو طوابير تحميل مجدولة.",
+      mdmGuide4T: "4. استمتع بالتحديث التلقائي",
+      mdmGuide4D: "عند إصدار أي نسخة جديدة سيظهر لك إشعار داخل البرنامج — وافق ليتم التحديث فوراً بأمان.",
+      mdmFaq1Q: "ما الفرق بين النسخة الكاملة ونسخة الملفات المباشرة؟",
+      mdmFaq1A: "النسخة الكاملة جاهزة بكل أدوات تحميل الفيديوهات من المواقع، بينما نسخة الملفات المباشرة صغيرة جداً ومناسبة لمن يريد تحميل الملفات العادية فقط.",
       mdmFaq2Q: "ما هي متطلبات التشغيل؟",
       mdmFaq2A: "يعمل على Windows 10 و Windows 11 (64 بت) بدون الحاجة لأي برامج إضافية.",
       mdmFaq3Q: "ماذا لو ظهرت رسالة Windows SmartScreen عند التشغيل؟",
-      mdmFaq3A: "لأن الملفات مستقلة بدون شهادة مدفوعة، اضغط More info ثم Run anyway — ويمكنك مطابقة بصمة SHA-256 الموجودة هنا للتأكد التام."
+      mdmFaq3A: "لأن الملفات مستقلة بدون شهادة مدفوعة، اضغط More info ثم Run anyway — ويمكنك مطابقة بصمة التحقق الموجودة هنا للتأكد التام."
     },
     en: {
       brandTitle: "Dr Mohamed Moustafa (DMM)",
       brandSub: "Official Software Portal",
       navHome: "Home",
+      navSpace: "Space Browser",
       navStar: "Star Player",
       navMdm: "Magic Download",
       copy: "Copy",
       copied: "Copied!",
       zoomHint: "Click to zoom",
-      openDetails: "Screenshots & Guide",
+      loadingLabel: "Checking latest release...",
+      footerCopy: "All rights reserved",
+
+      heroBadge: "Official Release Portal — Always Up To Date",
+      heroTitle: "Ad-Free Browsing, Effortless Playback, Full-Speed Downloads",
+      heroDesc:
+        "Three connected apps built to save your time, protect your privacy, and make everyday computing calmer across PC, phones, and TVs — with built-in automatic updates.",
+      heroExplore: "Choose Your App",
+      heroHow: "How Updates Reach You",
+      ben1Title: "Total Privacy & Calm",
+      ben1Desc: "Say goodbye to intrusive ads, popups, and silent tracking.",
+      ben2Title: "Save Time & Data",
+      ben2Desc: "Faster downloads and lighter browsing save bandwidth and battery.",
+      ben3Title: "All Your Devices Connected",
+      ben3Desc: "Start on desktop and continue on your phone or TV seamlessly.",
+      ben4Title: "Safe, Effortless Updates",
+      ben4Desc: "Every release is verified and upgrades in place without losing data.",
+      appsHeading: "Three Apps Working Together For You",
+      appsSubheading: "Open any app to see how it improves your day, inspect real photos, and grab the right edition.",
+
+      win64: "Windows PC",
+      spacePlatforms: "Windows & Android",
+      allPlatforms: "PC, Phones & TVs",
+      editionsBadge: "3 Official Editions",
+      recommendedBadge: "Recommended",
+      mobileBadge: "Android",
+      autoBadge: "Auto-Update",
+      openSpaceDetails: "Benefits & Editions",
       openStarDetails: "Photos, Guide & 3 Editions",
+      openDetails: "Benefits & Download",
       directDownload: "Download for Windows",
       chooseEditionBtn: "Choose Your Edition",
       galleryBtn: "View Photos",
-      loadingLabel: "Checking latest release...",
-      heroBadge: "Official Release Portal — Always Up To Date",
-      heroTitle: "Dr Mohamed Moustafa (DMM) Apps",
-      heroDesc:
-        "Download the latest official releases of Star Player (Windows PC, Phones & TVs) and Magic Download Manager. Every app includes realistic previews, guides, and built-in auto-updates.",
-      heroExplore: "Explore Apps",
-      heroHow: "How Auto-Update Works",
-      statApps: "Official DMM Apps",
-      statAppsSub: "Windows PC, Phones & TVs",
-      statVerify: "SHA-256 Verified",
-      statVerifySub: "Automatic integrity checks",
-      statAuto: "Built-in Auto-Update",
-      statAutoSub: "In-app alert & 1-click install",
-      appsHeading: "Available Downloads",
-      appsSubheading: "Open any app page for realistic photos, feature breakdown, and the right edition for your device.",
-      win64: "Windows PC",
-      allPlatforms: "Windows, Android & TV",
-      editionsBadge: "3 Official Editions",
-      recommendedBadge: "Recommended",
-      autoBadge: "Built-in Auto-Update",
-      mdmDesc:
-        "Ultra-fast native C++ download manager featuring multi-connection acceleration, HLS/DASH stream capture, and browser extensions.",
-      mdmTag1: "Multi-Part Speed",
-      mdmTag2: "Browser Extensions",
-      mdmTag3: "Stream Capture",
-      starUnifiedDesc:
-        "One unified media player for Windows PC, Android phones, TVs, and car units — 3 tailored editions with cross-platform backups and automatic updates.",
-      starTag1: "Windows + Android + TV",
-      starTag2: "Video, Audio & Radio",
-      starTag3: "Unified Backup",
       downloadSetup: "Download Full Version (Windows)",
-      liteSetup: "Lite Version",
-      portableZip: "Portable (No Install)",
-      edPcTitle: "Windows PC Edition",
-      edPcSub: "Native Windows 10/11 installer powered by libmpv and Direct2D.",
-      edPcBtn: "Download for Windows",
-      edLiteTitle: "Modern Phones — Lite",
-      edLiteSub: "Compact, fast build tailored for most modern 64-bit Android phones.",
-      edLiteBtn: "Download Mobile Lite",
-      edAllTitle: "All Phones & Devices",
-      edAllSub: "Universal edition for all Android phones, older devices, Android TV & car units.",
-      edAllBtn: "Download for All Devices",
+      compactSetup: "Direct Files Edition",
+      portableZip: "Download Portable Edition",
       quickPc: "Windows PC Edition",
-      quickLite: "Modern Phones — Lite",
+      quickSpaceAndroid: "Android Phone Edition",
+      quickModern: "Modern Phones",
       quickAll: "All Phones & TVs",
-      howHeading: "How Built-in Auto-Update Works",
-      howSubheading: "No need to hunt for new versions or manually uninstall and reinstall.",
-      step1Title: "Silent Startup Check",
-      step1Desc: "When you launch any Dr Mohamed Moustafa (DMM) app, it quietly checks for a newer release in the background without slowing startup.",
-      step2Title: "Clear Release Notes",
-      step2Desc: "When an update is available, you see the new version number, changelog, and download size.",
-      step3Title: "Verified 1-Click Install",
-      step3Desc: "The installer or APK downloads safely, passes SHA-256 verification, and updates while keeping your settings.",
-      footerCopy: "All rights reserved",
 
-      editionsTitle: "Choose Your Star Player Edition",
-      editionsSub: "One unified app with 3 official editions — download the exact build for your device.",
-      galleryTitle: "Real Photos & Interface Preview",
+      spaceCardDesc:
+        "Reclaim calm, fast browsing — true privacy with zero ads or tracking, plus encrypted sync between PC and phone.",
+      spaceBen1: "Cleaner, faster pages free of Arabic & global ads",
+      spaceBen2: "Separate work and personal accounts without logging out",
+      spaceBen3: "Passwords and private AI kept strictly under your control",
+      starUnifiedDesc:
+        "Comfortable viewing and listening for all your media in one place — on PC, phones, smart TVs, and cars.",
+      starBen1: "Play virtually any video, audio, or radio without extra apps",
+      starBen2: "Comfort-first phone UI, TV remote support & big car controls",
+      starBen3: "Move playlists and favorites between devices with one backup",
+      mdmDesc:
+        "Cut waiting time and download files and web videos at your line's full speed — with automatic resume.",
+      mdmBen1: "Finish large downloads much faster and resume after drops",
+      mdmBen2: "Save web videos in full quality with a single click",
+      mdmBen3: "Stays ultra-light so your PC never slows down",
+
+      howHeading: "How Built-in Auto-Update Helps You",
+      howSubheading: "No more hunting for download links or reinstalling from scratch — every improvement arrives safely.",
+      step1Title: "Peace of Mind at Launch",
+      step1Desc: "When you open any DMM app, it quietly checks for improvements in the background without slowing startup.",
+      step2Title: "Clear Summary Before Updating",
+      step2Desc: "See what's new and the download size clearly so you choose when to upgrade.",
+      step3Title: "Safe Upgrade Keeping Your Data",
+      step3Desc: "Integrity is verified automatically and installs right over your existing setup with all preferences intact.",
+
+      galleryTitle: "Real Photos & Interface Previews",
       gallerySub: "Click any photo to inspect it in full size.",
       galleryMobileHead: "Mobile & TV Photos (Android)",
       galleryPcHead: "Desktop Screenshots (Windows PC)",
-      featuresTitle: "Key Features",
-      guideTitle: "Installation & Usage Guide",
-      faqTitle: "FAQ & Requirements",
+      guideTitle: "Get Started in a Minute",
+      faqTitle: "Frequently Asked Questions",
       otherAppsTitle: "More Apps from Dr Mohamed Moustafa (DMM)",
+
+      spacePageTitle: "Space Browser — Faster, Calmer, Private Browsing | Dr Mohamed Moustafa (DMM)",
+      spaceHeroTitle: "Space Browser",
+      spaceHeroSub: "Built to protect your time, focus, and privacy — loads pages fast without distracting ads, organizes your accounts effortlessly, and connects seamlessly with Star Player and Magic Download.",
+      spaceEditionsTitle: "Choose Your Space Browser Edition",
+      spaceEditionsSub: "Three official editions delivering the same calm privacy on your desk, in your pocket, or from any USB drive.",
+      spaceEdPcTitle: "Windows PC Edition",
+      spaceEdPcSub: "The complete desktop experience — fast performance, organized workflows, and 1-click Star Player & MDM handoff.",
+      spaceEdApkTitle: "Android Phone Edition",
+      spaceEdApkSub: "Clean, ad-free browsing on your phone with encrypted sync to PC and direct handoff to Star Player.",
+      spaceEdPortTitle: "Portable Windows Edition",
+      spaceEdPortSub: "Carry your browser on a USB drive and launch anywhere on Windows without installing or leaving traces.",
+      spaceAndroidBtn: "Download Android Edition",
+      spaceCap1: "Calm, uncluttered interface focused purely on content with protection active",
+      spaceCapMob: "Android edition: clean ad-free browsing with direct Play in Star Player pill",
+      spaceCap2: "Clear, simple controls over privacy and device performance",
+      spaceCap3: "Your passwords and cross-device sync locked down with zero middlemen",
+      benefitsHeading: "How Space Browser Improves Your Day",
+      spaceFeat1T: "Easier on Your Eyes & Data Plan",
+      spaceFeat1D: "Stops Arabic and global ads and popups before they load, giving you instant pages and longer battery life.",
+      spaceFeat2T: "Sharper Focus, Zero Tab Chaos",
+      spaceFeat2D: "Organize work in clean vertical tabs, keep multiple accounts logged in separately, and view two pages side by side.",
+      spaceFeat3T: "Peace of Mind for Every Login",
+      spaceFeat3D: "Store passwords encrypted on your device, create strong ones in a click, and check for leaks safely.",
+      spaceFeat4T: "Understand & Work Faster With Private AI",
+      spaceFeat4D: "Summarize long pages and translate selections directly on your device or using your own key — no middlemen.",
+      spaceFeat5T: "One-Click Viewing & Downloading",
+      spaceFeat5D: "Send any detected page video straight to Star Player for comfortable playback or Magic Download to keep offline.",
+      spaceFeat6T: "Your Bookmarks Everywhere, Encrypted",
+      spaceFeat6D: "Sync between PC and Android using a private recovery phrase only you hold — nobody else can read it.",
+      spaceGuide1T: "1. Pick Your Device Edition",
+      spaceGuide1D: "Download Windows PC for desktop, Portable for USB drives, or Android for your phone.",
+      spaceGuide2T: "2. Bring Your Data Over",
+      spaceGuide2D: "Import bookmarks and familiar extensions from your previous browser in seconds.",
+      spaceGuide3T: "3. Link Your Phone Securely",
+      spaceGuide3D: "Scan the QR code or enter your recovery phrase to sync bookmarks and passwords encrypted end-to-end.",
+      spaceGuide4T: "4. Enjoy Automatic Improvements",
+      spaceGuide4D: "Space Browser notifies you when updates arrive and upgrades safely while keeping everything intact.",
+      spaceFaq1Q: "Are my data or passwords sent to any third-party server?",
+      spaceFaq1A: "Never. Everything stays encrypted on your device, and optional PC-to-phone sync stays locked under your own secret phrase.",
+      spaceFaq2Q: "Can I use familiar Chrome extensions?",
+      spaceFaq2A: "Yes — it runs on a modern web engine compatible with popular extensions and everyday sites like YouTube and work tools.",
+      spaceFaq3Q: "What is the difference between Windows Setup and Portable?",
+      spaceFaq3A: "Setup integrates as your regular desktop browser with auto-updates, while Portable runs from any folder or USB without installing.",
 
       starPageTitle: "Star Player — Windows PC, Android & TV | Dr Mohamed Moustafa (DMM)",
       starHeroTitle: "Star Player",
-      starHeroSub: "One unified media player for video, audio, radio, and playlists across Windows PC, Android phones, Smart TVs, and car units — 3 tailored editions with built-in auto-updates.",
-      starMobCap1: "Realistic mobile video library and dark OLED Material 3 UI",
-      starMobCap2: "Mobile audio studio, radio stations, and 10-band equalizer",
-      starMobCap3: "Seamless experience across Android phones, TVs, and car units",
-      starPcCap1: "Windows desktop player powered by native libmpv",
-      starPcCap2: "Desktop radio and media library with modern dark UI",
-      starPcCap3: "Offline downloads and saved media management on Windows",
-      starFeat1T: "Powerful Core Engines",
-      starFeat1D: "Native libmpv on Windows and Media3 + FFmpeg on Android play virtually every format smoothly.",
-      starFeat2T: "3 Tailored Editions",
-      starFeat2D: "Windows PC installer, compact Mobile Lite for modern phones, and universal build for all devices.",
-      starFeat3T: "Audio Studio & 10-Band EQ",
-      starFeat3D: "Equalizer, bass boost, Night Mode, background playback, and Picture-in-Picture.",
-      starFeat4T: "Phone, TV & Car Ready",
-      starFeat4D: "Touch-first phone UI, full D-Pad remote support on Android TV, and Car Cockpit mode.",
-      starFeat5T: "Unified Cross-Device Backup",
-      starFeat5D: "Move your playlists, favorites, and settings seamlessly between Windows PC and Android.",
-      starFeat6T: "Verified Auto-Updater",
-      starFeat6D: "Checks for updates automatically, verifies SHA-256 checksums, and upgrades in place.",
+      starHeroSub: "A comfortable viewing and listening hub uniting video, audio, radio, and playlists across Windows PC, Android phones, Smart TVs, and cars — with unified backups and automatic updates.",
+      editionsTitle: "Choose Your Star Player Edition",
+      editionsSub: "One unified app with 3 official editions — download the exact build for your device.",
+      edPcTitle: "Windows PC Edition",
+      edPcSub: "Enjoy sharp visuals, crisp sound, and instant responsiveness on Windows 10 & 11.",
+      edPcBtn: "Download for Windows",
+      edModernTitle: "Modern Phones",
+      edModernSub: "Smaller footprint and faster launch optimized for most modern 64-bit Android phones with full features.",
+      edModernBtn: "Download for Modern Phones",
+      edAllTitle: "All Phones & TVs",
+      edAllSub: "Universal build guaranteed to run on every Android phone, older devices, Android TV & car units.",
+      edAllBtn: "Download for All Phones & TVs",
+      starMobCap1: "Quick access to your library with an eye-friendly dark interface",
+      starMobCap2: "Clear audio and full customization for radio & music on the go",
+      starMobCap3: "The same familiar experience across your phone, TV, and car",
+      starPcCap1: "Smooth cinema-grade playback and 1-click controls on Windows PC",
+      starPcCap2: "Discover favorite radio stations and audio channels effortlessly",
+      starPcCap3: "Enjoy your saved files anytime, even offline",
+      benefitsHeadingStar: "Why Users Love Star Player",
+      starFeat1T: "Plays Everything Without Hassle",
+      starFeat1D: "No more 'unsupported format' errors — open video, audio, or live streams smoothly.",
+      starFeat2T: "The Right Fit for Every Device",
+      starFeat2D: "Choose Windows PC for desktop, Modern Phones for newer Androids, or All Phones & TVs for every screen.",
+      starFeat3T: "Audio & Video Tuned to Your Taste",
+      starFeat3D: "Customize sound, keep listening in the background, or watch in a small floating window.",
+      starFeat4T: "Comfortable at Home & on the Road",
+      starFeat4D: "Touch-first phone design, effortless TV remote navigation, and large buttons for safer driving.",
+      starFeat5T: "Never Lose Your Favorites",
+      starFeat5D: "Move playlists and settings between Windows PC and Android using a single backup file.",
+      starFeat6T: "Always Up to Date Effortlessly",
+      starFeat6D: "Automatically checks and safely installs updates over your current app without wiping data.",
       starGuide1T: "1. Pick the Right Edition",
-      starGuide1D: "Choose Windows PC for desktop, Mobile Lite for newer phones, or All Devices for older phones & TVs.",
+      starGuide1D: "Choose Windows PC for desktop, Modern Phones for newer phones, or All Phones & TVs for older devices & TVs.",
       starGuide2T: "2. Install on Windows",
       starGuide2D: "Run the Windows installer. Previous versions upgrade in place without losing your settings.",
       starGuide3T: "3. Install on Phone or TV",
       starGuide3D: "Open the downloaded file and tap Install; allow 'Install unknown apps' once when prompted.",
       starGuide4T: "4. Automatic Future Updates",
-      starGuide4D: "Updates appear automatically at launch, or check manually via Settings / Help menu.",
+      starGuide4D: "Updates appear automatically at launch, or check manually anytime from Settings.",
       shortcutsTitle: "Essential Keyboard Shortcuts (Windows PC)",
       scSpace: "Play / Pause",
       scF: "Toggle Fullscreen",
@@ -281,50 +407,66 @@
       scF9: "Toggle Playlist Wing",
       scF5: "Open Preferences",
       scZ: "Set A-B Loop Points",
-      starFaq1Q: "What is the difference between Mobile Lite and All Phones & Devices?",
-      starFaq1A: "Mobile Lite is smaller and faster for most modern Android phones. All Phones & Devices supports every Android phone, older hardware, TVs, and car head units.",
+      starFaq1Q: "What is the difference between Modern Phones and All Phones & TVs?",
+      starFaq1A: "Modern Phones is smaller and optimized for most modern Android phones with full features. All Phones & TVs runs on every Android phone, older hardware, TVs, and car units.",
       starFaq2Q: "Do Windows PC and Android share the same data?",
-      starFaq2A: "Yes. Both are editions of Star Player and can exchange playlists, favorites, and settings via a single backup file.",
+      starFaq2A: "Yes. Both are editions of Star Player and exchange playlists, favorites, and settings via a single backup file.",
       starFaq3Q: "Do I need to uninstall before updating?",
       starFaq3A: "No. Updates install directly over your existing version on both Windows and Android while preserving all data.",
 
-      mdmPageTitle: "Magic Download Manager — Official Download & Guide | Dr Mohamed Moustafa (DMM)",
+      mdmPageTitle: "Magic Download Manager — Faster Downloads & Smart Organization | Dr Mohamed Moustafa (DMM)",
       mdmHeroTitle: "Magic Download Manager",
-      mdmHeroSub: "Native C++20 download accelerator with multi-part connections, HLS/DASH video capture, and browser integration.",
-      mdmCap1: "Modern Main Window, Queue Manager & Categories",
-      mdmCap2: "New Download Dialog & Multi-Segment Speed Monitor",
-      mdmCap3: "Browser Extension Integration & Stream Catcher",
-      mdmFeat1T: "Multi-Connection Engine",
-      mdmFeat1D: "Splits downloads into smart parallel segments with tail hedging and automatic resume.",
-      mdmFeat2T: "HLS / DASH Video Capture",
-      mdmFeat2D: "Downloads M3U8/MPD streams and merges audio & video automatically with FFmpeg and yt-dlp.",
-      mdmFeat3T: "Browser Extensions",
-      mdmFeat3D: "Integrates cleanly with Chrome, Edge, Brave, Opera, and Firefox via native messaging.",
-      mdmFeat4T: "Ultra-Lightweight C++20",
-      mdmFeat4D: "Native Win32 executable with zero runtime bloat — uses under 15 MB RAM idle.",
-      mdmFeat5T: "Scheduler & Batch Queues",
-      mdmFeat5D: "Schedule start/stop queues, apply speed limits, or grab multiple links from clipboard.",
-      mdmFeat6T: "Verified Auto-Updater",
-      mdmFeat6D: "Checks updates at startup, verifies SHA-256, and launches a silent upgrade automatically.",
+      mdmHeroSub: "Get the full speed of your internet connection and finish files and videos faster with rock-solid stability — plus automatic resume after drops.",
+      mdmCap1: "Track every download and keep files neatly sorted in folders automatically",
+      mdmCap2: "Monitor live speeds and enjoy noticeably faster, steadier downloads",
+      mdmCap3: "Catch web videos in one click and save them in full quality",
+      benefitsHeadingMdm: "What Magic Download Manager Saves You",
+      mdmFeat1T: "Far Less Waiting Time",
+      mdmFeat1D: "Splits downloads smartly to reach your full connection speed and automatically compensates for slow paths.",
+      mdmFeat2T: "Keep Web Videos for Offline Viewing",
+      mdmFeat2D: "Save videos and streams in crisp quality with merged audio so you can watch anytime offline.",
+      mdmFeat3T: "Works With Your Browser Instantly",
+      mdmFeat3D: "Integrates smoothly with Space Browser, Chrome, Edge, Brave, and Firefox without complex setup.",
+      mdmFeat4T: "Ultra-Light — Never Slows Your PC",
+      mdmFeat4D: "Runs quietly in the background using minimal memory even while gaming or multitasking.",
+      mdmFeat5T: "Schedule Downloads Around Your Day",
+      mdmFeat5D: "Let large downloads finish overnight and cap speed so everyday browsing stays snappy.",
+      mdmFeat6T: "Updated & Verified Automatically",
+      mdmFeat6D: "Notifies you of new releases, verifies file integrity, and upgrades while preserving your queue.",
       mdmGuide1T: "1. Install or Run Portable",
-      mdmGuide1D: "Run the Windows installer for full system integration, or extract the Portable version to run anywhere.",
-      mdmGuide2T: "2. Enable Browser Extension",
-      mdmGuide2D: "Enable the companion extension in Edge/Chrome/Firefox to capture download links and web videos.",
-      mdmGuide3T: "3. Manage Downloads & Queues",
-      mdmGuide3D: "Copy a link or click Add URL to choose category, speed limit, and destination folder.",
-      mdmGuide4T: "4. Automatic Updates",
-      mdmGuide4D: "When a new version ships on GitHub, click Yes on the update prompt to upgrade in place.",
-      mdmFaq1Q: "What is the difference between Full and Lite versions?",
-      mdmFaq1A: "The Full version bundles built-in video site tools, while Lite (3.8 MB) is ideal for direct file downloads.",
+      mdmGuide1D: "Install the Full edition in two clicks, or extract the Portable edition to run from any USB drive.",
+      mdmGuide2T: "2. Connect Your Browser",
+      mdmGuide2D: "Enable the extension to show a 1-click download button over web videos and catch file links automatically.",
+      mdmGuide3T: "3. Download at Full Speed",
+      mdmGuide3D: "Copy any link to start instantly, and organize files in categories or scheduled queues.",
+      mdmGuide4T: "4. Enjoy Automatic Updates",
+      mdmGuide4D: "When a new version ships, click Yes inside the app to upgrade immediately and safely.",
+      mdmFaq1Q: "What is the difference between Full and Direct Files editions?",
+      mdmFaq1A: "The Full edition includes ready-to-use tools for web videos, while Direct Files is tiny and ideal if you only download regular files.",
       mdmFaq2Q: "What are the system requirements?",
       mdmFaq2A: "Windows 10 or Windows 11 (64-bit). Zero extra runtime frameworks required.",
       mdmFaq3Q: "Why does Windows SmartScreen appear on first run?",
-      mdmFaq3A: "Independent unsigned binaries trigger SmartScreen initially. Click More info -> Run anyway and verify the SHA-256 shown above."
+      mdmFaq3A: "Independent unsigned binaries trigger SmartScreen initially. Click More info -> Run anyway and verify the checksum shown above."
     }
   };
 
-  // Offline/file:// fallback only — never rendered before live fetch resolves or fails.
+  // Offline/file:// fallback only — live fetch from ./updates/*.json always takes priority.
   const FALLBACK_MANIFESTS = {
+    space: {
+      version: "2.5.0",
+      release_date: "2026-12-22",
+      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Setup.exe",
+      portable_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Portable.zip",
+      apk_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Android.apk",
+      sha256: "d839d5613ede8787120bf81c87f2db41f9c84642460822cb172d20623a28dfb9",
+      portable_sha256: "3da166f6f66a576a2be1539c614a8453ea65c6e625875e258759ce1eb8fc8f08",
+      apk_sha256: "a118c529d93e1745a225e14ba786f8a93307c1c36d6dfc8cf7ad297ab9924f7a",
+      size_mb: 3.2,
+      portable_size_mb: 1.35,
+      apk_size_mb: 10.24,
+      notes_ar: "الإصدار 2.5 من Space Browser: تصفح أسرع بلا إعلانات عربية أو عالمية، تنظيم أسهل بالتبويبات الرأسية ومساحات العمل، خزنة كلمات مرور مشفّرة، ذكاء اصطناعي خاص، ومزامنة 24 كلمة مع تطبيق الأندرويد.",
+      notes_en: "Space Browser 2.5: Cleaner ad-free browsing, organized vertical tabs & workspaces, encrypted Space Vault, Private AI, and 24-word E2EE sync with Android."
+    },
     mdm: {
       version: "10.2.0",
       release_date: "2026-12-18",
@@ -337,31 +479,32 @@
       notes_en: "Latest official Magic Download Manager release with built-in automatic updates and browser integration."
     },
     starPc: {
-      version: "7.2",
-      release_date: "2026-12-21",
-      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.2/STAR_Player_v7.2_Setup.exe",
-      sha256: "a66e3b42a23fe21e282244ca9443a4bcfc93936e6a3994a26d5d999fa49acd5c",
+      version: "7.3",
+      release_date: "2026-12-22",
+      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_Setup.exe",
+      sha256: "0ed6f50b484a18b6c3f2a8dc156cdef54ad1705e932e86167b13e2013c4c1238",
       size_mb: 63.2,
-      notes_ar: "تحديث Star Player 7.2 للكمبيوتر: توحيد المزامنة وتقارير المحتوى الجديد، التتبع المستمر (جديد/تمت المراجعة)، قسم المضاف حديثاً مع فلترة ديناميكية لكل الأنواع (قنوات، أفلام، مسلسلات، حلقات، راديو) وإصلاح ثبات قوائم الفلاتر وتنسيق زر الترتيب، التصدير الانتقائي لحسابات Xtream، ترتيب القوائم وتواريخ الانتهاء، وتوحيد نجمة المفضلة أعلى اليسار.",
-      notes_en: "Star Player 7.2 for Windows PC: unified IPTV sync & reports, persistent NEW/REVIEWED tracking, Recently Added with dynamic type filtering (Channels, Movies, Series, Episodes, Radio), fixed filter dropdowns & responsive sort button, selective Xtream TXT export, playlist sorting & expiry management, and unified top-left Favorite star."
+      notes_ar: "إصدار Star Player 7.3 للكمبيوتر: التحكم في المزامنة التلقائية، إلغاء المزامنة الفعلي، حذف التصنيفات محلياً، فحص مرايا HLS، وفتح التفاصيل أولاً.",
+      notes_en: "Star Player 7.3 for Windows PC: Auto-sync control, real sync cancellation, local category deletion, HLS mirror probe, details-first Recently Added, and smart Back navigation."
     },
     starAndroid: {
-      version: "7.2",
-      release_date: "2026-12-21",
-      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.2/STAR_Player_v7.2_arm64.apk",
-      sha256_arm64: "290e82b9230daaae7f065d0b6d93c91a4229fbe932d1395d0ab027e22fa08541",
+      version: "7.3",
+      release_date: "2026-12-22",
+      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_arm64.apk",
+      sha256_arm64: "e31b261cf5d91c7d22d902c318db42690c4d91fa90b47f206db523467b893285",
       size_arm64_mb: 67.1,
-      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.2/STAR_Player_v7.2_Universal.apk",
-      sha256_universal: "4eace809097891ec8b4da5a9ae9523363369c90923457dccc39b083c8806d2d5",
+      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_Universal.apk",
+      sha256_universal: "342e5d86fb482fefe45a0fdc61b1ae3ebd1fb99b5be5435a7ec0b6b9d72f0414",
       size_universal_mb: 176.2,
-      notes_ar: "تحديث Star Player 7.2 للأندرويد والشاشات: توحيد المزامنة وتقارير المحتوى الجديد، التتبع المستمر (جديد/تمت المراجعة)، قسم المضاف حديثاً، التصدير الانتقائي لحسابات Xtream، ترتيب القوائم وتواريخ الانتهاء، إعادة وضع العرض إلى Fit تلقائياً عند تغيير الاتجاه بدون انقطاع، نقل زر الثلاث نقاط في الراديو بجانب الاسم، وتوحيد نجمة المفضلة أعلى اليسار.",
-      notes_en: "Star Player 7.2 for Android & TV: unified IPTV sync & new-content reports, persistent NEW/REVIEWED tracking, Recently Added section, selective Xtream TXT export, playlist sorting & expiry management, seamless Fit reset on orientation change, Radio menu moved next to station name, and unified top-left Favorite star."
+      notes_ar: "إصدار Star Player 7.3 للأندرويد والشاشات: إصلاح تحديد الكل كمقروء ودعم كل الأنواع في المضاف حديثاً، ترتيب الاشتراك غير المحدود، إلغاء المزامنة الفعلي، فحص مرايا HLS، ودعم Android TV.",
+      notes_en: "Star Player 7.3 for Android & TV: Fixed Mark All Reviewed & Recently Added, Unlimited expiry sorting, real sync cancellation, HLS mirror probe, and Android TV support."
     }
   };
 
   let currentLang = localStorage.getItem("dmm_lang") === "en" ? "en" : "ar";
   let manifestsLoaded = false;
   const manifests = {
+    space: null,
     mdm: null,
     starPc: null,
     starAndroid: null
@@ -423,13 +566,59 @@
   function renderManifests() {
     if (!manifestsLoaded) {
       const loading = I18N[currentLang].loadingLabel || "—";
-      ["mdm-version", "star-pc-version", "star-android-version", "star-android-version-all", "star-unified-version"].forEach((id) => setText(id, "—"));
-      ["mdm-date", "star-pc-date", "star-android-date", "star-android-date-all"].forEach((id) => setText(id, "—"));
-      ["mdm-size", "star-pc-size", "star-android-size-lite", "star-android-size-all", "star-android-size"].forEach((id) => setText(id, "—"));
-      ["mdm-notes", "star-pc-notes", "star-android-notes", "star-android-notes-all"].forEach((id) => setText(id, loading));
+      [
+        "space-version", "space-pc-version", "space-apk-version", "space-port-version",
+        "mdm-version",
+        "star-pc-version", "star-android-version", "star-android-version-all", "star-unified-version"
+      ].forEach((id) => setText(id, "—"));
+      [
+        "space-date", "space-apk-date", "space-port-date",
+        "mdm-date",
+        "star-pc-date", "star-android-date", "star-android-date-all"
+      ].forEach((id) => setText(id, "—"));
+      [
+        "space-size", "space-apk-size", "space-port-size",
+        "mdm-size",
+        "star-pc-size", "star-android-size-modern", "star-android-size-all", "star-android-size"
+      ].forEach((id) => setText(id, "—"));
+      [
+        "space-notes", "space-apk-notes", "space-port-notes",
+        "mdm-notes",
+        "star-pc-notes", "star-android-notes", "star-android-notes-all"
+      ].forEach((id) => setText(id, loading));
       return;
     }
 
+    // Space Browser (PC + Android + Portable)
+    const sp = manifests.space || FALLBACK_MANIFESTS.space;
+    const spNotes = currentLang === "ar" ? (sp.notes_ar || sp.notes_en || "") : (sp.notes_en || sp.notes_ar || "");
+    const spVer = formatSingleVer(sp.version);
+    const spDate = sp.release_date || "—";
+    setText("space-version", spVer);
+    setText("space-pc-version", spVer);
+    setText("space-apk-version", spVer);
+    setText("space-port-version", spVer);
+    setText("space-date", spDate);
+    setText("space-apk-date", spDate);
+    setText("space-port-date", spDate);
+    setText("space-size", formatSize(sp.size_mb));
+    setText("space-apk-size", formatSize(sp.apk_size_mb));
+    setText("space-port-size", formatSize(sp.portable_size_mb));
+    setText("space-notes", spNotes);
+    setText("space-apk-notes", currentLang === "ar"
+      ? "تطبيق الأندرويد المرافق مع حجب الإعلانات العربية والعالمية، المزامنة المشفّرة بـ 24 كلمة، وزر التشغيل المباشر في Star Player."
+      : "Android companion app with Arabic & global ad blocking, 24-word E2EE sync, and direct Play in Star Player handoff.");
+    setText("space-port-notes", currentLang === "ar"
+      ? "نفس سرعة وخصوصية نسخة الكمبيوتر في ملف مضغوط يعمل من أي مجلد أو فلاشة بدون تثبيت."
+      : "The same speed and privacy as Windows Setup in a zip archive ready to run anywhere without installing.");
+    setText("space-hash", `SHA-256: ${sp.sha256 || "—"}`);
+    setText("space-apk-hash", `SHA-256: ${sp.apk_sha256 || "—"}`);
+    setText("space-port-hash", `SHA-256: ${sp.portable_sha256 || "—"}`);
+    setHref("space-primary-btn", sp.download_url || sp.url);
+    setHref("space-portable-btn", sp.portable_url);
+    setHref("space-apk-btn", sp.apk_url);
+
+    // Magic Download Manager
     const m = manifests.mdm || FALLBACK_MANIFESTS.mdm;
     setText("mdm-version", formatSingleVer(m.version));
     setText("mdm-date", m.release_date || "—");
@@ -440,6 +629,7 @@
     setHref("mdm-lite-btn", m.lite_url);
     setHref("mdm-portable-btn", m.portable_url);
 
+    // Star Player (Unified: PC + Modern Phones + All Phones & TVs)
     const p = manifests.starPc || FALLBACK_MANIFESTS.starPc;
     const a = manifests.starAndroid || FALLBACK_MANIFESTS.starAndroid;
 
@@ -456,14 +646,15 @@
     setText("star-android-version-all", formatSingleVer(a.version));
     setText("star-android-date", a.release_date || "—");
     setText("star-android-date-all", a.release_date || "—");
-    setText("star-android-size-lite", formatSize(a.size_arm64_mb));
+    setText("star-android-size-modern", formatSize(a.size_arm64_mb));
     setText("star-android-size-all", formatSize(a.size_universal_mb));
     setText("star-android-size", formatSize(a.size_arm64_mb || a.size_universal_mb));
-    setText("star-android-notes", currentLang === "ar" ? (a.notes_ar || a.notes_en || "") : (a.notes_en || a.notes_ar || ""));
-    setText("star-android-notes-all", currentLang === "ar" ? (a.notes_ar || a.notes_en || "") : (a.notes_en || a.notes_ar || ""));
-    const labelLite = currentLang === "ar" ? "لايت SHA-256:" : "Lite SHA-256:";
+    const starAndroidNotes = currentLang === "ar" ? (a.notes_ar || a.notes_en || "") : (a.notes_en || a.notes_ar || "");
+    setText("star-android-notes", starAndroidNotes);
+    setText("star-android-notes-all", starAndroidNotes);
+    const labelModern = currentLang === "ar" ? "الحديثة SHA-256:" : "Modern SHA-256:";
     const labelAll = currentLang === "ar" ? "شاملة SHA-256:" : "All Devices SHA-256:";
-    setText("star-android-hash-arm64", `${labelLite} ${a.sha256_arm64 || "—"}`);
+    setText("star-android-hash-arm64", `${labelModern} ${a.sha256_arm64 || "—"}`);
     setText("star-android-hash-uni", `${labelAll} ${a.sha256_universal || "—"}`);
     setHref("star-android-arm64-btn", a.apk_arm64_url);
     setHref("star-android-uni-btn", a.apk_universal_url);
@@ -607,11 +798,13 @@
       });
     });
 
-    const [mdm, starPc, starAndroid] = await Promise.all([
+    const [space, mdm, starPc, starAndroid] = await Promise.all([
+      fetchManifest("./updates/space-browser.json", FALLBACK_MANIFESTS.space),
       fetchManifest("./updates/mdm.json", FALLBACK_MANIFESTS.mdm),
       fetchManifest("./updates/star-player-pc.json", FALLBACK_MANIFESTS.starPc),
       fetchManifest("./updates/star-studio-android.json", FALLBACK_MANIFESTS.starAndroid)
     ]);
+    manifests.space = space;
     manifests.mdm = mdm;
     manifests.starPc = starPc;
     manifests.starAndroid = starAndroid;

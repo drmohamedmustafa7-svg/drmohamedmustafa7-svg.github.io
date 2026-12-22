@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Space Browser — تصفح أسرع وأهدأ وأكثر خصوصية | د. محمد مصطفى (DMM)</title>
+  <meta name="description" content="تصفح بلا إعلانات أو تتبع مع Space Browser للكمبيوتر والأندرويد — خصوصية حقيقية، تنظيم ذكي لمهامك، ومزامنة آمنة بين أجهزتك." />
+  <link rel="icon" type="image/png" href="./assets/space-logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./style.css?v=6" />
+</head>
+<body data-page="space-browser" data-title-i18n="spacePageTitle">
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-grid" aria-hidden="true"></div>
+
+  <header class="topbar">
+    <div class="container topbar-inner">
+      <a class="brand" href="./index.html" aria-label="DMM Home">
+        <div class="brand-mark">DMM</div>
+        <div class="brand-text">
+          <span class="brand-title" dir="auto" data-i18n="brandTitle">د. محمد مصطفى (DMM)</span>
+          <span class="brand-sub" data-i18n="brandSub">مركز تحميل وتحديث البرامج الرسمي</span>
+        </div>
+      </a>
+
+      <nav class="topbar-actions">
+        <a class="nav-link" href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <a class="nav-link is-active" href="./space-browser.html" data-i18n="navSpace">Space Browser</a>
+        <a class="nav-link" href="./star-player.html" data-i18n="navStar">Star Player</a>
+        <a class="nav-link" href="./mdm.html" data-i18n="navMdm">Magic Download</a>
+        <a class="nav-link" href="https://github.com/drmohamedmustafa7-svg" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <button id="langToggle" class="lang-btn" type="button" aria-label="Switch Language">EN</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <span>/</span>
+        <span>Space Browser</span>
+      </nav>
+
+      <section class="product-hero">
+        <div class="product-info-card">
+          <div class="card-badges" style="justify-content: flex-start;">
+            <span class="badge platform-badge" data-i18n="spacePlatforms">ويندوز وأندرويد</span>
+            <span class="badge editions-badge" data-i18n="editionsBadge">3 إصدارات رسمية</span>
+            <span class="badge auto-badge" data-i18n="autoBadge">تحديث تلقائي</span>
+            <span class="version-pill" id="space-version">—</span>
+          </div>
+
+          <div class="product-title-group">
+            <div class="app-icon-wrap space-glow">
+              <img src="./assets/space-logo.png" alt="Space Browser Logo" />
+            </div>
+            <div>
+              <h1 data-i18n="spaceHeroTitle">Space Browser</h1>
+              <p class="product-subtitle" data-i18n="spaceHeroSub">متصفح صُمم ليحمي وقتك وتركيزك وخصوصيتك — يفتح المواقع بسرعة بدون إعلانات مزعجة، ينظّم حساباتك وملفاتك بذكاء، ويتكامل مع موبايلك ومشغل Star Player ومدير التحميل.</p>
+            </div>
+          </div>
+
+          <ul class="benefit-list">
+            <li data-i18n="spaceBen1">صفحات أنظف وأسرع بدون إعلانات عربية أو عالمية مزعجة</li>
+            <li data-i18n="spaceBen2">افصل حسابات العمل والحياة الشخصية بسهولة بدون تسجيل خروج</li>
+            <li data-i18n="spaceBen3">كلمات مرورك وذكاء اصطناعي خاص تحت سيطرتك وحدك</li>
+          </ul>
+
+          <div class="card-actions">
+            <a class="btn btn-primary" href="#editions" data-i18n="chooseEditionBtn">اختر نسختك وحمّل الآن</a>
+            <a class="btn btn-secondary" href="#gallery" data-i18n="galleryBtn">شاهد الصور</a>
+          </div>
+        </div>
+
+        <div class="product-media-frame" data-lightbox-src="./assets/screens/space-pc-1.png" data-lightbox-cap-i18n="spaceCap1">
+          <img src="./assets/screens/space-pc-1.png" alt="Space Browser Main UI" />
+          <span class="zoom-hint" data-i18n="zoomHint">اضغط للتكبير</span>
+        </div>
+      </section>
+    </div>
+
+    <section id="editions" class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="spaceEditionsTitle">اختر نسختك من Space Browser</h2>
+          <p data-i18n="spaceEditionsSub">ثلاث نسخ رسمية تمنحك نفس الهدوء والخصوصية على مكتبك، أو في جيبك، أو من أي فلاشة.</p>
+        </div>
+
+        <div class="editions-grid">
+          <!-- Edition 1: Windows PC -->
+          <article class="edition-card">
+            <div class="edition-head">
+              <div class="edition-icon" aria-hidden="true">💻</div>
+              <span class="version-pill" id="space-pc-version">—</span>
+            </div>
+            <h3 data-i18n="spaceEdPcTitle">نسخة الكمبيوتر (ويندوز)</h3>
+            <p class="edition-sub" data-i18n="spaceEdPcSub">التجربة الكاملة لسطح المكتب — سرعة عالية، تنظيم للمهام، وتكامل مباشر مع Star Player و Magic Download.</p>
+
+            <div class="release-box">
+              <div class="release-meta">
+                <span id="space-date">—</span>
+                <span id="space-size">—</span>
+              </div>
+              <p class="release-notes" id="space-notes">—</p>
+            </div>
+
+            <div class="edition-footer">
+              <a id="space-primary-btn" class="btn btn-primary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="edPcBtn">تحميل نسخة الكمبيوتر</a>
+              <div class="hash-row">
+                <code class="hash-text" id="space-hash">SHA-256: —</code>
+                <button class="copy-btn" type="button" data-copy-target="space-hash" data-i18n="copy">نسخ</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Edition 2: Android Companion (Featured) -->
+          <article class="edition-card is-featured">
+            <div class="edition-head">
+              <div class="edition-icon" aria-hidden="true">📱</div>
+              <div class="card-badges">
+                <span class="badge auto-badge" data-i18n="mobileBadge">للموبايل</span>
+                <span class="version-pill" id="space-apk-version">—</span>
+              </div>
+            </div>
+            <h3 data-i18n="spaceEdApkTitle">نسخة الموبايل (أندرويد)</h3>
+            <p class="edition-sub" data-i18n="spaceEdApkSub">تصفح هادئ بلا إعلانات على هاتفك مع مزامنة آمنة مع الكمبيوتر وإرسال الفيديو مباشرة إلى Star Player.</p>
+
+            <div class="release-box">
+              <div class="release-meta">
+                <span id="space-apk-date">—</span>
+                <span id="space-apk-size">—</span>
+              </div>
+              <p class="release-notes" id="space-apk-notes">—</p>
+            </div>
+
+            <div class="edition-footer">
+              <a id="space-apk-btn" class="btn btn-primary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="spaceAndroidBtn">تحميل نسخة الموبايل (أندرويد)</a>
+              <div class="hash-row">
+                <code class="hash-text" id="space-apk-hash">SHA-256: —</code>
+                <button class="copy-btn" type="button" data-copy-target="space-apk-hash" data-i18n="copy">نسخ</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Edition 3: Portable Windows -->
+          <article class="edition-card">
+            <div class="edition-head">
+              <div class="edition-icon" aria-hidden="true">🎒</div>
+              <span class="version-pill" id="space-port-version">—</span>
+            </div>
+            <h3 data-i18n="spaceEdPortTitle">النسخة المحمولة للكمبيوتر</h3>
+            <p class="edition-sub" data-i18n="spaceEdPortSub">احمل متصفحك وإعداداتك في فلاشة وشغّله على أي جهاز ويندوز فوراً بدون تثبيت أو ترك أثر.</p>
+
+            <div class="release-box">
+              <div class="release-meta">
+                <span id="space-port-date">—</span>
+                <span id="space-port-size">—</span>
+              </div>
+              <p class="release-notes" id="space-port-notes">—</p>
+            </div>
+
+            <div class="edition-footer">
+              <a id="space-portable-btn" class="btn btn-secondary is-disabled" href="#" target="_blank" rel="noopener noreferrer" data-i18n="portableZip">تحميل النسخة المحمولة</a>
+              <div class="hash-row">
+                <code class="hash-text" id="space-port-hash">SHA-256: —</code>
+                <button class="copy-btn" type="button" data-copy-target="space-port-hash" data-i18n="copy">نسخ</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="galleryTitle">لقطات واقعية من الكمبيوتر والموبايل</h2>
+          <p data-i18n="gallerySub">اضغط على أي صورة لعرضها بالحجم الكامل.</p>
+        </div>
+        <div class="gallery-grid gallery-4">
+          <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/space-pc-1.png" data-lightbox-cap-i18n="spaceCap1">
+            <div class="gallery-thumb"><img src="./assets/screens/space-pc-1.png" alt="Space Browser Main Interface" loading="lazy" /></div>
+            <div class="gallery-caption" data-i18n="spaceCap1">واجهة هادئة ومريحة تركز على المحتوى فقط مع حماية مفعّلة</div>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/space-mobile-1.jpg" data-lightbox-cap-i18n="spaceCapMob">
+            <div class="gallery-thumb"><img src="./assets/screens/space-mobile-1.jpg" alt="Space Browser Android Preview" loading="lazy" /></div>
+            <div class="gallery-caption" data-i18n="spaceCapMob">نسخة الموبايل: تصفح نظيف بلا إعلانات وزر مباشر للتشغيل في Star Player</div>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/space-pc-2.png" data-lightbox-cap-i18n="spaceCap2">
+            <div class="gallery-thumb"><img src="./assets/screens/space-pc-2.png" alt="Space Browser Privacy Settings" loading="lazy" /></div>
+            <div class="gallery-caption" data-i18n="spaceCap2">تحكم بسيط وواضح في خصوصيتك وتوفير استهلاك الجهاز</div>
+          </button>
+          <button class="gallery-item" type="button" data-lightbox-src="./assets/screens/space-pc-3.png" data-lightbox-cap-i18n="spaceCap3">
+            <div class="gallery-thumb"><img src="./assets/screens/space-pc-3.png" alt="Space Browser Vault and Sync" loading="lazy" /></div>
+            <div class="gallery-caption" data-i18n="spaceCap3">أمان كلمات مرورك ونقل بياناتك بين أجهزتك بدون وسطاء</div>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="benefitsHeading">كيف يغيّر Space Browser تجربتك اليومية؟</h2>
+        </div>
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">🛡️</div>
+            <h3 data-i18n="spaceFeat1T">راحة عينيك وباقة الإنترنت</h3>
+            <p data-i18n="spaceFeat1D">يمنع الإعلانات العربية والعالمية والنوافذ المنبثقة قبل ظهورها، فتفتح الصفحات فوراً وتوفر استهلاك الإنترنت والبطارية.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🗂️</div>
+            <h3 data-i18n="spaceFeat2T">تركيز أعلى وتنظيم بلا فوضى</h3>
+            <p data-i18n="spaceFeat2D">رتّب عملك في تبويبات رأسية واضحة، وافتح أكثر من حساب بدون تسجيل خروج، واعرض صفحتين جنباً إلى جنب لإنجاز أسرع.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔐</div>
+            <h3 data-i18n="spaceFeat3T">أمان تام لحساباتك وكلمات مرورك</h3>
+            <p data-i18n="spaceFeat3D">احفظ كلمات مرورك مشفّرة على جهازك، أنشئ كلمات قوية بضغطة، واعرف إن كانت أي كلمة قد تسرّبت قبل أن تتعرض للخطر.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🤖</div>
+            <h3 data-i18n="spaceFeat4T">افهم وأنجز أسرع بمساعدك الخاص</h3>
+            <p data-i18n="spaceFeat4D">لخّص المقالات الطويلة وترجم أي نص محدد فوراً — على جهازك مباشرة أو بمفتاحك الخاص دون مشاركة بياناتك مع وسطاء.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🎬</div>
+            <h3 data-i18n="spaceFeat5T">مشاهدة وتحميل بضغطة واحدة</h3>
+            <p data-i18n="spaceFeat5D">بمجرد تشغيل أي فيديو على صفحة، يتيح لك إرساله فوراً إلى Star Player للمشاهدة المريحة أو Magic Download لحفظه بأقصى سرعة.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔄</div>
+            <h3 data-i18n="spaceFeat6T">مفضلاتك معك في كل مكان بأمان</h3>
+            <p data-i18n="spaceFeat6D">زامِن بياناتك بين الكمبيوتر والموبايل بعبارة سرية خاصة بك وحدك — لا أحد غيرك يستطيع قراءتها.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="guideTitle">ابدأ في دقيقة واحدة</h2>
+        </div>
+        <div class="guide-steps">
+          <div class="step-card">
+            <div class="step-num">1</div>
+            <h3 data-i18n="spaceGuide1T">1. اختر النسخة المناسبة لجهازك</h3>
+            <p data-i18n="spaceGuide1D">حمّل نسخة ويندوز للكمبيوتر، أو النسخة المحمولة للفلاشة، أو تطبيق الأندرويد لهاتفك.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">2</div>
+            <h3 data-i18n="spaceGuide2T">2. انقل بياناتك بسهولة</h3>
+            <p data-i18n="spaceGuide2D">يمكنك استيراد مفضلاتك وإضافاتك من متصفحك القديم خلال ثوانٍ لتشعر وكأنك في مكانك المعتاد.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">3</div>
+            <h3 data-i18n="spaceGuide3T">3. اربط موبايلك بالكمبيوتر</h3>
+            <p data-i18n="spaceGuide3D">امسح رمز QR أو استخدم عبارة الاسترداد السرية لتصل مفضلاتك وكلمات مرورك لهاتفك مشفّرة بالكامل.</p>
+          </div>
+          <div class="step-card">
+            <div class="step-num">4</div>
+            <h3 data-i18n="spaceGuide4T">4. استمتع بالتحديثات التلقائية</h3>
+            <p data-i18n="spaceGuide4D">عند توفر تحسينات جديدة يخبرك المتصفح تلقائياً ويحدّث نفسه بأمان مع بقاء كل بياناتك.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="faqTitle">الأسئلة الشائعة</h2>
+        </div>
+        <div class="faq-list">
+          <details class="faq-item" open>
+            <summary data-i18n="spaceFaq1Q">هل بياناتي وكلمات مروري مرسلة لأي سيرفر خارجي؟</summary>
+            <p data-i18n="spaceFaq1A">أبداً — كل شيء محفوظ ومشفّر على جهازك، وحتى عند تفعيل المزامنة بين الكمبيوتر والموبايل تبقى البيانات مشفّرة بعبارتك السرية وحدك.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="spaceFaq2Q">هل يقبل إضافات Chrome المألوفة؟</summary>
+            <p data-i18n="spaceFaq2A">نعم، يعمل بمحرك ويب حديث متوافق مع أغلب إضافات المتجر ومواقع الويب المعقدة مثل يوتيوب ومنصات الدراسة والعمل.</p>
+          </details>
+          <details class="faq-item">
+            <summary data-i18n="spaceFaq3Q">ما الفرق بين نسخة الكمبيوتر والنسخة المحمولة؟</summary>
+            <p data-i18n="spaceFaq3A">نسخة الكمبيوتر تُثبَّت كمتصفحك الأساسي مع التحديث التلقائي، أما المحمولة فتعمل من أي مجلد أو فلاشة بدون تثبيت.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="page-section">
+      <div class="container">
+        <div class="section-head">
+          <h2 data-i18n="otherAppsTitle">برامج أخرى من د. محمد مصطفى (DMM)</h2>
+        </div>
+        <div class="related-apps">
+          <a class="related-card" href="./star-player.html">
+            <img src="./assets/star-logo.png" alt="Star Player" />
+            <div>
+              <strong>Star Player</strong>
+              <span data-i18n="starUnifiedDesc">مشاهدة واستماع مريح لكل محتواك في مكان واحد — على الكمبيوتر والموبايل والشاشات والسيارة بدون تقطيع.</span>
+            </div>
+          </a>
+          <a class="related-card" href="./mdm.html">
+            <img src="./assets/mdm-logo.png" alt="Magic Download Manager" />
+            <div>
+              <strong>Magic Download Manager</strong>
+              <span data-i18n="mdmDesc">اختصر وقت الانتظار وحمّل ملفاتك وفيديوهاتك بأقصى سرعة خطك — بدون انقطاع أو ضياع ما تم تحميله.</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div><strong dir="auto" data-i18n="brandTitle">د. محمد مصطفى (DMM)</strong> — <span data-i18n="footerCopy">جميع الحقوق محفوظة</span></div>
+      <div class="footer-links">
+        <a href="https://github.com/drmohamedmustafa7-svg" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+        <a href="mailto:drmohamedmustafa7@gmail.com">drmohamedmustafa7@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="./app.js?v=7"></script>
+</body>
+</html>
