@@ -6,7 +6,6 @@
       brandTitle: "د. محمد مصطفى (DMM)",
       brandSub: "مركز تحميل وتحديث البرامج الرسمي",
       navHome: "الرئيسية",
-      navPdf: "PDF Planet",
       navSpace: "Space Browser",
       navStar: "Star Player",
       navMdm: "Magic Download",
@@ -20,7 +19,7 @@
       heroBadge: "بوابة التحميل الرسمية — إصدارات محدثة تلقائياً",
       heroTitle: "تصفح بلا إعلانات، مشاهدة بلا حدود، وتحميل بأقصى سرعة",
       heroDesc:
-        "أربعة برامج متكاملة صُممت لتوفر وقتك وتحمي خصوصيتك وتمنحك تجربة يومية أسهل وأهدأ على الكمبيوتر والموبايل والشاشات — من قراءة وتحرير PDF بدون إنترنت إلى تصفح ومشاهدة وتحميل بأقصى سرعة.",
+        "ثلاثة برامج متكاملة صُممت لتوفر وقتك وتحمي خصوصيتك وتمنحك تجربة يومية أسهل وأهدأ على الكمبيوتر والموبايل والشاشات — مع تحديث تلقائي يريحك من البحث اليدوي.",
       heroExplore: "اختر برنامجك وابدأ",
       heroHow: "كيف يصلك التحديث تلقائياً؟",
       ben1Title: "خصوصية وهدوء تام",
@@ -31,7 +30,7 @@
       ben3Desc: "ابدأ على الكمبيوتر وكمّل على الموبايل أو الشاشة بدون تعقيد.",
       ben4Title: "أمان وتحديث بلا مجهود",
       ben4Desc: "كل نسخة مفحوصة ومؤمّنة وتصل إليك تلقائياً دون فقدان بياناتك.",
-      appsHeading: "أربعة برامج تعمل معاً لراحتك",
+      appsHeading: "ثلاثة برامج تعمل معاً لراحتك",
       appsSubheading: "افتح صفحة أي برنامج لتتعرف كيف يسهّل يومك، وتشاهد الصور الواقعية، وتختار النسخة المناسبة لجهازك.",
 
       // Badges & Common Actions
@@ -42,16 +41,6 @@
       recommendedBadge: "موصى به",
       mobileBadge: "للموبايل",
       autoBadge: "تحديث تلقائي",
-      offlineBadge: "محلي 100%",
-      openPdfDetails: "اكتشف كل الأدوات والتحميل",
-      ppQuickSetup: "نسخة الكمبيوتر (Setup.exe)",
-      ppQuickPort: "النسخة المحمولة (ZIP)",
-      ppQuickApk: "تطبيق أندرويد (APK)",
-      pdfCardDesc:
-        "قارئ ومحرّر ومحول PDF وOCR عربي/إنجليزي كامل يعمل على جهازك بدون إنترنت أو اشتراكات — مع طمس آمن حقيقي وتشفير AES-256.",
-      pdfBen1: "قراءة وبحث عربي BiDi دقيق مع تعليقات ISO ودمج وتقسيم",
-      pdfBen2: "تحويل DOCX/XLSX/PPTX/HTML/TXT/صور وOCR محلي بـ Tesseract 5",
-      pdfBen3: "حفظ ذري آمن (Save As افتراضياً) وتطبيق أندرويد بلا صلاحية INTERNET",
       openSpaceDetails: "اكتشف الفوائد والنسخ",
       openStarDetails: "الصور والشرح والـ 3 إصدارات",
       openDetails: "اكتشف الفوائد والتحميل",
@@ -248,7 +237,6 @@
       brandTitle: "Dr Mohamed Moustafa (DMM)",
       brandSub: "Official Software Portal",
       navHome: "Home",
-      navPdf: "PDF Planet",
       navSpace: "Space Browser",
       navStar: "Star Player",
       navMdm: "Magic Download",
@@ -261,7 +249,7 @@
       heroBadge: "Official Release Portal — Always Up To Date",
       heroTitle: "Ad-Free Browsing, Effortless Playback, Full-Speed Downloads",
       heroDesc:
-        "Four connected apps built to save your time, protect your privacy, and make everyday computing calmer across PC, phones, and TVs — from 100% offline PDF editing & OCR to fast ad-free browsing, media, and downloads.",
+        "Three connected apps built to save your time, protect your privacy, and make everyday computing calmer across PC, phones, and TVs — with built-in automatic updates.",
       heroExplore: "Choose Your App",
       heroHow: "How Updates Reach You",
       ben1Title: "Total Privacy & Calm",
@@ -272,7 +260,7 @@
       ben3Desc: "Start on desktop and continue on your phone or TV seamlessly.",
       ben4Title: "Safe, Effortless Updates",
       ben4Desc: "Every release is verified and upgrades in place without losing data.",
-      appsHeading: "Four Apps Working Together For You",
+      appsHeading: "Three Apps Working Together For You",
       appsSubheading: "Open any app to see how it improves your day, inspect real photos, and grab the right edition.",
 
       win64: "Windows PC",
@@ -282,16 +270,6 @@
       recommendedBadge: "Recommended",
       mobileBadge: "Android",
       autoBadge: "Auto-Update",
-      offlineBadge: "100% Offline",
-      openPdfDetails: "Explore Tools & Download",
-      ppQuickSetup: "Windows Setup (Setup.exe)",
-      ppQuickPort: "Portable Edition (ZIP)",
-      ppQuickApk: "Android App (APK)",
-      pdfCardDesc:
-        "Complete bilingual (AR/EN) PDF reader, editor, converter & local OCR suite running 100% offline with true raster redaction and AES-256 security.",
-      pdfBen1: "Accurate Arabic BiDi reading & search, ISO annotations, merge & split",
-      pdfBen2: "Local DOCX/XLSX/PPTX/HTML/TXT/image conversion & Tesseract 5 OCR",
-      pdfBen3: "Atomic Save As default & Android APK with ZERO INTERNET permission",
       openSpaceDetails: "Benefits & Editions",
       openStarDetails: "Photos, Guide & 3 Editions",
       openDetails: "Benefits & Download",
@@ -483,23 +461,23 @@
   // Offline/file:// fallback only — live fetch from ./updates/*.json always takes priority.
   const FALLBACK_MANIFESTS = {
     space: {
-      version: "2.7.0",
-      apk_version: "2.7.0",
-      release_date: "2026-12-22",
-      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Setup.exe",
-      portable_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Portable.zip",
-      apk_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Android.apk",
-      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Android_Universal.apk",
-      sha256: "3b65cb48e0f38c42f9c8afe19a46892ac99ac0b5eda2732f1621bee6a42f6d3d",
-      portable_sha256: "01f2dae6896e7801712fce96595e7a07647902a237a5a647a210d7d254e4c038",
-      apk_sha256: "6804f6dd5136db0ce3b2dd7d82c0ec56babc519cfa0e39b40d76ba08fb20ee89",
-      apk_universal_sha256: "8b5a37f3924635c7797782daec994442bf28f28645b84199b9647c66e44d281f",
-      size_mb: 3.2,
-      portable_size_mb: 1.36,
-      apk_size_mb: 180.23,
-      apk_universal_size_mb: 476.44,
-      notes_ar: "الإصدار 2.7 الموحد (كمبيوتر + هواتف حديثة + جميع الهواتف والتابلت): إصلاح كامل للوضع الفاتح والداكن والتلقائي، إضافة تبديل اللغة العربية والإنجليزية الفوري (RTL/LTR)، متجر إضافات حي احترافي مثل Edge مدعوم بـ Mozilla Add-ons v5 بأيقونات وتقييمات وبحث وتصنيفات، تفعيل كامل للإضافات داخل GeckoView 136، دعم نوافذ Alert/Confirm/Select ورفع الملفات والأذونات، حجب متتبعات AdBlock، وتحديث سلس للجميع.",
-      notes_en: "Space Browser 2.7 Unified Release (Windows PC + Modern Phones + All Phones & Tablets): Full Light/Dark/Auto theme support on Android (including system bars), instant Arabic/English language switching with RTL/LTR flipping, Edge-style live Extensions Store powered by Mozilla Add-ons v5 API (real icons, ratings, categories, live search), complete GeckoView 136 WebExtension lifecycle wiring, JS/file/permission dialogs, active AdBlock filtering, and seamless upgrades."
+      version: "2.8.1",
+      apk_version: "2.8.1",
+      release_date: "2026-12-23",
+      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8.1/Space_Browser_v2.8.1_Setup.exe",
+      portable_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8.1/Space_Browser_v2.8.1_Portable.zip",
+      apk_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8.1/Space_Browser_v2.8.1_Android.apk",
+      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8.1/Space_Browser_v2.8.1_Android_Universal.apk",
+      sha256: "6ffeb5cd9d50161018da9b3fd627e6c168dc22848e5c7827f0c3202d70b65d33",
+      portable_sha256: "2002f5b50c3b4141f1241d991c9e576761da3272614dd34cea2673b8d4614fc7",
+      apk_sha256: "6432ab890f601f8f37c20767f4b015274cfef1516cd5d4d3152f39e14d624285",
+      apk_universal_sha256: "d47742c5967ca5bbb45bee64f5f030bffc458f36cf98ec4cc84f08f465f0594a",
+      size_mb: 3.03,
+      portable_size_mb: 1.22,
+      apk_size_mb: 191.01,
+      apk_universal_size_mb: 498.02,
+      notes_ar: "الإصدار 2.8.1 (تحديث إصلاح عاجل): إصلاح جذري لمشكلة عدم فتح المواقع والشاشة البيضاء على الأندرويد (تثبيت سطح GeckoView، تفعيل الجلسة، إضافة زر الانتقال السريع وشاشة أخطاء واضحة، وإصلاح اعتراض الروابط)، وضع شريط الأدوات فوق شريط العنوان في وضع الكل بالأعلى على الموبايل، وإصلاح صيغة أيقونة ويندوز (BMP+PNG) وتحديث كاش أيقونة سطح المكتب تلقائياً.",
+      notes_en: "Space Browser 2.8.1 (Hotfix Release): Root-cause fix for Android mobile page loading & blank screen (persistent GeckoView surface, proper session activation, Go button + Enter key handling, non-hijacking ad-block filter, real onLoadError page), mobile toolbar positioned above the address bar in All-at-Top mode, plus hybrid BMP+PNG Windows ICO format and automatic desktop shortcut icon cache refresh."
     },
     mdm: {
       version: "10.2.0",
@@ -538,7 +516,6 @@
   let currentLang = localStorage.getItem("dmm_lang") === "en" ? "en" : "ar";
   let manifestsLoaded = false;
   const manifests = {
-    pdfPlanet: null,
     space: null,
     mdm: null,
     starPc: null,
@@ -622,15 +599,6 @@
         "star-pc-notes", "star-android-notes", "star-android-notes-all"
       ].forEach((id) => setText(id, loading));
       return;
-    }
-
-    // PDF Planet (100% Offline)
-    const pp = manifests.pdfPlanet;
-    if (pp) {
-      setText("pdf-planet-version", formatSingleVer(pp.version));
-      setHref("pp-home-setup", pp.download_url);
-      setHref("pp-home-port", pp.portable_url);
-      setHref("pp-home-apk", pp.apk_url);
     }
 
     // Space Browser (PC + Android + Portable)
@@ -850,14 +818,12 @@
       });
     });
 
-    const [pdfPlanet, space, mdm, starPc, starAndroid] = await Promise.all([
-      fetchManifest("./updates/pdf-planet.json", null),
+    const [space, mdm, starPc, starAndroid] = await Promise.all([
       fetchManifest("./updates/space-browser.json", FALLBACK_MANIFESTS.space),
       fetchManifest("./updates/mdm.json", FALLBACK_MANIFESTS.mdm),
       fetchManifest("./updates/star-player-pc.json", FALLBACK_MANIFESTS.starPc),
       fetchManifest("./updates/star-studio-android.json", FALLBACK_MANIFESTS.starAndroid)
     ]);
-    manifests.pdfPlanet = pdfPlanet;
     manifests.space = space;
     manifests.mdm = mdm;
     manifests.starPc = starPc;
