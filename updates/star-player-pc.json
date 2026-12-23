@@ -1,12 +1,12 @@
 {
     "app_id":  "star-player-pc",
     "name":  "Star Player",
-    "version":  "7.3",
+    "version":  "7.4",
     "release_date":  "2026-12-22",
-    "download_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_Setup.exe",
-    "url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_Setup.exe",
-    "sha256":  "0ed6f50b484a18b6c3f2a8dc156cdef54ad1705e932e86167b13e2013c4c1238",
+    "download_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.4/STAR_Player_v7.4_Setup.exe",
+    "url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.4/STAR_Player_v7.4_Setup.exe",
+    "sha256":  "8b9b694a406b185c27454119575c392fe8c44b964284e0e7fa52b97edf0fc131",
     "size_mb":  63.2,
-    "notes_ar":  "إصدار STAR Player v7.3: التحكم في المزامنة التلقائية، إلغاء المزامنة الفعلي، حذف التصنيفات محلياً، فحص مرايا HLS، وفتح التفاصيل أولاً.",
-    "notes_en":  "STAR Player v7.3: Auto-sync control, real sync cancellation, local per-account category deletion, HLS-aware mirror probe, details-first Recently Added, and smart Back navigation."
+    "notes_ar":  "إصدار Star Player 7.4 للكمبيوتر: نظام المزامنة اليومية الذكية (مرة يومياً + استكمال الجلسات غير المكتملة)، لصق بضغطة واحدة في كل الحقول، مدير التصنيفات المحلي، ترتيب 5 أوضاع للمضاف حديثاً، وتحديث صور معالج التثبيت إلى v7.4.",
+    "notes_en":  "Star Player 7.4 for Windows PC: Smart Daily Resync (once per calendar day + resume interrupted sessions), 1-click Paste in every Xtream field, local category bulk delete/restore, 5-mode SQL Recently Added sorting, and refreshed v7.4 installer graphics."
 }
