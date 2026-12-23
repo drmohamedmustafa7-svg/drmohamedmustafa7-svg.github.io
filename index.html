@@ -4,16 +4,19 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>د. محمد مصطفى (DMM) — مركز تحميل وتحديث البرامج الرسمي</title>
-  <meta name="description" content="الموقع الرسمي لبرامج د. محمد مصطفى (DMM): Space Browser و Star Player و Magic Download Manager — خصوصية وسرعة ومتعة استخدام مع تحديث تلقائي مدمج." />
+  <meta name="description" content="الموقع الرسمي لبرامج د. محمد مصطفى (DMM): PDF Planet و Space Browser و Star Player و Magic Download Manager — خصوصية وسرعة وأدوات محلية 100% مع تحديث تلقائي مدمج." />
   <link rel="icon" type="image/png" href="./assets/star-logo.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="./style.css?v=6" />
+  <link rel="stylesheet" href="./colors.css?v=2" />
 </head>
 <body data-page="home" data-title-i18n="brandTitle">
   <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
   <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-3" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-4" aria-hidden="true"></div>
   <div class="bg-grid" aria-hidden="true"></div>
 
   <header class="topbar">
@@ -28,6 +31,7 @@
 
       <nav class="topbar-actions">
         <a class="nav-link is-active" href="./index.html" data-i18n="navHome">الرئيسية</a>
+        <a class="nav-link" href="./pdf-planet.html" data-i18n="navPdf">PDF Planet</a>
         <a class="nav-link" href="./space-browser.html" data-i18n="navSpace">Space Browser</a>
         <a class="nav-link" href="./star-player.html" data-i18n="navStar">Star Player</a>
         <a class="nav-link" href="./mdm.html" data-i18n="navMdm">Magic Download</a>
@@ -46,7 +50,7 @@
         </div>
         <h1 class="hero-title" data-i18n="heroTitle">تصفح بلا إعلانات، مشاهدة بلا حدود، وتحميل بأقصى سرعة</h1>
         <p class="hero-desc" data-i18n="heroDesc">
-          ثلاثة برامج متكاملة صُممت لتوفر وقتك وتحمي خصوصيتك وتمنحك تجربة يومية أسهل وأهدأ على الكمبيوتر والموبايل والشاشات — مع تحديث تلقائي يريحك من البحث اليدوي.
+          أربعة برامج متكاملة صُممت لتوفر وقتك وتحمي خصوصيتك وتمنحك تجربة يومية أسهل وأهدأ على الكمبيوتر والموبايل والشاشات — من قراءة وتحرير PDF بدون إنترنت إلى تصفح ومشاهدة وتحميل بأقصى سرعة.
         </p>
         <div class="hero-cta">
           <a class="btn btn-primary" href="#apps" data-i18n="heroExplore">اختر برنامجك وابدأ</a>
@@ -81,22 +85,74 @@
     <section id="apps" class="apps-section">
       <div class="container">
         <div class="section-head">
-          <h2 data-i18n="appsHeading">ثلاثة برامج تعمل معاً لراحتك</h2>
+          <h2 data-i18n="appsHeading">أربعة برامج تعمل معاً لراحتك</h2>
           <p data-i18n="appsSubheading">افتح صفحة أي برنامج لتتعرف كيف يسهّل يومك، وتشاهد الصور الواقعية، وتختار النسخة المناسبة لجهازك.</p>
         </div>
 
         <div class="cards-grid">
+          <!-- Card 0: PDF Planet (NEW — 100% Offline) -->
+          <article class="app-card" data-app="pdf-planet">
+            <a class="card-preview-link" href="./pdf-planet.html">
+              <div class="pdf-preview-banner">
+                <img src="./assets/pdf-planet-logo.png" alt="PDF Planet Preview" />
+                <strong style="font-size:18px;">PDF Planet v1.0</strong>
+                <div class="pdf-preview-chips">
+                  <span class="pdf-chip">Offline 100%</span>
+                  <span class="pdf-chip">OCR AR/EN</span>
+                  <span class="pdf-chip">AES-256</span>
+                </div>
+              </div>
+              <span class="card-preview-overlay" data-i18n="openPdfDetails">اكتشف كل الأدوات والتحميل</span>
+            </a>
+
+            <div class="card-body">
+              <div class="card-top">
+                <div class="app-icon-wrap pdf-glow">
+                  <img src="./assets/pdf-planet-logo.png" alt="PDF Planet Logo" />
+                </div>
+                <div class="card-badges">
+                  <span class="badge platform-badge" data-i18n="spacePlatforms">ويندوز وأندرويد</span>
+                  <span class="badge offline-badge" data-i18n="offlineBadge">محلي 100%</span>
+                </div>
+              </div>
+
+              <div class="card-title-row">
+                <h3>PDF Planet</h3>
+                <span class="version-pill" id="pdf-planet-version">v1.0.0</span>
+              </div>
+
+              <p class="card-desc" data-i18n="pdfCardDesc">
+                قارئ ومحرّر ومحول PDF وOCR عربي/إنجليزي كامل يعمل على جهازك بدون إنترنت أو اشتراكات — مع طمس آمن حقيقي وتشفير AES-256.
+              </p>
+
+              <ul class="benefit-list">
+                <li data-i18n="pdfBen1">قراءة وبحث عربي BiDi دقيق مع تعليقات ISO ودمج وتقسيم</li>
+                <li data-i18n="pdfBen2">تحويل DOCX/XLSX/PPTX/HTML/TXT/صور وOCR محلي بـ Tesseract 5</li>
+                <li data-i18n="pdfBen3">حفظ ذري آمن (Save As افتراضياً) وتطبيق أندرويد بلا صلاحية INTERNET</li>
+              </ul>
+
+              <div class="card-actions">
+                <a class="btn btn-emerald-grad" href="./pdf-planet.html" data-i18n="openPdfDetails">اكتشف كل الأدوات والتحميل</a>
+                <div class="home-editions-list">
+                  <a id="pp-home-setup" class="btn btn-secondary" href="https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.0/PDF_Planet_v1.0_Setup.exe" target="_blank" rel="noopener noreferrer" data-i18n="ppQuickSetup">نسخة الكمبيوتر (Setup.exe)</a>
+                  <a id="pp-home-port" class="btn btn-ghost" href="https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.0/PDF_Planet_v1.0_Portable.zip" target="_blank" rel="noopener noreferrer" data-i18n="ppQuickPort">النسخة المحمولة (ZIP)</a>
+                  <a id="pp-home-apk" class="btn btn-ghost" href="https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.0/PDF_Planet_v1.0_Android.apk" target="_blank" rel="noopener noreferrer" data-i18n="ppQuickApk">تطبيق أندرويد (APK)</a>
+                </div>
+              </div>
+            </div>
+          </article>
+
           <!-- Card 1: Space Browser -->
           <article class="app-card" data-app="space-browser">
             <a class="card-preview-link" href="./space-browser.html">
-              <img class="card-preview-img" src="./assets/screens/space-pc-1.png?v=28" alt="Space Browser Preview" loading="lazy" />
+              <img class="card-preview-img" src="./assets/screens/space-pc-1.png" alt="Space Browser Preview" loading="lazy" />
               <span class="card-preview-overlay" data-i18n="openSpaceDetails">اكتشف الفوائد والنسخ</span>
             </a>
 
             <div class="card-body">
               <div class="card-top">
                 <div class="app-icon-wrap space-glow">
-                  <img src="./assets/space-logo.png?v=28" alt="Space Browser Logo" />
+                  <img src="./assets/space-logo.png" alt="Space Browser Logo" />
                 </div>
                 <div class="card-badges">
                   <span class="badge platform-badge" data-i18n="spacePlatforms">ويندوز وأندرويد</span>

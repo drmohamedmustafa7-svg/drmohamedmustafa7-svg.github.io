@@ -1,0 +1,16 @@
+{
+    "version":  "1.0.0",
+    "apk_version":  "1.0.0",
+    "release_date":  "2026-12-23",
+    "download_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.0/PDF_Planet_v1.0_Setup.exe",
+    "portable_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.0/PDF_Planet_v1.0_Portable.zip",
+    "apk_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.0/PDF_Planet_v1.0_Android.apk",
+    "sha256":  "d41cd04c8da7a9cba46275843a585ed559c409e7b23e66682fc9e843ca769d8b",
+    "portable_sha256":  "cea9d503423ed53be2e4ed561a1f578cee30fe52c7dd09dedfd583113fc16431",
+    "apk_sha256":  "0f99db8b35bc051b4563992d874ad176a125be4597865e562c8f7ce5b86efb53",
+    "size_mb":  34.18,
+    "portable_size_mb":  48.2,
+    "apk_size_mb":  10.4,
+    "notes_ar":  "الإصدار الأول الكامل PDF Planet v1.0.0: واجهة Ribbon احترافية منظمة على طراز Nitro PDF Pro، أيقونة Solar Sunset Orbit الجديدة (#5)، تحويل متوافق مع Microsoft Office (DOCX/PPTX/XLSX)، قراءة وبحث عربي BiDi دقيق، تعليقات ISO وحفظ Save As الآمن، دمج وتقسيم وضغط حتى 77%، OCR محلي عربي/إنجليزي بـ Tesseract 5.5، طمس آمن حقيقي وتشفير AES-256، وتطبيق أندرويد بلا صلاحية INTERNET.",
+    "notes_en":  "PDF Planet v1.0.0 Full Release: Organized Nitro PDF Pro-style Ribbon UI, new Solar Sunset Orbit icon (#5), Microsoft Office-compliant offline converters (DOCX/PPTX/XLSX), accurate Arabic BiDi reader \u0026 search, ISO annotations with atomic Save As, merge/split/compress up to 77%, bundled Tesseract 5.5 AR/EN OCR, true raster redaction, AES-256 security, and native Android APK with ZERO INTERNET permission."
+}
