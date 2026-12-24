@@ -1,0 +1,347 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "star-player",
+  "name": "Star Player",
+  "status": "active",
+  "route": "./star-player.html",
+  "legacyRoutes": ["./star-studio.html"],
+  "tagline": {
+    "ar": "السينما والصوتيات والراديو في مشغّل واحد لكل شاشاتك",
+    "en": "Cinema, audio, and radio unified across every screen"
+  },
+  "shortDescription": {
+    "ar": "مشاهدة واستماع مريح لكل محتواك في مكان واحد — على الكمبيوتر والموبايل والشاشات والسيارة بدون تقطيع.",
+    "en": "Comfortable viewing and listening for all your media in one place — on PC, phones, smart TVs, and cars."
+  },
+  "longDescription": {
+    "ar": "تجربة مشاهدة واستماع مريحة تجمع لك الفيديو والصوتيات والراديو والقنوات في تطبيق واحد على الكمبيوتر والموبايل والشاشة والسيارة — مع حفظ بياناتك وتحديث تلقائي مستمر.",
+    "en": "A comfortable viewing and listening hub uniting video, audio, radio, and playlists across Windows PC, Android phones, Smart TVs, and cars — with unified backups and automatic updates."
+  },
+  "category": {
+    "ar": "الوسائط والترفيه",
+    "en": "Media & Entertainment"
+  },
+  "badges": [
+    { "ar": "تحديث تلقائي", "en": "Auto-Update" },
+    { "ar": "كمبيوتر + أندرويد + TV", "en": "PC + Android + TV" }
+  ],
+  "assets": {
+    "logo": "./assets/star-logo.png",
+    "favicon": "./assets/star-logo.png",
+    "heroImage": "./assets/screens/star-pc-1.png",
+    "screenshots": [
+      {
+        "src": "./assets/screens/star-pc-1.png",
+        "platform": "windows",
+        "group": "desktop",
+        "alt": "Star Player Desktop Main UI",
+        "caption": {
+          "ar": "مشاهدة سينمائية سلسة وتحكم كامل بلمسة واحدة على الكمبيوتر",
+          "en": "Smooth cinema-grade playback and 1-click controls on Windows PC"
+        }
+      },
+      {
+        "src": "./assets/screens/star-pc-2.png",
+        "platform": "windows",
+        "group": "desktop",
+        "alt": "Star Player Desktop Radio Library",
+        "caption": {
+          "ar": "اكتشف قنوات الراديو والمحتوى الصوتي المفضل بسهولة",
+          "en": "Discover favorite radio stations and audio channels effortlessly"
+        }
+      },
+      {
+        "src": "./assets/screens/star-pc-3.png",
+        "platform": "windows",
+        "group": "desktop",
+        "alt": "Star Player Desktop Offline Downloads",
+        "caption": {
+          "ar": "استمتع بملفاتك المحفوظة في أي وقت بدون إنترنت",
+          "en": "Enjoy your saved files anytime, even offline"
+        }
+      },
+      {
+        "src": "./assets/screens/star-mobile-1.jpg",
+        "platform": "android",
+        "group": "mobile",
+        "alt": "Star Player Mobile Video Library",
+        "caption": {
+          "ar": "وصول سريع لمكتبتك ومشاهدة مريحة للعين بواجهة داكنة",
+          "en": "Quick access to your library with an eye-friendly dark interface"
+        }
+      },
+      {
+        "src": "./assets/screens/star-mobile-2.jpg",
+        "platform": "android",
+        "group": "mobile",
+        "alt": "Star Player Mobile Audio & EQ",
+        "caption": {
+          "ar": "صوت نقي وتخصيص كامل للراديو والموسيقى في جيبك",
+          "en": "Clear audio and full customization for radio & music on the go"
+        }
+      },
+      {
+        "src": "./assets/screens/star-mobile-3.jpg",
+        "platform": "android",
+        "group": "mobile",
+        "alt": "Star Player Phone and Android TV",
+        "caption": {
+          "ar": "نفس التجربة المألوفة على هاتفك وتلفازك وفي سيارتك",
+          "en": "The same familiar experience across your phone, TV, and car"
+        }
+      },
+      {
+        "src": "./assets/screens/star-android-1.jpg",
+        "platform": "android",
+        "group": "android-ui",
+        "alt": "Star Player Android App Screen 1",
+        "caption": {
+          "ar": "واجهة تشغيل المحتوى على أندرويد بوضوح واستجابة فورية",
+          "en": "Clean Android playback interface with responsive touch controls"
+        }
+      },
+      {
+        "src": "./assets/screens/star-android-2.jpg",
+        "platform": "android",
+        "group": "android-ui",
+        "alt": "Star Player Android App Screen 2",
+        "caption": {
+          "ar": "تنظيم القوائم والمفضلات والتنقل السلس بين الأقسام",
+          "en": "Organized playlists, favorites, and smooth section switching"
+        }
+      },
+      {
+        "src": "./assets/screens/star-android-3.jpg",
+        "platform": "android",
+        "group": "android-ui",
+        "alt": "Star Player Android App Screen 3",
+        "caption": {
+          "ar": "دعم كامل للشاشات الكبيرة والريموت ووضع السيارة",
+          "en": "Full support for big screens, remote navigation, and car mode"
+        }
+      }
+    ]
+  },
+  "design": {
+    "theme": "dark",
+    "layoutStyle": "cinema-dark-room",
+    "palette": {
+      "bg": "#0E1014",
+      "surface": "#161920",
+      "text": "#F4F5F7",
+      "muted": "#9CA3AF",
+      "primary": "#E5A93B",
+      "secondary": "#D94848"
+    },
+    "accent": "#E5A93B",
+    "surface": "#161920",
+    "pageCss": "./pages/star-player/page.css",
+    "pageJs": "./pages/star-player/page.js"
+  },
+  "platforms": [
+    {
+      "id": "windows",
+      "label": { "ar": "الكمبيوتر (ويندوز)", "en": "Windows PC" },
+      "shortLabel": { "ar": "Windows", "en": "Windows" },
+      "requirements": { "ar": "Windows 10 / 11 (64 بت) — محرك libmpv مدمج", "en": "Windows 10 / 11 (64-bit) — bundled libmpv engine" }
+    },
+    {
+      "id": "android",
+      "label": { "ar": "أندرويد والشاشات والسيارة", "en": "Android, Smart TV & Car" },
+      "shortLabel": { "ar": "Android & TV", "en": "Android & TV" },
+      "requirements": { "ar": "هواتف Android، شاشات Android TV، وشاشات السيارة", "en": "Android phones, Android TV & car head units" }
+    }
+  ],
+  "editions": [
+    {
+      "id": "windows-setup",
+      "platform": "windows",
+      "name": { "ar": "مثبّت ويندوز (Setup.exe)", "en": "Windows Installer (Setup.exe)" },
+      "subtitle": {
+        "ar": "تثبيت رسمي على ويندوز 10 و11 مع محرك libmpv والتحديث التلقائي المدمج.",
+        "en": "Official Windows 10 & 11 installer with bundled libmpv engine and built-in auto-updater."
+      },
+      "recommended": true,
+      "packageType": "installer-exe",
+      "architecture": "x64",
+      "badge": { "ar": "موصى به للكمبيوتر", "en": "Recommended for PC" }
+    },
+    {
+      "id": "windows-portable",
+      "platform": "windows",
+      "name": { "ar": "النسخة المحمولة للكمبيوتر (Portable ZIP)", "en": "Windows Portable (ZIP)" },
+      "subtitle": {
+        "ar": "تشغيل مباشر من أي مجلد أو فلاشة بدون تثبيت مع الاحتفاظ الكامل بالبيانات في مجلد data.",
+        "en": "Run directly from any folder or USB drive without installing, keeping settings inside data/."
+      },
+      "recommended": false,
+      "packageType": "portable-zip",
+      "architecture": "x64",
+      "badge": { "ar": "بدون تثبيت", "en": "No Install" }
+    },
+    {
+      "id": "android-arm64",
+      "platform": "android",
+      "name": { "ar": "للهواتف الحديثة (ARM64 APK)", "en": "Modern Phones (ARM64 APK)" },
+      "subtitle": {
+        "ar": "حجم أصغر وتشغيل أسرع مُحسَّن لأغلب هواتف الأندرويد الحديثة مع كامل المميزات.",
+        "en": "Smaller footprint and faster launch optimized for most modern 64-bit Android phones with full features."
+      },
+      "recommended": true,
+      "packageType": "apk",
+      "architecture": "arm64-v8a",
+      "badge": { "ar": "موصى به للهواتف", "en": "Recommended" }
+    },
+    {
+      "id": "android-universal",
+      "platform": "android",
+      "name": { "ar": "جميع الهواتف والشاشات (Universal APK)", "en": "All Phones & TVs (Universal APK)" },
+      "subtitle": {
+        "ar": "النسخة الشاملة لتشغيل مضمون على جميع الهواتف والأجهزة الأقدم وشاشات Android TV والسيارة.",
+        "en": "Universal build guaranteed to run on every Android phone, older hardware, Android TV & car units."
+      },
+      "recommended": false,
+      "packageType": "apk",
+      "architecture": "universal",
+      "badge": { "ar": "توافق شامل", "en": "Universal" }
+    }
+  ],
+  "highlights": [
+    { "ar": "شغّل أي فيديو أو صوت أو راديو فوراً دون برامج إضافية", "en": "Play virtually any video, audio, or radio without extra apps" },
+    { "ar": "تحكم مريح في الموبايل، ريموت الشاشة، وأزرار كبيرة للسيارة", "en": "Comfort-first phone UI, TV remote support & big car controls" },
+    { "ar": "انقل قوائمك ومفضلاتك بين أجهزتك بنسخة احتياطية واحدة", "en": "Move playlists and favorites between devices with one backup" }
+  ],
+  "features": [
+    {
+      "id": "all-formats",
+      "icon": "🎬",
+      "title": { "ar": "يشغّل كل شيء دون عناء", "en": "Plays Everything Without Hassle" },
+      "description": {
+        "ar": "لا مزيد من رسائل \"صيغة غير مدعومة\" — افتح أي فيديو أو ملف صوت أو بث مباشر بسلاسة فائقة.",
+        "en": "No more 'unsupported format' errors — open video, audio, or live streams smoothly."
+      }
+    },
+    {
+      "id": "right-fit",
+      "icon": "🖥️",
+      "title": { "ar": "النسخة المثالية لكل جهاز تملكه", "en": "The Right Fit for Every Device" },
+      "description": {
+        "ar": "نسخة تثبيت ومحمولة للكمبيوتر، ونسخة خفيفة للهواتف الحديثة، ونسخة شاملة للشاشات والأجهزة الأقدم.",
+        "en": "Installer and Portable builds for PC, compact ARM64 for modern phones, and Universal for TVs & older devices."
+      }
+    },
+    {
+      "id": "sound-picture",
+      "icon": "🎧",
+      "title": { "ar": "تجربة صوت وصورة على مزاجك", "en": "Audio & Video Tuned to Your Taste" },
+      "description": {
+        "ar": "اضبط الصوت كما تحب، استمع في الخلفية أثناء استخدام تطبيقات أخرى، وتابع المشاهدة في نافذة صغيرة.",
+        "en": "Customize sound, keep listening in the background, or watch in a small floating window."
+      }
+    },
+    {
+      "id": "home-road",
+      "icon": "🚗",
+      "title": { "ar": "راحة تامة في البيت وعلى الطريق", "en": "Comfortable at Home & on the Road" },
+      "description": {
+        "ar": "تصميم مريح للمس على الموبايل، ودعم سهل لريموت التلفاز، وأزرار واضحة وكبيرة لقيادة آمنة.",
+        "en": "Touch-first phone design, effortless TV remote navigation, and large buttons for safer driving."
+      }
+    },
+    {
+      "id": "backup",
+      "icon": "💾",
+      "title": { "ar": "مفضلاتك لا تضيع أبداً", "en": "Never Lose Your Favorites" },
+      "description": {
+        "ar": "انقل قوائمك وإعداداتك المفضلة بين الكمبيوتر والموبايل بملف احتياطي واحد خلال ثوانٍ.",
+        "en": "Move playlists and settings between Windows PC and Android using a single backup file."
+      }
+    },
+    {
+      "id": "auto-update",
+      "icon": "🔄",
+      "title": { "ar": "محدّث دائماً بدون مجهود", "en": "Always Up to Date Effortlessly" },
+      "description": {
+        "ar": "يتحقق من التحديثات الجديدة ويثبّتها بأمان فوق نسختك الحالية بدون مسح أي إعدادات أو قوائم.",
+        "en": "Automatically checks and safely installs updates over your current app without wiping data."
+      }
+    }
+  ],
+  "shortcuts": [
+    { "key": "Space", "action": { "ar": "تشغيل / إيقاف مؤقت", "en": "Play / Pause" } },
+    { "key": "F", "action": { "ar": "ملء الشاشة Fullscreen", "en": "Toggle Fullscreen" } },
+    { "key": "M", "action": { "ar": "كتم / تشغيل الصوت", "en": "Mute / Unmute" } },
+    { "key": "N", "action": { "ar": "تبديل الوضع الليلي Night Mode", "en": "Toggle Night Mode" } },
+    { "key": "F7", "action": { "ar": "فتح / إخفاء جناح Studio", "en": "Toggle Studio Wing" } },
+    { "key": "F9", "action": { "ar": "فتح / إخفاء قائمة التشغيل", "en": "Toggle Playlist Wing" } },
+    { "key": "F5", "action": { "ar": "فتح الإعدادات والتفضيلات", "en": "Open Preferences" } },
+    { "key": "Z", "action": { "ar": "تحديد نقطة التكرار A-B Loop", "en": "Set A-B Loop Points" } }
+  ],
+  "guideSteps": [
+    {
+      "title": { "ar": "اختر الإصدار المناسب", "en": "Pick the Right Edition" },
+      "description": {
+        "ar": "للكمبيوتر حمّل Setup أو النسخة المحمولة. للهواتف الحديثة اختر ARM64، وللشاشات والأجهزة الأقدم اختر Universal.",
+        "en": "Choose Setup or Portable for Windows. Pick ARM64 for modern phones, or Universal for TVs and older hardware."
+      }
+    },
+    {
+      "title": { "ar": "التثبيت على الكمبيوتر", "en": "Install on Windows" },
+      "description": {
+        "ar": "افتح ملف التثبيت بعد التحميل — يتم التحديث فوق أي إصدار سابق مع الحفاظ على إعداداتك وقوائمك.",
+        "en": "Run the Windows installer. Previous versions upgrade in place without losing your settings."
+      }
+    },
+    {
+      "title": { "ar": "التثبيت على الموبايل أو الشاشة", "en": "Install on Phone or TV" },
+      "description": {
+        "ar": "افتح الملف المحمّل واضغط تثبيت، واسمح بالتثبيت من مصادر غير معروفة عند الطلب لأول مرة.",
+        "en": "Open the downloaded file and tap Install; allow 'Install unknown apps' once when prompted."
+      }
+    },
+    {
+      "title": { "ar": "استقبال التحديثات تلقائياً", "en": "Automatic Future Updates" },
+      "description": {
+        "ar": "يظهر إشعار التحديث تلقائياً عند التشغيل، أو يدوياً من الإعدادات في أي وقت.",
+        "en": "Updates appear automatically at launch, or check manually anytime from Settings."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": { "ar": "ما الفرق بين نسخة الهواتف الحديثة ونسخة جميع الهواتف والشاشات؟", "en": "What is the difference between Modern Phones and All Phones & TVs?" },
+      "answer": {
+        "ar": "نسخة الهواتف الحديثة أصغر حجماً ومُحسَّنة لأغلب هواتف الأندرويد الحديثة مع كامل المميزات، أما نسخة جميع الهواتف والشاشات فتعمل على كل الهواتف والأجهزة الأقدم وشاشات Android TV والسيارة.",
+        "en": "Modern Phones is smaller and optimized for most modern Android phones with full features. All Phones & TVs runs on every Android phone, older hardware, TVs, and car units."
+      }
+    },
+    {
+      "question": { "ar": "هل نسخة الكمبيوتر والموبايل بنفس المميزات والبيانات؟", "en": "Do Windows PC and Android share the same data?" },
+      "answer": {
+        "ar": "نعم، هما إصداران لبرنامج Star Player الموحد، ويمكنك نقل قوائم التشغيل والإعدادات والمفضلات بينهما بملف نسخ احتياطي واحد.",
+        "en": "Yes. Both are editions of Star Player and exchange playlists, favorites, and settings via a single backup file."
+      }
+    },
+    {
+      "question": { "ar": "هل التحديث التلقائي يحذف إعداداتي أو يطلب مسح التطبيق؟", "en": "Do I need to uninstall before updating?" },
+      "answer": {
+        "ar": "أبداً — سواء على الويندوز أو الأندرويد يتم التحديث فوق النسخة الحالية مباشرة مع بقاء كل بياناتك وإعداداتك كما هي.",
+        "en": "No. Updates install directly over your existing version on both Windows and Android while preserving all data."
+      }
+    }
+  ],
+  "supportLinks": [
+    { "label": { "ar": "إصدارات GitHub", "en": "GitHub Releases" }, "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases" },
+    { "label": { "ar": "ملاحظات v7.2 التفصيلية", "en": "v7.2 Detailed Notes" }, "url": "./RELEASE_NOTES_v7.2.md" }
+  ],
+  "releasesFile": "./products/star-player/releases.json",
+  "legacyUpdateManifests": [
+    "./updates/star-player-pc.json",
+    "./updates/star-studio-android.json"
+  ],
+  "repository": {
+    "url": null,
+    "name": null,
+    "integrationStatus": "manual-required"
+  }
+}

@@ -1,0 +1,98 @@
+name: Publish Product Release
+
+on:
+  workflow_dispatch:
+    inputs:
+      product_id:
+        description: "Permanent product ID from PRODUCT_REGISTRY.json"
+        required: true
+        type: string
+      release_json:
+        description: "JSON object (or array) conforming to release.schema.json"
+        required: true
+        type: string
+      sync_legacy:
+        description: "Sync legacy updates/*.json manifest (only when all platform URLs are live)"
+        required: false
+        default: false
+        type: boolean
+  repository_dispatch:
+    types: [product-release]
+
+permissions:
+  contents: write
+
+# Serialize writes across simultaneous releases so zero updates are cancelled or lost.
+concurrency:
+  group: ecosystem-release-writer
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Write payload safely
+        env:
+          EVENT_NAME: ${{ github.event_name }}
+          INPUT_PRODUCT_ID: ${{ inputs.product_id }}
+          INPUT_RELEASE_JSON: ${{ inputs.release_json }}
+          INPUT_SYNC_LEGACY: ${{ inputs.sync_legacy }}
+          DISPATCH_PAYLOAD: ${{ toJSON(github.event.client_payload) }}
+        run: |
+          node --input-type=module << 'EOF'
+          import fs from "node:fs";
+          const isDispatch = process.env.EVENT_NAME === "repository_dispatch";
+          const client = isDispatch ? JSON.parse(process.env.DISPATCH_PAYLOAD || "{}") : {};
+          const productId = isDispatch ? client.product_id : process.env.INPUT_PRODUCT_ID;
+          const release = isDispatch ? client.release : JSON.parse(process.env.INPUT_RELEASE_JSON);
+          const syncLegacy = isDispatch ? Boolean(client.sync_legacy) : process.env.INPUT_SYNC_LEGACY === "true";
+          if (!productId || !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(productId)) {
+            throw new Error(`Invalid product_id: ${productId}`);
+          }
+          fs.writeFileSync("/tmp/release-payload.json", JSON.stringify(release, null, 2));
+          fs.appendFileSync(process.env.GITHUB_ENV, `TARGET_PRODUCT_ID=${productId}\nSYNC_LEGACY=${syncLegacy}\n`);
+          EOF
+
+      - name: Apply atomic product release & validate
+        run: |
+          node scripts/publish-release.mjs --product "$TARGET_PRODUCT_ID" --payload /tmp/release-payload.json
+          if [ "$SYNC_LEGACY" = "true" ]; then
+            node scripts/sync-legacy-updates.mjs --product "$TARGET_PRODUCT_ID"
+          fi
+          node scripts/validate-all.mjs
+          rm -f /tmp/release-payload.json
+
+      - name: Commit & push only target product files (with rebase retry)
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add "products/${TARGET_PRODUCT_ID}/releases.json"
+          if [ "$SYNC_LEGACY" = "true" ]; then
+            git add updates/
+          fi
+          if git diff --cached --quiet; then
+            echo "No changes to commit."
+            exit 0
+          fi
+          git commit -m "release(${TARGET_PRODUCT_ID}): publish updated release data"
+          for ATTEMPT in 1 2 3 4 5; do
+            if git push origin main; then
+              echo "Pushed on attempt ${ATTEMPT}."
+              exit 0
+            fi
+            echo "Push conflict on attempt ${ATTEMPT}; rebasing onto origin/main..."
+            git pull --rebase origin main
+            sleep $((ATTEMPT * 2))
+          done
+          echo "Failed to push after 5 attempts."
+          exit 1

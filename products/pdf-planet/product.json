@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "pdf-planet",
+  "name": "PDF Planet",
+  "status": "active",
+  "route": "./pdf-planet.html",
+  "legacyRoutes": [],
+  "tagline": {
+    "ar": "محرّر ومحوّل PDF وOCR محلي 100% — خصوصية مطلقة بدون سحابة",
+    "en": "100% offline PDF editor, converter & AR/EN OCR — zero cloud"
+  },
+  "shortDescription": {
+    "ar": "جناح PDF متكامل يعمل محلياً 100%: تحرير النص الأصلي الحقيقي، معالجة دفعية، تحويل Office، OCR عربي/إنجليزي، تشفير AES-256، وتطبيق أندرويد بلا صلاحية INTERNET.",
+    "en": "Complete 100% offline PDF suite: true existing-text editing, batch processing, Office conversion, AR/EN OCR, AES-256 security, and Android APK with ZERO INTERNET permission."
+  },
+  "longDescription": {
+    "ar": "جناح PDF احترافي شامل يعمل بالكامل على جهازك بدون سحابة أو اشتراكات: قراءة ذكية مع BiDi عربي سليم، تعليقات وتحرير آمن، دمج وتقسيم، تحويل Office، تعرّف ضوئي OCR عربي/إنجليزي، تشفير AES-256، وطمس آمن حقيقي.",
+    "en": "A complete bilingual PDF suite running strictly on your device with no cloud or subscriptions: accurate Arabic BiDi reading, ISO annotations, merge/split, Office conversion, Arabic/English local OCR, AES-256 encryption, and verified true redaction."
+  },
+  "category": {
+    "ar": "المستندات والإنتاجية",
+    "en": "Documents & Productivity"
+  },
+  "badges": [
+    { "ar": "محلي 100%", "en": "100% Offline" },
+    { "ar": "عربي RTL / English LTR", "en": "Arabic RTL / English LTR" }
+  ],
+  "assets": {
+    "logo": "./assets/pdf-planet-logo.png",
+    "favicon": "./assets/pdf-planet-logo.png",
+    "heroImage": null,
+    "screenshots": [],
+    "missingAssetsNote": {
+      "ar": "لا توجد لقطات شاشة رسمية مرفوعة بعد في المستودع لبرنامج PDF Planet. التزاماً بالدقة، لا نستخدم أي صور بديلة غير حقيقية — ستُضاف اللقطات الفعلية فور توفرها.",
+      "en": "No official UI screenshots for PDF Planet are currently stored in the repository. Stock placeholders are intentionally avoided; real screenshots will appear here once uploaded."
+    }
+  },
+  "design": {
+    "theme": "light",
+    "layoutStyle": "editorial-document-atelier",
+    "palette": {
+      "bg": "#FAF8F4",
+      "surface": "#FFFFFF",
+      "text": "#18181B",
+      "muted": "#57534E",
+      "primary": "#047857",
+      "secondary": "#C2410C"
+    },
+    "accent": "#047857",
+    "surface": "#FFFFFF",
+    "pageCss": "./pages/pdf-planet/page.css",
+    "pageJs": "./pages/pdf-planet/page.js"
+  },
+  "platforms": [
+    {
+      "id": "windows",
+      "label": { "ar": "الكمبيوتر (ويندوز x64)", "en": "Windows Desktop (x64)" },
+      "shortLabel": { "ar": "Windows x64", "en": "Windows x64" },
+      "requirements": { "ar": "Windows 10 / 11 (64 بت) — يشمل PDFium و QPDF 12.4 و Tesseract 5.5 محلياً", "en": "Windows 10 / 11 (64-bit) — bundles PDFium, QPDF 12.4 & Tesseract 5.5 offline" }
+    },
+    {
+      "id": "android",
+      "label": { "ar": "أندرويد (Offline APK)", "en": "Android (Offline APK)" },
+      "shortLabel": { "ar": "Android", "en": "Android" },
+      "requirements": { "ar": "Kotlin + Jetpack Compose + PDFBox-Android — بدون صلاحية INTERNET نهائياً", "en": "Kotlin + Jetpack Compose + PDFBox-Android — ZERO INTERNET permission" }
+    }
+  ],
+  "editions": [
+    {
+      "id": "windows-setup",
+      "platform": "windows",
+      "name": { "ar": "مثبّت ويندوز (Setup.exe)", "en": "Windows Setup (EXE)" },
+      "subtitle": {
+        "ar": "مثبّت رسمي كامل يشمل PDFium + QPDF 12.4 + Tesseract 5.5 (العربية والإنجليزية) — بدون إنترنت.",
+        "en": "Complete offline installer bundling PDFium + QPDF 12.4 + Tesseract 5.5 (AR & EN)."
+      },
+      "recommended": true,
+      "packageType": "installer-exe",
+      "architecture": "x64",
+      "badge": { "ar": "موصى به", "en": "Recommended" }
+    },
+    {
+      "id": "windows-portable",
+      "platform": "windows",
+      "name": { "ar": "النسخة المحمولة (Portable ZIP)", "en": "Portable Edition (ZIP)" },
+      "subtitle": {
+        "ar": "تشغيل مباشر من أي مجلد أو فلاشة بدون تثبيت — تضم كل المحركات المحلية.",
+        "en": "Run straight from any folder or USB drive with no installation — all offline engines included."
+      },
+      "recommended": false,
+      "packageType": "portable-zip",
+      "architecture": "x64",
+      "badge": { "ar": "بدون تثبيت", "en": "Portable" }
+    },
+    {
+      "id": "android-apk",
+      "platform": "android",
+      "name": { "ar": "تطبيق أندرويد (Offline APK)", "en": "Android App (Offline APK)" },
+      "subtitle": {
+        "ar": "مبني بـ Kotlin + Jetpack Compose بدون صلاحية INTERNET نهائياً — يدعم العربية والإنجليزية وRTL ومشاركة SAF/FileProvider.",
+        "en": "Native Kotlin + Jetpack Compose with ZERO INTERNET permission — Arabic RTL & English LTR with SAF/FileProvider."
+      },
+      "recommended": true,
+      "packageType": "apk",
+      "architecture": "android",
+      "badge": { "ar": "ZERO INTERNET", "en": "ZERO INTERNET" }
+    }
+  ],
+  "highlights": [
+    { "ar": "تحرير النص الأصلي الحقيقي (بدون مربعات بيضاء) مع دعم العربية", "en": "True PDF content editing (zero whiteout boxes) with Arabic support" },
+    { "ar": "تحويل DOCX/XLSX/PPTX/صور ومركز المعالجة الدفعية وشبكة الصفحات", "en": "DOCX/XLSX/PPTX/Image conversion, Batch Center & Page Organizer grid" },
+    { "ar": "تطبيق أندرويد بـ PDFBox بدون فقدان جودة ومدير ملفات SAF ومشاركة آمنة", "en": "Lossless PDFBox Android engine, SAF Files manager & FileProvider share" }
+  ],
+  "engines": [
+    {
+      "name": "PDFium",
+      "role": { "ar": "العرض وتحرير النص الأصلي الحقيقي بدون مربعات بيضاء", "en": "Rendering & true existing-text editing without whiteout boxes" }
+    },
+    {
+      "name": "QPDF 12.4",
+      "role": { "ar": "التشفير AES-256، الصلاحيات، الدمج، الضغط الهيكلي", "en": "AES-256 encryption, permissions & lossless structural operations" }
+    },
+    {
+      "name": "Tesseract 5.5",
+      "role": { "ar": "OCR عربي وإنجليزي محلي بالكامل بدون إنترنت", "en": "100% offline Arabic & English optical character recognition" }
+    },
+    {
+      "name": "PDFBox-Android",
+      "role": { "ar": "معالجة PDF بدون فقدان جودة على أندرويد بلا صلاحية INTERNET", "en": "Lossless Apache-2.0 PDF processing on Android with ZERO INTERNET" }
+    }
+  ],
+  "features": [
+    {
+      "id": "arabic-reader",
+      "tag": { "ar": "قراءة", "en": "Reading" },
+      "title": { "ar": "قراءة وبحث عربي BiDi دقيق", "en": "Accurate Arabic BiDi Reader" },
+      "description": {
+        "ar": "أوضاع مفرد/صفحتان/متواصل، مصغرات، فهرس Outline، وإعادة ترتيب منطقي للنصوص العربية مع تجاهل التشكيل والهمزات أثناء البحث.",
+        "en": "Single, two-page, and continuous modes, thumbnails, bookmarks/outline, and logical Arabic text extraction with tashkeel/hamza-tolerant search."
+      }
+    },
+    {
+      "id": "iso-annotations",
+      "tag": { "ar": "تحرير", "en": "Editing" },
+      "title": { "ar": "تحرير النص الأصلي وتعليقات ISO", "en": "True Text Editing & ISO Annotations" },
+      "description": {
+        "ar": "تحرير النص الأصلي الحقيقي، تمييز، تسطير، شطب، ملاحظات، أشكال، قلم حر، وتوقيع مرئي منفصل بوضوح عن الشهادات التشفيرية، مع حفظ ذري Save As.",
+        "en": "True existing-text editing, highlight, underline, strikeout, sticky notes, shapes, freehand ink, visual signatures, and atomic Save As."
+      }
+    },
+    {
+      "id": "page-organizer",
+      "tag": { "ar": "تنظيم", "en": "Organization" },
+      "title": { "ar": "منظّم الصفحات والمعالجة الدفعية Batch", "en": "Page Organizer & Batch Center" },
+      "description": {
+        "ar": "دمج، تقسيم، استخراج، إعادة ترتيب، تدوير، قص، ترقيم الصفحات، إنشاء PDF فارغ، تحويل صور متعددة إلى PDF، وشبكة مصغرات متقدمة.",
+        "en": "Merge, split, extract, reorder, rotate, crop, page numbers, blank PDFs, image-to-PDF, thumbnail grid, and batch processing."
+      }
+    },
+    {
+      "id": "conversions",
+      "tag": { "ar": "تحويل", "en": "Conversion" },
+      "title": { "ar": "تحويل محلي شامل", "en": "Local Format Conversion" },
+      "description": {
+        "ar": "تحويل PDF إلى DOCX/XLSX/PPTX/HTML/SVG/TXT/PNG/JPG/TIFF/PDF-A، وتحويل الصور والملفات النصية وOffice إلى PDF بدون سحابة.",
+        "en": "Export PDF to DOCX/XLSX/PPTX/HTML/SVG/TXT/PNG/JPG/TIFF/PDF-A, and convert images, TXT, HTML, and Office docs back to PDF offline."
+      }
+    },
+    {
+      "id": "offline-ocr",
+      "tag": { "ar": "OCR", "en": "OCR" },
+      "title": { "ar": "OCR عربي وإنجليزي بدون إنترنت", "en": "Offline Arabic & English OCR" },
+      "description": {
+        "ar": "محرك Tesseract 5.5 مدمج مع نماذج العربية والإنجليزية لتحويل المستندات المصورة إلى PDF قابل للبحث مع نسبة ثقة ومراجعة يدوية.",
+        "en": "Bundled Tesseract 5.5 with AR & EN models turns scanned PDFs into searchable PDFs with confidence metrics and review."
+      }
+    },
+    {
+      "id": "security-redaction",
+      "tag": { "ar": "أمان", "en": "Security" },
+      "title": { "ar": "تشفير AES-256 وطمس آمن حقيقي", "en": "AES-256 & True Redaction" },
+      "description": {
+        "ar": "حماية بكلمة مرور وصلاحيات عبر QPDF، وطمس حقيقي يدمّر النص الأصلي تحت المستطيل الأسود ويتحقق آلياً من خلو الملف منه.",
+        "en": "Password & permissions encryption via QPDF, plus true raster redaction that destroys underlying text and auto-verifies zero residual content."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": { "ar": "هل يرفع PDF Planet ملفاتي لأي سيرفر؟", "en": "Does PDF Planet ever upload my files?" },
+      "answer": {
+        "ar": "أبداً. نسخة ويندوز تعمل محلياً 100% (مقيدة بـ 127.0.0.1 فقط)، وتطبيق الأندرويد لا يطلب صلاحية android.permission.INTERNET نهائياً.",
+        "en": "Never. Windows runs 100% locally (strictly bound to 127.0.0.1) and the Android APK declares ZERO android.permission.INTERNET."
+      }
+    },
+    {
+      "question": { "ar": "هل يدعم التحويل إلى Word و Excel و PowerPoint بدون إنترنت؟", "en": "Does offline conversion to Word, Excel, and PowerPoint work?" },
+      "answer": {
+        "ar": "نعم، يدعم PDF Planet التحويل المحلي لصيغ DOCX و XLSX و PPTX و HTML و SVG و TXT و PNG/JPG/TIFF و PDF-A.",
+        "en": "Yes. PDF Planet supports local export to DOCX, XLSX, PPTX, HTML, SVG, TXT, PNG/JPG/TIFF, and PDF-A."
+      }
+    },
+    {
+      "question": { "ar": "أين لقطات الشاشة داخل هذه الصفحة؟", "en": "Where are the interface screenshots on this page?" },
+      "answer": {
+        "ar": "التزاماً بقواعد المنظومة بعدم استخدام صور وهمية، لم نضع أي صور مخزنة بديلة. سيتم إدراج لقطات شاشة حقيقية لنسختي ويندوز وأندرويد فور رفعها إلى assets/screens/.",
+        "en": "Following ecosystem rules against fake placeholders, no stock images are shown. Real Windows and Android screenshots will be added once uploaded to assets/screens/."
+      }
+    }
+  ],
+  "supportLinks": [
+    { "label": { "ar": "إصدارات GitHub", "en": "GitHub Releases" }, "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases" }
+  ],
+  "releasesFile": "./products/pdf-planet/releases.json",
+  "legacyUpdateManifests": ["./updates/pdf-planet.json"],
+  "repository": {
+    "url": null,
+    "name": null,
+    "integrationStatus": "manual-required"
+  }
+}

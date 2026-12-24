@@ -1,0 +1,90 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://drmohamedmustafa7-svg.github.io/schemas/release.schema.json",
+  "title": "DMM Ecosystem Product Release History",
+  "description": "Independent release ledger for a single product. Supports per-edition and per-platform independent versioning, exact checksums (nullable when unavailable), and full immutable release history.",
+  "type": "object",
+  "required": ["schemaVersion", "productId", "updatedAt", "latestByEdition", "releases"],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "productId": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "updatedAt": { "type": "string", "format": "date" },
+    "latestByEdition": {
+      "type": "object",
+      "additionalProperties": { "type": "string", "minLength": 1 }
+    },
+    "knownIssues": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["id", "summary"],
+        "properties": {
+          "id": { "type": "string" },
+          "summary": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "releases": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "releaseId",
+          "productId",
+          "tag",
+          "platform",
+          "edition",
+          "version",
+          "releaseDate",
+          "fileName",
+          "fileSizeBytes",
+          "fileSizeLabel",
+          "downloadUrl",
+          "sha256",
+          "changelog",
+          "channel",
+          "status",
+          "isLatestForEdition"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "releaseId": { "type": "string", "pattern": "^[a-z0-9][a-z0-9._-]*$" },
+          "productId": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+          "tag": { "type": "string", "minLength": 1 },
+          "platform": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "edition": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "version": { "type": "string", "pattern": "^[0-9]+\\.[0-9]+(\\.[0-9]+)?(-[A-Za-z0-9.-]+)?$" },
+          "releaseDate": { "type": "string", "format": "date" },
+          "fileName": { "type": "string", "minLength": 1 },
+          "fileSizeBytes": { "type": "integer", "minimum": 1 },
+          "fileSizeLabel": { "type": "string", "minLength": 1 },
+          "downloadUrl": { "type": "string", "pattern": "^https://github\\.com/[^\\s]+$" },
+          "sha256": {
+            "type": ["string", "null"],
+            "pattern": "^[a-f0-9]{64}$"
+          },
+          "changelog": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "additionalProperties": false,
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          },
+          "channel": { "type": "string", "enum": ["stable", "beta", "legacy"] },
+          "status": { "type": "string", "enum": ["current", "archived", "deprecated"] },
+          "isLatestForEdition": { "type": "boolean" }
+        }
+      }
+    }
+  }
+}

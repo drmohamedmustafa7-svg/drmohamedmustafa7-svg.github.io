@@ -1,0 +1,38 @@
+name: Validate Software Ecosystem
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+
+      - name: Validate changed products (targeted)
+        run: |
+          if git rev-parse --verify HEAD~1 >/dev/null 2>&1; then
+            CHANGED=$(git diff --name-only HEAD~1 HEAD | grep -E '^products/[^/]+/' | cut -d/ -f2 | sort -u || true)
+            for PID in $CHANGED; do
+              echo "Validating changed product: $PID"
+              node scripts/validate-products.mjs --product "$PID"
+              node scripts/validate-releases.mjs --product "$PID"
+            done
+          fi
+
+      - name: Validate full ecosystem (schemas, isolation, counts)
+        run: node scripts/validate-all.mjs

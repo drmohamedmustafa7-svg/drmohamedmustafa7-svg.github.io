@@ -1,0 +1,391 @@
+{
+  "schemaVersion": "1.0.0",
+  "productId": "star-player",
+  "updatedAt": "2026-12-23",
+  "latestByEdition": {
+    "windows-setup": "star-player-7.4.1-windows-setup",
+    "windows-portable": "star-player-7.4.1-windows-portable",
+    "android-arm64": "star-player-7.4.1-android-arm64",
+    "android-universal": "star-player-7.4.1-android-universal"
+  },
+  "releases": [
+    {
+      "releaseId": "star-player-7.4.1-windows-setup",
+      "productId": "star-player",
+      "tag": "star-player-v7.4",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "7.4.1",
+      "releaseDate": "2026-12-23",
+      "fileName": "STAR_Player_v7.4_Setup.exe",
+      "fileSizeBytes": 66306755,
+      "fileSizeLabel": "63.2 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.4/STAR_Player_v7.4_Setup.exe",
+      "sha256": "023471b9facba9fbe5e437b1e1602e4bf6edfaf4ffa8c722e1c4249585ca6c7c",
+      "changelog": {
+        "ar": "تحديث Star Player 7.4.1 للكمبيوتر: إصلاح دقة عداد العناصر الجديدة أثناء المزامنة ليطابق تبويب New بدقة، تحديث تبويب New والشارات لحظياً أثناء المزامنة بدون وميض، إخفاء شارة Loading فوق القنوات والأفلام والمسلسلات أثناء المزامنة في الخلفية، وإلغاء الظهور التلقائي لنافذة ملخص المزامنة بعد كل كود.",
+        "en": "Star Player 7.4.1 for Windows PC: Fixes sync new-item counts to match the New tab exactly, updates badges and the New tab live during sync without flicker, suppresses Loading overlays on Channels/Movies/Series during background sync, and disables the automatic sync summary popup after each code."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "star-player-7.4.1-windows-portable",
+      "productId": "star-player",
+      "tag": "star-player-v7.4",
+      "platform": "windows",
+      "edition": "windows-portable",
+      "version": "7.4.1",
+      "releaseDate": "2026-12-23",
+      "fileName": "STAR_Player_v7.4_Portable.zip",
+      "fileSizeBytes": 78074653,
+      "fileSizeLabel": "74.5 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.4/STAR_Player_v7.4_Portable.zip",
+      "sha256": "4f6deadc522ae21cf06f4d76d25a009f843c63e1937cea7566988215b539ab8d",
+      "changelog": {
+        "ar": "النسخة المحمولة من Star Player 7.4.1 للكمبيوتر (تشغيل مباشر بدون تثبيت، مع كافة ملفات libmpv ومحرك التشغيل). أُدرجت هنا بعد أن كانت غائبة عن الصفحة السابقة.",
+        "en": "Portable ZIP edition of Star Player 7.4.1 for Windows PC (run directly without installing, bundling libmpv and full engine). Restored after being omitted on the previous site."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "star-player-7.4.1-android-arm64",
+      "productId": "star-player",
+      "tag": "star-player-v7.4",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "7.4.1",
+      "releaseDate": "2026-12-23",
+      "fileName": "STAR_Player_v7.4_arm64.apk",
+      "fileSizeBytes": 70465821,
+      "fileSizeLabel": "67.2 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.4/STAR_Player_v7.4_arm64.apk",
+      "sha256": "c5da317e5d0082e7edbadf28761649624b1557837b0991196c3faa80e6813344",
+      "changelog": {
+        "ar": "تحديث Star Player 7.4.1 للأندرويد والشاشات: إصلاح دقة عداد العناصر الجديدة أثناء المزامنة ليطابق تبويب New بدقة، إظهار العناصر الجديدة لحظياً بدون وميض أو قفل فلتر قديم، إيقاف مؤشر التحميل فوق القنوات والأفلام والمسلسلات أثناء المزامنة في الخلفية، وإلغاء الظهور التلقائي لنافذة ملخص المزامنة بعد كل كود.",
+        "en": "Star Player 7.4.1 for Android & TV: Fixes sync new-item counts to match the New tab exactly, updates the New tab live during sync without flicker or stale filter lock, removes the loading overlay on Channels/Movies/Series during background sync, and disables the automatic sync summary popup after each code."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "star-player-7.4.1-android-universal",
+      "productId": "star-player",
+      "tag": "star-player-v7.4",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "7.4.1",
+      "releaseDate": "2026-12-23",
+      "fileName": "STAR_Player_v7.4_Universal.apk",
+      "fileSizeBytes": 184825344,
+      "fileSizeLabel": "176.3 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.4/STAR_Player_v7.4_Universal.apk",
+      "sha256": "bcf933af645ca445abc0802150858339785d4b252303439bef4cd1cbb27c6e18",
+      "changelog": {
+        "ar": "تحديث Star Player 7.4.1 للأندرويد والشاشات: إصلاح دقة عداد العناصر الجديدة أثناء المزامنة ليطابق تبويب New بدقة، إظهار العناصر الجديدة لحظياً بدون وميض أو قفل فلتر قديم، إيقاف مؤشر التحميل فوق القنوات والأفلام والمسلسلات أثناء المزامنة في الخلفية، وإلغاء الظهور التلقائي لنافذة ملخص المزامنة بعد كل كود.",
+        "en": "Star Player 7.4.1 for Android & TV: Fixes sync new-item counts to match the New tab exactly, updates the New tab live during sync without flicker or stale filter lock, removes the loading overlay on Channels/Movies/Series during background sync, and disables the automatic sync summary popup after each code."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "star-player-7.3.0-windows-setup",
+      "productId": "star-player",
+      "tag": "star-player-v7.3",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "7.3.0",
+      "releaseDate": "2026-12-22",
+      "fileName": "STAR_Player_v7.3_Setup.exe",
+      "fileSizeBytes": 66265905,
+      "fileSizeLabel": "63.20 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_Setup.exe",
+      "sha256": "0ed6f50b484a18b6c3f2a8dc156cdef54ad1705e932e86167b13e2013c4c1238",
+      "changelog": {
+        "ar": "تحديث Star Player v7.3 للكمبيوتر مع إصلاحات إدارة وترتيب حسابات Xtream Codes.",
+        "en": "Star Player v7.3 for Windows PC with Xtream Codes account management and sorting fixes."
+      },
+      "channel": "stable",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.3.0-windows-portable",
+      "productId": "star-player",
+      "tag": "star-player-v7.3",
+      "platform": "windows",
+      "edition": "windows-portable",
+      "version": "7.3.0",
+      "releaseDate": "2026-12-22",
+      "fileName": "STAR_Player_v7.3_Portable.zip",
+      "fileSizeBytes": 78014048,
+      "fileSizeLabel": "74.40 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_Portable.zip",
+      "sha256": "231d3e4017759d2eb306f2de968d005449b451a1e40789a92d3c803c70960f69",
+      "changelog": {
+        "ar": "النسخة المحمولة من Star Player v7.3.",
+        "en": "Portable edition of Star Player v7.3."
+      },
+      "channel": "stable",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.3.0-android-arm64",
+      "productId": "star-player",
+      "tag": "star-player-v7.3",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "7.3.0",
+      "releaseDate": "2026-12-22",
+      "fileName": "STAR_Player_v7.3_arm64.apk",
+      "fileSizeBytes": 70376261,
+      "fileSizeLabel": "67.12 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_arm64.apk",
+      "sha256": "e31b261cf5d91c7d22d902c318db42690c4d91fa90b47f206db523467b893285",
+      "changelog": {
+        "ar": "تحديث Star Player v7.3 للهواتف الحديثة.",
+        "en": "Star Player v7.3 for modern arm64 Android phones."
+      },
+      "channel": "stable",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.3.0-android-universal",
+      "productId": "star-player",
+      "tag": "star-player-v7.3",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "7.3.0",
+      "releaseDate": "2026-12-22",
+      "fileName": "STAR_Player_v7.3_Universal.apk",
+      "fileSizeBytes": 184735780,
+      "fileSizeLabel": "176.2 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.3/STAR_Player_v7.3_Universal.apk",
+      "sha256": "342e5d86fb482fefe45a0fdc61b1ae3ebd1fb99b5be5435a7ec0b6b9d72f0414",
+      "changelog": {
+        "ar": "تحديث Star Player v7.3 لجميع الهواتف والشاشات.",
+        "en": "Star Player v7.3 universal build for all Android devices and TVs."
+      },
+      "channel": "stable",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.2.0-windows-setup",
+      "productId": "star-player",
+      "tag": "star-player-v7.2",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "7.2.0",
+      "releaseDate": "2026-12-21",
+      "fileName": "STAR_Player_v7.2_Setup.exe",
+      "fileSizeBytes": 66252018,
+      "fileSizeLabel": "63.18 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.2/STAR_Player_v7.2_Setup.exe",
+      "sha256": "a66e3b42a23fe21e282244ca9443a4bcfc93936e6a3994a26d5d999fa49acd5c",
+      "changelog": {
+        "ar": "إصدار أرشيفي Star Player v7.2 (ويندوز).",
+        "en": "Archived Star Player v7.2 (Windows)."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.2.0-windows-portable",
+      "productId": "star-player",
+      "tag": "star-player-v7.2",
+      "platform": "windows",
+      "edition": "windows-portable",
+      "version": "7.2.0",
+      "releaseDate": "2026-12-21",
+      "fileName": "STAR_Player_v7.2_Portable.zip",
+      "fileSizeBytes": 77990641,
+      "fileSizeLabel": "74.38 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.2/STAR_Player_v7.2_Portable.zip",
+      "sha256": "aae415b54e8b139e8e481716ec7bcfce2e6ec4c01cf5b20d185bed67b6e85a8e",
+      "changelog": {
+        "ar": "إصدار أرشيفي Star Player v7.2 المحمولة.",
+        "en": "Archived Star Player v7.2 Portable."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.2.0-android-arm64",
+      "productId": "star-player",
+      "tag": "star-player-v7.2",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "7.2.0",
+      "releaseDate": "2026-12-21",
+      "fileName": "STAR_Player_v7.2_arm64.apk",
+      "fileSizeBytes": 70369945,
+      "fileSizeLabel": "67.11 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.2/STAR_Player_v7.2_arm64.apk",
+      "sha256": "290e82b9230daaae7f065d0b6d93c91a4229fbe932d1395d0ab027e22fa08541",
+      "changelog": {
+        "ar": "إصدار أرشيفي Star Player v7.2 (arm64).",
+        "en": "Archived Star Player v7.2 (arm64)."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.2.0-android-universal",
+      "productId": "star-player",
+      "tag": "star-player-v7.2",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "7.2.0",
+      "releaseDate": "2026-12-21",
+      "fileName": "STAR_Player_v7.2_Universal.apk",
+      "fileSizeBytes": 184729468,
+      "fileSizeLabel": "176.2 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.2/STAR_Player_v7.2_Universal.apk",
+      "sha256": "4eace809097891ec8b4da5a9ae9523363369c90923457dccc39b083c8806d2d5",
+      "changelog": {
+        "ar": "إصدار أرشيفي Star Player v7.2 الشاملة.",
+        "en": "Archived Star Player v7.2 Universal."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.1.0-windows-setup",
+      "productId": "star-player",
+      "tag": "star-player-v7.1",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "7.1.0",
+      "releaseDate": "2026-12-19",
+      "fileName": "STAR_Player_v7.1_Setup.exe",
+      "fileSizeBytes": 66185669,
+      "fileSizeLabel": "63.12 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.1/STAR_Player_v7.1_Setup.exe",
+      "sha256": null,
+      "changelog": {
+        "ar": "إصدار أرشيفي Star Player v7.1.",
+        "en": "Archived Star Player v7.1."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.1.0-android-arm64",
+      "productId": "star-player",
+      "tag": "star-player-v7.1",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "7.1.0",
+      "releaseDate": "2026-12-19",
+      "fileName": "STAR_Player_v7.1_arm64.apk",
+      "fileSizeBytes": 70321637,
+      "fileSizeLabel": "67.06 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.1/STAR_Player_v7.1_arm64.apk",
+      "sha256": null,
+      "changelog": {
+        "ar": "إصدار أرشيفي Star Player v7.1 (arm64).",
+        "en": "Archived Star Player v7.1 (arm64)."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.1.0-android-universal",
+      "productId": "star-player",
+      "tag": "star-player-v7.1",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "7.1.0",
+      "releaseDate": "2026-12-19",
+      "fileName": "STAR_Player_v7.1_Universal.apk",
+      "fileSizeBytes": 184681160,
+      "fileSizeLabel": "176.1 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.1/STAR_Player_v7.1_Universal.apk",
+      "sha256": null,
+      "changelog": {
+        "ar": "إصدار أرشيفي Star Player v7.1 الشاملة.",
+        "en": "Archived Star Player v7.1 Universal."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.0.0-android-arm64",
+      "productId": "star-player",
+      "tag": "star-studio-v7.0",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "7.0.0",
+      "releaseDate": "2026-12-18",
+      "fileName": "STAR_Studio_v7.0_Pure_arm64.apk",
+      "fileSizeBytes": 70282597,
+      "fileSizeLabel": "67.03 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-studio-v7.0/STAR_Studio_v7.0_Pure_arm64.apk",
+      "sha256": null,
+      "changelog": {
+        "ar": "إصدار سابق قبل توحيد الاسم من STAR Studio 7.0 Pure إلى Star Player.",
+        "en": "Legacy release prior to unifying STAR Studio 7.0 Pure into Star Player."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-7.0.0-android-universal",
+      "productId": "star-player",
+      "tag": "star-studio-v7.0",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "7.0.0",
+      "releaseDate": "2026-12-18",
+      "fileName": "STAR_Studio_v7.0_Pure_Universal.apk",
+      "fileSizeBytes": 184642120,
+      "fileSizeLabel": "176.1 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-studio-v7.0/STAR_Studio_v7.0_Pure_Universal.apk",
+      "sha256": null,
+      "changelog": {
+        "ar": "إصدار سابق شامل قبل توحيد الاسم من STAR Studio 7.0 Pure إلى Star Player.",
+        "en": "Legacy universal release prior to unifying STAR Studio 7.0 Pure into Star Player."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "star-player-4.0.0-windows-setup",
+      "productId": "star-player",
+      "tag": "star-player-v4.0",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "4.0.0",
+      "releaseDate": "2026-12-18",
+      "fileName": "STAR_Player_4.0_Pure_Setup.exe",
+      "fileSizeBytes": 66160858,
+      "fileSizeLabel": "63.10 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v4.0/STAR_Player_4.0_Pure_Setup.exe",
+      "sha256": null,
+      "changelog": {
+        "ar": "إصدار أرشيفي STAR Player 4.0 Pure للكمبيوتر.",
+        "en": "Archived STAR Player 4.0 Pure for Windows."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    }
+  ]
+}

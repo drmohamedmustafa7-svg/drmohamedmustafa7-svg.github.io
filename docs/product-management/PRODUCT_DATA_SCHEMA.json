@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "DMM Ecosystem Data Schema Index",
+  "description": "Central index mapping each data file category to its authoritative JSON Schema under ./schemas/.",
+  "schemaVersion": "1.0.0",
+  "schemas": {
+    "registry": {
+      "file": "../../schemas/registry.schema.json",
+      "appliesTo": ["docs/product-management/PRODUCT_REGISTRY.json"],
+      "purpose": "Validates official product registrations, permanent IDs, routes, statuses, and isolation paths."
+    },
+    "product": {
+      "file": "../../schemas/product.schema.json",
+      "appliesTo": ["products/<product-id>/product.json"],
+      "purpose": "Validates per-product branding, visual theme config, platforms, editions, features, and optional page sections."
+    },
+    "release": {
+      "file": "../../schemas/release.schema.json",
+      "appliesTo": ["products/<product-id>/releases.json"],
+      "purpose": "Validates per-product release history, latestByEdition pointers, HTTPS URLs, byte sizes, and nullable SHA-256 checksums."
+    }
+  },
+  "validators": {
+    "registry": "node scripts/validate-registry.mjs",
+    "products": "node scripts/validate-products.mjs [--product <id>]",
+    "releases": "node scripts/validate-releases.mjs [--product <id>] [--check-urls]",
+    "all": "node scripts/validate-all.mjs"
+  },
+  "designNotes": [
+    "All three schemas use JSON Schema Draft 2020-12.",
+    "Optional product fields (engines, shortcuts, guideSteps, faqs, screenshots) allow genuinely different product layouts without artificial uniformity.",
+    "sha256 allows null when a release publisher did not provide a checksum; developers must NEVER fabricate checksums.",
+    "Editions support mixed versions per platform (e.g., Windows v3.0.0 alongside Android v2.8.1)."
+  ]
+}

@@ -1,0 +1,138 @@
+{
+  "schemaVersion": "1.0.0",
+  "productId": "pdf-planet",
+  "updatedAt": "2026-12-24",
+  "latestByEdition": {
+    "windows-setup": "pdf-planet-1.1.0-windows-setup",
+    "windows-portable": "pdf-planet-1.1.0-windows-portable",
+    "android-apk": "pdf-planet-1.1.0-android-apk"
+  },
+  "releases": [
+    {
+      "releaseId": "pdf-planet-1.1.0-windows-setup",
+      "productId": "pdf-planet",
+      "tag": "pdf-planet-v1.1",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "1.1.0",
+      "releaseDate": "2026-12-24",
+      "fileName": "PDF_Planet_v1.1_Setup.exe",
+      "fileSizeBytes": 35368336,
+      "fileSizeLabel": "33.73 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.1/PDF_Planet_v1.1_Setup.exe",
+      "sha256": "f46f1cf47798f9fc360a6d0a20cafaaa0a800634a528960036ad95b66be27f50",
+      "changelog": {
+        "ar": "الإصدار PDF Planet v1.1.0 مع أيقونة Suite Prism Fan الجديدة (#2): تحرير النص الأصلي الحقيقي على Windows بدون مربعات بيضاء (مع دعم الخطوط العربية)، مركز المعالجة الدفعية (Batch)، شبكة منظّم الصفحات، قائمة التعديلات، فحص النماذج AcroForm/XFA، وترقية Android بمحرك PDFBox بدون فقدان جودة ومدير ملفات SAF ومشاركة آمنة عبر FileProvider مع ZERO INTERNET.",
+        "en": "PDF Planet v1.1.0 with the new Suite Prism Fan icon (#2): true PDFium existing-text editing on Windows (zero whiteout boxes, Arabic shaping & grouping), Batch Processing Center, Page Organizer thumbnail grid, Changes panel, AcroForm/XFA inspection, and Android upgrade with lossless Apache-2.0 PDFBox-Android, SAF Files manager, FileProvider sharing & ZERO INTERNET permission."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "pdf-planet-1.1.0-windows-portable",
+      "productId": "pdf-planet",
+      "tag": "pdf-planet-v1.1",
+      "platform": "windows",
+      "edition": "windows-portable",
+      "version": "1.1.0",
+      "releaseDate": "2026-12-24",
+      "fileName": "PDF_Planet_v1.1_Portable.zip",
+      "fileSizeBytes": 48798493,
+      "fileSizeLabel": "46.54 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.1/PDF_Planet_v1.1_Portable.zip",
+      "sha256": "72ce17152570791b98d90a645cfca788e4490ffeaa195dc71478aa7a62363e8a",
+      "changelog": {
+        "ar": "الإصدار PDF Planet v1.1.0 مع أيقونة Suite Prism Fan الجديدة (#2): تحرير النص الأصلي الحقيقي على Windows بدون مربعات بيضاء (مع دعم الخطوط العربية)، مركز المعالجة الدفعية (Batch)، شبكة منظّم الصفحات، قائمة التعديلات، فحص النماذج AcroForm/XFA، وترقية Android بمحرك PDFBox بدون فقدان جودة ومدير ملفات SAF ومشاركة آمنة عبر FileProvider مع ZERO INTERNET.",
+        "en": "PDF Planet v1.1.0 with the new Suite Prism Fan icon (#2): true PDFium existing-text editing on Windows (zero whiteout boxes, Arabic shaping & grouping), Batch Processing Center, Page Organizer thumbnail grid, Changes panel, AcroForm/XFA inspection, and Android upgrade with lossless Apache-2.0 PDFBox-Android, SAF Files manager, FileProvider sharing & ZERO INTERNET permission."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "pdf-planet-1.1.0-android-apk",
+      "productId": "pdf-planet",
+      "tag": "pdf-planet-v1.1",
+      "platform": "android",
+      "edition": "android-apk",
+      "version": "1.1.0",
+      "releaseDate": "2026-12-24",
+      "fileName": "PDF_Planet_v1.1_Android.apk",
+      "fileSizeBytes": 19401449,
+      "fileSizeLabel": "18.5 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.1/PDF_Planet_v1.1_Android.apk",
+      "sha256": "a9d2e1d71f42142e086e01f7fd9c95a28a2bb9b3d711948ccf916420f7aab619",
+      "changelog": {
+        "ar": "الإصدار PDF Planet v1.1.0 مع أيقونة Suite Prism Fan الجديدة (#2): تحرير النص الأصلي الحقيقي على Windows بدون مربعات بيضاء (مع دعم الخطوط العربية)، مركز المعالجة الدفعية (Batch)، شبكة منظّم الصفحات، قائمة التعديلات، فحص النماذج AcroForm/XFA، وترقية Android بمحرك PDFBox بدون فقدان جودة ومدير ملفات SAF ومشاركة آمنة عبر FileProvider مع ZERO INTERNET.",
+        "en": "PDF Planet v1.1.0 with the new Suite Prism Fan icon (#2): true PDFium existing-text editing on Windows (zero whiteout boxes, Arabic shaping & grouping), Batch Processing Center, Page Organizer thumbnail grid, Changes panel, AcroForm/XFA inspection, and Android upgrade with lossless Apache-2.0 PDFBox-Android, SAF Files manager, FileProvider sharing & ZERO INTERNET permission."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "pdf-planet-1.0.0-windows-setup",
+      "productId": "pdf-planet",
+      "tag": "pdf-planet-v1.0",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-23",
+      "fileName": "PDF_Planet_v1.0_Setup.exe",
+      "fileSizeBytes": 35837352,
+      "fileSizeLabel": "34.18 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.0/PDF_Planet_v1.0_Setup.exe",
+      "sha256": null,
+      "changelog": {
+        "ar": "الإصدار الأول الرسمي PDF Planet v1.0.0 للكمبيوتر (ويندوز).",
+        "en": "Initial official PDF Planet v1.0.0 release for Windows."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "pdf-planet-1.0.0-windows-portable",
+      "productId": "pdf-planet",
+      "tag": "pdf-planet-v1.0",
+      "platform": "windows",
+      "edition": "windows-portable",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-23",
+      "fileName": "PDF_Planet_v1.0_Portable.zip",
+      "fileSizeBytes": 50537253,
+      "fileSizeLabel": "48.20 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.0/PDF_Planet_v1.0_Portable.zip",
+      "sha256": null,
+      "changelog": {
+        "ar": "النسخة المحمولة من PDF Planet v1.0.0.",
+        "en": "Portable edition of PDF Planet v1.0.0."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    },
+    {
+      "releaseId": "pdf-planet-1.0.0-android-apk",
+      "productId": "pdf-planet",
+      "tag": "pdf-planet-v1.0",
+      "platform": "android",
+      "edition": "android-apk",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-23",
+      "fileName": "PDF_Planet_v1.0_Android.apk",
+      "fileSizeBytes": 10908126,
+      "fileSizeLabel": "10.40 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.0/PDF_Planet_v1.0_Android.apk",
+      "sha256": null,
+      "changelog": {
+        "ar": "الإصدار الأول من تطبيق PDF Planet v1.0.0 للأندرويد.",
+        "en": "Initial PDF Planet v1.0.0 Android APK release."
+      },
+      "channel": "legacy",
+      "status": "archived",
+      "isLatestForEdition": false
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "example-app",
+  "name": "Example App",
+  "status": "active",
+  "route": "./example-app.html",
+  "legacyRoutes": [],
+  "tagline": {
+    "ar": "وصف تسويقي قصير بالعربية",
+    "en": "Concise English tagline"
+  },
+  "shortDescription": {
+    "ar": "وصف موجز للبطاقة في الصفحة الرئيسية.",
+    "en": "Short description shown on the dynamic homepage card."
+  },
+  "longDescription": {
+    "ar": "وصف تفصيلي يظهر في صفحة المنتج المستقلة.",
+    "en": "Detailed description shown on the dedicated product page."
+  },
+  "category": {
+    "ar": "الإنتاجية",
+    "en": "Productivity"
+  },
+  "assets": {
+    "logo": "./assets/example-app-logo.png",
+    "favicon": "./assets/example-app-logo.png",
+    "heroImage": null,
+    "screenshots": []
+  },
+  "design": {
+    "theme": "light",
+    "layoutStyle": "custom-template",
+    "palette": {
+      "bg": "#F8FAFC",
+      "surface": "#FFFFFF",
+      "text": "#0F172A",
+      "muted": "#475569",
+      "primary": "#0F766E",
+      "secondary": "#B45309"
+    },
+    "accent": "#0F766E",
+    "surface": "#FFFFFF",
+    "pageCss": "./pages/example-app/page.css",
+    "pageJs": "./pages/example-app/page.js"
+  },
+  "platforms": [
+    {
+      "id": "windows",
+      "label": { "ar": "ويندوز", "en": "Windows" },
+      "shortLabel": { "ar": "Windows", "en": "Windows" },
+      "requirements": { "ar": "Windows 10 / 11 (64 بت)", "en": "Windows 10 / 11 (64-bit)" }
+    }
+  ],
+  "editions": [
+    {
+      "id": "windows-setup",
+      "platform": "windows",
+      "name": { "ar": "مثبّت ويندوز (Setup.exe)", "en": "Windows Setup (EXE)" },
+      "subtitle": { "ar": "النسخة الرسمية الكاملة.", "en": "Official desktop installer." },
+      "recommended": true,
+      "packageType": "installer-exe",
+      "architecture": "x64"
+    }
+  ],
+  "features": [
+    {
+      "id": "feature-1",
+      "title": { "ar": "ميزة أساسية", "en": "Key Feature" },
+      "description": { "ar": "وصف دقيق للميزة.", "en": "Accurate feature description." }
+    }
+  ],
+  "releasesFile": "./products/example-app/releases.json",
+  "legacyUpdateManifests": [],
+  "repository": {
+    "url": null,
+    "name": null,
+    "integrationStatus": "local-only"
+  }
+}

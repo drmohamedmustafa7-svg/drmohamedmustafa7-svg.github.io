@@ -1,0 +1,112 @@
+{
+  "schemaVersion": "1.0.0",
+  "updatedAt": "2026-12-24",
+  "ecosystem": {
+    "name": {
+      "ar": "منظومة برامج د. محمد مصطفى (DMM)",
+      "en": "DMM Software Ecosystem"
+    },
+    "owner": {
+      "ar": "د. محمد مصطفى (DMM)",
+      "en": "Dr Mohamed Moustafa (DMM)"
+    },
+    "shortOwner": "DMM",
+    "repository": "drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io",
+    "rawBaseUrl": "https://raw.githubusercontent.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/main",
+    "websiteUrl": "https://drmohamedmustafa7-svg.github.io/",
+    "githubProfileUrl": "https://github.com/drmohamedmustafa7-svg",
+    "contactEmail": "drmohamedmustafa7@gmail.com"
+  },
+  "products": [
+    {
+      "id": "pdf-planet",
+      "name": "PDF Planet",
+      "navLabel": { "ar": "PDF Planet", "en": "PDF Planet" },
+      "status": "active",
+      "route": "./pdf-planet.html",
+      "legacyRoutes": [],
+      "dataDir": "./products/pdf-planet",
+      "productFile": "./products/pdf-planet/product.json",
+      "releasesFile": "./products/pdf-planet/releases.json",
+      "pageModuleDir": "./pages/pdf-planet",
+      "order": 1,
+      "legacyUpdateManifests": ["./updates/pdf-planet.json"],
+      "repository": {
+        "url": null,
+        "name": null,
+        "integrationStatus": "manual-required",
+        "agentsTemplate": "./templates/repos/pdf-planet/AGENTS.md",
+        "notes": "Application source repository is not accessible to the GitHub App installation used for this website update."
+      }
+    },
+    {
+      "id": "space-browser",
+      "name": "Space Browser",
+      "navLabel": { "ar": "Space Browser", "en": "Space Browser" },
+      "status": "active",
+      "route": "./space-browser.html",
+      "legacyRoutes": [],
+      "dataDir": "./products/space-browser",
+      "productFile": "./products/space-browser/product.json",
+      "releasesFile": "./products/space-browser/releases.json",
+      "pageModuleDir": "./pages/space-browser",
+      "order": 2,
+      "legacyUpdateManifests": [
+        "./updates/space-browser.json",
+        "./updates/space-browser-beta.json"
+      ],
+      "repository": {
+        "url": null,
+        "name": null,
+        "integrationStatus": "manual-required",
+        "agentsTemplate": "./templates/repos/space-browser/AGENTS.md",
+        "notes": "Application source repository is not accessible to the GitHub App installation used for this website update."
+      }
+    },
+    {
+      "id": "star-player",
+      "name": "Star Player",
+      "navLabel": { "ar": "Star Player", "en": "Star Player" },
+      "status": "active",
+      "route": "./star-player.html",
+      "legacyRoutes": ["./star-studio.html"],
+      "dataDir": "./products/star-player",
+      "productFile": "./products/star-player/product.json",
+      "releasesFile": "./products/star-player/releases.json",
+      "pageModuleDir": "./pages/star-player",
+      "order": 3,
+      "legacyUpdateManifests": [
+        "./updates/star-player-pc.json",
+        "./updates/star-studio-android.json"
+      ],
+      "repository": {
+        "url": null,
+        "name": null,
+        "integrationStatus": "manual-required",
+        "agentsTemplate": "./templates/repos/star-player/AGENTS.md",
+        "notes": "Application source repository is not accessible to the GitHub App installation used for this website update."
+      }
+    },
+    {
+      "id": "magic-download-manager",
+      "name": "Magic Download Manager",
+      "navLabel": { "ar": "Magic Download", "en": "Magic Download" },
+      "status": "active",
+      "route": "./magic-download-manager.html",
+      "legacyRoutes": ["./mdm.html"],
+      "dataDir": "./products/magic-download-manager",
+      "productFile": "./products/magic-download-manager/product.json",
+      "releasesFile": "./products/magic-download-manager/releases.json",
+      "pageModuleDir": "./pages/magic-download-manager",
+      "order": 4,
+      "legacyUpdateManifests": ["./updates/mdm.json"],
+      "repository": {
+        "url": "https://github.com/drmohamedmustafa7-svg/adm",
+        "name": "drmohamedmustafa7-svg/adm",
+        "integrationStatus": "manual-required",
+        "agentsTemplate": "./templates/repos/magic-download-manager/AGENTS.md",
+        "notes": "Private repo drmohamedmustafa7-svg/adm exists (description: download manager) but returned HTTP 403 Resource not accessible by integration from the current remote environment."
+      }
+    }
+  ]
+}

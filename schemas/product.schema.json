@@ -1,0 +1,406 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://drmohamedmustafa7-svg.github.io/schemas/product.schema.json",
+  "title": "DMM Ecosystem Product Configuration",
+  "description": "Independent product metadata, branding, visual design config, platforms, editions, features, and optional product-specific sections. Optional fields allow each application to maintain its own structure.",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "id",
+    "name",
+    "status",
+    "route",
+    "tagline",
+    "shortDescription",
+    "longDescription",
+    "category",
+    "assets",
+    "design",
+    "platforms",
+    "editions",
+    "features",
+    "releasesFile"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schemaVersion": { "type": "string", "const": "1.0.0" },
+    "id": { "type": "string", "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$" },
+    "name": { "type": "string", "minLength": 1 },
+    "status": {
+      "type": "string",
+      "enum": ["active", "beta", "maintenance", "deprecated", "archived"]
+    },
+    "route": { "type": "string", "pattern": "^\\./[a-z0-9._/-]+\\.html$" },
+    "legacyRoutes": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^\\./[a-z0-9._/-]+\\.html$" }
+    },
+    "tagline": {
+      "type": "object",
+      "required": ["ar", "en"],
+      "additionalProperties": false,
+      "properties": {
+        "ar": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      }
+    },
+    "shortDescription": {
+      "type": "object",
+      "required": ["ar", "en"],
+      "additionalProperties": false,
+      "properties": {
+        "ar": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      }
+    },
+    "longDescription": {
+      "type": "object",
+      "required": ["ar", "en"],
+      "additionalProperties": false,
+      "properties": {
+        "ar": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      }
+    },
+    "category": {
+      "type": "object",
+      "required": ["ar", "en"],
+      "additionalProperties": false,
+      "properties": {
+        "ar": { "type": "string", "minLength": 1 },
+        "en": { "type": "string", "minLength": 1 }
+      }
+    },
+    "assets": {
+      "type": "object",
+      "required": ["logo", "favicon", "screenshots"],
+      "additionalProperties": false,
+      "properties": {
+        "logo": { "type": "string", "pattern": "^\\./assets/" },
+        "favicon": { "type": "string", "pattern": "^\\./assets/" },
+        "heroImage": { "type": ["string", "null"] },
+        "screenshots": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["src", "platform", "alt", "caption"],
+            "additionalProperties": false,
+            "properties": {
+              "src": { "type": "string", "pattern": "^\\./assets/" },
+              "platform": { "type": "string", "minLength": 1 },
+              "group": { "type": "string" },
+              "alt": { "type": "string", "minLength": 1 },
+              "caption": {
+                "type": "object",
+                "required": ["ar", "en"],
+                "additionalProperties": false,
+                "properties": {
+                  "ar": { "type": "string", "minLength": 1 },
+                  "en": { "type": "string", "minLength": 1 }
+                }
+              }
+            }
+          }
+        },
+        "missingAssetsNote": {
+          "type": "object",
+          "properties": {
+            "ar": { "type": "string" },
+            "en": { "type": "string" }
+          }
+        }
+      }
+    },
+    "design": {
+      "type": "object",
+      "required": ["theme", "layoutStyle", "palette", "accent", "surface", "pageCss", "pageJs"],
+      "additionalProperties": false,
+      "properties": {
+        "theme": { "type": "string", "enum": ["light", "dark"] },
+        "layoutStyle": { "type": "string", "minLength": 1 },
+        "palette": {
+          "type": "object",
+          "required": ["bg", "surface", "text", "muted", "primary", "secondary"],
+          "properties": {
+            "bg": { "type": "string" },
+            "surface": { "type": "string" },
+            "text": { "type": "string" },
+            "muted": { "type": "string" },
+            "primary": { "type": "string" },
+            "secondary": { "type": "string" }
+          }
+        },
+        "accent": { "type": "string", "minLength": 1 },
+        "surface": { "type": "string", "minLength": 1 },
+        "pageCss": { "type": "string", "pattern": "^\\./pages/[a-z0-9-]+/page\\.css$" },
+        "pageJs": { "type": "string", "pattern": "^\\./pages/[a-z0-9-]+/page\\.js$" }
+      }
+    },
+    "platforms": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "label"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "label": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "additionalProperties": false,
+            "properties": {
+              "ar": { "type": "string", "minLength": 1 },
+              "en": { "type": "string", "minLength": 1 }
+            }
+          },
+          "shortLabel": {
+            "type": "object",
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          },
+          "requirements": {
+            "type": "object",
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "editions": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "platform", "name", "subtitle", "recommended", "packageType"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "platform": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+          "name": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "additionalProperties": false,
+            "properties": {
+              "ar": { "type": "string", "minLength": 1 },
+              "en": { "type": "string", "minLength": 1 }
+            }
+          },
+          "subtitle": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "additionalProperties": false,
+            "properties": {
+              "ar": { "type": "string", "minLength": 1 },
+              "en": { "type": "string", "minLength": 1 }
+            }
+          },
+          "recommended": { "type": "boolean" },
+          "packageType": {
+            "type": "string",
+            "enum": ["installer-exe", "portable-zip", "apk", "msi", "dmg", "appimage", "deb", "other"]
+          },
+          "architecture": { "type": "string" },
+          "badge": {
+            "type": "object",
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          },
+          "highlights": {
+            "type": "object",
+            "properties": {
+              "ar": { "type": "array", "items": { "type": "string" } },
+              "en": { "type": "array", "items": { "type": "string" } }
+            }
+          }
+        }
+      }
+    },
+    "highlights": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ar", "en"],
+        "additionalProperties": false,
+        "properties": {
+          "ar": { "type": "string", "minLength": 1 },
+          "en": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "features": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "title", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "id": { "type": "string" },
+          "tag": {
+            "type": "object",
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          },
+          "icon": { "type": "string" },
+          "title": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "additionalProperties": false,
+            "properties": {
+              "ar": { "type": "string", "minLength": 1 },
+              "en": { "type": "string", "minLength": 1 }
+            }
+          },
+          "description": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "additionalProperties": false,
+            "properties": {
+              "ar": { "type": "string", "minLength": 1 },
+              "en": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "engines": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["name", "role"],
+        "properties": {
+          "name": { "type": "string" },
+          "role": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "shortcuts": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["key", "action"],
+        "properties": {
+          "key": { "type": "string" },
+          "action": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "guideSteps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["title", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "title": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          },
+          "description": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "faqs": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["question", "answer"],
+        "additionalProperties": false,
+        "properties": {
+          "question": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          },
+          "answer": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "supportLinks": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["label", "url"],
+        "properties": {
+          "label": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "properties": {
+              "ar": { "type": "string" },
+              "en": { "type": "string" }
+            }
+          },
+          "url": { "type": "string", "minLength": 1 }
+        }
+      }
+    },
+    "badges": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["ar", "en"],
+        "properties": {
+          "ar": { "type": "string" },
+          "en": { "type": "string" }
+        }
+      }
+    },
+    "releasesFile": { "type": "string", "pattern": "^\\./products/[a-z0-9-]+/releases\\.json$" },
+    "legacyUpdateManifests": {
+      "type": "array",
+      "items": { "type": "string", "pattern": "^\\./updates/[a-z0-9._-]+\\.json$" }
+    },
+    "repository": {
+      "type": "object",
+      "properties": {
+        "url": { "type": ["string", "null"] },
+        "name": { "type": ["string", "null"] },
+        "integrationStatus": { "type": "string", "enum": ["connected", "manual-required", "local-only"] }
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "schemaVersion": "1.0.0",
+  "productId": "example-app",
+  "updatedAt": "2026-12-24",
+  "latestByEdition": {
+    "windows-setup": "example-app-1.0.0-windows-setup"
+  },
+  "releases": [
+    {
+      "releaseId": "example-app-1.0.0-windows-setup",
+      "productId": "example-app",
+      "tag": "example-app-v1.0.0",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-24",
+      "fileName": "Example_App_v1.0.0_Setup.exe",
+      "fileSizeBytes": 1024,
+      "fileSizeLabel": "1 KB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/example-app-v1.0.0/Example_App_v1.0.0_Setup.exe",
+      "sha256": null,
+      "changelog": {
+        "ar": "الإصدار الأول.",
+        "en": "Initial release."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    }
+  ]
+}

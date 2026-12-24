@@ -1,0 +1,84 @@
+{
+  "schemaVersion": "1.0.0",
+  "productId": "magic-download-manager",
+  "updatedAt": "2026-12-18",
+  "latestByEdition": {
+    "windows-full-setup": "mdm-10.2.0-windows-full-setup",
+    "windows-lite-setup": "mdm-10.2.0-windows-lite-setup",
+    "windows-portable": "mdm-10.2.0-windows-portable"
+  },
+  "knownIssues": [
+    {
+      "id": "mdm-missing-checksums",
+      "summary": {
+        "ar": "بصمة SHA-256 منشورة رسمياً للنسخة الكاملة فقط؛ حقول sha256 للنسخة الخفيفة (Lite) والمحمولة (Portable) محفوظة بقيمة null بدون اختلاق.",
+        "en": "Official SHA-256 is published only for Full Setup; Lite and Portable checksums remain null until officially published."
+      }
+    }
+  ],
+  "releases": [
+    {
+      "releaseId": "mdm-10.2.0-windows-full-setup",
+      "productId": "magic-download-manager",
+      "tag": "mdm-v10.2.0",
+      "platform": "windows",
+      "edition": "windows-full-setup",
+      "version": "10.2.0",
+      "releaseDate": "2026-12-18",
+      "fileName": "MagicDownloadManager-v10.2-Cpp-Setup.exe",
+      "fileSizeBytes": 72015879,
+      "fileSizeLabel": "68.7 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/mdm-v10.2.0/MagicDownloadManager-v10.2-Cpp-Setup.exe",
+      "sha256": "98af37283b508c5a6c1a1aab351f2edd4399d5358b355860c6541d60a3e5c3c9",
+      "changelog": {
+        "ar": "الإصدار الرسمي 10.2 مع نظام التحديث التلقائي المدمج وتكامل المتصفحات.",
+        "en": "Official v10.2 release with built-in automatic updates and browser integration."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "mdm-10.2.0-windows-lite-setup",
+      "productId": "magic-download-manager",
+      "tag": "mdm-v10.2.0",
+      "platform": "windows",
+      "edition": "windows-lite-setup",
+      "version": "10.2.0",
+      "releaseDate": "2026-12-18",
+      "fileName": "MagicDownloadManager-v10.2-Cpp-Lite-Setup.exe",
+      "fileSizeBytes": 3949430,
+      "fileSizeLabel": "3.77 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/mdm-v10.2.0/MagicDownloadManager-v10.2-Cpp-Lite-Setup.exe",
+      "sha256": null,
+      "changelog": {
+        "ar": "نسخة الملفات المباشرة الخفيفة (Lite) لتحميل الملفات العادية بسرعة فائقة وبأصغر حجم تثبيت. (لم يُنشر SHA-256 رسمي لهذا الملف بعد.)",
+        "en": "Lightweight Direct Files (Lite) installer for fast regular file downloads with minimal footprint. (Official SHA-256 not yet published for this asset.)"
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "mdm-10.2.0-windows-portable",
+      "productId": "magic-download-manager",
+      "tag": "mdm-v10.2.0",
+      "platform": "windows",
+      "edition": "windows-portable",
+      "version": "10.2.0",
+      "releaseDate": "2026-12-18",
+      "fileName": "MagicDownloadManager-v10.2-Cpp-Portable.zip",
+      "fileSizeBytes": 94441075,
+      "fileSizeLabel": "90.07 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/mdm-v10.2.0/MagicDownloadManager-v10.2-Cpp-Portable.zip",
+      "sha256": null,
+      "changelog": {
+        "ar": "النسخة المحمولة (Portable ZIP) للتشغيل الفوري من أي مجلد أو فلاشة بدون تثبيت. (لم يُنشر SHA-256 رسمي لهذا الملف بعد.)",
+        "en": "Portable ZIP edition to run immediately from any folder or USB drive without installation. (Official SHA-256 not yet published for this asset.)"
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    }
+  ]
+}
