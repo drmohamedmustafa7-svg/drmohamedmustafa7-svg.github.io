@@ -94,27 +94,6 @@
       "isLatestForEdition": false
     },
     {
-      "releaseId": "space-browser-2.8.1-android-universal",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.8.1",
-      "platform": "android",
-      "edition": "android-universal",
-      "version": "2.8.1",
-      "releaseDate": "2026-12-23",
-      "fileName": "Space_Browser_v2.8.1_Android_Universal.apk",
-      "fileSizeBytes": 522213519,
-      "fileSizeLabel": "498.02 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8.1/Space_Browser_v2.8.1_Android_Universal.apk",
-      "sha256": "d47742c5967ca5bbb45bee64f5f030bffc458f36cf98ec4cc84f08f465f0594a",
-      "changelog": {
-        "ar": "الإصدار 2.8.1 (تحديث إصلاح عاجل): إصلاح جذري لمشكلة عدم فتح المواقع والشاشة البيضاء على الأندرويد (تثبيت سطح GeckoView، تفعيل الجلسة، إضافة زر الانتقال السريع وشاشة أخطاء واضحة، وإصلاح اعتراض الروابط)، وضع شريط الأدوات فوق شريط العنوان في وضع الكل بالأعلى على الموبايل، وإصلاح صيغة أيقونة ويندوز (BMP+PNG) وتحديث كاش أيقونة سطح المكتب تلقائياً.",
-        "en": "Space Browser 2.8.1 (Hotfix Release): Root-cause fix for Android mobile page loading & blank screen (persistent GeckoView surface, proper session activation, Go button + Enter key handling, non-hijacking ad-block filter, real onLoadError page), mobile toolbar positioned above the address bar in All-at-Top mode, plus hybrid BMP+PNG Windows ICO format and automatic desktop shortcut icon cache refresh."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
       "releaseId": "space-browser-2.8.1-windows-setup",
       "productId": "space-browser",
       "tag": "space-browser-v2.8.1",
@@ -220,27 +199,6 @@
       "isLatestForEdition": false
     },
     {
-      "releaseId": "space-browser-2.8.0-android-universal",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.8",
-      "platform": "android",
-      "edition": "android-universal",
-      "version": "2.8.0",
-      "releaseDate": "2026-12-23",
-      "fileName": "Space_Browser_v2.8_Android_Universal.apk",
-      "fileSizeBytes": 522213519,
-      "fileSizeLabel": "498.0 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8/Space_Browser_v2.8_Android_Universal.apk",
-      "sha256": "c30ad6eda55b24e9c2ed9ead0cfa92e4de764ea8ab152e555693b46e4be14134",
-      "changelog": {
-        "ar": "النسخة الشاملة لأندرويد Space Browser v2.8.0.",
-        "en": "Universal Android edition of Space Browser v2.8.0."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
       "releaseId": "space-browser-2.7.0-windows-setup",
       "productId": "space-browser",
       "tag": "space-browser-v2.7",
@@ -298,27 +256,6 @@
       "changelog": {
         "ar": "نسخة أندرويد Space Browser v2.7.0.",
         "en": "Android edition of Space Browser v2.7.0."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.7.0-android-universal",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.7",
-      "platform": "android",
-      "edition": "android-universal",
-      "version": "2.7.0",
-      "releaseDate": "2026-12-22",
-      "fileName": "Space_Browser_v2.7_Android_Universal.apk",
-      "fileSizeBytes": 499579524,
-      "fileSizeLabel": "476.4 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Android_Universal.apk",
-      "sha256": "8b5a37f3924635c7797782daec994442bf28f28645b84199b9647c66e44d281f",
-      "changelog": {
-        "ar": "النسخة الشاملة لأندرويد Space Browser v2.7.0.",
-        "en": "Universal Android edition of Space Browser v2.7.0."
       },
       "channel": "stable",
       "status": "archived",
