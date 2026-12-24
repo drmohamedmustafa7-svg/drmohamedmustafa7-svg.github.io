@@ -6,16 +6,16 @@
   "route": "./space-browser.html",
   "legacyRoutes": [],
   "tagline": {
-    "ar": "تصفح سريع، هادئ، ومشفّر بين الكمبيوتر والموبايل",
-    "en": "Fast, calm, encrypted browsing across PC and Android"
+    "ar": "تصفح سريع، هادئ وبلا إعلانات — مع مزامنة مشفّرة بين الكمبيوتر والموبايل",
+    "en": "Fast, calm, ad-free browsing — with encrypted sync between PC and Android"
   },
   "shortDescription": {
-    "ar": "استعد هدوء تصفحك وسرعة جهازك — خصوصية كاملة بدون إعلانات أو تتبع، مع مزامنة آمنة بين الكمبيوتر والموبايل.",
-    "en": "Reclaim calm, fast browsing — true privacy with zero ads or tracking, plus encrypted sync between PC and phone."
+    "ar": "ودّع الإعلانات المزعجة والتتبع واستعد سرعة تصفحك وخصوصيتك الكاملة، مع خزنة كلمات مرور ومزامنة آمنة بين كل أجهزتك.",
+    "en": "Leave intrusive ads and tracking behind — enjoy clean speed, an encrypted password vault, and E2EE sync across your devices."
   },
   "longDescription": {
-    "ar": "متصفح صُمم ليحمي وقتك وتركيزك وخصوصيتك — يفتح المواقع بسرعة بدون إعلانات مزعجة، ينظّم حساباتك وملفاتك بذكاء، ويتكامل مع موبايلك ومشغل Star Player ومدير التحميل.",
-    "en": "Built to protect your time, focus, and privacy — loads pages fast without distracting ads, organizes your accounts effortlessly, and connects seamlessly with Star Player and Magic Download."
+    "ar": "متصفح صُمم ليحمي وقتك وتركيزك وخصوصيتك — يفتح المواقع بسرعة بدون إعلانات مزعجة، ينظّم حساباتك وملفاتك بذكاء، ويتكامل بضغطة واحدة مع Star Player و Magic Download Manager.",
+    "en": "Built to protect your time, focus, and privacy — loads pages fast without distracting ads, organizes your accounts effortlessly, and connects seamlessly with Star Player and Magic Download Manager."
   },
   "category": {
     "ar": "التصفح والخصوصية",
@@ -29,45 +29,53 @@
     "logo": "./assets/space-logo.png",
     "favicon": "./assets/space-logo.png",
     "heroImage": "./assets/screens/space-pc-1.png",
+    "heroImageByTheme": {
+      "dark": "./assets/screens/space-pc-1.png",
+      "light": "./assets/screens/space-pc-2.png"
+    },
     "screenshots": [
       {
         "src": "./assets/screens/space-pc-1.png",
         "platform": "windows",
         "group": "desktop",
-        "alt": "Space Browser Main UI",
+        "theme": "dark",
+        "alt": "Space Browser New Tab — Dark Mode",
         "caption": {
-          "ar": "واجهة هادئة ومريحة تركز على المحتوى فقط مع حماية مفعّلة",
-          "en": "Calm, uncluttered interface focused purely on content with protection active"
-        }
-      },
-      {
-        "src": "./assets/screens/space-pc-2.png",
-        "platform": "windows",
-        "group": "desktop",
-        "alt": "Space Browser Privacy Controls",
-        "caption": {
-          "ar": "تحكم بسيط وواضح في خصوصيتك وتوفير استهلاك الجهاز",
-          "en": "Clear, simple controls over privacy and device performance"
-        }
-      },
-      {
-        "src": "./assets/screens/space-pc-3.png",
-        "platform": "windows",
-        "group": "desktop",
-        "alt": "Space Browser Vault and Sync",
-        "caption": {
-          "ar": "أمان كلمات مرورك ونقل بياناتك بين أجهزتك بدون وسطاء",
-          "en": "Your passwords and cross-device sync locked down with zero middlemen"
+          "ar": "الواجهة الرئيسية في الوضع الداكن: سرعة وهدوء مع درع Space Shield وحساب البيانات الموفّرة",
+          "en": "New Tab in Dark Mode: calm, uncluttered speed with Space Shield and live data savings"
         }
       },
       {
         "src": "./assets/screens/space-mobile-1.jpg",
         "platform": "android",
         "group": "mobile",
-        "alt": "Space Browser Android UI",
+        "theme": "dark",
+        "alt": "Space Browser Android UI — Dark Mode",
         "caption": {
-          "ar": "نسخة الموبايل: تصفح نظيف بلا إعلانات وزر مباشر للتشغيل في Star Player",
-          "en": "Android edition: clean ad-free browsing with direct Play in Star Player pill"
+          "ar": "نسخة الموبايل في الوضع الداكن: تصفح نظيف بلا إعلانات وزر مباشر للتشغيل في Star Player",
+          "en": "Android edition in Dark Mode: clean ad-free browsing with direct Play in Star Player pill"
+        }
+      },
+      {
+        "src": "./assets/screens/space-pc-2.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "alt": "Space Browser Settings — Frost Light Mode",
+        "caption": {
+          "ar": "إعدادات المتصفح في الوضع الفاتح (Frost Light): تحكم بسيط وواضح في الثيم واللغة والخصوصية",
+          "en": "Settings in Frost Light Mode: clear, effortless control over theme, language & privacy"
+        }
+      },
+      {
+        "src": "./assets/screens/space-pc-3.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "alt": "Space Sync E2EE — Frost Light Mode",
+        "caption": {
+          "ar": "المزامنة المشفّرة في الوضع الفاتح: اربط أجهزتك بعبارتك السرية وحدك بدون وسطاء",
+          "en": "Encrypted E2EE Sync in Frost Light Mode: link your devices with your own secret phrase"
         }
       }
     ]
@@ -76,15 +84,15 @@
     "theme": "dark",
     "layoutStyle": "deep-space-precision",
     "palette": {
-      "bg": "#07111D",
-      "surface": "#0F1D2E",
+      "bg": "#060E1A",
+      "surface": "#0E1C2E",
       "text": "#F0F6FC",
       "muted": "#94A3B8",
       "primary": "#38BDF8",
       "secondary": "#14B8A6"
     },
     "accent": "#38BDF8",
-    "surface": "#0F1D2E",
+    "surface": "#0E1C2E",
     "pageCss": "./pages/space-browser/page.css",
     "pageJs": "./pages/space-browser/page.js"
   },
@@ -108,21 +116,21 @@
       "platform": "windows",
       "name": { "ar": "مثبّت ويندوز (Setup.exe)", "en": "Windows PC Setup (EXE)" },
       "subtitle": {
-        "ar": "التجربة الكاملة لسطح المكتب — سرعة عالية، تنظيم للمهام، وتكامل مباشر مع Star Player و Magic Download.",
-        "en": "The complete desktop experience — fast performance, organized workflows, and 1-click Star Player & MDM handoff."
+        "ar": "الأفضل لأغلب الأجهزة — التجربة الكاملة مع التحديث التلقائي وتكامل Star Player و MDM.",
+        "en": "Best for most PCs — full desktop experience with auto-update and Star Player & MDM handoff."
       },
       "recommended": true,
       "packageType": "installer-exe",
       "architecture": "x64",
-      "badge": { "ar": "موصى به للكمبيوتر", "en": "Recommended" }
+      "badge": { "ar": "الأفضل لأغلب الأجهزة", "en": "Recommended" }
     },
     {
       "id": "windows-portable",
       "platform": "windows",
       "name": { "ar": "النسخة المحمولة للكمبيوتر (Portable ZIP)", "en": "Portable Windows Edition (ZIP)" },
       "subtitle": {
-        "ar": "احمل متصفحك وإعداداتك في فلاشة وشغّله على أي جهاز ويندوز فوراً بدون تثبيت أو ترك أثر.",
-        "en": "Carry your browser on a USB drive and launch anywhere on Windows without installing or leaving traces."
+        "ar": "احمل متصفحك وإعداداتك في فلاشة وشغّله على أي جهاز ويندوز فوراً بدون تثبيت.",
+        "en": "Carry your browser on a USB drive and launch anywhere on Windows without installing."
       },
       "recommended": false,
       "packageType": "portable-zip",
@@ -134,8 +142,8 @@
       "platform": "android",
       "name": { "ar": "للهواتف الحديثة (ARM64 APK)", "en": "Modern Phones (ARM64 APK)" },
       "subtitle": {
-        "ar": "تطبيق الأندرويد المخصّص للهواتف الحديثة بأعلى أداء وأقل استهلاك للمساحة والبطارية مع دعم الإضافات الحقيقية.",
-        "en": "Optimized Android edition for modern phones delivering top speed, lower download size, and full live extensions."
+        "ar": "أعلى أداء وأصغر حجم مع دعم كامل للإضافات الحقيقية على هواتف الأندرويد الحديثة.",
+        "en": "Top speed and smaller download size with full live extensions for modern Android phones."
       },
       "recommended": true,
       "packageType": "apk",
@@ -147,13 +155,13 @@
       "platform": "android",
       "name": { "ar": "جميع الهواتف والتابلت (Universal APK)", "en": "All Phones & Tablets (Universal APK)" },
       "subtitle": {
-        "ar": "النسخة الشاملة التي تعمل على جميع الهواتف والأجهزة اللوحية (التابلت) وجميع المعالجات بدون استثناء.",
-        "en": "Universal Android build compatible with all other phones, tablets, and architectures without exception."
+        "ar": "النسخة الشاملة التي تعمل على جميع الهواتف والأجهزة اللوحية وجميع المعالجات بدون استثناء.",
+        "en": "Universal Android build compatible with all other phones, tablets, and architectures."
       },
       "recommended": false,
       "packageType": "apk",
       "architecture": "universal",
-      "badge": { "ar": "شامل", "en": "Universal" }
+      "badge": { "ar": "توافق شامل", "en": "Universal" }
     }
   ],
   "highlights": [
@@ -272,8 +280,8 @@
     {
       "question": { "ar": "لماذا يظهر إصدار Windows (v3.0.0) أعلى من Android (v2.8.1)؟", "en": "Why is Windows on v3.0.0 while Android is on v2.8.1?" },
       "answer": {
-        "ar": "لكل منصة دورة إصدار مستقلة. حزم Android v3.0.0 لم تُرفع بعد على GitHub Releases، لذلك يعرض الموقع أحدث إصدار موثّق وشغّال فعلياً لكل منصة بدقة دون أي روابط معطوبة.",
-        "en": "Each platform ships independently. Android v3.0.0 APKs are not yet uploaded to GitHub Releases, so the site accurately serves the latest verified working build per platform with zero broken links."
+        "ar": "لكل منصة دورة إصدار مستقلة. حزم Android v3.0.0 لم تُرفع بعد، لذلك يعرض الموقع أحدث إصدار موثّق وشغّال فعلياً لكل منصة بدقة دون أي روابط معطوبة.",
+        "en": "Each platform ships independently. Android v3.0.0 APKs are not yet uploaded, so the site accurately serves the latest verified working build per platform."
       }
     }
   ],

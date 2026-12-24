@@ -10,12 +10,12 @@
     "en": "Cinema, audio, and radio unified across every screen"
   },
   "shortDescription": {
-    "ar": "مشاهدة واستماع مريح لكل محتواك في مكان واحد — على الكمبيوتر والموبايل والشاشات والسيارة بدون تقطيع.",
-    "en": "Comfortable viewing and listening for all your media in one place — on PC, phones, smart TVs, and cars."
+    "ar": "مشاهدة واستماع مريح لكل محتواك في مكان واحد — على الكمبيوتر والموبايل والشاشات والسيارة بدون تقطيع وبلا برامج إضافية.",
+    "en": "Comfortable viewing and listening for all your media in one place — on PC, phones, smart TVs, and cars with zero extra codecs."
   },
   "longDescription": {
-    "ar": "تجربة مشاهدة واستماع مريحة تجمع لك الفيديو والصوتيات والراديو والقنوات في تطبيق واحد على الكمبيوتر والموبايل والشاشة والسيارة — مع حفظ بياناتك وتحديث تلقائي مستمر.",
-    "en": "A comfortable viewing and listening hub uniting video, audio, radio, and playlists across Windows PC, Android phones, Smart TVs, and cars — with unified backups and automatic updates."
+    "ar": "تجربة مشاهدة واستماع مريحة تجمع لك الفيديو والصوتيات والراديو والقنوات في تطبيق واحد على الكمبيوتر والموبايل والشاشة والسيارة — مع وضعَي Midnight Dark و Arctic Light، وحفظ بياناتك وتحديث تلقائي مستمر.",
+    "en": "A comfortable viewing and listening hub uniting video, audio, radio, and playlists across Windows PC, Android phones, Smart TVs, and cars — with Midnight Dark & Arctic Light themes, unified backups, and automatic updates."
   },
   "category": {
     "ar": "الوسائط والترفيه",
@@ -29,41 +29,60 @@
     "logo": "./assets/star-logo.png",
     "favicon": "./assets/star-logo.png",
     "heroImage": "./assets/screens/star-pc-1.png",
+    "heroImageByTheme": {
+      "dark": "./assets/screens/star-pc-1.png",
+      "light": "./assets/screens/star-pc-light-1.png"
+    },
     "screenshots": [
       {
         "src": "./assets/screens/star-pc-1.png",
         "platform": "windows",
         "group": "desktop",
-        "alt": "Star Player Desktop Main UI",
+        "theme": "dark",
+        "alt": "Star Player Desktop Main UI — Midnight Dark",
         "caption": {
-          "ar": "مشاهدة سينمائية سلسة وتحكم كامل بلمسة واحدة على الكمبيوتر",
-          "en": "Smooth cinema-grade playback and 1-click controls on Windows PC"
+          "ar": "الواجهة الرئيسية في الوضع الداكن (Midnight): مشاهدة سينمائية سلسة وتحكم كامل بلمسة واحدة",
+          "en": "Main UI in Midnight Dark: smooth cinema-grade playback and 1-click controls on Windows PC"
         }
       },
       {
         "src": "./assets/screens/star-pc-2.png",
         "platform": "windows",
         "group": "desktop",
-        "alt": "Star Player Desktop Radio Library",
+        "theme": "dark",
+        "alt": "Star Player Desktop Radio Library — Dark",
         "caption": {
-          "ar": "اكتشف قنوات الراديو والمحتوى الصوتي المفضل بسهولة",
-          "en": "Discover favorite radio stations and audio channels effortlessly"
+          "ar": "مكتبة الراديو والصوتيات في الوضع الداكن: اكتشف قنواتك المفضلة بسهولة",
+          "en": "Radio & audio library in Dark Mode: discover favorite stations effortlessly"
         }
       },
       {
         "src": "./assets/screens/star-pc-3.png",
         "platform": "windows",
         "group": "desktop",
-        "alt": "Star Player Desktop Offline Downloads",
+        "theme": "dark",
+        "alt": "Star Player Desktop Offline Downloads — Dark",
         "caption": {
           "ar": "استمتع بملفاتك المحفوظة في أي وقت بدون إنترنت",
           "en": "Enjoy your saved files anytime, even offline"
         }
       },
       {
+        "src": "./assets/screens/star-pc-light-1.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "alt": "Star Player Desktop Main UI — Arctic Light",
+        "caption": {
+          "ar": "الواجهة الرئيسية في الوضع الفاتح (Arctic Light): نقاء بصري وأزرار واضحة للعمل النهاري",
+          "en": "Main UI in Arctic Light: crisp daylight clarity with bold, accessible controls"
+        }
+      },
+      {
         "src": "./assets/screens/star-mobile-1.jpg",
         "platform": "android",
         "group": "mobile",
+        "theme": "dark",
         "alt": "Star Player Mobile Video Library",
         "caption": {
           "ar": "وصول سريع لمكتبتك ومشاهدة مريحة للعين بواجهة داكنة",
@@ -74,6 +93,7 @@
         "src": "./assets/screens/star-mobile-2.jpg",
         "platform": "android",
         "group": "mobile",
+        "theme": "dark",
         "alt": "Star Player Mobile Audio & EQ",
         "caption": {
           "ar": "صوت نقي وتخصيص كامل للراديو والموسيقى في جيبك",
@@ -84,6 +104,7 @@
         "src": "./assets/screens/star-mobile-3.jpg",
         "platform": "android",
         "group": "mobile",
+        "theme": "any",
         "alt": "Star Player Phone and Android TV",
         "caption": {
           "ar": "نفس التجربة المألوفة على هاتفك وتلفازك وفي سيارتك",
@@ -94,6 +115,7 @@
         "src": "./assets/screens/star-android-1.jpg",
         "platform": "android",
         "group": "android-ui",
+        "theme": "dark",
         "alt": "Star Player Android App Screen 1",
         "caption": {
           "ar": "واجهة تشغيل المحتوى على أندرويد بوضوح واستجابة فورية",
@@ -104,6 +126,7 @@
         "src": "./assets/screens/star-android-2.jpg",
         "platform": "android",
         "group": "android-ui",
+        "theme": "dark",
         "alt": "Star Player Android App Screen 2",
         "caption": {
           "ar": "تنظيم القوائم والمفضلات والتنقل السلس بين الأقسام",
@@ -114,6 +137,7 @@
         "src": "./assets/screens/star-android-3.jpg",
         "platform": "android",
         "group": "android-ui",
+        "theme": "dark",
         "alt": "Star Player Android App Screen 3",
         "caption": {
           "ar": "دعم كامل للشاشات الكبيرة والريموت ووضع السيارة",
@@ -126,15 +150,15 @@
     "theme": "dark",
     "layoutStyle": "cinema-dark-room",
     "palette": {
-      "bg": "#0E1014",
-      "surface": "#161920",
+      "bg": "#0C0B0B",
+      "surface": "#151416",
       "text": "#F4F5F7",
       "muted": "#9CA3AF",
       "primary": "#E5A93B",
-      "secondary": "#D94848"
+      "secondary": "#E05252"
     },
     "accent": "#E5A93B",
-    "surface": "#161920",
+    "surface": "#151416",
     "pageCss": "./pages/star-player/page.css",
     "pageJs": "./pages/star-player/page.js"
   },
@@ -158,13 +182,13 @@
       "platform": "windows",
       "name": { "ar": "مثبّت ويندوز (Setup.exe)", "en": "Windows Installer (Setup.exe)" },
       "subtitle": {
-        "ar": "تثبيت رسمي على ويندوز 10 و11 مع محرك libmpv والتحديث التلقائي المدمج.",
-        "en": "Official Windows 10 & 11 installer with bundled libmpv engine and built-in auto-updater."
+        "ar": "الأفضل لأغلب أجهزة الكمبيوتر — تثبيت رسمي مع libmpv والتحديث التلقائي.",
+        "en": "Best for most PCs — official installer with bundled libmpv and auto-updater."
       },
       "recommended": true,
       "packageType": "installer-exe",
       "architecture": "x64",
-      "badge": { "ar": "موصى به للكمبيوتر", "en": "Recommended for PC" }
+      "badge": { "ar": "الأفضل لأغلب الأجهزة", "en": "Recommended" }
     },
     {
       "id": "windows-portable",
@@ -185,7 +209,7 @@
       "name": { "ar": "للهواتف الحديثة (ARM64 APK)", "en": "Modern Phones (ARM64 APK)" },
       "subtitle": {
         "ar": "حجم أصغر وتشغيل أسرع مُحسَّن لأغلب هواتف الأندرويد الحديثة مع كامل المميزات.",
-        "en": "Smaller footprint and faster launch optimized for most modern 64-bit Android phones with full features."
+        "en": "Smaller footprint and faster launch optimized for most modern 64-bit Android phones."
       },
       "recommended": true,
       "packageType": "apk",

@@ -6,16 +6,16 @@
   "route": "./magic-download-manager.html",
   "legacyRoutes": ["./mdm.html"],
   "tagline": {
-    "ar": "أقصى سرعة لخط الإنترنت مع استكمال ذكي والتقاط فوري للفيديوهات",
-    "en": "Full line speed with resilient resume and 1-click video capture"
+    "ar": "أقصى سرعة لخط الإنترنت — استكمال تلقائي والتقاط فوري للفيديوهات",
+    "en": "Full line speed — resilient resume and 1-click web video capture"
   },
   "shortDescription": {
-    "ar": "اختصر وقت الانتظار وحمّل ملفاتك وفيديوهاتك بأقصى سرعة خطك — بدون انقطاع أو ضياع ما تم تحميله.",
-    "en": "Cut waiting time and download files and web videos at your line's full speed — with automatic resume."
+    "ar": "اختصر وقت الانتظار وحمّل ملفاتك وفيديوهاتك بأقصى سرعة خطك في ~5 MB ذاكرة فقط — مع استكمال فوري عند انقطاع الشبكة.",
+    "en": "Cut waiting time and capture files and videos at full speed using ~5 MB RAM — with instant resume after drops."
   },
   "longDescription": {
-    "ar": "استفد من كامل سرعة الإنترنت لديك وحمّل ملفاتك وفيديوهاتك في وقت أقل وبأعلى استقرار — مع استكمال تلقائي عند انقطاع الشبكة.",
-    "en": "Get the full speed of your internet connection and finish files and videos faster with rock-solid stability — plus automatic resume after drops."
+    "ar": "استفد من كامل سرعة الإنترنت لديك وحمّل ملفاتك وفيديوهاتك في وقت أقل وبأعلى استقرار — مع 11 ثيماً فاتحاً وداكناً، و7 أنماط أيقونات، واستكمال تلقائي عند انقطاع الشبكة.",
+    "en": "Unlock your connection's full speed with rock-solid stability — featuring 11 light & dark themes, 7 icon styles, browser video capture, and automatic resume after network drops."
   },
   "category": {
     "ar": "إدارة التحميلات والأداء",
@@ -28,46 +28,54 @@
   "assets": {
     "logo": "./assets/mdm-logo.png",
     "favicon": "./assets/mdm-icon.ico",
-    "heroImage": "./assets/screens/mdm-hero.png",
+    "heroImage": "./assets/screens/mdm-1.png",
+    "heroImageByTheme": {
+      "dark": "./assets/screens/mdm-1.png",
+      "light": "./assets/screens/mdm-3.png"
+    },
     "screenshots": [
-      {
-        "src": "./assets/screens/mdm-hero.png",
-        "platform": "windows",
-        "group": "desktop",
-        "alt": "Magic Download Manager Hero View",
-        "caption": {
-          "ar": "لوحة التحميل الرئيسية بتصميم واضح وسرعة استجابة فائقة",
-          "en": "Clean primary download manager view built for speed"
-        }
-      },
       {
         "src": "./assets/screens/mdm-1.png",
         "platform": "windows",
         "group": "desktop",
-        "alt": "MDM Dark UI",
+        "theme": "dark",
+        "alt": "Magic Download Manager Main UI — Dark Mode",
         "caption": {
-          "ar": "تابع كل تحميلاتك ونظّم ملفاتك في مجلدات واضحة تلقائياً",
-          "en": "Track every download and keep files neatly sorted in folders automatically"
+          "ar": "الواجهة الرئيسية في الوضع الداكن: تابع كل تحميلاتك ونظّم ملفاتك في مجلدات واضحة تلقائياً",
+          "en": "Main UI in Dark Mode: track every download and keep files neatly sorted automatically"
         }
       },
       {
-        "src": "./assets/screens/mdm-2.png",
+        "src": "./assets/screens/mdm-hero.png",
         "platform": "windows",
         "group": "desktop",
-        "alt": "MDM Details Progress",
+        "theme": "dark",
+        "alt": "Magic Download Manager Showcase Overview",
         "caption": {
-          "ar": "راقب السرعة الفعلية واستمتع بتحميل أسرع وأكثر ثباتاً",
-          "en": "Monitor live speeds and enjoy noticeably faster, steadier downloads"
+          "ar": "نظرة شاملة: استهلاك ~5 MB RAM فقط، 128 قناة تحميل، و11 ثيماً فاتحاً وداكناً",
+          "en": "Overview: ~5 MB RAM footprint, 128 download threads, and 11 light & dark themes"
         }
       },
       {
         "src": "./assets/screens/mdm-3.png",
         "platform": "windows",
         "group": "desktop",
-        "alt": "MDM Browser Integration",
+        "theme": "light",
+        "alt": "Magic Download Manager Arabic Main UI — Light Mode",
         "caption": {
-          "ar": "التقط الفيديوهات من متصفحك بضغطة واحدة واحفظها بجودتها",
-          "en": "Catch web videos in one click and save them in full quality"
+          "ar": "الواجهة العربية في الوضع الفاتح: وضوح تام وتنظيم احترافي للتحميلات والتصنيفات",
+          "en": "Arabic main UI in Light Mode: crystal clarity with organized queues and categories"
+        }
+      },
+      {
+        "src": "./assets/screens/mdm-2.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "alt": "Magic Download Manager Live Progress — Light Mode",
+        "caption": {
+          "ar": "نافذة تفاصيل التحميل في الوضع الفاتح: راقب السرعة الفعلية وتقدم كل اتصال لحظياً",
+          "en": "Download progress window in Light Mode: monitor live speed and per-connection chunks"
         }
       }
     ]
@@ -76,15 +84,15 @@
     "theme": "dark",
     "layoutStyle": "industrial-velocity",
     "palette": {
-      "bg": "#0B1215",
-      "surface": "#121D22",
+      "bg": "#091114",
+      "surface": "#111C21",
       "text": "#F1F5F9",
       "muted": "#94A3B8",
       "primary": "#10B981",
       "secondary": "#F59E0B"
     },
     "accent": "#10B981",
-    "surface": "#121D22",
+    "surface": "#111C21",
     "pageCss": "./pages/magic-download-manager/page.css",
     "pageJs": "./pages/magic-download-manager/page.js"
   },
@@ -102,13 +110,13 @@
       "platform": "windows",
       "name": { "ar": "النسخة الكاملة (Full Setup)", "en": "Full Setup Edition" },
       "subtitle": {
-        "ar": "جاهزة بكل أدوات تحميل الفيديوهات من المواقع ودمج الصوت عالي الجودة مع التحديث التلقائي وتكامل المتصفحات.",
-        "en": "Complete installer with all web-video capture and audio-merging tools, browser integration, and auto-updater."
+        "ar": "الأفضل لأغلب الأجهزة — شاملة أدوات تحميل الفيديوهات ودمج الصوت وتكامل المتصفحات والتحديث التلقائي.",
+        "en": "Best for most PCs — includes web-video capture, audio merging, browser integration & auto-updater."
       },
       "recommended": true,
       "packageType": "installer-exe",
       "architecture": "x64",
-      "badge": { "ar": "موصى به", "en": "Recommended" },
+      "badge": { "ar": "الأفضل لأغلب الأجهزة", "en": "Recommended" },
       "highlights": {
         "ar": ["تحميل ملفات بأقصى سرعة + استكمال تلقائي", "أدوات تحميل ودمج الفيديوهات مدمجة", "تكامل مباشر مع المتصفحات وتحديث تلقائي"],
         "en": ["Full-speed segmented downloads + resume", "Web-video & audio-merge tools included", "Browser integration & built-in auto-update"]
@@ -152,7 +160,7 @@
   "highlights": [
     { "ar": "أنهِ تحميلاتك الكبيرة بسرعة مضاعفة واستكمل من حيث توقفت", "en": "Finish large downloads much faster and resume after drops" },
     { "ar": "احفظ فيديوهات الإنترنت بجودتها الكاملة بضغطة واحدة", "en": "Save web videos in full quality with a single click" },
-    { "ar": "خفيف على جهازك ويوفر مواردك أثناء العمل والألعاب", "en": "Stays ultra-light so your PC never slows down" }
+    { "ar": "خفيف للغاية (~5 MB RAM) ولا يبطئ جهازك أبداً", "en": "Ultra-light (~5 MB RAM) so your PC never slows down" }
   ],
   "features": [
     {

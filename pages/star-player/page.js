@@ -1,5 +1,23 @@
-import { initShell, getLang, onLangChange, bindCopyButtons, openLightbox, renderRelatedProductsHtml } from "../../shared/shell.js";
-import { loadProductBundle, loadActiveEcosystemBundles, t, escapeHtml, getLatestReleasesByPlatform } from "../../shared/data-loader.js";
+import {
+  initShell,
+  getLang,
+  onLangChange,
+  getTheme,
+  onThemeChange,
+  bindCopyButtons,
+  openLightbox,
+  renderDeviceFrame,
+  renderVerifyDetails,
+  renderRelatedProductsHtml,
+} from "../../shared/shell.js";
+import {
+  loadProductBundle,
+  loadActiveEcosystemBundles,
+  t,
+  escapeHtml,
+  getLatestReleasesByPlatform,
+  getHeroImageForTheme,
+} from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "star-player";
 
@@ -23,14 +41,17 @@ async function boot() {
 
   function render() {
     const lang = getLang();
+    const theme = getTheme();
     const isAr = lang === "ar";
     document.title = `${product.name} — ${t(product.tagline, lang)} | DMM`;
 
     const groups = getLatestReleasesByPlatform(product, releases);
     const archived = (releases.releases || []).filter((r) => r.status !== "current");
     const shots = product.assets.screenshots || [];
-    const visibleShots = shots.filter((s) => s.group === activeGalleryGroup);
+    const heroSrc = getHeroImageForTheme(product, theme);
+    const latestVer = groups.flatMap((g) => g.items).find((i) => i.release)?.release?.version || "—";
 
+    const tabShots = shots.filter((s) => s.group === activeGalleryGroup);
     const galleryTabs = [
       { id: "desktop", label: isAr ? "كمبيوتر (Windows)" : "Desktop (Windows)" },
       { id: "mobile", label: isAr ? "الموبايل والشاشات" : "Mobile & TV" },
@@ -46,42 +67,44 @@ async function boot() {
         </nav>
 
         <section class="sp-hero">
-          <div class="sp-hero-layout">
-            <div class="sp-hero-top">
-              <div class="sp-brand-lockup">
+          <div class="sp-hero-grid">
+            <div>
+              <div class="sp-identity">
                 <img class="sp-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
                 <div>
                   <span class="sp-kicker">${escapeHtml(t(product.category, lang))}</span>
                   <h1>${escapeHtml(product.name)}</h1>
-                  <p class="sp-subtitle">${escapeHtml(t(product.longDescription, lang))}</p>
                 </div>
               </div>
+              <p class="sp-subtitle">${escapeHtml(t(product.longDescription, lang))}</p>
+              <ul class="sp-bullet-list">
+                ${(product.highlights || []).map((h) => `<li>${escapeHtml(t(h, lang))}</li>`).join("")}
+              </ul>
               <div class="sp-cta-group">
                 <a class="sp-btn sp-btn-gold" href="#downloads">${isAr ? "مركز التحميل" : "Download Center"}</a>
                 <a class="sp-btn sp-btn-outline" href="#gallery">${isAr ? "معرض الصور" : "Screenshots"}</a>
               </div>
             </div>
 
-            ${product.assets.heroImage ? `
-              <div class="sp-stage" id="spHeroStage" role="button" tabindex="0">
-                <img src="${escapeHtml(product.assets.heroImage)}" alt="Star Player Widescreen Preview" />
-                <div class="sp-stage-bar">
-                  <span>${escapeHtml(t(product.tagline, lang))}</span>
-                  <span>${isAr ? "اضغط لتكبير المعاينة" : "Click to enlarge"}</span>
-                </div>
-              </div>
-            ` : ""}
-
-            <div class="sp-highlights">
-              ${(product.highlights || []).map((h) => `<div class="sp-highlight">${escapeHtml(t(h, lang))}</div>`).join("")}
-            </div>
+            ${heroSrc ? `
+              <div class="sp-hero-stage" id="spHeroStage" role="button" tabindex="0">
+                ${renderDeviceFrame({
+                  title: `Star Player — ${theme === "light" ? "Arctic Light" : "Midnight Dark"}`,
+                  badge: `v${latestVer}`,
+                  src: heroSrc,
+                  alt: `Star Player ${theme} preview`,
+                  aspectClass: "sp-stage-aspect",
+                })}
+              </div>` : ""}
           </div>
         </section>
 
         <section id="downloads" class="sp-section">
           <div class="sp-section-head">
-            <h2>${isAr ? "مركز التحميل والإصدارات" : "Download Center & Editions"}</h2>
-            <p>${isAr ? "تُعرض جميع الحزم والنسخ المتاحة تلقائياً حسب المنصة مع بصمات SHA-256 الموثّقة." : "Every available package is listed dynamically by platform with verified SHA-256 checksums."}</p>
+            <div>
+              <h2>${isAr ? "مركز التحميل والإصدارات" : "Download Center & Editions"}</h2>
+              <p>${isAr ? "تُعرض جميع الحزم والنسخ المتاحة حسب المنصة — اختر الأنسب لجهازك وحمّل مباشرة." : "Every available package is organized by platform with direct verified downloads."}</p>
+            </div>
           </div>
 
           ${groups.map(({ platform, items }) => `
@@ -110,12 +133,7 @@ async function boot() {
                         <a class="sp-btn ${edition.recommended ? "sp-btn-gold" : "sp-btn-outline"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
                           ${isAr ? "تحميل مباشر" : "Download"} (${escapeHtml(release.fileSizeLabel)})
                         </a>
-                        ${release.sha256 ? `
-                          <div class="shell-hash-row">
-                            <code class="shell-hash-code">SHA-256: ${escapeHtml(release.sha256)}</code>
-                            <button type="button" class="shell-copy-btn" data-copy-value="${escapeHtml(release.sha256)}">${isAr ? "نسخ" : "Copy"}</button>
-                          </div>
-                        ` : ""}
+                        ${renderVerifyDetails(release.sha256, lang)}
                       </div>
                     ` : ""}
                   </article>
@@ -127,8 +145,10 @@ async function boot() {
 
         <section id="gallery" class="sp-section">
           <div class="sp-section-head">
-            <h2>${isAr ? "لقطات واقعية من داخل البرنامج" : "Real Screenshots & Previews"}</h2>
-            <p>${isAr ? "اختر المنصة وتصفح الصور بالحجم الكامل." : "Switch platforms and click any screenshot to inspect full size."}</p>
+            <div>
+              <h2>${isAr ? "لقطات واقعية من داخل البرنامج" : "Real Screenshots & Previews"}</h2>
+              <p>${isAr ? "اختر المنصة وتصفح الصور بالحجم الكامل." : "Switch platforms and click any screenshot to inspect full size."}</p>
+            </div>
           </div>
           <div class="sp-tabs" role="tablist">
             ${galleryTabs.map((tab) => `
@@ -136,10 +156,16 @@ async function boot() {
             `).join("")}
           </div>
           <div class="sp-gallery-grid">
-            ${visibleShots.map((s, idx) => `
+            ${tabShots.map((s, idx) => `
               <button type="button" class="sp-shot-btn" data-shot-idx="${idx}">
-                <div class="sp-shot-thumb"><img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.alt)}" loading="lazy" /></div>
-                <div class="sp-shot-cap">${escapeHtml(t(s.caption, lang))}</div>
+                ${renderDeviceFrame({
+                  title: s.theme === "light" ? "Star Player · Arctic Light" : "Star Player · Dark",
+                  badge: s.platform === "windows" ? "Windows" : "Android",
+                  src: s.src,
+                  alt: s.alt,
+                  aspectClass: "sp-shot-thumb-aspect",
+                })}
+                <span class="sp-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
               </button>
             `).join("")}
           </div>
@@ -147,7 +173,7 @@ async function boot() {
 
         <section class="sp-section">
           <div class="sp-section-head">
-            <h2>${isAr ? "لماذا يفضل المستخدمون Star Player؟" : "Why Users Love Star Player"}</h2>
+            <div><h2>${isAr ? "لماذا يفضل المستخدمون Star Player؟" : "Why Users Love Star Player"}</h2></div>
           </div>
           <div class="sp-features-grid">
             ${(product.features || []).map((f) => `
@@ -162,7 +188,7 @@ async function boot() {
 
         <section class="sp-section">
           <div class="sp-section-head">
-            <h2>${isAr ? "أهم اختصارات لوحة المفاتيح (الكمبيوتر)" : "Essential Keyboard Shortcuts (Windows PC)"}</h2>
+            <div><h2>${isAr ? "أهم اختصارات لوحة المفاتيح (الكمبيوتر)" : "Essential Keyboard Shortcuts (Windows PC)"}</h2></div>
           </div>
           <div class="sp-shortcuts-grid">
             ${(product.shortcuts || []).map((sc) => `
@@ -176,7 +202,7 @@ async function boot() {
 
         <section class="sp-section">
           <div class="sp-section-head">
-            <h2>${isAr ? "ابدأ في دقيقة واحدة" : "Get Started in a Minute"}</h2>
+            <div><h2>${isAr ? "ابدأ في دقيقة واحدة" : "Get Started in a Minute"}</h2></div>
           </div>
           <div class="sp-guide-grid">
             ${(product.guideSteps || []).map((st, i) => `
@@ -191,7 +217,7 @@ async function boot() {
 
         <section class="sp-section">
           <div class="sp-section-head">
-            <h2>${isAr ? "الأسئلة الشائعة" : "Frequently Asked Questions"}</h2>
+            <div><h2>${isAr ? "الأسئلة الشائعة" : "Frequently Asked Questions"}</h2></div>
           </div>
           <div class="sp-faq-list">
             ${(product.faqs || []).map((fq, idx) => `
@@ -239,7 +265,7 @@ async function boot() {
 
         <section class="sp-section">
           <div class="sp-section-head">
-            <h2>${isAr ? "استكشف تطبيقات أخرى في المنظومة" : "More Applications in the Ecosystem"}</h2>
+            <div><h2>${isAr ? "اكتشف باقي برامج DMM" : "Explore More DMM Software"}</h2></div>
           </div>
           ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
         </section>
@@ -255,21 +281,26 @@ async function boot() {
       });
     });
 
-    const lbItems = visibleShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
+    const lbItems = tabShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
     root.querySelectorAll("[data-shot-idx]").forEach((btn) => {
       btn.addEventListener("click", () => openLightbox(lbItems, Number(btn.dataset.shotIdx)));
     });
 
     const stage = root.querySelector("#spHeroStage");
     if (stage) {
-      const openHero = () => openLightbox(shots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) })), 0);
-      stage.addEventListener("click", openHero);
-      stage.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openHero(); } });
+      const openAll = () => {
+        const allLb = shots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
+        const start = Math.max(0, shots.findIndex((s) => s.src === heroSrc));
+        openLightbox(allLb, start);
+      };
+      stage.addEventListener("click", openAll);
+      stage.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openAll(); } });
     }
   }
 
   render();
   onLangChange(render);
+  onThemeChange(render);
 }
 
 boot();

@@ -1,21 +1,25 @@
 /**
- * Shared Ecosystem Shell: dynamic navigation from PRODUCT_REGISTRY.json,
+ * Shared Ecosystem Shell: unified Light/Dark theme state, dynamic nav from registry,
  * bilingual AR/EN (RTL/LTR) switcher, clipboard copy, toast, and lightbox.
  */
 import { loadRegistry, t, escapeHtml } from "./data-loader.js";
 
 const LANG_KEY = "dmm_lang";
-const listeners = new Set();
+const THEME_KEY = "dmm_theme";
+
+const langListeners = new Set();
+const themeListeners = new Set();
 
 let currentLang = localStorage.getItem(LANG_KEY) === "en" ? "en" : "ar";
+let currentTheme = localStorage.getItem(THEME_KEY) === "light" ? "light" : "dark";
 
 export function getLang() {
   return currentLang;
 }
 
 export function onLangChange(fn) {
-  listeners.add(fn);
-  return () => listeners.delete(fn);
+  langListeners.add(fn);
+  return () => langListeners.delete(fn);
 }
 
 export function setLang(lang) {
@@ -23,7 +27,23 @@ export function setLang(lang) {
   localStorage.setItem(LANG_KEY, currentLang);
   document.documentElement.lang = currentLang;
   document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
-  for (const fn of listeners) fn(currentLang);
+  for (const fn of langListeners) fn(currentLang);
+}
+
+export function getTheme() {
+  return currentTheme;
+}
+
+export function onThemeChange(fn) {
+  themeListeners.add(fn);
+  return () => themeListeners.delete(fn);
+}
+
+export function setTheme(theme) {
+  currentTheme = theme === "light" ? "light" : "dark";
+  localStorage.setItem(THEME_KEY, currentTheme);
+  document.documentElement.dataset.theme = currentTheme;
+  for (const fn of themeListeners) fn(currentTheme);
 }
 
 let toastTimer = null;
@@ -53,7 +73,7 @@ export function bindCopyButtons(container = document) {
         document.execCommand("copy");
         ta.remove();
       }
-      showToast(currentLang === "ar" ? "تم النسخ إلى الحافظة!" : "Copied to clipboard!");
+      showToast(currentLang === "ar" ? "تم نسخ بصمة التحقق!" : "Checksum copied!");
     });
   });
 }
@@ -124,25 +144,62 @@ export function closeLightbox() {
   if (lightboxState.el) lightboxState.el.classList.remove("is-open");
 }
 
+export function renderVerifyDetails(sha256, lang) {
+  if (!sha256) return "";
+  const isAr = lang === "ar";
+  return `
+    <details class="shell-verify-details">
+      <summary>🔒 ${isAr ? "التحقق من سلامة الملف (SHA-256)" : "Verify file integrity (SHA-256)"}</summary>
+      <div class="shell-hash-row">
+        <code class="shell-hash-code">${escapeHtml(sha256)}</code>
+        <button type="button" class="shell-copy-btn" data-copy-value="${escapeHtml(sha256)}">${isAr ? "نسخ" : "Copy"}</button>
+      </div>
+    </details>
+  `;
+}
+
+export function renderDeviceFrame({ title, badge, src, alt, aspectClass = "" }) {
+  return `
+    <div class="device-frame">
+      <div class="device-frame-bar">
+        <span class="device-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+        <span class="device-title">${escapeHtml(title)}</span>
+        ${badge ? `<span class="device-badge">${escapeHtml(badge)}</span>` : `<span></span>`}
+      </div>
+      <div class="device-frame-body ${escapeHtml(aspectClass)}">
+        <img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" />
+      </div>
+    </div>
+  `;
+}
+
 export async function initShell({ activeRoute = "./index.html", activeProductId = null } = {}) {
   document.documentElement.lang = currentLang;
   document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
+  document.documentElement.dataset.theme = currentTheme;
 
   const registry = await loadRegistry();
   const headerEl = document.getElementById("ecosystem-header");
   const footerEl = document.getElementById("ecosystem-footer");
 
-  function renderChrome(lang) {
+  function renderChrome() {
+    const lang = currentLang;
+    const theme = currentTheme;
     const navItems = registry.products
       .filter((p) => p.status === "active" || p.status === "beta" || p.status === "maintenance")
       .sort((a, b) => a.order - b.order);
 
     const ownerText = t(registry.ecosystem.owner, lang);
-    const subText = lang === "ar" ? "منظومة البرامج الرسمية" : "Official Software Ecosystem";
+    const subText = lang === "ar" ? "برامج سطح المكتب والموبايل" : "Desktop & Mobile Software";
     const homeLabel = lang === "ar" ? "الرئيسية" : "Home";
     const copyRight = lang === "ar" ? "جميع الحقوق محفوظة" : "All rights reserved";
-    const docsLabel = lang === "ar" ? "وثائق المنظومة" : "Ecosystem Docs";
-    const toggleLabel = lang === "ar" ? "EN" : "عربي";
+    const docsLabel = lang === "ar" ? "وثائق المطوّرين" : "Developer Docs";
+    const toggleLangLabel = lang === "ar" ? "EN" : "عربي";
+    const toggleThemeIcon = theme === "dark" ? "☀️" : "🌙";
+    const toggleThemeText =
+      theme === "dark"
+        ? (lang === "ar" ? "فاتح" : "Light")
+        : (lang === "ar" ? "داكن" : "Dark");
 
     if (headerEl) {
       headerEl.className = "shell-header";
@@ -164,13 +221,17 @@ export async function initShell({ activeRoute = "./index.html", activeProductId 
                     `<a class="shell-nav-link ${activeProductId === p.id ? "is-active" : ""}" href="${escapeHtml(p.route)}">${escapeHtml(t(p.navLabel, lang) || p.name)}</a>`
                 )
                 .join("")}
-              <a class="shell-nav-link" href="${escapeHtml(registry.ecosystem.githubProfileUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a>
             </nav>
-            <button id="langToggle" class="shell-lang-btn" type="button" aria-label="Switch Language">${escapeHtml(toggleLabel)}</button>
+            <button id="themeToggle" class="shell-control-btn" type="button" aria-label="Toggle Theme" data-current-theme="${theme}"><span aria-hidden="true">${toggleThemeIcon}</span><span class="shell-control-text">${escapeHtml(toggleThemeText)}</span></button>
+            <button id="langToggle" class="shell-control-btn" type="button" aria-label="Switch Language">${escapeHtml(toggleLangLabel)}</button>
             <button id="shellMenuBtn" class="shell-menu-btn" type="button" aria-expanded="false" aria-controls="shell-nav-menu" aria-label="Toggle Menu">☰</button>
           </div>
         </div>
       `;
+
+      headerEl.querySelector("#themeToggle").addEventListener("click", () => {
+        setTheme(currentTheme === "dark" ? "light" : "dark");
+      });
 
       headerEl.querySelector("#langToggle").addEventListener("click", () => {
         setLang(currentLang === "ar" ? "en" : "ar");
@@ -193,7 +254,7 @@ export async function initShell({ activeRoute = "./index.html", activeProductId 
           <div class="shell-footer-links">
             <a href="./index.html">${escapeHtml(homeLabel)}</a>
             <a href="https://github.com/${escapeHtml(registry.ecosystem.repository)}/tree/main/docs/product-management" target="_blank" rel="noopener noreferrer">${escapeHtml(docsLabel)}</a>
-            <a href="${escapeHtml(registry.ecosystem.githubProfileUrl)}" target="_blank" rel="noopener noreferrer">GitHub Profile</a>
+            <a href="${escapeHtml(registry.ecosystem.githubProfileUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="mailto:${escapeHtml(registry.ecosystem.contactEmail)}">${escapeHtml(registry.ecosystem.contactEmail)}</a>
           </div>
         </div>
@@ -201,8 +262,9 @@ export async function initShell({ activeRoute = "./index.html", activeProductId 
     }
   }
 
-  renderChrome(currentLang);
+  renderChrome();
   onLangChange(renderChrome);
+  onThemeChange(renderChrome);
 
   return { registry };
 }
@@ -215,7 +277,7 @@ export function renderRelatedProductsHtml(bundles, excludeProductId, lang) {
         .map(
           ({ product }) => `
         <a class="shell-related-card" href="${escapeHtml(product.route)}">
-          <img src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} logo" loading="lazy" />
+          <img src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} logo" />
           <div>
             <strong>${escapeHtml(product.name)}</strong>
             <span>${escapeHtml(t(product.shortDescription, lang))}</span>

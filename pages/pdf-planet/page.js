@@ -1,5 +1,24 @@
-import { initShell, getLang, onLangChange, bindCopyButtons, renderRelatedProductsHtml } from "../../shared/shell.js";
-import { loadProductBundle, loadActiveEcosystemBundles, t, escapeHtml, getLatestReleasesByPlatform } from "../../shared/data-loader.js";
+import {
+  initShell,
+  getLang,
+  onLangChange,
+  getTheme,
+  onThemeChange,
+  bindCopyButtons,
+  openLightbox,
+  renderDeviceFrame,
+  renderVerifyDetails,
+  renderRelatedProductsHtml,
+} from "../../shared/shell.js";
+import {
+  loadProductBundle,
+  loadActiveEcosystemBundles,
+  t,
+  escapeHtml,
+  getLatestReleasesByPlatform,
+  getHeroImageForTheme,
+  getScreenshotsForTheme,
+} from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "pdf-planet";
 
@@ -19,16 +38,21 @@ async function boot() {
   }
 
   const { product, releases } = bundle;
+  let showAllThemes = false;
 
   function render() {
     const lang = getLang();
+    const theme = getTheme();
     const isAr = lang === "ar";
     document.title = `${product.name} — ${t(product.tagline, lang)} | DMM`;
 
     const groups = getLatestReleasesByPlatform(product, releases);
     const archived = (releases.releases || []).filter((r) => r.status !== "current");
     const engines = product.engines || [];
-    const missingNote = product.assets?.missingAssetsNote ? t(product.assets.missingAssetsNote, lang) : "";
+    const heroSrc = getHeroImageForTheme(product, theme);
+    const visibleShots = getScreenshotsForTheme(product, theme, showAllThemes);
+    const allShots = product.assets.screenshots || [];
+    const latestVer = groups.flatMap((g) => g.items).find((i) => i.release)?.release?.version || "—";
 
     root.innerHTML = `
       <div class="container">
@@ -39,7 +63,7 @@ async function boot() {
         </nav>
 
         <section class="pp-hero">
-          <div class="pp-hero-sheet">
+          <div class="pp-hero-grid">
             <div>
               <div class="pp-identity">
                 <img class="pp-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
@@ -56,26 +80,56 @@ async function boot() {
               </div>
               <div class="pp-cta-row">
                 <a class="pp-btn pp-btn-emerald" href="#downloads">${isAr ? "اختر نسختك وحمّل الآن" : "Choose Edition & Download"}</a>
-                <a class="pp-btn pp-btn-paper" href="#capabilities">${isAr ? "مصفوفة الأدوات" : "Capabilities"}</a>
+                <a class="pp-btn pp-btn-outline" href="#gallery">${isAr ? "شاهد الواجهة الحقيقية" : "View Real UI"}</a>
               </div>
             </div>
 
-            <aside class="pp-spec-card" aria-label="Offline Engine Stack">
-              <h2 class="pp-spec-title">${isAr ? "المحركات المحلية المدمجة" : "Bundled Offline Engines"}</h2>
-              ${engines.map((e) => `
-                <div class="pp-engine-row">
-                  <strong>${escapeHtml(e.name)}</strong>
-                  <span>${escapeHtml(t(e.role, lang))}</span>
-                </div>
-              `).join("")}
-            </aside>
+            ${heroSrc ? `
+              <div class="pp-hero-stage" id="ppHeroStage" role="button" tabindex="0">
+                ${renderDeviceFrame({
+                  title: `PDF Planet — ${theme === "light" ? "Light Mode" : "Dark Mode"}`,
+                  badge: `v${latestVer}`,
+                  src: heroSrc,
+                  alt: `PDF Planet real ${theme} interface`,
+                  aspectClass: "pp-stage-aspect",
+                })}
+              </div>` : ""}
+          </div>
+        </section>
+
+        <section id="gallery" class="pp-section">
+          <div class="pp-section-head">
+            <div>
+              <h2>${isAr ? "لقطات حقيقية من داخل PDF Planet" : "Real PDF Planet Screenshots"}</h2>
+              <p>${isAr ? "تتبدّل اللقطات تلقائياً مع الوضع الفاتح والداكن الذي تختاره — اضغط على أي صورة للتكبير." : "Screenshots automatically match your active Light or Dark theme — click any image to enlarge."}</p>
+            </div>
+            <div class="pp-filter-pills" role="tablist">
+              <button type="button" class="pp-filter-btn ${!showAllThemes ? "is-active" : ""}" data-gallery-mode="match">${isAr ? "الثيم الحالي" : "Current Theme"}</button>
+              <button type="button" class="pp-filter-btn ${showAllThemes ? "is-active" : ""}" data-gallery-mode="all">${isAr ? "كل الوضعين" : "All Themes"}</button>
+            </div>
+          </div>
+          <div class="pp-gallery-grid">
+            ${visibleShots.map((s, idx) => `
+              <button type="button" class="pp-shot-btn" data-shot-idx="${idx}">
+                ${renderDeviceFrame({
+                  title: s.theme === "light" ? "PDF Planet · Light" : "PDF Planet · Dark",
+                  badge: s.platform === "windows" ? "Windows" : "Android",
+                  src: s.src,
+                  alt: s.alt,
+                  aspectClass: "pp-stage-aspect",
+                })}
+                <span class="pp-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
+              </button>
+            `).join("")}
           </div>
         </section>
 
         <section id="downloads" class="pp-section">
           <div class="pp-section-head">
-            <h2>${isAr ? "الإصدارات والتحميل المباشر" : "Official Editions & Downloads"}</h2>
-            <p>${isAr ? "حزم موثّقة ببصمات SHA-256 تعمل بالكامل بدون اتصال بالإنترنت." : "Verified SHA-256 packages built to run completely offline."}</p>
+            <div>
+              <h2>${isAr ? "الإصدارات والتحميل المباشر" : "Official Editions & Downloads"}</h2>
+              <p>${isAr ? "حزم موثّقة تعمل فوراً على جهازك بدون اتصال بالإنترنت أو اشتراكات." : "Verified packages ready to run 100% offline with zero subscriptions."}</p>
+            </div>
           </div>
 
           ${groups.map(({ platform, items }) => `
@@ -100,15 +154,10 @@ async function boot() {
                       </div>
                       <p class="pp-ed-notes">${escapeHtml(t(release.changelog, lang))}</p>
                       <div class="pp-ed-foot">
-                        <a class="pp-btn ${edition.recommended ? "pp-btn-emerald" : "pp-btn-paper"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
+                        <a class="pp-btn ${edition.recommended ? "pp-btn-emerald" : "pp-btn-outline"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
                           ${isAr ? "تحميل مباشر" : "Download"} — ${escapeHtml(release.fileSizeLabel)}
                         </a>
-                        ${release.sha256 ? `
-                          <div class="shell-hash-row">
-                            <code class="shell-hash-code">SHA-256: ${escapeHtml(release.sha256)}</code>
-                            <button type="button" class="shell-copy-btn" data-copy-value="${escapeHtml(release.sha256)}">${isAr ? "نسخ" : "Copy"}</button>
-                          </div>
-                        ` : ""}
+                        ${renderVerifyDetails(release.sha256, lang)}
                       </div>
                     ` : ""}
                   </article>
@@ -118,10 +167,27 @@ async function boot() {
           `).join("")}
         </section>
 
+        <section id="engines" class="pp-section">
+          <div class="pp-section-head">
+            <div>
+              <h2>${isAr ? "قوة محلية مدمجة بدون أي سيرفر خارجي" : "Bundled Offline Engine Stack"}</h2>
+            </div>
+          </div>
+          <div class="pp-engines-grid">
+            ${engines.map((e) => `
+              <article class="pp-engine-card">
+                <strong>${escapeHtml(e.name)}</strong>
+                <span>${escapeHtml(t(e.role, lang))}</span>
+              </article>
+            `).join("")}
+          </div>
+        </section>
+
         <section id="capabilities" class="pp-section">
           <div class="pp-section-head">
-            <h2>${isAr ? "مصفوفة القدرات والأدوات" : "Capability Matrix"}</h2>
-            <p>${isAr ? "مبني بمعمارية نظيفة وآمنة ذاكرياً بلغة Rust مع احترام كامل للخصوصية والملف الأصلي." : "Engineered with a memory-safe Rust core keeping your originals safe and private."}</p>
+            <div>
+              <h2>${isAr ? "كل أدوات المستندات التي تحتاجها يومياً" : "Every PDF Tool You Need Daily"}</h2>
+            </div>
           </div>
           <div class="pp-cap-grid">
             ${(product.features || []).map((f) => `
@@ -134,18 +200,9 @@ async function boot() {
           </div>
         </section>
 
-        ${missingNote ? `
-          <section class="pp-section">
-            <div class="pp-note-box">
-              <strong>${isAr ? "ملاحظة حول لقطات الشاشة:" : "Screenshots Notice:"}</strong>
-              ${escapeHtml(missingNote)}
-            </div>
-          </section>
-        ` : ""}
-
         <section class="pp-section">
           <div class="pp-section-head">
-            <h2>${isAr ? "الأسئلة الشائعة" : "Frequently Asked Questions"}</h2>
+            <div><h2>${isAr ? "الأسئلة الشائعة" : "Frequently Asked Questions"}</h2></div>
           </div>
           <div class="pp-faq-list">
             ${(product.faqs || []).map((fq, i) => `
@@ -193,7 +250,7 @@ async function boot() {
 
         <section class="pp-section">
           <div class="pp-section-head">
-            <h2>${isAr ? "استكشف تطبيقات أخرى في المنظومة" : "More Applications in the Ecosystem"}</h2>
+            <div><h2>${isAr ? "اكتشف باقي برامج DMM" : "Explore More DMM Software"}</h2></div>
           </div>
           ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
         </section>
@@ -201,10 +258,34 @@ async function boot() {
     `;
 
     bindCopyButtons(root);
+
+    root.querySelectorAll("[data-gallery-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        showAllThemes = btn.dataset.galleryMode === "all";
+        render();
+      });
+    });
+
+    const lbItems = visibleShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
+    root.querySelectorAll("[data-shot-idx]").forEach((btn) => {
+      btn.addEventListener("click", () => openLightbox(lbItems, Number(btn.dataset.shotIdx)));
+    });
+
+    const heroStage = root.querySelector("#ppHeroStage");
+    if (heroStage) {
+      const openAll = () => {
+        const allLb = allShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
+        const start = Math.max(0, allShots.findIndex((s) => s.src === heroSrc));
+        openLightbox(allLb, start);
+      };
+      heroStage.addEventListener("click", openAll);
+      heroStage.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openAll(); } });
+    }
   }
 
   render();
   onLangChange(render);
+  onThemeChange(render);
 }
 
 boot();

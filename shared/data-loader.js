@@ -1,6 +1,5 @@
 /**
- * Shared read-only data loaders and safe DOM helpers.
- * Fetches exclusively from central PRODUCT_REGISTRY.json and per-product JSON files.
+ * Shared read-only data loaders, theme-aware asset helpers, and safe DOM helpers.
  */
 
 const REGISTRY_PATH = "./docs/product-management/PRODUCT_REGISTRY.json";
@@ -84,6 +83,15 @@ export function getLatestReleasesByPlatform(product, releasesDoc) {
   });
 }
 
+export function getPrimaryDownload(product, releasesDoc) {
+  const groups = getLatestReleasesByPlatform(product, releasesDoc);
+  const all = groups.flatMap((g) => g.items).filter((i) => i.release);
+  return all.find((i) => i.edition.recommended && i.edition.platform === "windows")
+    || all.find((i) => i.edition.recommended)
+    || all[0]
+    || null;
+}
+
 export function summarizePlatformVersions(product, releasesDoc) {
   const groups = getLatestReleasesByPlatform(product, releasesDoc);
   return groups.map(({ platform, items }) => {
@@ -94,4 +102,17 @@ export function summarizePlatformVersions(product, releasesDoc) {
       versionLabel: versions.length > 0 ? versions.map((v) => `v${v}`).join(" / ") : "—",
     };
   });
+}
+
+export function getHeroImageForTheme(product, theme = "dark") {
+  const byTheme = product.assets?.heroImageByTheme;
+  if (byTheme && byTheme[theme]) return byTheme[theme];
+  return product.assets?.heroImage || null;
+}
+
+export function getScreenshotsForTheme(product, theme = "dark", includeAll = false) {
+  const all = product.assets?.screenshots || [];
+  if (includeAll || all.length === 0) return all;
+  const matched = all.filter((s) => !s.theme || s.theme === theme || s.theme === "any");
+  return matched.length > 0 ? matched : all;
 }

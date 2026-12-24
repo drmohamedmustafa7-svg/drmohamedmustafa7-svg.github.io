@@ -79,6 +79,14 @@
         "logo": { "type": "string", "pattern": "^\\./assets/" },
         "favicon": { "type": "string", "pattern": "^\\./assets/" },
         "heroImage": { "type": ["string", "null"] },
+        "heroImageByTheme": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "dark": { "type": ["string", "null"] },
+            "light": { "type": ["string", "null"] }
+          }
+        },
         "screenshots": {
           "type": "array",
           "items": {
@@ -89,6 +97,7 @@
               "src": { "type": "string", "pattern": "^\\./assets/" },
               "platform": { "type": "string", "minLength": 1 },
               "group": { "type": "string" },
+              "theme": { "type": "string", "enum": ["dark", "light", "any"] },
               "alt": { "type": "string", "minLength": 1 },
               "caption": {
                 "type": "object",

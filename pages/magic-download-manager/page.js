@@ -1,5 +1,24 @@
-import { initShell, getLang, onLangChange, bindCopyButtons, openLightbox, renderRelatedProductsHtml } from "../../shared/shell.js";
-import { loadProductBundle, loadActiveEcosystemBundles, t, escapeHtml, getLatestReleasesByPlatform } from "../../shared/data-loader.js";
+import {
+  initShell,
+  getLang,
+  onLangChange,
+  getTheme,
+  onThemeChange,
+  bindCopyButtons,
+  openLightbox,
+  renderDeviceFrame,
+  renderVerifyDetails,
+  renderRelatedProductsHtml,
+} from "../../shared/shell.js";
+import {
+  loadProductBundle,
+  loadActiveEcosystemBundles,
+  t,
+  escapeHtml,
+  getLatestReleasesByPlatform,
+  getHeroImageForTheme,
+  getScreenshotsForTheme,
+} from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "magic-download-manager";
 
@@ -19,16 +38,19 @@ async function boot() {
   }
 
   const { product, releases } = bundle;
+  let showAllThemes = false;
 
   function render() {
     const lang = getLang();
+    const theme = getTheme();
     const isAr = lang === "ar";
     document.title = `${product.name} — ${t(product.tagline, lang)} | DMM`;
 
     const groups = getLatestReleasesByPlatform(product, releases);
     const allCurrent = groups.flatMap((g) => g.items);
-    const shots = product.assets.screenshots || [];
-    const galleryShots = shots.filter((s) => s.src !== product.assets.heroImage);
+    const heroSrc = getHeroImageForTheme(product, theme);
+    const visibleShots = getScreenshotsForTheme(product, theme, showAllThemes);
+    const allShots = product.assets.screenshots || [];
     const primaryVer = allCurrent.find((i) => i.release)?.release?.version || "—";
 
     root.innerHTML = `
@@ -53,16 +75,16 @@ async function boot() {
 
               <div class="mdm-spec-strip">
                 <div class="mdm-spec-cell">
-                  <strong>v${escapeHtml(primaryVer)}</strong>
+                  <strong class="mono">v${escapeHtml(primaryVer)}</strong>
                   <span>${isAr ? "أحدث إصدار" : "Latest Release"}</span>
                 </div>
                 <div class="mdm-spec-cell">
-                  <strong>Win x64</strong>
-                  <span>${isAr ? "Windows 10 / 11" : "Windows 10 / 11"}</span>
+                  <strong>~5 MB RAM</strong>
+                  <span>${isAr ? "128 قناة تحميل" : "128 Threads"}</span>
                 </div>
                 <div class="mdm-spec-cell">
-                  <strong>${isAr ? "تحديث تلقائي" : "Auto-Update"}</strong>
-                  <span>${isAr ? "مدمج داخل البرنامج" : "Built-in updater"}</span>
+                  <strong>${isAr ? "11 ثيماً" : "11 Themes"}</strong>
+                  <span>${isAr ? "فاتح وداكن" : "Light & Dark"}</span>
                 </div>
               </div>
 
@@ -72,18 +94,25 @@ async function boot() {
               </div>
             </div>
 
-            ${product.assets.heroImage ? `
-              <div class="mdm-hero-shot" id="mdmHeroShot" role="button" tabindex="0">
-                <img src="${escapeHtml(product.assets.heroImage)}" alt="Magic Download Manager Main UI" />
-              </div>
-            ` : ""}
+            ${heroSrc ? `
+              <div class="mdm-hero-stage" id="mdmHeroShot" role="button" tabindex="0">
+                ${renderDeviceFrame({
+                  title: `Magic Download Manager — ${theme === "light" ? "Light Mode" : "Dark Mode"}`,
+                  badge: `v${primaryVer}`,
+                  src: heroSrc,
+                  alt: `Magic Download Manager ${theme} preview`,
+                  aspectClass: "mdm-stage-aspect",
+                })}
+              </div>` : ""}
           </div>
         </section>
 
         <section id="editions" class="mdm-section">
           <div class="mdm-section-head">
-            <h2>${isAr ? "اختر النسخة المناسبة لاستخدامك" : "Choose Your Windows Edition"}</h2>
-            <p>${isAr ? "كل نسخة معروضة بشكل مستقل مع حجمها الدقيق ورابط التحميل المباشر وحالة بصمة SHA-256." : "Each edition is listed separately with its exact file size, direct download URL, and honest SHA-256 status."}</p>
+            <div>
+              <h2>${isAr ? "اختر النسخة المناسبة لاستخدامك" : "Choose Your Windows Edition"}</h2>
+              <p>${isAr ? "كل نسخة معروضة بشكل مستقل مع حجمها الدقيق ورابط التحميل المباشر." : "Each edition is listed separately with its exact size and direct download URL."}</p>
+            </div>
           </div>
 
           <div class="mdm-editions-grid">
@@ -111,12 +140,7 @@ async function boot() {
                       <a class="mdm-btn ${edition.recommended ? "mdm-btn-emerald" : "mdm-btn-outline"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
                         ${isAr ? "تحميل مباشر" : "Download"} (${escapeHtml(release.fileSizeLabel)})
                       </a>
-                      ${release.sha256 ? `
-                        <div class="shell-hash-row">
-                          <code class="shell-hash-code">SHA-256: ${escapeHtml(release.sha256)}</code>
-                          <button type="button" class="shell-copy-btn" data-copy-value="${escapeHtml(release.sha256)}">${isAr ? "نسخ" : "Copy"}</button>
-                        </div>
-                      ` : `
+                      ${release.sha256 ? renderVerifyDetails(release.sha256, lang) : `
                         <div class="mdm-hash-missing">${isAr ? "بصمة SHA-256 لم تُنشر رسمياً لهذا الملف بعد." : "Official SHA-256 checksum not yet published for this package."}</div>
                       `}
                     </div>
@@ -129,13 +153,25 @@ async function boot() {
 
         <section id="gallery" class="mdm-section">
           <div class="mdm-section-head">
-            <h2>${isAr ? "لقطات من داخل Magic Download Manager" : "Screenshots"}</h2>
-            <p>${isAr ? "اضغط على أي صورة لعرضها بالحجم الكامل." : "Click any screenshot to inspect full size."}</p>
+            <div>
+              <h2>${isAr ? "لقطات من داخل Magic Download Manager" : "Screenshots"}</h2>
+              <p>${isAr ? "تتبدّل الصور تلقائياً بين الوضع الفاتح والداكن حسب اختيارك." : "Screenshots automatically swap between Light and Dark modes."}</p>
+            </div>
+            <div class="mdm-filter-pills" role="tablist">
+              <button type="button" class="mdm-filter-btn ${!showAllThemes ? "is-active" : ""}" data-gallery-mode="match">${isAr ? "الثيم الحالي" : "Current Theme"}</button>
+              <button type="button" class="mdm-filter-btn ${showAllThemes ? "is-active" : ""}" data-gallery-mode="all">${isAr ? "كل الوضعين" : "All Themes"}</button>
+            </div>
           </div>
           <div class="mdm-gallery-grid">
-            ${galleryShots.map((s, idx) => `
+            ${visibleShots.map((s, idx) => `
               <button type="button" class="mdm-shot-btn" data-shot-idx="${idx}">
-                <img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.alt)}" loading="lazy" />
+                ${renderDeviceFrame({
+                  title: s.theme === "light" ? "MDM · Light" : "MDM · Dark",
+                  badge: "Windows",
+                  src: s.src,
+                  alt: s.alt,
+                  aspectClass: "mdm-stage-aspect",
+                })}
                 <span class="mdm-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
               </button>
             `).join("")}
@@ -144,7 +180,7 @@ async function boot() {
 
         <section class="mdm-section">
           <div class="mdm-section-head">
-            <h2>${isAr ? "ماذا يوفّر لك Magic Download Manager؟" : "What Magic Download Manager Saves You"}</h2>
+            <div><h2>${isAr ? "ماذا يوفّر لك Magic Download Manager؟" : "What Magic Download Manager Saves You"}</h2></div>
           </div>
           <div class="mdm-feat-grid">
             ${(product.features || []).map((f) => `
@@ -159,7 +195,7 @@ async function boot() {
 
         <section class="mdm-section">
           <div class="mdm-section-head">
-            <h2>${isAr ? "ابدأ في دقيقة واحدة" : "Get Started in a Minute"}</h2>
+            <div><h2>${isAr ? "ابدأ في دقيقة واحدة" : "Get Started in a Minute"}</h2></div>
           </div>
           <div class="mdm-guide-grid">
             ${(product.guideSteps || []).map((st, i) => `
@@ -174,7 +210,7 @@ async function boot() {
 
         <section class="mdm-section">
           <div class="mdm-section-head">
-            <h2>${isAr ? "الأسئلة الشائعة" : "Frequently Asked Questions"}</h2>
+            <div><h2>${isAr ? "الأسئلة الشائعة" : "Frequently Asked Questions"}</h2></div>
           </div>
           <div class="mdm-faq-list">
             ${(product.faqs || []).map((fq, i) => `
@@ -188,7 +224,7 @@ async function boot() {
 
         <section class="mdm-section">
           <div class="mdm-section-head">
-            <h2>${isAr ? "استكشف تطبيقات أخرى في المنظومة" : "More Applications in the Ecosystem"}</h2>
+            <div><h2>${isAr ? "اكتشف باقي برامج DMM" : "Explore More DMM Software"}</h2></div>
           </div>
           ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
         </section>
@@ -197,20 +233,32 @@ async function boot() {
 
     bindCopyButtons(root);
 
-    const galleryItems = galleryShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
+    root.querySelectorAll("[data-gallery-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        showAllThemes = btn.dataset.galleryMode === "all";
+        render();
+      });
+    });
+
+    const lbItems = visibleShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
     root.querySelectorAll("[data-shot-idx]").forEach((btn) => {
-      btn.addEventListener("click", () => openLightbox(galleryItems, Number(btn.dataset.shotIdx)));
+      btn.addEventListener("click", () => openLightbox(lbItems, Number(btn.dataset.shotIdx)));
     });
     const heroShot = root.querySelector("#mdmHeroShot");
     if (heroShot) {
-      const allLb = shots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
-      heroShot.addEventListener("click", () => openLightbox(allLb, 0));
-      heroShot.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openLightbox(allLb, 0); } });
+      const openAll = () => {
+        const allLb = allShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
+        const start = Math.max(0, allShots.findIndex((s) => s.src === heroSrc));
+        openLightbox(allLb, start);
+      };
+      heroShot.addEventListener("click", openAll);
+      heroShot.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openAll(); } });
     }
   }
 
   render();
   onLangChange(render);
+  onThemeChange(render);
 }
 
 boot();

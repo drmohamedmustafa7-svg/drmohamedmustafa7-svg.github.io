@@ -1,5 +1,24 @@
-import { initShell, getLang, onLangChange, bindCopyButtons, openLightbox, renderRelatedProductsHtml } from "../../shared/shell.js";
-import { loadProductBundle, loadActiveEcosystemBundles, t, escapeHtml, getLatestReleasesByPlatform } from "../../shared/data-loader.js";
+import {
+  initShell,
+  getLang,
+  onLangChange,
+  getTheme,
+  onThemeChange,
+  bindCopyButtons,
+  openLightbox,
+  renderDeviceFrame,
+  renderVerifyDetails,
+  renderRelatedProductsHtml,
+} from "../../shared/shell.js";
+import {
+  loadProductBundle,
+  loadActiveEcosystemBundles,
+  t,
+  escapeHtml,
+  getLatestReleasesByPlatform,
+  getHeroImageForTheme,
+  getScreenshotsForTheme,
+} from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "space-browser";
 
@@ -19,16 +38,21 @@ async function boot() {
   }
 
   const { product, releases } = bundle;
+  let showAllThemes = false;
 
   function render() {
     const lang = getLang();
+    const theme = getTheme();
     const isAr = lang === "ar";
     document.title = `${product.name} — ${t(product.tagline, lang)} | DMM`;
 
     const groups = getLatestReleasesByPlatform(product, releases);
     const archived = (releases.releases || []).filter((r) => r.status !== "current");
-    const shots = product.assets.screenshots || [];
+    const heroSrc = getHeroImageForTheme(product, theme);
+    const visibleShots = getScreenshotsForTheme(product, theme, showAllThemes);
+    const allShots = product.assets.screenshots || [];
     const knownIssues = releases.knownIssues || [];
+    const topWinVer = groups.find((g) => g.platform.id === "windows")?.items[0]?.release?.version || "—";
 
     root.innerHTML = `
       <div class="container">
@@ -58,80 +82,88 @@ async function boot() {
               </div>
             </div>
 
-            ${product.assets.heroImage ? `
-              <div class="sb-preview-frame" id="sbHeroPreview" role="button" tabindex="0">
-                <img src="${escapeHtml(product.assets.heroImage)}" alt="Space Browser Desktop Preview" />
-                <div class="sb-preview-meta">
-                  <span>${escapeHtml(t(product.tagline, lang))}</span>
-                  <span>${isAr ? "اضغط للتكبير" : "Click to zoom"}</span>
-                </div>
-              </div>
-            ` : ""}
+            ${heroSrc ? `
+              <div class="sb-hero-stage" id="sbHeroPreview" role="button" tabindex="0">
+                ${renderDeviceFrame({
+                  title: `Space Browser — ${theme === "light" ? "Frost Light" : "Space Dark"}`,
+                  badge: `v${topWinVer}`,
+                  src: heroSrc,
+                  alt: `Space Browser ${theme} preview`,
+                  aspectClass: "sb-stage-aspect",
+                })}
+              </div>` : ""}
           </div>
         </section>
 
         <section id="downloads" class="sb-section">
           <div class="sb-section-head">
-            <h2>${isAr ? "التحميلات الرسمية حسب المنصة" : "Official Downloads by Platform"}</h2>
-            <p>${isAr ? "كل منصة تعرض أحدث إصدار موثّق وشغّال فعلياً مع بصمة التحقق SHA-256." : "Each platform serves its latest verified live release with exact SHA-256 checksums."}</p>
+            <div>
+              <h2>${isAr ? "التحميلات الرسمية حسب المنصة" : "Official Downloads by Platform"}</h2>
+              <p>${isAr ? "كل منصة تعرض أحدث إصدار موثّق وشغّال فعلياً مع بصمة التحقق." : "Each platform serves its latest verified live release."}</p>
+            </div>
           </div>
 
           ${knownIssues.map((ki) => `<div class="sb-notice">${escapeHtml(t(ki.summary, lang))}</div>`).join("")}
 
-          <div style="margin-top:24px;">
-            ${groups.map(({ platform, items }) => {
-              const pVers = [...new Set(items.map((i) => i.release?.version).filter(Boolean))].map((v) => `v${v}`).join(" / ");
-              return `
-                <div class="sb-platform-block">
-                  <div class="sb-platform-head">
-                    <h3>${escapeHtml(t(platform.label, lang))}</h3>
-                    <span class="sb-platform-ver">${escapeHtml(pVers || "—")}</span>
-                  </div>
-                  <div class="sb-editions-grid">
-                    ${items.map(({ edition, release }) => `
-                      <article class="sb-ed-card ${edition.recommended ? "is-rec" : ""}">
-                        <div class="sb-ed-head">
-                          ${edition.badge ? `<span class="sb-badge">${escapeHtml(t(edition.badge, lang))}</span>` : `<span></span>`}
-                          <span class="sb-ver-chip">${release ? `v${escapeHtml(release.version)}` : "—"}</span>
-                        </div>
-                        <h4>${escapeHtml(t(edition.name, lang))}</h4>
-                        <p class="sb-ed-sub">${escapeHtml(t(edition.subtitle, lang))}</p>
-                        ${release ? `
-                          <div class="sb-ed-meta">
-                            <span>${escapeHtml(release.releaseDate)}</span>
-                            <span>${escapeHtml(release.fileSizeLabel)}</span>
-                          </div>
-                          <p class="sb-ed-notes">${escapeHtml(t(release.changelog, lang))}</p>
-                          <div class="sb-ed-foot">
-                            <a class="sb-btn ${edition.recommended ? "sb-btn-cyan" : "sb-btn-ghost"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
-                              ${isAr ? "تحميل مباشر" : "Download"} — ${escapeHtml(release.fileSizeLabel)}
-                            </a>
-                            ${release.sha256 ? `
-                              <div class="shell-hash-row">
-                                <code class="shell-hash-code">SHA-256: ${escapeHtml(release.sha256)}</code>
-                                <button type="button" class="shell-copy-btn" data-copy-value="${escapeHtml(release.sha256)}">${isAr ? "نسخ" : "Copy"}</button>
-                              </div>
-                            ` : ""}
-                          </div>
-                        ` : ""}
-                      </article>
-                    `).join("")}
-                  </div>
+          ${groups.map(({ platform, items }) => {
+            const pVers = [...new Set(items.map((i) => i.release?.version).filter(Boolean))].map((v) => `v${v}`).join(" / ");
+            return `
+              <div class="sb-platform-block">
+                <div class="sb-platform-head">
+                  <h3>${escapeHtml(t(platform.label, lang))}</h3>
+                  <span class="sb-platform-ver">${escapeHtml(pVers || "—")}</span>
                 </div>
-              `;
-            }).join("")}
-          </div>
+                <div class="sb-editions-grid">
+                  ${items.map(({ edition, release }) => `
+                    <article class="sb-ed-card ${edition.recommended ? "is-rec" : ""}">
+                      <div class="sb-ed-head">
+                        ${edition.badge ? `<span class="sb-badge">${escapeHtml(t(edition.badge, lang))}</span>` : `<span></span>`}
+                        <span class="sb-ver-chip">${release ? `v${escapeHtml(release.version)}` : "—"}</span>
+                      </div>
+                      <h4>${escapeHtml(t(edition.name, lang))}</h4>
+                      <p class="sb-ed-sub">${escapeHtml(t(edition.subtitle, lang))}</p>
+                      ${release ? `
+                        <div class="sb-ed-meta">
+                          <span>${escapeHtml(release.releaseDate)}</span>
+                          <span>${escapeHtml(release.fileSizeLabel)}</span>
+                        </div>
+                        <p class="sb-ed-notes">${escapeHtml(t(release.changelog, lang))}</p>
+                        <div class="sb-ed-foot">
+                          <a class="sb-btn ${edition.recommended ? "sb-btn-cyan" : "sb-btn-ghost"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
+                            ${isAr ? "تحميل مباشر" : "Download"} — ${escapeHtml(release.fileSizeLabel)}
+                          </a>
+                          ${renderVerifyDetails(release.sha256, lang)}
+                        </div>
+                      ` : ""}
+                    </article>
+                  `).join("")}
+                </div>
+              </div>
+            `;
+          }).join("")}
         </section>
 
         <section id="gallery" class="sb-section">
           <div class="sb-section-head">
-            <h2>${isAr ? "لقطات من داخل Space Browser" : "Inside Space Browser"}</h2>
-            <p>${isAr ? "اضغط على أي صورة لعرضها بالحجم الكامل." : "Click any screenshot to inspect full size."}</p>
+            <div>
+              <h2>${isAr ? "لقطات من داخل Space Browser" : "Inside Space Browser"}</h2>
+              <p>${isAr ? "تتبدّل الصور تلقائياً بين الوضع الداكن وFrost Light حسب اختيارك." : "Screenshots automatically match Dark Mode and Frost Light."}</p>
+            </div>
+            <div class="sb-filter-pills" role="tablist">
+              <button type="button" class="sb-filter-btn ${!showAllThemes ? "is-active" : ""}" data-gallery-mode="match">${isAr ? "الثيم الحالي" : "Current Theme"}</button>
+              <button type="button" class="sb-filter-btn ${showAllThemes ? "is-active" : ""}" data-gallery-mode="all">${isAr ? "كل الوضعين" : "All Themes"}</button>
+            </div>
           </div>
           <div class="sb-gallery-grid">
-            ${shots.map((s, idx) => `
+            ${visibleShots.map((s, idx) => `
               <button type="button" class="sb-shot-card" data-shot-idx="${idx}">
-                <img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.alt)}" loading="lazy" />
+                ${renderDeviceFrame({
+                  title: s.theme === "light" ? "Space Browser · Frost Light" : "Space Browser · Dark",
+                  badge: s.platform === "windows" ? "Windows" : "Android",
+                  src: s.src,
+                  alt: s.alt,
+                  aspectClass: "sb-stage-aspect",
+                })}
                 <span class="sb-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
               </button>
             `).join("")}
@@ -140,7 +172,7 @@ async function boot() {
 
         <section class="sb-section">
           <div class="sb-section-head">
-            <h2>${isAr ? "كيف يغيّر Space Browser تجربتك اليومية؟" : "How Space Browser Improves Your Day"}</h2>
+            <div><h2>${isAr ? "كيف يغيّر Space Browser تجربتك اليومية؟" : "How Space Browser Improves Your Day"}</h2></div>
           </div>
           <div class="sb-feat-grid">
             ${(product.features || []).map((f) => `
@@ -155,7 +187,7 @@ async function boot() {
 
         <section class="sb-section">
           <div class="sb-section-head">
-            <h2>${isAr ? "ابدأ في دقيقة واحدة" : "Get Started in a Minute"}</h2>
+            <div><h2>${isAr ? "ابدأ في دقيقة واحدة" : "Get Started in a Minute"}</h2></div>
           </div>
           <div class="sb-guide-grid">
             ${(product.guideSteps || []).map((st, i) => `
@@ -170,7 +202,7 @@ async function boot() {
 
         <section class="sb-section">
           <div class="sb-section-head">
-            <h2>${isAr ? "الأسئلة الشائعة" : "Frequently Asked Questions"}</h2>
+            <div><h2>${isAr ? "الأسئلة الشائعة" : "Frequently Asked Questions"}</h2></div>
           </div>
           <div class="sb-faq-list">
             ${(product.faqs || []).map((fq, i) => `
@@ -218,7 +250,7 @@ async function boot() {
 
         <section class="sb-section">
           <div class="sb-section-head">
-            <h2>${isAr ? "استكشف تطبيقات أخرى في المنظومة" : "More Applications in the Ecosystem"}</h2>
+            <div><h2>${isAr ? "اكتشف باقي برامج DMM" : "Explore More DMM Software"}</h2></div>
           </div>
           ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
         </section>
@@ -227,20 +259,32 @@ async function boot() {
 
     bindCopyButtons(root);
 
-    const lbItems = shots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
+    root.querySelectorAll("[data-gallery-mode]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        showAllThemes = btn.dataset.galleryMode === "all";
+        render();
+      });
+    });
+
+    const lbItems = visibleShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
     root.querySelectorAll("[data-shot-idx]").forEach((btn) => {
       btn.addEventListener("click", () => openLightbox(lbItems, Number(btn.dataset.shotIdx)));
     });
     const heroPreview = root.querySelector("#sbHeroPreview");
     if (heroPreview) {
-      const openH = () => openLightbox(lbItems, 0);
-      heroPreview.addEventListener("click", openH);
-      heroPreview.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openH(); } });
+      const openAll = () => {
+        const allLb = allShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
+        const start = Math.max(0, allShots.findIndex((s) => s.src === heroSrc));
+        openLightbox(allLb, start);
+      };
+      heroPreview.addEventListener("click", openAll);
+      heroPreview.addEventListener("keydown", (e) => { if (e.key === "Enter" || e.key === " ") { e.preventDefault(); openAll(); } });
     }
   }
 
   render();
   onLangChange(render);
+  onThemeChange(render);
 }
 
 boot();

@@ -6,16 +6,16 @@
   "route": "./pdf-planet.html",
   "legacyRoutes": [],
   "tagline": {
-    "ar": "محرّر ومحوّل PDF وOCR محلي 100% — خصوصية مطلقة بدون سحابة",
-    "en": "100% offline PDF editor, converter & AR/EN OCR — zero cloud"
+    "ar": "كل أدوات PDF وتحويل Office وOCR عربي/إنجليزي — بدون إنترنت أو اشتراكات",
+    "en": "Every PDF, Office conversion & AR/EN OCR tool — 100% offline, zero subscriptions"
   },
   "shortDescription": {
-    "ar": "جناح PDF متكامل يعمل محلياً 100%: تحرير النص الأصلي الحقيقي، معالجة دفعية، تحويل Office، OCR عربي/إنجليزي، تشفير AES-256، وتطبيق أندرويد بلا صلاحية INTERNET.",
-    "en": "Complete 100% offline PDF suite: true existing-text editing, batch processing, Office conversion, AR/EN OCR, AES-256 security, and Android APK with ZERO INTERNET permission."
+    "ar": "اقرأ وحرّر النص الأصلي، ادمج وقسّم واضغط الملفات، حوّل إلى Word وExcel وPowerPoint، وشغّل OCR عربي وإنجليزي مباشرة على جهازك بخصوصية تامة.",
+    "en": "Edit real PDF text, merge, split & compress, export to Word, Excel & PowerPoint, and run Arabic/English OCR privately on your device."
   },
   "longDescription": {
-    "ar": "جناح PDF احترافي شامل يعمل بالكامل على جهازك بدون سحابة أو اشتراكات: قراءة ذكية مع BiDi عربي سليم، تعليقات وتحرير آمن، دمج وتقسيم، تحويل Office، تعرّف ضوئي OCR عربي/إنجليزي، تشفير AES-256، وطمس آمن حقيقي.",
-    "en": "A complete bilingual PDF suite running strictly on your device with no cloud or subscriptions: accurate Arabic BiDi reading, ISO annotations, merge/split, Office conversion, Arabic/English local OCR, AES-256 encryption, and verified true redaction."
+    "ar": "جناح PDF احترافي شامل يعمل بالكامل على جهازك بدون سحابة أو اشتراكات: قراءة ذكية مع BiDi عربي سليم، تحرير النص الأصلي الحقيقي بدون مربعات بيضاء، دمج وتقسيم ومعالجة دفعية، تحويل Office، تعرّف ضوئي OCR عربي/إنجليزي، تشفير AES-256، وطمس آمن حقيقي — مع تطبيق أندرويد بلا صلاحية INTERNET نهائياً.",
+    "en": "A complete bilingual PDF suite running strictly on your device with no cloud or subscriptions: accurate Arabic BiDi reading, true existing-text editing without whiteout boxes, merge/split/batch tools, Office conversion, Arabic/English local OCR, AES-256 encryption, and true redaction — plus an Android app with ZERO INTERNET permission."
   },
   "category": {
     "ar": "المستندات والإنتاجية",
@@ -28,26 +28,71 @@
   "assets": {
     "logo": "./assets/pdf-planet-logo.png",
     "favicon": "./assets/pdf-planet-logo.png",
-    "heroImage": null,
-    "screenshots": [],
-    "missingAssetsNote": {
-      "ar": "لا توجد لقطات شاشة رسمية مرفوعة بعد في المستودع لبرنامج PDF Planet. التزاماً بالدقة، لا نستخدم أي صور بديلة غير حقيقية — ستُضاف اللقطات الفعلية فور توفرها.",
-      "en": "No official UI screenshots for PDF Planet are currently stored in the repository. Stock placeholders are intentionally avoided; real screenshots will appear here once uploaded."
-    }
+    "heroImage": "./assets/screens/pdf-planet-dark-1.png",
+    "heroImageByTheme": {
+      "dark": "./assets/screens/pdf-planet-dark-1.png",
+      "light": "./assets/screens/pdf-planet-light-1.png"
+    },
+    "screenshots": [
+      {
+        "src": "./assets/screens/pdf-planet-dark-1.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "alt": "PDF Planet Desktop Home Workspace — Dark Mode",
+        "caption": {
+          "ar": "الواجهة الرئيسية في الوضع الداكن: وصول فوري لكل أدوات التحويل والتحرير والـ OCR محلياً",
+          "en": "Home workspace in Dark Mode: instant 1-click access to offline editing, conversion & OCR"
+        }
+      },
+      {
+        "src": "./assets/screens/pdf-planet-dark-2.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "alt": "PDF Planet Desktop Convert Ribbon — Dark Mode",
+        "caption": {
+          "ar": "شريط التحويل الكامل في الوضع الداكن: Word وPowerPoint وExcel والصور وPDF/A وOCR عربي/إنجليزي",
+          "en": "Full Convert Ribbon in Dark Mode: Word, PowerPoint, Excel, Images, PDF/A & AR/EN OCR"
+        }
+      },
+      {
+        "src": "./assets/screens/pdf-planet-light-1.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "alt": "PDF Planet Desktop Home Workspace — Light Mode",
+        "caption": {
+          "ar": "الواجهة الرئيسية في الوضع الفاتح: تصميم واضح ومريح للعين لإنجاز مستنداتك اليومية بسرعة",
+          "en": "Home workspace in Light Mode: clean, crisp document studio built for comfortable daily work"
+        }
+      },
+      {
+        "src": "./assets/screens/pdf-planet-light-2.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "alt": "PDF Planet Desktop Convert Ribbon — Light Mode",
+        "caption": {
+          "ar": "شريط التحويل الكامل في الوضع الفاتح: حوّل مستنداتك بدون رفعها لأي سيرفر خارجي",
+          "en": "Full Convert Ribbon in Light Mode: convert documents locally without uploading a single byte"
+        }
+      }
+    ]
   },
   "design": {
-    "theme": "light",
+    "theme": "dark",
     "layoutStyle": "editorial-document-atelier",
     "palette": {
-      "bg": "#FAF8F4",
-      "surface": "#FFFFFF",
-      "text": "#18181B",
-      "muted": "#57534E",
-      "primary": "#047857",
-      "secondary": "#C2410C"
+      "bg": "#08110F",
+      "surface": "#0F1D1A",
+      "text": "#ECFDF5",
+      "muted": "#94A3B8",
+      "primary": "#10B981",
+      "secondary": "#F59E0B"
     },
-    "accent": "#047857",
-    "surface": "#FFFFFF",
+    "accent": "#10B981",
+    "surface": "#0F1D1A",
     "pageCss": "./pages/pdf-planet/page.css",
     "pageJs": "./pages/pdf-planet/page.js"
   },
@@ -71,13 +116,13 @@
       "platform": "windows",
       "name": { "ar": "مثبّت ويندوز (Setup.exe)", "en": "Windows Setup (EXE)" },
       "subtitle": {
-        "ar": "مثبّت رسمي كامل يشمل PDFium + QPDF 12.4 + Tesseract 5.5 (العربية والإنجليزية) — بدون إنترنت.",
-        "en": "Complete offline installer bundling PDFium + QPDF 12.4 + Tesseract 5.5 (AR & EN)."
+        "ar": "الأفضل لأغلب المستخدمين — يثبّت PDFium و QPDF 12.4 و Tesseract 5.5 للعمل أوفلاين فوراً.",
+        "en": "Best for most PCs — bundles PDFium, QPDF 12.4 & Tesseract 5.5 ready to work offline."
       },
       "recommended": true,
       "packageType": "installer-exe",
       "architecture": "x64",
-      "badge": { "ar": "موصى به", "en": "Recommended" }
+      "badge": { "ar": "الأفضل لأغلب الأجهزة", "en": "Recommended" }
     },
     {
       "id": "windows-portable",
@@ -97,8 +142,8 @@
       "platform": "android",
       "name": { "ar": "تطبيق أندرويد (Offline APK)", "en": "Android App (Offline APK)" },
       "subtitle": {
-        "ar": "مبني بـ Kotlin + Jetpack Compose بدون صلاحية INTERNET نهائياً — يدعم العربية والإنجليزية وRTL ومشاركة SAF/FileProvider.",
-        "en": "Native Kotlin + Jetpack Compose with ZERO INTERNET permission — Arabic RTL & English LTR with SAF/FileProvider."
+        "ar": "مبني بـ Kotlin + Jetpack Compose بدون صلاحية INTERNET نهائياً — يدعم العربية والإنجليزية وRTL.",
+        "en": "Native Kotlin + Jetpack Compose with ZERO INTERNET permission — Arabic RTL & English LTR."
       },
       "recommended": true,
       "packageType": "apk",
@@ -108,8 +153,8 @@
   ],
   "highlights": [
     { "ar": "تحرير النص الأصلي الحقيقي (بدون مربعات بيضاء) مع دعم العربية", "en": "True PDF content editing (zero whiteout boxes) with Arabic support" },
-    { "ar": "تحويل DOCX/XLSX/PPTX/صور ومركز المعالجة الدفعية وشبكة الصفحات", "en": "DOCX/XLSX/PPTX/Image conversion, Batch Center & Page Organizer grid" },
-    { "ar": "تطبيق أندرويد بـ PDFBox بدون فقدان جودة ومدير ملفات SAF ومشاركة آمنة", "en": "Lossless PDFBox Android engine, SAF Files manager & FileProvider share" }
+    { "ar": "تحويل Word / Excel / PowerPoint / صور محلياً 100%", "en": "100% offline Word, Excel, PowerPoint & image conversion" },
+    { "ar": "OCR عربي/إنجليزي مدمج وتطبيق أندرويد بلا صلاحية INTERNET", "en": "Bundled AR/EN OCR & Android APK with ZERO INTERNET permission" }
   ],
   "engines": [
     {
@@ -144,7 +189,7 @@
       "tag": { "ar": "تحرير", "en": "Editing" },
       "title": { "ar": "تحرير النص الأصلي وتعليقات ISO", "en": "True Text Editing & ISO Annotations" },
       "description": {
-        "ar": "تحرير النص الأصلي الحقيقي، تمييز، تسطير، شطب، ملاحظات، أشكال، قلم حر، وتوقيع مرئي منفصل بوضوح عن الشهادات التشفيرية، مع حفظ ذري Save As.",
+        "ar": "تحرير النص الأصلي الحقيقي، تمييز، تسطير، شطب، ملاحظات، أشكال، قلم حر، وتوقيع مرئي مع حفظ ذري Save As.",
         "en": "True existing-text editing, highlight, underline, strikeout, sticky notes, shapes, freehand ink, visual signatures, and atomic Save As."
       }
     },
@@ -153,7 +198,7 @@
       "tag": { "ar": "تنظيم", "en": "Organization" },
       "title": { "ar": "منظّم الصفحات والمعالجة الدفعية Batch", "en": "Page Organizer & Batch Center" },
       "description": {
-        "ar": "دمج، تقسيم، استخراج، إعادة ترتيب، تدوير، قص، ترقيم الصفحات، إنشاء PDF فارغ، تحويل صور متعددة إلى PDF، وشبكة مصغرات متقدمة.",
+        "ar": "دمج، تقسيم، استخراج، إعادة ترتيب، تدوير، قص، ترقيم الصفحات، إنشاء PDF فارغ، وتحويل صور متعددة إلى PDF.",
         "en": "Merge, split, extract, reorder, rotate, crop, page numbers, blank PDFs, image-to-PDF, thumbnail grid, and batch processing."
       }
     },
@@ -201,10 +246,10 @@
       }
     },
     {
-      "question": { "ar": "أين لقطات الشاشة داخل هذه الصفحة؟", "en": "Where are the interface screenshots on this page?" },
+      "question": { "ar": "هل تتغيّر لقطات الشاشة داخل الموقع مع الوضع الفاتح والداكن؟", "en": "Do screenshots match the selected Light or Dark theme?" },
       "answer": {
-        "ar": "التزاماً بقواعد المنظومة بعدم استخدام صور وهمية، لم نضع أي صور مخزنة بديلة. سيتم إدراج لقطات شاشة حقيقية لنسختي ويندوز وأندرويد فور رفعها إلى assets/screens/.",
-        "en": "Following ecosystem rules against fake placeholders, no stock images are shown. Real Windows and Android screenshots will be added once uploaded to assets/screens/."
+        "ar": "نعم! اللقطات المعروضة مأخوذة مباشرة من واجهة PDF Planet v1.1 الحقيقية في كلا الوضعين الفاتح والداكن وتتبدّل تلقائياً مع زر الثيم.",
+        "en": "Yes! These screenshots are captured directly from PDF Planet v1.1's real Light and Dark interfaces and swap automatically with the site theme."
       }
     }
   ],

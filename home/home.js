@@ -1,104 +1,80 @@
-import { initShell, getLang, onLangChange } from "../shared/shell.js";
-import { loadActiveEcosystemBundles, t, escapeHtml, summarizePlatformVersions } from "../shared/data-loader.js";
+import {
+  initShell,
+  getLang,
+  onLangChange,
+  getTheme,
+  onThemeChange,
+  renderDeviceFrame,
+} from "../shared/shell.js";
+import {
+  loadActiveEcosystemBundles,
+  t,
+  escapeHtml,
+  summarizePlatformVersions,
+  getHeroImageForTheme,
+  getPrimaryDownload,
+} from "../shared/data-loader.js";
 
 const COPY = {
   ar: {
-    pageTitle: "منظومة برامج د. محمد مصطفى (DMM) — البوابة الرسمية",
-    eyebrow: "بوابة البرمجيات الرسمية والإصدارات الموثّقة",
-    heroTitle: "منظومة واحدة. برمجيات مستقلة ومتقنة.",
+    pageTitle: "برامج د. محمد مصطفى (DMM) — سرعة، خصوصية، وتجربة بلا إعلانات",
+    eyebrow: "مجموعة برمجيات DMM الرسمية — للكمبيوتر والموبايل",
+    heroTitle: "برامج صُنعت لتُبهرك في كل يوم",
     heroLead:
-      "مجموعة من التطبيقات المتخصصة التي صُممت بعناية لتعمل بهدوء وسرعة وخصوصية كاملة على الكمبيوتر والموبايل — لكل تطبيق هويته الخاصة، وصفحته المستقلة، ودورة إصدار وتحديث تلقائي منفصلة.",
-    ctaExplore: "استكشف برامجنا",
-    ctaDocs: "بنية المنظومة على GitHub",
-    panelTitle: "التطبيقات المسجّلة في المنظومة",
-    panelLive: "محدّث ديناميكياً",
-    appsHeading: "استكشف برامجنا",
-    appsSub:
-      "يتم جلب هذه البطاقات تلقائياً من السجل المركزي للمنظومة. افتح أي برنامج لمعاينة تفاصيله، واختيار النسخة المناسبة لجهازك، والتحقق من بصمة SHA-256.",
-    statusActive: "إصدار مستقر",
-    statusBeta: "تجريبي Beta",
-    statusMaintenance: "صيانة",
-    openPage: "استعرض الصفحة والتحميل",
-    editionsAvailable: "نسخ متعددة موثّقة",
-    editionSingle: "نسخة رسمية موثّقة",
-    standardsHeading: "معايير الجودة والاستقلالية",
-    standardsSub: "كل برنامج يتطور بحرية مع الالتزام الكامل بالخصوصية والأمان وسهولة التحديث.",
-    standards: [
-      {
-        num: "01",
-        title: "خصوصية واستقلالية",
-        desc: "بياناتك وإعداداتك تبقى تحت سيطرتك، مع فصل واضح بين كل تطبيق وملفاته وإعداداته."
-      },
-      {
-        num: "02",
-        title: "تحقق SHA-256 شفاف",
-        desc: "نعرض بصمات التحقق الحقيقية المنشورة لكل ملف دون أي اختلاق، لتطمئن لسلامة التحميل."
-      },
-      {
-        num: "03",
-        title: "إصدارات مستقلة لكل منصة",
-        desc: "لكل تطبيق ومنصة ونسخة دورة تحديث مستقلة بدون تعارض أو طمس للإصدارات الأرشيفية."
-      },
-      {
-        num: "04",
-        title: "جاهزة للتوسّع مستقبلاً",
-        desc: "انضمام أي تطبيق جديد يتم عبر السجل المركزي فيظهر تلقائياً هنا دون تعديل تصميم الرئيسية."
-      }
+      "تصفح بلا إعلانات، مشاهدة سينمائية مريحة، تحميل بأقصى سرعة خطك، وتحرير وتحويل PDF مع OCR عربي/إنجليزي بدون إنترنت — كل ذلك مجاناً تماماً وبخصوصية مطلقة.",
+    ctaExplore: "استكشف برامجنا وحمّل الآن",
+    ctaStory: "كيف تعمل البرامج معاً؟",
+    stageOpen: "افتح صفحة البرنامج",
+    trust: [
+      { icon: "🎁", title: "مجاني بدون اشتراكات", desc: "حمّل واستخدم كل المزايا بحرية بدون حسابات أو رسوم مخفية." },
+      { icon: "🛡️", title: "خصوصية كاملة بلا إعلانات", desc: "لا تتبع ولا رفع لملفاتك إلى أي سحابة خارجية بدون إذنك." },
+      { icon: "🔒", title: "ملفات موثّقة SHA-256", desc: "تحقق من سلامة وأصالة كل نسخة قبل تثبيتها على جهازك." },
+      { icon: "🔄", title: "تحديث تلقائي آمن", desc: "يحدّث كل برنامج نفسه مع الحفاظ على كل إعداداتك وبياناتك." },
     ],
-    errorMsg: "تعذر تحميل بيانات المنظومة حالياً. يرجى تحديث الصفحة أو التحقق من الاتصال."
+    appsHeading: "استكشف برامجنا",
+    appsSub: "اختر البرنامج المناسب لاحتياجك اليومي — كل لقطة شاشة تتكيّف تلقائياً مع الوضع الفاتح والداكن الذي تختاره.",
+    openDetails: "المميزات والنسخ",
+    quickDownload: "تحميل سريع",
+    storyHeading: "يومك الرقمي أسهل حين تعمل برامجك معاً",
+    storySub: "بدلاً من تشتّت عشرات الأدوات الثقيلة، كل تطبيق في المنظومة يكمّل الآخر بسلاسة حقيقية.",
+    story: [
+      { step: "01", id: "space-browser", title: "تصفّح بهدوء تام", desc: "ابدأ في Space Browser بدون إعلانات أو تتبع، ومزامنة مشفّرة بين كمبيوترك وموبايلك." },
+      { step: "02", id: "star-player", title: "شاهد واستمع بلمسة", desc: "أرسل أي فيديو أو بث من المتصفح مباشرة إلى Star Player للكمبيوتر أو الموبايل أو التلفاز." },
+      { step: "03", id: "magic-download-manager", title: "حمّل بأقصى سرعة", desc: "التقط الملفات والفيديوهات في Magic Download Manager واستكمل أي تحميل متوقف في ~5 MB RAM." },
+      { step: "04", id: "pdf-planet", title: "أنجز مستنداتك أوفلاين", desc: "حرّر وحوّل PDF إلى Office وشغّل OCR عربي/إنجليزي محلياً بالكامل داخل PDF Planet." },
+    ],
+    errorMsg: "تعذر تحميل بيانات البرامج حالياً. يرجى تحديث الصفحة.",
   },
   en: {
-    pageTitle: "DMM Software Ecosystem — Official Portal",
-    eyebrow: "Official Software Showcase & Verified Releases",
-    heroTitle: "One Ecosystem. Independent Craft.",
+    pageTitle: "DMM Software — Pure Speed, Complete Privacy, Zero Ads",
+    eyebrow: "Official DMM Software Suite — Desktop & Mobile",
+    heroTitle: "Software Crafted to Impress Every Day",
     heroLead:
-      "A collection of focused applications engineered for speed, privacy, and everyday calm across desktop and mobile — each with its own identity, dedicated page, and independent release lifecycle.",
-    ctaExplore: "Explore Our Software",
-    ctaDocs: "Ecosystem Docs on GitHub",
-    panelTitle: "Registered Ecosystem Products",
-    panelLive: "Registry-driven",
-    appsHeading: "Explore Our Software",
-    appsSub:
-      "Product cards are loaded dynamically from the central registry. Open any application to inspect features, browse editions, and verify SHA-256 checksums.",
-    statusActive: "Stable",
-    statusBeta: "Beta",
-    statusMaintenance: "Maintenance",
-    openPage: "Open Product Page",
-    editionsAvailable: "Verified editions",
-    editionSingle: "Verified edition",
-    standardsHeading: "Built for Reliability & Independence",
-    standardsSub: "Every application evolves independently under shared standards for privacy, verification, and safe updates.",
-    standards: [
-      {
-        num: "01",
-        title: "Privacy & Isolation",
-        desc: "Each product keeps its own configuration, data files, and design identity completely isolated."
-      },
-      {
-        num: "02",
-        title: "Transparent SHA-256",
-        desc: "Only real, published checksums are shown — unavailable digests stay honestly unmarked."
-      },
-      {
-        num: "03",
-        title: "Per-Platform Releases",
-        desc: "Platforms and editions version independently without overwriting or hiding older builds."
-      },
-      {
-        num: "04",
-        title: "Built to Scale",
-        desc: "New applications register once in the central manifest and appear automatically here."
-      }
+      "Ad-free browsing, cinema-grade playback, full-speed downloads, and 100% offline PDF editing & AR/EN OCR — completely free, fast, and built around your privacy.",
+    ctaExplore: "Explore & Download",
+    ctaStory: "How They Work Together",
+    stageOpen: "Open product page",
+    trust: [
+      { icon: "🎁", title: "Free, Zero Subscriptions", desc: "Use every feature freely with no mandatory accounts or hidden fees." },
+      { icon: "🛡️", title: "Privacy First, Zero Ads", desc: "No tracking and no silent uploads of your documents or browsing." },
+      { icon: "🔒", title: "Verified SHA-256 Builds", desc: "Verify authenticity and integrity for published packages before installing." },
+      { icon: "🔄", title: "Safe Auto-Updates", desc: "Every app upgrades in place while keeping your settings and playlists intact." },
     ],
-    errorMsg: "Unable to load ecosystem registry data right now. Please refresh the page."
-  }
+    appsHeading: "Explore Our Software",
+    appsSub: "Pick the right app for your daily workflow — screenshots automatically match the Light or Dark theme you choose.",
+    openDetails: "Explore & Editions",
+    quickDownload: "Quick Download",
+    storyHeading: "Better Together Across Your Entire Day",
+    storySub: "Replace cluttered, bloated apps with focused tools built to hand off work seamlessly.",
+    story: [
+      { step: "01", id: "space-browser", title: "Browse Without Noise", desc: "Start inside Space Browser with built-in ad blocking and end-to-end encrypted sync." },
+      { step: "02", id: "star-player", title: "Watch & Listen Instantly", desc: "Hand off web videos directly to Star Player on Windows, Android, Smart TV, or car screens." },
+      { step: "03", id: "magic-download-manager", title: "Download at Full Speed", desc: "Capture streams and files in Magic Download Manager with instant resume in ~5 MB RAM." },
+      { step: "04", id: "pdf-planet", title: "Master PDFs Offline", desc: "Edit real PDF text, convert to Office, and run AR/EN OCR 100% locally in PDF Planet." },
+    ],
+    errorMsg: "Unable to load software catalog right now. Please refresh the page.",
+  },
 };
-
-function statusLabel(status, c) {
-  if (status === "beta") return { text: c.statusBeta, cls: "is-beta" };
-  if (status === "maintenance") return { text: c.statusMaintenance, cls: "" };
-  return { text: c.statusActive, cls: "" };
-}
 
 async function boot() {
   const root = document.getElementById("home-root");
@@ -113,51 +89,53 @@ async function boot() {
     return;
   }
 
+  let selectedStageId = state.bundles[0]?.product.id || null;
+
   function render() {
     const lang = getLang();
+    const theme = getTheme();
     const c = COPY[lang];
-    const arrow = lang === "ar" ? "←" : "→";
     document.title = c.pageTitle;
-    const docsUrl = `https://github.com/${state.registry.ecosystem.repository}/tree/main/docs/product-management`;
 
-    const dockHtml = state.bundles
-      .map(({ product, releases }) => {
-        const summaries = summarizePlatformVersions(product, releases);
-        const topVer = summaries[0]?.versionLabel || "—";
-        const platNames = summaries.map((s) => t(s.platform.shortLabel || s.platform.label, lang)).join(" · ");
+    const stageBundle =
+      state.bundles.find((b) => b.product.id === selectedStageId) || state.bundles[0];
+    const stageHeroSrc = stageBundle ? getHeroImageForTheme(stageBundle.product, theme) : null;
+    const stageSummaries = stageBundle
+      ? summarizePlatformVersions(stageBundle.product, stageBundle.releases)
+      : [];
+    const stageVerBadge = stageSummaries[0]?.versionLabel || "";
+
+    const stageTabsHtml = state.bundles
+      .map(({ entry, product }) => {
+        const active = product.id === stageBundle?.product.id;
         return `
-          <a class="home-dock-item" href="${escapeHtml(product.route)}">
-            <img class="home-dock-icon" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)}" />
-            <div class="home-dock-meta">
-              <strong>${escapeHtml(product.name)}</strong>
-              <span>${escapeHtml(platNames)}</span>
-            </div>
-            <span class="home-dock-ver">${escapeHtml(topVer)}</span>
-          </a>
-        `;
+          <button
+            type="button"
+            class="home-stage-tab ${active ? "is-active" : ""}"
+            data-stage-id="${escapeHtml(product.id)}"
+            style="--tab-accent: ${escapeHtml(product.design?.accent || "#3b82f6")};"
+          >
+            <img src="${escapeHtml(product.assets.logo)}" alt="" />
+            <span>${escapeHtml(t(entry.navLabel, lang) || product.name)}</span>
+          </button>`;
       })
       .join("");
 
     const cardsHtml = state.bundles
-      .map(({ entry, product, releases }) => {
+      .map(({ product, releases }) => {
+        const heroSrc = getHeroImageForTheme(product, theme);
         const summaries = summarizePlatformVersions(product, releases);
-        const badge = statusLabel(entry.status, c);
-        const currentEditionCount = Object.keys(releases.latestByEdition || {}).length;
-        const editionsText = currentEditionCount === 1 ? c.editionSingle : c.editionsAvailable;
-
-        const platChips = summaries
-          .map(
-            (s) => `
-          <span class="home-platform-chip">
-            <span>${escapeHtml(t(s.platform.shortLabel || s.platform.label, lang))}</span>
-            <span class="home-platform-ver">${escapeHtml(s.versionLabel)}</span>
-          </span>`
-          )
-          .join("");
+        const topVer = summaries[0]?.versionLabel || "—";
+        const primaryDl = getPrimaryDownload(product, releases);
+        const highlights = (product.highlights || []).slice(0, 3);
+        const cardAccent = product.design?.accent || "#3b82f6";
 
         return `
-          <article class="home-product-card" data-product-id="${escapeHtml(product.id)}" style="--card-accent: ${escapeHtml(product.design?.accent || "#1d4ed8")};">
-            <div class="home-card-top-bar" aria-hidden="true"></div>
+          <article class="home-product-card" data-product-id="${escapeHtml(product.id)}" style="--card-accent: ${escapeHtml(cardAccent)};">
+            ${heroSrc ? `
+              <a class="home-card-media" href="${escapeHtml(product.route)}" aria-label="${escapeHtml(product.name)}">
+                <img src="${escapeHtml(heroSrc)}" alt="${escapeHtml(product.name)} (${escapeHtml(theme)} preview)" loading="lazy" />
+              </a>` : ""}
             <div class="home-card-body">
               <div class="home-card-head">
                 <div class="home-card-identity">
@@ -167,19 +145,23 @@ async function boot() {
                     <span class="home-card-cat">${escapeHtml(t(product.category, lang))}</span>
                   </div>
                 </div>
-                <span class="home-status-badge ${badge.cls}">${escapeHtml(badge.text)}</span>
+                <span class="home-card-ver">${escapeHtml(topVer)}</span>
               </div>
 
               <p class="home-card-desc">${escapeHtml(t(product.shortDescription, lang))}</p>
 
-              <div class="home-platforms-row">${platChips}</div>
+              ${highlights.length ? `
+                <ul class="home-card-benefits">
+                  ${highlights.map((h) => `<li>${escapeHtml(t(h, lang))}</li>`).join("")}
+                </ul>` : ""}
 
-              <div class="home-card-footer">
-                <span class="home-card-editions-label">${escapeHtml(editionsText)}</span>
-                <a class="home-card-link" href="${escapeHtml(product.route)}">
-                  <span>${escapeHtml(c.openPage)}</span>
-                  <span aria-hidden="true">${arrow}</span>
-                </a>
+              <div class="home-platforms-row">
+                ${summaries.map((s) => `<span class="home-platform-chip">${escapeHtml(t(s.platform.shortLabel || s.platform.label, lang))} · ${escapeHtml(s.versionLabel)}</span>`).join("")}
+              </div>
+
+              <div class="home-card-actions">
+                <a class="home-btn home-btn-primary" href="${escapeHtml(product.route)}">${escapeHtml(c.openDetails)}</a>
+                ${primaryDl ? `<a class="home-btn home-btn-secondary" href="${escapeHtml(primaryDl.release.downloadUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(c.quickDownload)} (${escapeHtml(primaryDl.release.fileSizeLabel)})</a>` : ""}
               </div>
             </div>
           </article>
@@ -187,15 +169,17 @@ async function boot() {
       })
       .join("");
 
-    const standardsHtml = c.standards
-      .map(
-        (s) => `
-        <article class="home-standard-item">
-          <div class="home-standard-num">${escapeHtml(s.num)}</div>
-          <h3>${escapeHtml(s.title)}</h3>
-          <p>${escapeHtml(s.desc)}</p>
-        </article>`
-      )
+    const storyHtml = c.story
+      .map((item) => {
+        const b = state.bundles.find((x) => x.product.id === item.id);
+        const href = b ? b.product.route : "#products";
+        return `
+          <a class="home-story-card" href="${escapeHtml(href)}">
+            <span class="home-story-step">${escapeHtml(item.step)}</span>
+            <h3>${escapeHtml(item.title)}</h3>
+            <p>${escapeHtml(item.desc)}</p>
+          </a>`;
+      })
       .join("");
 
     root.innerHTML = `
@@ -207,48 +191,75 @@ async function boot() {
             <p class="home-lead">${escapeHtml(c.heroLead)}</p>
             <div class="home-cta-row">
               <a class="home-btn home-btn-primary" href="#products">${escapeHtml(c.ctaExplore)}</a>
-              <a class="home-btn home-btn-secondary" href="${escapeHtml(docsUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(c.ctaDocs)}</a>
+              <a class="home-btn home-btn-secondary" href="#ecosystem-story">${escapeHtml(c.ctaStory)}</a>
             </div>
           </div>
 
-          <aside class="home-showcase-panel" aria-label="${escapeHtml(c.panelTitle)}">
-            <div class="home-panel-label">
-              <span>${escapeHtml(c.panelTitle)}</span>
-              <span>${escapeHtml(c.panelLive)}</span>
+          <div class="home-stage-wrap">
+            <div class="home-stage-tabs" role="tablist" aria-label="Product Previews">
+              ${stageTabsHtml}
             </div>
-            <div class="home-dock-list">${dockHtml}</div>
-          </aside>
+            ${stageBundle && stageHeroSrc ? renderDeviceFrame({
+              title: `${stageBundle.product.name} — ${theme === "light" ? "Light" : "Dark"}`,
+              badge: stageVerBadge,
+              src: stageHeroSrc,
+              alt: `${stageBundle.product.name} real ${theme} preview`,
+              aspectClass: "home-stage-body",
+            }) : ""}
+            ${stageBundle ? `
+              <div class="home-stage-caption">
+                <span>${escapeHtml(t(stageBundle.product.tagline, lang))}</span>
+                <a href="${escapeHtml(stageBundle.product.route)}">${escapeHtml(c.stageOpen)} ${lang === "ar" ? "←" : "→"}</a>
+              </div>` : ""}
+          </div>
+        </div>
+      </section>
+
+      <section class="home-trust" aria-label="Trust Pillars">
+        <div class="container home-trust-grid">
+          ${c.trust.map((tr) => `
+            <div class="home-trust-item">
+              <span class="home-trust-icon" aria-hidden="true">${tr.icon}</span>
+              <div>
+                <strong>${escapeHtml(tr.title)}</strong>
+                <span>${escapeHtml(tr.desc)}</span>
+              </div>
+            </div>`).join("")}
         </div>
       </section>
 
       <section id="products" class="home-section">
         <div class="container">
           <div class="home-section-head">
-            <div>
-              <h2>${escapeHtml(c.appsHeading)}</h2>
-              <p>${escapeHtml(c.appsSub)}</p>
-            </div>
+            <h2>${escapeHtml(c.appsHeading)}</h2>
+            <p>${escapeHtml(c.appsSub)}</p>
           </div>
           <div class="home-products-grid">${cardsHtml}</div>
         </div>
       </section>
 
-      <section id="standards" class="home-section">
+      <section id="ecosystem-story" class="home-section">
         <div class="container">
           <div class="home-section-head">
-            <div>
-              <h2>${escapeHtml(c.standardsHeading)}</h2>
-              <p>${escapeHtml(c.standardsSub)}</p>
-            </div>
+            <h2>${escapeHtml(c.storyHeading)}</h2>
+            <p>${escapeHtml(c.storySub)}</p>
           </div>
-          <div class="home-standards-grid">${standardsHtml}</div>
+          <div class="home-story-grid">${storyHtml}</div>
         </div>
       </section>
     `;
+
+    root.querySelectorAll("[data-stage-id]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        selectedStageId = btn.dataset.stageId;
+        render();
+      });
+    });
   }
 
   render();
   onLangChange(render);
+  onThemeChange(render);
 }
 
 boot();
