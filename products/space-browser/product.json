@@ -291,19 +291,6 @@
       "packageType": "apk",
       "architecture": "arm64-v8a",
       "badge": { "ar": "الأفضل للموبايل", "en": "Best for Phone" }
-    },
-    {
-      "id": "android-universal",
-      "platform": "android",
-      "name": { "ar": "للموبايل (أندرويد) — نسخة شاملة", "en": "Android Phone — All Phones & Tablets" },
-      "subtitle": {
-        "ar": "تشتغل على كل الهواتف والتابلت بما فيها الموبايلات الأقدم لو النسخة الأساسية مشتغلتش.",
-        "en": "Works on all Android phones & tablets, including older devices."
-      },
-      "recommended": false,
-      "packageType": "apk",
-      "architecture": "universal",
-      "badge": { "ar": "توافق شامل", "en": "All Devices" }
     }
   ],
   "highlights": [
@@ -401,8 +388,8 @@
     {
       "question": { "ar": "أحمّل أنهي نسخة لو أنا على الموبايل؟", "en": "Which download is for my phone?" },
       "answer": {
-        "ar": "اختار من قسم \"للموبايل (أندرويد)\" — النسخة الأولى لأغلب الهواتف الحديثة، ولو جهازك قديم وما اشتغلتش اختار \"النسخة الشاملة\".",
-        "en": "Use the Android Phone section — pick Modern Phones for most newer phones, or All Phones & Tablets if you have an older device."
+        "ar": "اختار من قسم \"للموبايل (أندرويد)\" — نسخة الهواتف الحديثة المصممة لأغلب موبايلات أندرويد الحديثة بأخف حجم وأعلى سرعة.",
+        "en": "Use the Android Phone section — pick Modern Phones (`arm64-v8a`), designed for modern Android phones with a smaller, faster download."
       }
     },
     {

@@ -5,19 +5,31 @@
   "latestByEdition": {
     "windows-setup": "space-browser-3.0.0-windows-setup",
     "windows-portable": "space-browser-3.0.0-windows-portable",
-    "android-arm64": "space-browser-2.8.1-android-arm64",
-    "android-universal": "space-browser-2.8.1-android-universal"
+    "android-arm64": "space-browser-3.0.0-android-arm64"
   },
-  "knownIssues": [
-    {
-      "id": "sb-v3-android-missing",
-      "summary": {
-        "ar": "ملفات Android APK للإصدار 3.0.0 (Space_Browser_v3.0.0_Android.apk و Universal) غير مرفوعة على GitHub Release وتعيد HTTP 404؛ لذلك يظل Android معروضاً على الإصدار الموثّق 2.8.1 حتى رفع حزم 3.0.0، كما بقي updates/space-browser.json على 2.8.1 لحماية التحديث التلقائي.",
-        "en": "Android APK assets for v3.0.0 (Space_Browser_v3.0.0_Android.apk and Universal) are not uploaded to the GitHub Release and return HTTP 404. Android therefore stays on the verified v2.8.1 build and legacy updates/space-browser.json remains at v2.8.1 to prevent updater breakage."
-      }
-    }
-  ],
+  "knownIssues": [],
   "releases": [
+    {
+      "releaseId": "space-browser-3.0.0-android-arm64",
+      "productId": "space-browser",
+      "tag": "space-browser-v3.0",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "3.0.0",
+      "releaseDate": "2026-12-24",
+      "fileName": "Space_Browser_v3.0.0_Android.apk",
+      "fileSizeBytes": 200614717,
+      "fileSizeLabel": "191.32 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v3.0/Space_Browser_v3.0.0_Android.apk",
+      "sha256": "794591cb19cec2cfe41b12955ea0bb7d50851c69bee1101a1c9ad8d70d5848b4",
+      "changelog": {
+        "ar": "الإصدار 3.0.0 للموبايل (للهواتف الحديثة arm64): إصلاح جذري لعطل الإغلاق المفاجئ عند الفتح (تجاوز حد 255 معامل لـ AppStringsKt في أندرويد ART)، تحسين شامل للتصميم وإزالة التكرار وتعديل اتجاه أزرار الشريط السفلي، عرض أيقونات المواقع الفعلية في الاختصارات وشريط العنوان والتبويبات والمفضلة والسجل، شريط تبويبات علوي اختياري مثل الكمبيوتر، مدير تنزيلات بـ MediaStore/206، خزنة كلمات المرور، ومزامنة E2EE.",
+        "en": "Space Browser 3.0.0 for Android (Modern Phones arm64): root-cause fix for immediate startup VerifyError crash, redesigned clutter-free Home UI with real website favicons across Speed Dials, Omnibox, Tab Strip, Bookmarks & History, optional desktop-style top tab strip, rebuilt MediaStore/206 downloader, Keystore SpaceVault, and two-way E2EE Sync."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
     {
       "releaseId": "space-browser-3.0.0-windows-setup",
       "productId": "space-browser",
@@ -78,8 +90,8 @@
         "en": "Space Browser 2.8.1 (Hotfix Release): Root-cause fix for Android mobile page loading & blank screen (persistent GeckoView surface, proper session activation, Go button + Enter key handling, non-hijacking ad-block filter, real onLoadError page), mobile toolbar positioned above the address bar in All-at-Top mode, plus hybrid BMP+PNG Windows ICO format and automatic desktop shortcut icon cache refresh."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "space-browser-2.8.1-android-universal",
@@ -99,8 +111,8 @@
         "en": "Space Browser 2.8.1 (Hotfix Release): Root-cause fix for Android mobile page loading & blank screen (persistent GeckoView surface, proper session activation, Go button + Enter key handling, non-hijacking ad-block filter, real onLoadError page), mobile toolbar positioned above the address bar in All-at-Top mode, plus hybrid BMP+PNG Windows ICO format and automatic desktop shortcut icon cache refresh."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "space-browser-2.8.1-windows-setup",
