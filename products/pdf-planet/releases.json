@@ -3,11 +3,74 @@
   "productId": "pdf-planet",
   "updatedAt": "2026-12-24",
   "latestByEdition": {
-    "windows-setup": "pdf-planet-1.1.0-windows-setup",
-    "windows-portable": "pdf-planet-1.1.0-windows-portable",
-    "android-apk": "pdf-planet-1.1.0-android-apk"
+    "windows-setup": "pdf-planet-1.2.0-windows-setup",
+    "windows-portable": "pdf-planet-1.2.0-windows-portable",
+    "android-apk": "pdf-planet-1.2.0-android-apk"
   },
   "releases": [
+    {
+      "releaseId": "pdf-planet-1.2.0-windows-setup",
+      "productId": "pdf-planet",
+      "tag": "pdf-planet-v1.2",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "1.2.0",
+      "releaseDate": "2026-12-24",
+      "fileName": "PDF_Planet_v1.2_Setup.exe",
+      "fileSizeBytes": 35425865,
+      "fileSizeLabel": "33.78 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2/PDF_Planet_v1.2_Setup.exe",
+      "sha256": "ceaa7b36d76aed56be7ce85aadc3788468116b8f3d7b5879fa2972e10c5295e0",
+      "changelog": {
+        "ar": "تحديث رئيسي v1.2.0: واجهة Studio الحديثة للويندوز مستوحاة من Paperbat (شريط علوي واحد، مظهر داكن وفاتح، كتالوج كل الأدوات، شريط أدوات عائم، وإعدادات مبسطة من 3 تبويبات)، إصلاح فتح النافذة السوداء الثانية وأيقونة الشريط العلوي، ماسح ومُحسّن الصور المحلي، OCR عربي/إنجليزي بدون نت، تحويل Office/PDF، وتحديث أندرويد بنسخة موحدة حديثة (Android 10+) بأدوات بصرية تفاعلية كاملة.",
+        "en": "Major v1.2.0 Studio Upgrade: Paperbat-inspired clean Windows Dark/Light Studio UI (46px top chrome bar, searchable All Tools catalog, floating canvas dock, minimal 3-tab Settings), permanent fix for dual black console window & missing titlebar icon, local Scanner & Cleanup, offline AR/EN OCR & Office conversions, plus unified modern Android 10+ APK with interactive visual tools."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "pdf-planet-1.2.0-windows-portable",
+      "productId": "pdf-planet",
+      "tag": "pdf-planet-v1.2",
+      "platform": "windows",
+      "edition": "windows-portable",
+      "version": "1.2.0",
+      "releaseDate": "2026-12-24",
+      "fileName": "PDF_Planet_v1.2_Portable.zip",
+      "fileSizeBytes": 48663301,
+      "fileSizeLabel": "46.41 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2/PDF_Planet_v1.2_Portable.zip",
+      "sha256": "3ced8c53d5f5b90c2db1112b749668161e73441b91bc59bb0696419a67212c28",
+      "changelog": {
+        "ar": "النسخة المحمولة PDF Planet v1.2.0 (تعمل مباشرة بدون تثبيت وبلا نافذة CMD سوداء): واجهة Studio الحديثة، تحرير النصوص الأصلية، التحويل الكامل Word/PowerPoint/Excel، OCR عربي/إنجليزي محلي، ماسح الصور، وفحص التحديثات الآمن.",
+        "en": "Portable PDF Planet v1.2.0 (run anywhere with zero install and zero console window): Paperbat-inspired Studio UI, real PDFium text editing, Word/PowerPoint/Excel conversion, local AR/EN OCR, document scanner cleanup, and SHA-256 verified update checker."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "pdf-planet-1.2.0-android-apk",
+      "productId": "pdf-planet",
+      "tag": "pdf-planet-v1.2",
+      "platform": "android",
+      "edition": "android-apk",
+      "version": "1.2.0",
+      "releaseDate": "2026-12-24",
+      "fileName": "PDF_Planet_v1.2_Android.apk",
+      "fileSizeBytes": 31608841,
+      "fileSizeLabel": "30.14 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2/PDF_Planet_v1.2_Android.apk",
+      "sha256": "12aad49e24c386e3e420f889cf1e17e51acb043fb53a269f4d0f4f827e3db974",
+      "changelog": {
+        "ar": "نسخة أندرويد الموحدة الحديثة (Android 10+ / minSdk 29): إعادة تصميم كاملة من 4 تبويبات واضحة، منظّم صفحات بصري بالصور المصغّرة، دمج بصري تفاعلي، ماسح مستندات محلي مع معاينة فورية، أختام نصية عربية صحيحة (StaticLayout)، حفظ الصور مباشرة في معرض الصور، وتكبير سلس بإصبعين.",
+        "en": "Unified modern Android 10+ APK (minSdk 29): redesigned clean 4-tab Material 3 UI, interactive thumbnail Page Organizer, visual Merge Queue, live preview local Scanner, Arabic-safe text stamps via StaticLayout, direct MediaStore Gallery PNG export, smooth 2-finger zoom, and SHA-256 update checker."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
     {
       "releaseId": "pdf-planet-1.1.0-windows-setup",
       "productId": "pdf-planet",
@@ -26,8 +89,8 @@
         "en": "PDF Planet v1.1.0 with the new Suite Prism Fan icon (#2): true PDFium existing-text editing on Windows (zero whiteout boxes, Arabic shaping & grouping), Batch Processing Center, Page Organizer thumbnail grid, Changes panel, AcroForm/XFA inspection, and Android upgrade with lossless Apache-2.0 PDFBox-Android, SAF Files manager, FileProvider sharing & ZERO INTERNET permission."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "pdf-planet-1.1.0-windows-portable",
@@ -47,8 +110,8 @@
         "en": "PDF Planet v1.1.0 with the new Suite Prism Fan icon (#2): true PDFium existing-text editing on Windows (zero whiteout boxes, Arabic shaping & grouping), Batch Processing Center, Page Organizer thumbnail grid, Changes panel, AcroForm/XFA inspection, and Android upgrade with lossless Apache-2.0 PDFBox-Android, SAF Files manager, FileProvider sharing & ZERO INTERNET permission."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "pdf-planet-1.1.0-android-apk",
@@ -68,8 +131,8 @@
         "en": "PDF Planet v1.1.0 with the new Suite Prism Fan icon (#2): true PDFium existing-text editing on Windows (zero whiteout boxes, Arabic shaping & grouping), Batch Processing Center, Page Organizer thumbnail grid, Changes panel, AcroForm/XFA inspection, and Android upgrade with lossless Apache-2.0 PDFBox-Android, SAF Files manager, FileProvider sharing & ZERO INTERNET permission."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "pdf-planet-1.0.0-windows-setup",
