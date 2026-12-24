@@ -6,6 +6,7 @@
       brandTitle: "د. محمد مصطفى (DMM)",
       brandSub: "مركز تحميل وتحديث البرامج الرسمي",
       navHome: "الرئيسية",
+      navPdf: "PDF Planet",
       navSpace: "Space Browser",
       navStar: "Star Player",
       navMdm: "Magic Download",
@@ -19,7 +20,7 @@
       heroBadge: "بوابة التحميل الرسمية — إصدارات محدثة تلقائياً",
       heroTitle: "تصفح بلا إعلانات، مشاهدة بلا حدود، وتحميل بأقصى سرعة",
       heroDesc:
-        "ثلاثة برامج متكاملة صُممت لتوفر وقتك وتحمي خصوصيتك وتمنحك تجربة يومية أسهل وأهدأ على الكمبيوتر والموبايل والشاشات — مع تحديث تلقائي يريحك من البحث اليدوي.",
+        "أربعة برامج متكاملة صُممت لتوفر وقتك وتحمي خصوصيتك وتمنحك تجربة يومية أسهل وأهدأ على الكمبيوتر والموبايل والشاشات — من قراءة وتحرير PDF بدون إنترنت إلى تصفح ومشاهدة وتحميل بأقصى سرعة.",
       heroExplore: "اختر برنامجك وابدأ",
       heroHow: "كيف يصلك التحديث تلقائياً؟",
       ben1Title: "خصوصية وهدوء تام",
@@ -30,7 +31,7 @@
       ben3Desc: "ابدأ على الكمبيوتر وكمّل على الموبايل أو الشاشة بدون تعقيد.",
       ben4Title: "أمان وتحديث بلا مجهود",
       ben4Desc: "كل نسخة مفحوصة ومؤمّنة وتصل إليك تلقائياً دون فقدان بياناتك.",
-      appsHeading: "ثلاثة برامج تعمل معاً لراحتك",
+      appsHeading: "أربعة برامج تعمل معاً لراحتك",
       appsSubheading: "افتح صفحة أي برنامج لتتعرف كيف يسهّل يومك، وتشاهد الصور الواقعية، وتختار النسخة المناسبة لجهازك.",
 
       // Badges & Common Actions
@@ -43,6 +44,15 @@
       autoBadge: "تحديث تلقائي",
       openSpaceDetails: "اكتشف الفوائد والنسخ",
       openStarDetails: "الصور والشرح والـ 3 إصدارات",
+      offlineBadge: "محلي 100%",
+      openPdfDetails: "اكتشف كل الأدوات والتحميل",
+      pdfCardDesc: "جناح PDF متكامل يعمل محلياً 100%: تحرير النص الأصلي الحقيقي، معالجة دفعية، تحويل Office، OCR عربي/إنجليزي، تشفير AES-256، وتطبيق أندرويد بلا صلاحية INTERNET.",
+      pdfBen1: "تحرير النص الأصلي الحقيقي (بدون مربعات بيضاء) مع دعم العربية",
+      pdfBen2: "تحويل DOCX/XLSX/PPTX/صور ومركز المعالجة الدفعية وشبكة الصفحات",
+      pdfBen3: "تطبيق أندرويد بـ PDFBox بدون فقدان جودة ومدير ملفات SAF ومشاركة آمنة",
+      ppQuickSetup: "نسخة الكمبيوتر (Setup.exe)",
+      ppQuickPort: "النسخة المحمولة (ZIP)",
+      ppQuickApk: "تطبيق أندرويد (APK)",
       openDetails: "اكتشف الفوائد والتحميل",
       directDownload: "تحميل للكمبيوتر",
       chooseEditionBtn: "اختر نسختك وحمّل الآن",
@@ -237,6 +247,7 @@
       brandTitle: "Dr Mohamed Moustafa (DMM)",
       brandSub: "Official Software Portal",
       navHome: "Home",
+      navPdf: "PDF Planet",
       navSpace: "Space Browser",
       navStar: "Star Player",
       navMdm: "Magic Download",
@@ -249,7 +260,7 @@
       heroBadge: "Official Release Portal — Always Up To Date",
       heroTitle: "Ad-Free Browsing, Effortless Playback, Full-Speed Downloads",
       heroDesc:
-        "Three connected apps built to save your time, protect your privacy, and make everyday computing calmer across PC, phones, and TVs — with built-in automatic updates.",
+        "Four connected apps built to save your time, protect your privacy, and make everyday computing calmer across PC, phones, and TVs — from 100% offline PDF editing & OCR to fast browsing, playback, and downloads.",
       heroExplore: "Choose Your App",
       heroHow: "How Updates Reach You",
       ben1Title: "Total Privacy & Calm",
@@ -260,7 +271,7 @@
       ben3Desc: "Start on desktop and continue on your phone or TV seamlessly.",
       ben4Title: "Safe, Effortless Updates",
       ben4Desc: "Every release is verified and upgrades in place without losing data.",
-      appsHeading: "Three Apps Working Together For You",
+      appsHeading: "Four Apps Working Together For You",
       appsSubheading: "Open any app to see how it improves your day, inspect real photos, and grab the right edition.",
 
       win64: "Windows PC",
@@ -272,6 +283,15 @@
       autoBadge: "Auto-Update",
       openSpaceDetails: "Benefits & Editions",
       openStarDetails: "Photos, Guide & 3 Editions",
+      offlineBadge: "100% Offline",
+      openPdfDetails: "Explore Tools & Download",
+      pdfCardDesc: "Complete 100% offline PDF suite: true existing-text editing, batch processing, Office conversion, AR/EN OCR, AES-256 security, and Android APK with ZERO INTERNET permission.",
+      pdfBen1: "True PDF content editing (zero whiteout boxes) with Arabic support",
+      pdfBen2: "DOCX/XLSX/PPTX/Image conversion, Batch Center & Page Organizer grid",
+      pdfBen3: "Lossless PDFBox Android engine, SAF Files manager & FileProvider share",
+      ppQuickSetup: "Windows Setup (EXE)",
+      ppQuickPort: "Portable Edition (ZIP)",
+      ppQuickApk: "Android App (APK)",
       openDetails: "Benefits & Download",
       directDownload: "Download for Windows",
       chooseEditionBtn: "Choose Your Edition",
@@ -601,6 +621,15 @@
       return;
     }
 
+    // PDF Planet (100% Offline)
+    const pp = manifests.pdfPlanet;
+    if (pp) {
+      setText("pdf-planet-version", formatSingleVer(pp.version));
+      setHref("pp-home-setup", pp.download_url);
+      setHref("pp-home-port", pp.portable_url);
+      setHref("pp-home-apk", pp.apk_url);
+    }
+
     // Space Browser (PC + Android + Portable)
     const sp = manifests.space || FALLBACK_MANIFESTS.space;
     const spNotes = currentLang === "ar" ? (sp.notes_ar || sp.notes_en || "") : (sp.notes_en || sp.notes_ar || "");
@@ -818,16 +847,18 @@
       });
     });
 
-    const [space, mdm, starPc, starAndroid] = await Promise.all([
+    const [space, mdm, starPc, starAndroid, pdfPlanet] = await Promise.all([
       fetchManifest("./updates/space-browser.json", FALLBACK_MANIFESTS.space),
       fetchManifest("./updates/mdm.json", FALLBACK_MANIFESTS.mdm),
       fetchManifest("./updates/star-player-pc.json", FALLBACK_MANIFESTS.starPc),
-      fetchManifest("./updates/star-studio-android.json", FALLBACK_MANIFESTS.starAndroid)
+      fetchManifest("./updates/star-studio-android.json", FALLBACK_MANIFESTS.starAndroid),
+      fetchManifest("./updates/pdf-planet.json", null)
     ]);
     manifests.space = space;
     manifests.mdm = mdm;
     manifests.starPc = starPc;
     manifests.starAndroid = starAndroid;
+    manifests.pdfPlanet = pdfPlanet;
     manifestsLoaded = true;
     renderManifests();
   }
