@@ -5,10 +5,13 @@ import {
   getTheme,
   onThemeChange,
   detectUserPlatform,
+  isMobileViewport,
   platformIcon,
   bindCopyButtons,
   openLightbox,
   renderDeviceFrame,
+  renderDualDeviceFrame,
+  renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
 } from "../../shared/shell.js";
@@ -19,6 +22,8 @@ import {
   escapeHtml,
   getLatestReleasesByPlatform,
   getHeroImageForContext,
+  getMobilePromoForContext,
+  getMobileScreenForContext,
   getScreenshotsForContext,
 } from "../../shared/data-loader.js";
 
@@ -41,7 +46,8 @@ async function boot() {
 
   const { product, releases } = bundle;
   const userPlatform = detectUserPlatform();
-  let activeGalleryGroup = "desktop";
+  let previewDevice = isMobileViewport() ? "mobile" : "desktop";
+  let activeGalleryGroup = isMobileViewport() ? "mobile" : "desktop";
 
   function render() {
     const lang = getLang();
@@ -52,22 +58,22 @@ async function boot() {
     const groups = getLatestReleasesByPlatform(product, releases);
     const archived = (releases.releases || []).filter((r) => r.status !== "current");
     const shots = product.assets.screenshots || [];
-    const heroSrc = getHeroImageForContext(product, theme, lang);
+    const desktopSrc = getHeroImageForContext(product, theme, lang);
+    const mobilePromoSrc = getMobilePromoForContext(product, theme, lang);
+    const mobileScreenSrc = getMobileScreenForContext(product, theme, lang);
     const latestVer = groups.flatMap((g) => g.items).find((i) => i.release)?.release?.version || "—";
     const modeTitle = `${theme === "light" ? "Light" : "Dark"} · ${isAr ? "عربي" : "EN"}`;
+    const activeHeroSrc = previewDevice === "mobile" ? mobilePromoSrc : desktopSrc;
 
-    let tabShots = shots.filter((s) => s.group === activeGalleryGroup);
-    if (activeGalleryGroup === "desktop") {
-      // Prioritize exact current theme + lang match first
-      const ctxFiltered = getScreenshotsForContext(product, theme, lang, { includeAll: true })
-        .filter((s) => s.group === "desktop");
-      if (ctxFiltered.length > 0) tabShots = ctxFiltered;
-    }
+    // Sort current theme & lang matches first in both desktop & mobile gallery tabs
+    const prioritized = getScreenshotsForContext(product, theme, lang, { includeAll: true });
+    let tabShots = prioritized.filter((s) => s.group === activeGalleryGroup);
+    if (tabShots.length === 0) tabShots = shots.filter((s) => s.group === activeGalleryGroup);
 
     const galleryTabs = [
-      { id: "desktop", label: isAr ? "🖥️ الكمبيوتر (ويندوز)" : "🖥️ Windows PC" },
       { id: "mobile", label: isAr ? "📱 الموبايل والتلفاز" : "📱 Mobile & TV" },
-      { id: "android-ui", label: isAr ? "واجهات أندرويد" : "Android Views" },
+      { id: "desktop", label: isAr ? "🖥️ الكمبيوتر (ويندوز)" : "🖥️ Windows PC" },
+      { id: "android-ui", label: isAr ? "شاشات التلفاز والسيارة" : "TV & Car Views" },
     ];
 
     root.innerHTML = `
@@ -98,16 +104,36 @@ async function boot() {
               </div>
             </div>
 
-            ${heroSrc ? `
-              <div class="sp-hero-stage" id="spHeroStage" role="button" tabindex="0">
-                ${renderDeviceFrame({
-                  title: `Star Player — ${modeTitle}`,
-                  badge: `v${latestVer}`,
-                  src: heroSrc,
-                  alt: `Star Player ${theme} ${lang} preview`,
-                  aspectClass: "sp-stage-aspect",
-                })}
-              </div>` : ""}
+            <div>
+              <div style="display:flex;justify-content:center;margin-bottom:12px;">
+                <div class="device-switcher" role="tablist">
+                  <button type="button" class="device-switch-btn ${previewDevice === "desktop" ? "is-active" : ""}" data-hero-dev="desktop">🖥️ ${isAr ? "الكمبيوتر" : "Desktop"}</button>
+                  <button type="button" class="device-switch-btn ${previewDevice === "mobile" ? "is-active" : ""}" data-hero-dev="mobile">📱 ${isAr ? "الموبايل" : "Mobile"}</button>
+                </div>
+              </div>
+              ${previewDevice === "mobile" && mobilePromoSrc ? `
+                <div class="sp-hero-stage" id="spHeroStage" role="button" tabindex="0">
+                  ${renderMobilePromoFrame({
+                    src: mobilePromoSrc,
+                    alt: `Star Player mobile promo ${theme} ${lang}`,
+                    badge: `📱 ${isAr ? "أندرويد" : "Android"} · v${latestVer}`,
+                  })}
+                </div>
+              ` : desktopSrc ? `
+                <div class="sp-hero-stage" id="spHeroStage" role="button" tabindex="0" style="padding-bottom:14px;">
+                  ${renderDualDeviceFrame({
+                    title: `Star Player — ${modeTitle}`,
+                    badge: `v${latestVer}`,
+                    desktopSrc,
+                    mobileScreenSrc,
+                    alt: `Star Player ${theme} ${lang} preview`,
+                    phoneAlt: `Star Player Android preview`,
+                    aspectClass: "sp-stage-aspect",
+                    phoneClickAttr: `data-hero-dev="mobile"`,
+                    phoneHint: isAr ? "اعرض صور الموبايل" : "Switch to Mobile view",
+                  })}
+                </div>` : ""}
+            </div>
           </div>
         </section>
 
@@ -165,7 +191,7 @@ async function boot() {
         <section id="gallery" class="sp-section">
           <div class="sp-section-head">
             <div>
-              <h2>${isAr ? "لقطات حقيقية من داخل البرنامج" : "Real Screenshots & Previews"}</h2>
+              <h2>${isAr ? "صور الموبايل والكمبيوتر والتلفاز" : "Mobile, Desktop & TV Gallery"}</h2>
               <p>${isAr ? "الأولوية للقطات المطابقة للوضع (فاتح/داكن) واللغة الحالية — واضغط على أي صورة للتكبير." : "Matching theme & language shots appear first — tap any screenshot to enlarge."}</p>
             </div>
           </div>
@@ -177,13 +203,20 @@ async function boot() {
           <div class="sp-gallery-grid">
             ${tabShots.map((s, idx) => `
               <button type="button" class="sp-shot-btn" data-shot-idx="${idx}">
-                ${renderDeviceFrame({
-                  title: `Star Player · ${s.theme === "light" ? "Light" : "Dark"}${s.lang && s.lang !== "any" ? ` · ${s.lang === "en" ? "EN" : "عربي"}` : ""}`,
-                  badge: s.platform === "windows" ? "Windows" : "Android",
-                  src: s.src,
-                  alt: s.alt,
-                  aspectClass: "sp-shot-thumb-aspect",
-                })}
+                ${s.platform === "android"
+                  ? renderMobilePromoFrame({
+                      src: s.src,
+                      alt: s.alt,
+                      badge: `📱 ${s.theme === "light" ? "Light" : "Dark"}${s.lang && s.lang !== "any" ? ` · ${s.lang === "en" ? "EN" : "عربي"}` : ""}`,
+                      aspectClass: "sp-shot-thumb-aspect",
+                    })
+                  : renderDeviceFrame({
+                      title: `Star Player · ${s.theme === "light" ? "Light" : "Dark"}${s.lang && s.lang !== "any" ? ` · ${s.lang === "en" ? "EN" : "عربي"}` : ""}`,
+                      badge: "Windows",
+                      src: s.src,
+                      alt: s.alt,
+                      aspectClass: "sp-shot-thumb-aspect",
+                    })}
                 <span class="sp-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
               </button>
             `).join("")}
@@ -291,6 +324,14 @@ async function boot() {
 
     bindCopyButtons(root);
 
+    root.querySelectorAll("[data-hero-dev]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        previewDevice = btn.getAttribute("data-hero-dev");
+        render();
+      });
+    });
+
     root.querySelectorAll("[data-tab]").forEach((btn) => {
       btn.addEventListener("click", () => {
         activeGalleryGroup = btn.dataset.tab;
@@ -307,7 +348,7 @@ async function boot() {
     if (stage) {
       const openAll = () => {
         const allLb = shots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
-        const start = Math.max(0, shots.findIndex((s) => s.src === heroSrc));
+        const start = Math.max(0, shots.findIndex((s) => s.src === activeHeroSrc));
         openLightbox(allLb, start);
       };
       stage.addEventListener("click", openAll);

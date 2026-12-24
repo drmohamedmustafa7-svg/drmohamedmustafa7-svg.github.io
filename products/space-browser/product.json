@@ -43,6 +43,26 @@
         "en": "./assets/screens/space-newtab-light-en.png"
       }
     },
+    "mobileHeroMatrix": {
+      "dark": {
+        "ar": "./assets/screens/space-mobile-promo-dark-ar.png",
+        "en": "./assets/screens/space-mobile-promo-dark-en.png"
+      },
+      "light": {
+        "ar": "./assets/screens/space-mobile-promo-light-ar.png",
+        "en": "./assets/screens/space-mobile-promo-light-en.png"
+      }
+    },
+    "mobileScreenMatrix": {
+      "dark": {
+        "ar": "./assets/screens/space-mobile-1.jpg",
+        "en": "./assets/screens/space-mobile-screen-dark-en.png"
+      },
+      "light": {
+        "ar": "./assets/screens/space-mobile-screen-light-ar.png",
+        "en": "./assets/screens/space-mobile-screen-light-en.png"
+      }
+    },
     "screenshots": [
       {
         "src": "./assets/screens/space-newtab-dark-ar.png",
@@ -141,6 +161,54 @@
         }
       },
       {
+        "src": "./assets/screens/space-mobile-promo-dark-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "Space Browser Mobile Promo — Arabic Dark Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالعربية (الوضع الداكن): لقطة حقيقية بالأيقونة الجديدة وتصفح بلا إعلانات",
+          "en": "Android mobile promo (Arabic Dark): real mobile UI with the new icon & ad protection"
+        }
+      },
+      {
+        "src": "./assets/screens/space-mobile-promo-light-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "ar",
+        "alt": "Space Browser Mobile Promo — Arabic Light Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالعربية (الوضع الفاتح): خفيف ومريح للعين في أي وقت",
+          "en": "Android mobile promo (Arabic Light): bright, crisp browsing all day long"
+        }
+      },
+      {
+        "src": "./assets/screens/space-mobile-promo-dark-en.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "en",
+        "alt": "Space Browser Mobile Promo — English Dark Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالإنجليزية (الوضع الداكن): بدون نوافذ مزعجة ومع إضافات كاملة",
+          "en": "Android mobile promo (English Dark): calm ad-free browsing with live add-ons"
+        }
+      },
+      {
+        "src": "./assets/screens/space-mobile-promo-light-en.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "en",
+        "alt": "Space Browser Mobile Promo — English Light Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالإنجليزية (الوضع الفاتح): سريع وخاص بالأيقونة الملونة الجديدة",
+          "en": "Android mobile promo (English Light): crisp frost-light browsing with the new icon"
+        }
+      },
+      {
         "src": "./assets/screens/space-mobile-1.jpg",
         "platform": "android",
         "group": "mobile",
@@ -148,8 +216,8 @@
         "lang": "ar",
         "alt": "Space Browser Android App — Arabic Dark Mode",
         "caption": {
-          "ar": "نسخة الموبايل (أندرويد): تصفح نظيف بدون إعلانات مع إضافات ودعم مباشر لبرامجك",
-          "en": "Android mobile app: clean ad-free browsing with add-ons and companion app shortcuts"
+          "ar": "لقطة مباشرة من شاشة الموبايل (أندرويد): تصفح نظيف بدون إعلانات",
+          "en": "Direct Android app capture: clean ad-free mobile browsing"
         }
       }
     ]

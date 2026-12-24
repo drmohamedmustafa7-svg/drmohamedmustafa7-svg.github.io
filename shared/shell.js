@@ -179,6 +179,11 @@ export function renderVerifyDetails(sha256, lang, { fileName = "", releaseDate =
   `;
 }
 
+export function isMobileViewport() {
+  const small = typeof window !== "undefined" && window.matchMedia && window.matchMedia("(max-width: 768px)").matches;
+  return Boolean(small || detectUserPlatform() === "android");
+}
+
 export function renderDeviceFrame({ title, badge, src, alt, aspectClass = "" }) {
   return `
     <div class="device-frame">
@@ -190,6 +195,45 @@ export function renderDeviceFrame({ title, badge, src, alt, aspectClass = "" }) 
       <div class="device-frame-body ${escapeHtml(aspectClass)}">
         <img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" />
       </div>
+    </div>
+  `;
+}
+
+export function renderDualDeviceFrame({
+  title,
+  badge,
+  desktopSrc,
+  mobileScreenSrc = "",
+  alt,
+  aspectClass = "",
+  phoneAlt = "",
+  phoneClickAttr = "",
+  phoneHint = "",
+}) {
+  const frame = renderDeviceFrame({ title, badge, src: desktopSrc, alt, aspectClass });
+  if (!mobileScreenSrc) return frame;
+  const tag = phoneClickAttr ? "button" : "div";
+  const attrs = phoneClickAttr
+    ? `type="button" ${phoneClickAttr} aria-label="${escapeHtml(phoneHint || phoneAlt || "Preview mobile")}" title="${escapeHtml(phoneHint || "")}"`
+    : "";
+  return `
+    <div class="dual-stage">
+      ${frame}
+      <${tag} class="dual-phone-peek ${phoneClickAttr ? "is-clickable" : ""}" ${attrs}>
+        <span class="dual-phone-screen">
+          <span class="dual-phone-cam" aria-hidden="true"></span>
+          <img src="${escapeHtml(mobileScreenSrc)}" alt="${escapeHtml(phoneAlt || alt)}" />
+        </span>
+      </${tag}>
+    </div>
+  `;
+}
+
+export function renderMobilePromoFrame({ src, alt, badge = "", aspectClass = "" }) {
+  return `
+    <div class="promo-mobile-frame ${escapeHtml(aspectClass)}">
+      <img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" />
+      ${badge ? `<span class="promo-mobile-badge">${escapeHtml(badge)}</span>` : ""}
     </div>
   `;
 }

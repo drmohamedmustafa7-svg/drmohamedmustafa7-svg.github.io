@@ -43,6 +43,26 @@
         "en": "./assets/screens/star-pc-light-1.png"
       }
     },
+    "mobileHeroMatrix": {
+      "dark": {
+        "ar": "./assets/screens/star-mobile-promo-dark-ar.png",
+        "en": "./assets/screens/star-mobile-1.jpg"
+      },
+      "light": {
+        "ar": "./assets/screens/star-mobile-promo-light-ar.png",
+        "en": "./assets/screens/star-mobile-promo-light-en.png"
+      }
+    },
+    "mobileScreenMatrix": {
+      "dark": {
+        "ar": "./assets/screens/star-mobile-screen-dark-ar.png",
+        "en": "./assets/screens/star-mobile-screen-dark-en.png"
+      },
+      "light": {
+        "ar": "./assets/screens/star-mobile-screen-light-ar.png",
+        "en": "./assets/screens/star-mobile-screen-light-en.png"
+      }
+    },
     "screenshots": [
       {
         "src": "./assets/screens/star-pc-dark-ar.png",
@@ -117,11 +137,47 @@
         }
       },
       {
+        "src": "./assets/screens/star-mobile-promo-dark-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "Star Player Mobile Promo — Arabic Dark Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالعربية (الوضع الليلي): سينما وراديو وصوت نقي في جيبك",
+          "en": "Android mobile promo (Arabic Dark): cinema, radio & crisp sound in your pocket"
+        }
+      },
+      {
+        "src": "./assets/screens/star-mobile-promo-light-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "ar",
+        "alt": "Star Player Mobile Promo — Arabic Light Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالعربية (الوضع النهاري): موسيقاك وفيديوهاتك بوضوح طوال اليوم",
+          "en": "Android mobile promo (Arabic Light): bright, clear playback all day long"
+        }
+      },
+      {
+        "src": "./assets/screens/star-mobile-promo-light-en.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "en",
+        "alt": "Star Player Mobile Promo — English Light Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالإنجليزية (الوضع النهاري): تصميم واضح وسهل للاستخدام اليومي",
+          "en": "Android mobile promo (English Light): music, video & radio clear in daylight"
+        }
+      },
+      {
         "src": "./assets/screens/star-mobile-1.jpg",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
-        "lang": "any",
+        "lang": "en",
         "alt": "Star Player Mobile Video Library",
         "caption": {
           "ar": "مكتبة الفيديو على الموبايل: وصول سريع ومشاهدة مريحة للعين",

@@ -43,6 +43,26 @@
         "en": "./assets/screens/pdf-planet-light-en-1.png"
       }
     },
+    "mobileHeroMatrix": {
+      "dark": {
+        "ar": "./assets/screens/pdf-planet-mobile-promo-dark-ar.png",
+        "en": "./assets/screens/pdf-planet-mobile-promo-dark-en.png"
+      },
+      "light": {
+        "ar": "./assets/screens/pdf-planet-mobile-promo-light-ar.png",
+        "en": "./assets/screens/pdf-planet-mobile-promo-light-en.png"
+      }
+    },
+    "mobileScreenMatrix": {
+      "dark": {
+        "ar": "./assets/screens/pdf-planet-mobile-screen-dark-ar.png",
+        "en": "./assets/screens/pdf-planet-mobile-screen-dark-en.png"
+      },
+      "light": {
+        "ar": "./assets/screens/pdf-planet-mobile-screen-light-ar.png",
+        "en": "./assets/screens/pdf-planet-mobile-screen-light-en.png"
+      }
+    },
     "screenshots": [
       {
         "src": "./assets/screens/pdf-planet-dark-1.png",
@@ -138,6 +158,54 @@
         "caption": {
           "ar": "شريط التحويل بالإنجليزية (الوضع الفاتح): حول ملفاتك بسرعة وأمان تام على جهازك",
           "en": "English Convert bar (Light Mode): convert quickly and privately straight on your PC"
+        }
+      },
+      {
+        "src": "./assets/screens/pdf-planet-mobile-promo-dark-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "PDF Planet Mobile Promo — Arabic Dark Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالعربية (الوضع الداكن): كل أدوات الـ PDF في جيبك بدون نت",
+          "en": "Android mobile edition (Arabic Dark): every PDF tool offline in your pocket"
+        }
+      },
+      {
+        "src": "./assets/screens/pdf-planet-mobile-promo-light-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "ar",
+        "alt": "PDF Planet Mobile Promo — Arabic Light Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالعربية (الوضع الفاتح): مستنداتك مرتّبة وسهلة في أي مكان",
+          "en": "Android mobile edition (Arabic Light): calm daytime workspace wherever you go"
+        }
+      },
+      {
+        "src": "./assets/screens/pdf-planet-mobile-promo-dark-en.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "en",
+        "alt": "PDF Planet Mobile Promo — English Dark Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالإنجليزية (الوضع الداكن): خصوصية كاملة وبدون اشتراكات",
+          "en": "Android mobile edition (English Dark): offline PDF power in your pocket"
+        }
+      },
+      {
+        "src": "./assets/screens/pdf-planet-mobile-promo-light-en.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "en",
+        "alt": "PDF Planet Mobile Promo — English Light Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالإنجليزية (الوضع الفاتح): بسيطة وواضحة للشغل السريع من الهاتف",
+          "en": "Android mobile edition (English Light): clean, calm paperwork on the move"
         }
       }
     ]

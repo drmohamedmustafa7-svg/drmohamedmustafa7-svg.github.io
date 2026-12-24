@@ -109,6 +109,50 @@
             }
           }
         },
+        "mobileHeroMatrix": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "dark": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "ar": { "type": ["string", "null"] },
+                "en": { "type": ["string", "null"] }
+              }
+            },
+            "light": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "ar": { "type": ["string", "null"] },
+                "en": { "type": ["string", "null"] }
+              }
+            }
+          }
+        },
+        "mobileScreenMatrix": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "dark": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "ar": { "type": ["string", "null"] },
+                "en": { "type": ["string", "null"] }
+              }
+            },
+            "light": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "ar": { "type": ["string", "null"] },
+                "en": { "type": ["string", "null"] }
+              }
+            }
+          }
+        },
         "screenshots": {
           "type": "array",
           "items": {

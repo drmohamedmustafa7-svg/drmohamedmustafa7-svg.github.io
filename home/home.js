@@ -5,7 +5,10 @@ import {
   getTheme,
   onThemeChange,
   detectUserPlatform,
+  isMobileViewport,
   platformIcon,
+  renderDualDeviceFrame,
+  renderMobilePromoFrame,
   renderDeviceFrame,
 } from "../shared/shell.js";
 import {
@@ -15,6 +18,9 @@ import {
   getLatestReleasesByPlatform,
   summarizePlatformVersions,
   getHeroImageForContext,
+  hasMobileVisuals,
+  getMobilePromoForContext,
+  getMobileScreenForContext,
 } from "../shared/data-loader.js";
 
 const AUTOPLAY_MS = 5500;
@@ -27,16 +33,20 @@ const COPY = {
     heroLead: "اختار برنامجك للكمبيوتر أو الموبايل من مكان واحد — كل التطبيقات واضحة، سهلة الاستخدام، وبتشتغل بخصوصية تامة من غير اشتراكات.",
     dockTitle: "تطبيقاتنا",
     dockHint: "اضغط للمعاينة",
+    desktopTab: "كمبيوتر",
+    mobileTab: "موبايل",
+    flipToMobile: "📱 عرض الموبايل",
+    flipToDesktop: "🖥️ عرض الكمبيوتر",
+    mobileBadge: "📱 نسخة الموبايل",
     openApp: "افتح صفحة البرنامج",
     pickEdition: "اختر نسختك للتحميل",
     quickLook: "نظرة سريعة",
     shelfHeading: "تصفّح تطبيقاتنا",
     shelfSub: "كل تطبيق تحته كل النسخ المتاحة له (للكمبيوتر أو الموبايل) بوضوح تام عشان تحمّل النسخة الصح لجهازك من أول مرة.",
     deviceHintWindows: "✨ يبدو أنك تستخدم كمبيوتر ويندوز — ظللنا لك نسخ الكمبيوتر باللون الذهبي.",
-    deviceHintAndroid: "✨ يبدو أنك تستخدم موبايل أندرويد — ظللنا لك نسخ الموبايل باللون الذهبي.",
+    deviceHintAndroid: "✨ يبدو أنك تستخدم موبايل أندرويد — عرضنا لك صور الموبايل أولاً وظللنا نسخ الموبايل.",
     deviceHintOther: "اختار 🖥️ للكمبيوتر ويندوز أو 📱 للموبايل أندرويد حسب جهازك.",
     availableDownloads: "اختار نسختك المناسبة لجهازك:",
-    forDevice: "مناسبة لجهازك",
     winOnly: "🖥️ للكمبيوتر ويندوز فقط",
     winAndAndroid: "🖥️ كمبيوتر + 📱 موبايل",
     trust: [
@@ -64,16 +74,20 @@ const COPY = {
     heroLead: "Discover fast, friendly apps for your PC and phone in one place — private by default, easy to use, and free with no subscriptions.",
     dockTitle: "Our Apps",
     dockHint: "Tap to preview",
+    desktopTab: "Desktop",
+    mobileTab: "Mobile",
+    flipToMobile: "📱 Mobile view",
+    flipToDesktop: "🖥️ Desktop view",
+    mobileBadge: "📱 Mobile Edition",
     openApp: "Open App Page",
     pickEdition: "Choose Edition & Download",
     quickLook: "Quick Look",
     shelfHeading: "Explore Our Apps",
     shelfSub: "Every app lists all of its available Windows and Android editions clearly so you always grab the right download for your device.",
     deviceHintWindows: "✨ Looks like you're on Windows — PC downloads are highlighted for you.",
-    deviceHintAndroid: "✨ Looks like you're on Android — phone downloads are highlighted for you.",
+    deviceHintAndroid: "✨ Looks like you're on Android — mobile showcases and phone downloads are highlighted first.",
     deviceHintOther: "Pick 🖥️ for Windows PC or 📱 for Android phone based on your device.",
     availableDownloads: "Pick the right download for your device:",
-    forDevice: "Matches your device",
     winOnly: "🖥️ Windows PC Only",
     winAndAndroid: "🖥️ PC + 📱 Phone",
     trust: [
@@ -140,12 +154,21 @@ async function boot() {
 
   const bundles = state.bundles;
   const userPlatform = detectUserPlatform();
+  const defaultDevice = isMobileViewport() ? "mobile" : "desktop";
+  let previewDevice = defaultDevice;
+  const cardDeviceOverrides = new Map();
   let activeIdx = 0;
   let paused = false;
   let modalProductId = null;
+  let modalDevice = defaultDevice;
   let autoTimer = null;
 
   const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function effectiveCardDevice(product) {
+    if (!hasMobileVisuals(product)) return "desktop";
+    return cardDeviceOverrides.get(product.id) || defaultDevice;
+  }
 
   function ensureModal() {
     let el = document.getElementById("storeQuickModal");
@@ -167,6 +190,8 @@ async function boot() {
 
   function openModal(productId) {
     modalProductId = productId;
+    const bundle = bundles.find((b) => b.product.id === productId);
+    modalDevice = bundle && hasMobileVisuals(bundle.product) ? previewDevice : "desktop";
     paused = true;
     renderModal();
     ensureModal().classList.add("is-open");
@@ -190,7 +215,11 @@ async function boot() {
     const lang = getLang();
     const theme = getTheme();
     const c = COPY[lang];
-    const heroSrc = getHeroImageForContext(product, theme, lang);
+    const supportsMobile = hasMobileVisuals(product);
+    const activeDev = supportsMobile ? modalDevice : "desktop";
+    const heroSrc = activeDev === "mobile"
+      ? getMobilePromoForContext(product, theme, lang)
+      : getHeroImageForContext(product, theme, lang);
     const groups = getLatestReleasesByPlatform(product, releases);
 
     el.innerHTML = `
@@ -203,7 +232,14 @@ async function boot() {
             <span>${escapeHtml(t(product.category, lang))}</span>
           </div>
         </div>
-        ${heroSrc ? `<div class="store-modal-shot"><img src="${escapeHtml(heroSrc)}" alt="${escapeHtml(product.name)}" /></div>` : ""}
+        ${supportsMobile ? `
+          <div class="store-modal-switch-row">
+            <div class="device-switcher" role="tablist">
+              <button type="button" class="device-switch-btn ${activeDev === "desktop" ? "is-active" : ""}" data-modal-dev="desktop">🖥️ ${escapeHtml(c.desktopTab)}</button>
+              <button type="button" class="device-switch-btn ${activeDev === "mobile" ? "is-active" : ""}" data-modal-dev="mobile">📱 ${escapeHtml(c.mobileTab)}</button>
+            </div>
+          </div>` : ""}
+        ${heroSrc ? `<div class="store-modal-shot"><img src="${escapeHtml(heroSrc)}" alt="${escapeHtml(product.name)} ${activeDev}" /></div>` : ""}
         <p class="store-modal-desc">${escapeHtml(t(product.longDescription, lang))}</p>
         ${(product.highlights || []).length ? `
           <ul class="store-modal-highlights">
@@ -242,6 +278,12 @@ async function boot() {
 
     el.querySelector("#storeModalCloseBtn").addEventListener("click", closeModal);
     el.querySelector("#storeModalDoneBtn").addEventListener("click", closeModal);
+    el.querySelectorAll("[data-modal-dev]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        modalDevice = btn.dataset.modalDev;
+        renderModal();
+      });
+    });
   }
 
   function clearAutoplay() {
@@ -279,13 +321,40 @@ async function boot() {
     const active = bundles[activeIdx] || bundles[0];
     if (!active) return "";
     const { product, releases } = active;
-    const heroSrc = getHeroImageForContext(product, theme, lang);
+    const supportsMobile = hasMobileVisuals(product);
+    const activeDev = supportsMobile ? previewDevice : "desktop";
+    const desktopSrc = getHeroImageForContext(product, theme, lang);
+    const mobilePromoSrc = supportsMobile ? getMobilePromoForContext(product, theme, lang) : null;
+    const mobileScreenSrc = supportsMobile ? getMobileScreenForContext(product, theme, lang) : null;
+
     const summaries = summarizePlatformVersions(product, releases);
     const topVer = summaries[0]?.versionLabel || "";
     const hasWin = (product.platforms || []).some((p) => p.id === "windows");
     const hasAnd = (product.platforms || []).some((p) => p.id === "android");
     const devText = hasWin && hasAnd ? c.winAndAndroid : c.winOnly;
     const modeLabel = `${theme === "light" ? "Light" : "Dark"} · ${lang === "ar" ? "عربي" : "EN"}`;
+
+    let stageHtml = "";
+    if (activeDev === "mobile" && mobilePromoSrc) {
+      stageHtml = `<a class="store-spot-frame-link" href="${escapeHtml(product.route)}">${renderMobilePromoFrame({
+        src: mobilePromoSrc,
+        alt: `${product.name} mobile promotional preview`,
+        badge: topVer ? `${c.mobileBadge} · ${topVer}` : c.mobileBadge,
+        aspectClass: "store-spot-aspect",
+      })}</a>`;
+    } else if (desktopSrc) {
+      stageHtml = `<div class="store-spot-stage-wrap">${renderDualDeviceFrame({
+        title: `${product.name} — ${modeLabel}`,
+        badge: topVer,
+        desktopSrc,
+        mobileScreenSrc: supportsMobile ? mobileScreenSrc : "",
+        alt: `${product.name} desktop preview`,
+        phoneAlt: `${product.name} Android preview`,
+        aspectClass: "store-spot-aspect",
+        phoneClickAttr: supportsMobile ? `data-spot-dev="mobile"` : "",
+        phoneHint: c.flipToMobile,
+      })}</div>`;
+    }
 
     return `
       <div class="store-spotlight-progress" aria-hidden="true"><span></span></div>
@@ -298,20 +367,16 @@ async function boot() {
           </div>
         </div>
         <div class="store-spot-nav">
+          ${supportsMobile ? `
+            <div class="device-switcher" role="tablist">
+              <button type="button" class="device-switch-btn ${activeDev === "desktop" ? "is-active" : ""}" data-spot-dev="desktop">🖥️ ${escapeHtml(c.desktopTab)}</button>
+              <button type="button" class="device-switch-btn ${activeDev === "mobile" ? "is-active" : ""}" data-spot-dev="mobile">📱 ${escapeHtml(c.mobileTab)}</button>
+            </div>` : ""}
           <button type="button" class="store-nav-btn" data-spot-step="-1" aria-label="Previous">‹</button>
           <button type="button" class="store-nav-btn" data-spot-step="1" aria-label="Next">›</button>
         </div>
       </div>
-      ${heroSrc ? `
-        <a class="store-spot-frame-link" href="${escapeHtml(product.route)}">
-          ${renderDeviceFrame({
-            title: `${product.name} — ${modeLabel}`,
-            badge: topVer,
-            src: heroSrc,
-            alt: `${product.name} preview`,
-            aspectClass: "store-spot-aspect",
-          })}
-        </a>` : ""}
+      ${stageHtml}
       <div class="store-spot-footer">
         <div class="store-spot-copy">
           <p>${escapeHtml(t(product.tagline, lang))}</p>
@@ -350,6 +415,15 @@ async function boot() {
       btn.addEventListener("click", () => {
         const delta = Number(btn.getAttribute("data-spot-step") || 1);
         activeIdx = (activeIdx + delta + bundles.length) % bundles.length;
+        updateSpotlightOnly();
+        restartAutoplay();
+      });
+    });
+    root.querySelectorAll("[data-spot-dev]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        previewDevice = btn.getAttribute("data-spot-dev");
         updateSpotlightOnly();
         restartAutoplay();
       });
@@ -402,7 +476,15 @@ async function boot() {
 
     const cardsHtml = bundles
       .map(({ product, releases }) => {
-        const heroSrc = getHeroImageForContext(product, theme, lang);
+        const supportsMobile = hasMobileVisuals(product);
+        const cardDev = effectiveCardDevice(product);
+        const cardImg = cardDev === "mobile"
+          ? getMobilePromoForContext(product, theme, lang)
+          : getHeroImageForContext(product, theme, lang);
+        const phonePeekSrc = supportsMobile && cardDev === "desktop"
+          ? getMobileScreenForContext(product, theme, lang)
+          : null;
+
         const hasWin = (product.platforms || []).some((p) => p.id === "windows");
         const hasAnd = (product.platforms || []).some((p) => p.id === "android");
         const devLabel = hasWin && hasAnd ? c.winAndAndroid : c.winOnly;
@@ -411,11 +493,21 @@ async function boot() {
 
         return `
           <article class="store-app-card" data-product-id="${escapeHtml(product.id)}" style="--card-accent: ${escapeHtml(product.design?.accent || "#3b82f6")};">
-            ${heroSrc ? `
-              <a class="store-card-media" href="${escapeHtml(product.route)}">
-                <img src="${escapeHtml(heroSrc)}" alt="${escapeHtml(product.name)} preview" />
+            ${cardImg ? `
+              <div class="store-card-media-wrap">
+                <a class="store-card-media ${cardDev === "mobile" ? "is-mobile-promo" : ""}" href="${escapeHtml(product.route)}">
+                  <img src="${escapeHtml(cardImg)}" alt="${escapeHtml(product.name)} ${cardDev} preview" />
+                </a>
+                ${supportsMobile ? `
+                  <button type="button" class="store-card-flip-btn" data-card-flip="${escapeHtml(product.id)}" aria-label="${escapeHtml(cardDev === "mobile" ? c.flipToDesktop : c.flipToMobile)}">
+                    ${escapeHtml(cardDev === "mobile" ? c.flipToDesktop : c.flipToMobile)}
+                  </button>` : ""}
                 <span class="store-media-badge">${escapeHtml(devLabel)}</span>
-              </a>` : ""}
+                ${phonePeekSrc ? `
+                  <button type="button" class="store-card-phone-peek" data-card-flip="${escapeHtml(product.id)}" title="${escapeHtml(c.flipToMobile)}" aria-label="${escapeHtml(c.flipToMobile)}">
+                    <img src="${escapeHtml(phonePeekSrc)}" alt="${escapeHtml(product.name)} mobile preview" />
+                  </button>` : ""}
+              </div>` : ""}
             <div class="store-card-body">
               <div class="store-card-head">
                 <img class="store-card-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)}" />
@@ -534,7 +626,6 @@ async function boot() {
       </section>
     `;
 
-    // Hover/focus pause on spotlight
     const spotEl = root.querySelector(".store-spotlight");
     if (spotEl) {
       spotEl.addEventListener("mouseenter", () => { paused = true; spotEl.classList.add("is-paused"); });
@@ -548,6 +639,19 @@ async function boot() {
         activeIdx = Number(btn.getAttribute("data-dock-idx") || 0);
         updateSpotlightOnly();
         restartAutoplay();
+      });
+    });
+
+    root.querySelectorAll("[data-card-flip]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.preventDefault();
+        e.stopPropagation();
+        const pid = btn.getAttribute("data-card-flip");
+        const targetBundle = bundles.find((b) => b.product.id === pid);
+        if (!targetBundle) return;
+        const next = effectiveCardDevice(targetBundle.product) === "mobile" ? "desktop" : "mobile";
+        cardDeviceOverrides.set(pid, next);
+        render();
       });
     });
 

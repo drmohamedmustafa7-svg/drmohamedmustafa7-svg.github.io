@@ -147,3 +147,36 @@ export function getScreenshotsForContext(product, theme = "dark", lang = "ar", {
   if (byTheme.length > 0) return byTheme;
   return all;
 }
+
+export function hasMobileVisuals(product) {
+  const m = product?.assets?.mobileHeroMatrix;
+  return Boolean(m && (m.dark?.ar || m.dark?.en || m.light?.ar || m.light?.en));
+}
+
+export function getMobilePromoForContext(product, theme = "dark", lang = "ar") {
+  const m = product?.assets?.mobileHeroMatrix;
+  if (!m) return null;
+  const fallbackLang = lang === "ar" ? "en" : "ar";
+  const fallbackTheme = theme === "dark" ? "light" : "dark";
+  return (
+    m[theme]?.[lang] ||
+    m[theme]?.[fallbackLang] ||
+    m[fallbackTheme]?.[lang] ||
+    m[fallbackTheme]?.[fallbackLang] ||
+    null
+  );
+}
+
+export function getMobileScreenForContext(product, theme = "dark", lang = "ar") {
+  const m = product?.assets?.mobileScreenMatrix;
+  if (!m) return null;
+  const fallbackLang = lang === "ar" ? "en" : "ar";
+  const fallbackTheme = theme === "dark" ? "light" : "dark";
+  return (
+    m[theme]?.[lang] ||
+    m[theme]?.[fallbackLang] ||
+    m[fallbackTheme]?.[lang] ||
+    m[fallbackTheme]?.[fallbackLang] ||
+    null
+  );
+}

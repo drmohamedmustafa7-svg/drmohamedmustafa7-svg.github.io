@@ -5,10 +5,13 @@ import {
   getTheme,
   onThemeChange,
   detectUserPlatform,
+  isMobileViewport,
   platformIcon,
   bindCopyButtons,
   openLightbox,
   renderDeviceFrame,
+  renderDualDeviceFrame,
+  renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
 } from "../../shared/shell.js";
@@ -19,6 +22,8 @@ import {
   escapeHtml,
   getLatestReleasesByPlatform,
   getHeroImageForContext,
+  getMobilePromoForContext,
+  getMobileScreenForContext,
   getScreenshotsForContext,
 } from "../../shared/data-loader.js";
 
@@ -41,7 +46,8 @@ async function boot() {
 
   const { product, releases } = bundle;
   const userPlatform = detectUserPlatform();
-  let showAllShots = false;
+  let previewDevice = isMobileViewport() ? "mobile" : "desktop";
+  let galleryMode = "match"; // "match" | "mobile" | "desktop" | "all"
 
   function render() {
     const lang = getLang();
@@ -52,11 +58,23 @@ async function boot() {
     const groups = getLatestReleasesByPlatform(product, releases);
     const archived = (releases.releases || []).filter((r) => r.status !== "current");
     const benefits = product.quickBenefits || [];
-    const heroSrc = getHeroImageForContext(product, theme, lang);
-    const visibleShots = getScreenshotsForContext(product, theme, lang, { includeAll: showAllShots });
+    const desktopSrc = getHeroImageForContext(product, theme, lang);
+    const mobilePromoSrc = getMobilePromoForContext(product, theme, lang);
+    const mobileScreenSrc = getMobileScreenForContext(product, theme, lang);
     const allShots = product.assets.screenshots || [];
+
+    let visibleShots = allShots;
+    if (galleryMode === "match") {
+      visibleShots = getScreenshotsForContext(product, theme, lang, { includeAll: false });
+    } else if (galleryMode === "mobile") {
+      visibleShots = getScreenshotsForContext(product, theme, lang, { includeAll: true }).filter((s) => s.group === "mobile");
+    } else if (galleryMode === "desktop") {
+      visibleShots = getScreenshotsForContext(product, theme, lang, { includeAll: true }).filter((s) => s.group === "desktop");
+    }
+
     const latestVer = groups.flatMap((g) => g.items).find((i) => i.release)?.release?.version || "—";
     const modeTitle = `${theme === "light" ? "Light" : "Dark"} · ${isAr ? "عربي" : "EN"}`;
+    const activeHeroSrc = previewDevice === "mobile" ? mobilePromoSrc : desktopSrc;
 
     root.innerHTML = `
       <div class="container">
@@ -88,16 +106,37 @@ async function boot() {
               </div>
             </div>
 
-            ${heroSrc ? `
-              <div class="pp-hero-stage" id="ppHeroStage" role="button" tabindex="0">
-                ${renderDeviceFrame({
-                  title: `PDF Planet — ${modeTitle}`,
-                  badge: `v${latestVer}`,
-                  src: heroSrc,
-                  alt: `PDF Planet ${theme} ${lang} interface`,
-                  aspectClass: "pp-stage-aspect",
-                })}
-              </div>` : ""}
+            <div>
+              <div style="display:flex;justify-content:center;margin-bottom:12px;">
+                <div class="device-switcher" role="tablist">
+                  <button type="button" class="device-switch-btn ${previewDevice === "desktop" ? "is-active" : ""}" data-hero-dev="desktop">🖥️ ${isAr ? "الكمبيوتر" : "Desktop"}</button>
+                  <button type="button" class="device-switch-btn ${previewDevice === "mobile" ? "is-active" : ""}" data-hero-dev="mobile">📱 ${isAr ? "الموبايل" : "Mobile"}</button>
+                </div>
+              </div>
+              ${previewDevice === "mobile" && mobilePromoSrc ? `
+                <div class="pp-hero-stage" id="ppHeroStage" role="button" tabindex="0">
+                  ${renderMobilePromoFrame({
+                    src: mobilePromoSrc,
+                    alt: `PDF Planet mobile promo ${theme} ${lang}`,
+                    badge: `📱 ${isAr ? "أندرويد" : "Android"} · v${latestVer}`,
+                    aspectClass: "pp-stage-aspect",
+                  })}
+                </div>
+              ` : desktopSrc ? `
+                <div class="pp-hero-stage" id="ppHeroStage" role="button" tabindex="0" style="padding-bottom:14px;">
+                  ${renderDualDeviceFrame({
+                    title: `PDF Planet — ${modeTitle}`,
+                    badge: `v${latestVer}`,
+                    desktopSrc,
+                    mobileScreenSrc,
+                    alt: `PDF Planet ${theme} ${lang} interface`,
+                    phoneAlt: `PDF Planet Android preview`,
+                    aspectClass: "pp-stage-aspect",
+                    phoneClickAttr: `data-hero-dev="mobile"`,
+                    phoneHint: isAr ? "اعرض صور الموبايل" : "Switch to Mobile view",
+                  })}
+                </div>` : ""}
+            </div>
           </div>
         </section>
 
@@ -168,24 +207,33 @@ async function boot() {
         <section id="gallery" class="pp-section">
           <div class="pp-section-head">
             <div>
-              <h2>${isAr ? "لقطات حقيقية من داخل البرنامج" : "Real Screenshots From Inside the App"}</h2>
-              <p>${isAr ? "الصور بتتغير تلقائياً مع الوضع (فاتح/داكن) واللغة (عربي/إنجليزي) اللي اخترتها." : "Screenshots automatically match your chosen theme and language."}</p>
+              <h2>${isAr ? "صور الكمبيوتر والموبايل" : "Desktop & Mobile Gallery"}</h2>
+              <p>${isAr ? "تصفح صور الوضع واللغة الحالية أو شاهد كل لقطات الموبايل والكمبيوتر." : "Browse your active theme & language or explore all mobile & desktop visuals."}</p>
             </div>
             <div class="pp-filter-pills" role="tablist">
-              <button type="button" class="pp-filter-btn ${!showAllShots ? "is-active" : ""}" data-gallery-mode="match">${isAr ? "الوضع واللغة الحالية" : "Current View"}</button>
-              <button type="button" class="pp-filter-btn ${showAllShots ? "is-active" : ""}" data-gallery-mode="all">${isAr ? "كل الصور" : "All Screenshots"}</button>
+              <button type="button" class="pp-filter-btn ${galleryMode === "match" ? "is-active" : ""}" data-gallery-mode="match">${isAr ? "الوضع الحالي" : "Current"}</button>
+              <button type="button" class="pp-filter-btn ${galleryMode === "mobile" ? "is-active" : ""}" data-gallery-mode="mobile">📱 ${isAr ? "الموبايل" : "Mobile"}</button>
+              <button type="button" class="pp-filter-btn ${galleryMode === "desktop" ? "is-active" : ""}" data-gallery-mode="desktop">🖥️ ${isAr ? "الكمبيوتر" : "Desktop"}</button>
+              <button type="button" class="pp-filter-btn ${galleryMode === "all" ? "is-active" : ""}" data-gallery-mode="all">${isAr ? "الكل" : "All"}</button>
             </div>
           </div>
           <div class="pp-gallery-grid">
             ${visibleShots.map((s, idx) => `
               <button type="button" class="pp-shot-btn" data-shot-idx="${idx}">
-                ${renderDeviceFrame({
-                  title: `PDF Planet · ${s.theme === "light" ? "Light" : "Dark"} · ${s.lang === "en" ? "EN" : "عربي"}`,
-                  badge: s.platform === "windows" ? "Windows" : "Android",
-                  src: s.src,
-                  alt: s.alt,
-                  aspectClass: "pp-stage-aspect",
-                })}
+                ${s.group === "mobile"
+                  ? renderMobilePromoFrame({
+                      src: s.src,
+                      alt: s.alt,
+                      badge: `📱 ${s.theme === "light" ? "Light" : "Dark"} · ${s.lang === "en" ? "EN" : "عربي"}`,
+                      aspectClass: "pp-stage-aspect",
+                    })
+                  : renderDeviceFrame({
+                      title: `PDF Planet · ${s.theme === "light" ? "Light" : "Dark"} · ${s.lang === "en" ? "EN" : "عربي"}`,
+                      badge: "Windows",
+                      src: s.src,
+                      alt: s.alt,
+                      aspectClass: "pp-stage-aspect",
+                    })}
                 <span class="pp-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
               </button>
             `).join("")}
@@ -194,9 +242,7 @@ async function boot() {
 
         <section id="capabilities" class="pp-section">
           <div class="pp-section-head">
-            <div>
-              <h2>${isAr ? "إزاي PDF Planet بيساعدك في يومك؟" : "How PDF Planet Helps Every Day"}</h2>
-            </div>
+            <div><h2>${isAr ? "إزاي PDF Planet بيساعدك في يومك؟" : "How PDF Planet Helps Every Day"}</h2></div>
           </div>
           <div class="pp-cap-grid">
             ${(product.features || []).map((f) => `
@@ -266,9 +312,17 @@ async function boot() {
 
     bindCopyButtons(root);
 
+    root.querySelectorAll("[data-hero-dev]").forEach((btn) => {
+      btn.addEventListener("click", (e) => {
+        e.stopPropagation();
+        previewDevice = btn.getAttribute("data-hero-dev");
+        render();
+      });
+    });
+
     root.querySelectorAll("[data-gallery-mode]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        showAllShots = btn.dataset.galleryMode === "all";
+        galleryMode = btn.dataset.galleryMode;
         render();
       });
     });
@@ -281,7 +335,7 @@ async function boot() {
     if (heroStage) {
       const openAll = () => {
         const allLb = allShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
-        const start = Math.max(0, allShots.findIndex((s) => s.src === heroSrc));
+        const start = Math.max(0, allShots.findIndex((s) => s.src === activeHeroSrc));
         openLightbox(allLb, start);
       };
       heroStage.addEventListener("click", openAll);
