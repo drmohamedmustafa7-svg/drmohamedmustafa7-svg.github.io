@@ -87,6 +87,28 @@
             "light": { "type": ["string", "null"] }
           }
         },
+        "heroImageMatrix": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "dark": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "ar": { "type": ["string", "null"] },
+                "en": { "type": ["string", "null"] }
+              }
+            },
+            "light": {
+              "type": "object",
+              "additionalProperties": false,
+              "properties": {
+                "ar": { "type": ["string", "null"] },
+                "en": { "type": ["string", "null"] }
+              }
+            }
+          }
+        },
         "screenshots": {
           "type": "array",
           "items": {
@@ -98,6 +120,7 @@
               "platform": { "type": "string", "minLength": 1 },
               "group": { "type": "string" },
               "theme": { "type": "string", "enum": ["dark", "light", "any"] },
+              "lang": { "type": "string", "enum": ["ar", "en", "any"] },
               "alt": { "type": "string", "minLength": 1 },
               "caption": {
                 "type": "object",
@@ -260,6 +283,35 @@
             }
           },
           "icon": { "type": "string" },
+          "title": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "additionalProperties": false,
+            "properties": {
+              "ar": { "type": "string", "minLength": 1 },
+              "en": { "type": "string", "minLength": 1 }
+            }
+          },
+          "description": {
+            "type": "object",
+            "required": ["ar", "en"],
+            "additionalProperties": false,
+            "properties": {
+              "ar": { "type": "string", "minLength": 1 },
+              "en": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      }
+    },
+    "quickBenefits": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["icon", "title", "description"],
+        "additionalProperties": false,
+        "properties": {
+          "icon": { "type": "string", "minLength": 1 },
           "title": {
             "type": "object",
             "required": ["ar", "en"],

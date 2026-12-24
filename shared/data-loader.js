@@ -110,9 +110,40 @@ export function getHeroImageForTheme(product, theme = "dark") {
   return product.assets?.heroImage || null;
 }
 
+export function getHeroImageForContext(product, theme = "dark", lang = "ar") {
+  const matrix = product.assets?.heroImageMatrix;
+  const fallbackLang = lang === "ar" ? "en" : "ar";
+  if (matrix?.[theme]?.[lang]) return matrix[theme][lang];
+  if (matrix?.[theme]?.[fallbackLang]) return matrix[theme][fallbackLang];
+  const byTheme = getHeroImageForTheme(product, theme);
+  if (byTheme) return byTheme;
+  const matched = getScreenshotsForContext(product, theme, lang, { includeAll: false });
+  return matched[0]?.src || product.assets?.screenshots?.[0]?.src || null;
+}
+
 export function getScreenshotsForTheme(product, theme = "dark", includeAll = false) {
   const all = product.assets?.screenshots || [];
   if (includeAll || all.length === 0) return all;
   const matched = all.filter((s) => !s.theme || s.theme === theme || s.theme === "any");
   return matched.length > 0 ? matched : all;
+}
+
+export function getScreenshotsForContext(product, theme = "dark", lang = "ar", { includeAll = false } = {}) {
+  const all = product.assets?.screenshots || [];
+  if (all.length === 0) return [];
+  const matchesTheme = (s) => !s.theme || s.theme === "any" || s.theme === theme;
+  const matchesLang = (s) => !s.lang || s.lang === "any" || s.lang === lang;
+
+  if (includeAll) {
+    return [...all].sort((a, b) => {
+      const score = (s) => (matchesTheme(s) ? 2 : 0) + (matchesLang(s) ? 1 : 0) + (s.theme === theme && s.lang === lang ? 2 : 0);
+      return score(b) - score(a);
+    });
+  }
+
+  const exact = all.filter((s) => matchesTheme(s) && matchesLang(s));
+  if (exact.length > 0) return exact;
+  const byTheme = all.filter(matchesTheme);
+  if (byTheme.length > 0) return byTheme;
+  return all;
 }

@@ -4,6 +4,8 @@ import {
   onLangChange,
   getTheme,
   onThemeChange,
+  detectUserPlatform,
+  platformIcon,
   bindCopyButtons,
   openLightbox,
   renderDeviceFrame,
@@ -16,7 +18,8 @@ import {
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
-  getHeroImageForTheme,
+  getHeroImageForContext,
+  getScreenshotsForContext,
 } from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "star-player";
@@ -37,6 +40,7 @@ async function boot() {
   }
 
   const { product, releases } = bundle;
+  const userPlatform = detectUserPlatform();
   let activeGalleryGroup = "desktop";
 
   function render() {
@@ -48,14 +52,22 @@ async function boot() {
     const groups = getLatestReleasesByPlatform(product, releases);
     const archived = (releases.releases || []).filter((r) => r.status !== "current");
     const shots = product.assets.screenshots || [];
-    const heroSrc = getHeroImageForTheme(product, theme);
+    const heroSrc = getHeroImageForContext(product, theme, lang);
     const latestVer = groups.flatMap((g) => g.items).find((i) => i.release)?.release?.version || "—";
+    const modeTitle = `${theme === "light" ? "Light" : "Dark"} · ${isAr ? "عربي" : "EN"}`;
 
-    const tabShots = shots.filter((s) => s.group === activeGalleryGroup);
+    let tabShots = shots.filter((s) => s.group === activeGalleryGroup);
+    if (activeGalleryGroup === "desktop") {
+      // Prioritize exact current theme + lang match first
+      const ctxFiltered = getScreenshotsForContext(product, theme, lang, { includeAll: true })
+        .filter((s) => s.group === "desktop");
+      if (ctxFiltered.length > 0) tabShots = ctxFiltered;
+    }
+
     const galleryTabs = [
-      { id: "desktop", label: isAr ? "كمبيوتر (Windows)" : "Desktop (Windows)" },
-      { id: "mobile", label: isAr ? "الموبايل والشاشات" : "Mobile & TV" },
-      { id: "android-ui", label: isAr ? "واجهات أندرويد" : "Android Screens" },
+      { id: "desktop", label: isAr ? "🖥️ الكمبيوتر (ويندوز)" : "🖥️ Windows PC" },
+      { id: "mobile", label: isAr ? "📱 الموبايل والتلفاز" : "📱 Mobile & TV" },
+      { id: "android-ui", label: isAr ? "واجهات أندرويد" : "Android Views" },
     ];
 
     root.innerHTML = `
@@ -81,18 +93,18 @@ async function boot() {
                 ${(product.highlights || []).map((h) => `<li>${escapeHtml(t(h, lang))}</li>`).join("")}
               </ul>
               <div class="sp-cta-group">
-                <a class="sp-btn sp-btn-gold" href="#downloads">${isAr ? "مركز التحميل" : "Download Center"}</a>
-                <a class="sp-btn sp-btn-outline" href="#gallery">${isAr ? "معرض الصور" : "Screenshots"}</a>
+                <a class="sp-btn sp-btn-gold" href="#downloads">${isAr ? "اختار نسختك وحمّل" : "Choose Your Edition"}</a>
+                <a class="sp-btn sp-btn-outline" href="#gallery">${isAr ? "شاهد صور البرنامج" : "Screenshots"}</a>
               </div>
             </div>
 
             ${heroSrc ? `
               <div class="sp-hero-stage" id="spHeroStage" role="button" tabindex="0">
                 ${renderDeviceFrame({
-                  title: `Star Player — ${theme === "light" ? "Arctic Light" : "Midnight Dark"}`,
+                  title: `Star Player — ${modeTitle}`,
                   badge: `v${latestVer}`,
                   src: heroSrc,
-                  alt: `Star Player ${theme} preview`,
+                  alt: `Star Player ${theme} ${lang} preview`,
                   aspectClass: "sp-stage-aspect",
                 })}
               </div>` : ""}
@@ -102,52 +114,59 @@ async function boot() {
         <section id="downloads" class="sp-section">
           <div class="sp-section-head">
             <div>
-              <h2>${isAr ? "مركز التحميل والإصدارات" : "Download Center & Editions"}</h2>
-              <p>${isAr ? "تُعرض جميع الحزم والنسخ المتاحة حسب المنصة — اختر الأنسب لجهازك وحمّل مباشرة." : "Every available package is organized by platform with direct verified downloads."}</p>
+              <h2>${isAr ? "اختر النسخة المناسبة لجهازك" : "Pick the Right Download for Your Device"}</h2>
+              <p>${isAr ? "نسخ الكمبيوتر (ويندوز) 🖥️ منفصلة تماماً عن نسخ الموبايل والتلفاز (أندرويد) 📱 — اختار المناسب لجهازك بسهولة." : "Windows PC 🖥️ builds are clearly separated from Android Phone & TV 📱 builds — pick the right fit below."}</p>
             </div>
           </div>
 
-          ${groups.map(({ platform, items }) => `
-            <div class="sp-platform-group">
-              <div class="sp-platform-header">
-                <h3>${escapeHtml(t(platform.label, lang))}</h3>
-                <span>${escapeHtml(t(platform.requirements, lang))}</span>
+          ${groups.map(({ platform, items }) => {
+            const isMatch = userPlatform && platform.id === userPlatform;
+            return `
+              <div class="sp-platform-group">
+                <div class="sp-platform-header">
+                  <h3>${escapeHtml(t(platform.label, lang))} ${isMatch ? `<span class="sp-ed-badge" style="margin-inline-start:8px;">✨ ${isAr ? "مناسبة لجهازك" : "For your device"}</span>` : ""}</h3>
+                  <span>${escapeHtml(t(platform.requirements, lang))}</span>
+                </div>
+                <div class="sp-editions-grid">
+                  ${items.map(({ edition, release }) => {
+                    const icon = platformIcon(edition.platform);
+                    const btnPrefix = edition.platform === "android"
+                      ? (isAr ? "تحميل للموبايل أو الشاشة" : "Download for Android / TV")
+                      : (isAr ? "تحميل للكمبيوتر ويندوز" : "Download for Windows");
+                    return `
+                      <article class="sp-edition-card ${edition.recommended || isMatch ? "is-rec" : ""}">
+                        <div class="sp-ed-top">
+                          ${edition.badge ? `<span class="sp-ed-badge">${escapeHtml(t(edition.badge, lang))}</span>` : `<span></span>`}
+                          <span class="sp-ver-tag">${release ? `v${escapeHtml(release.version)}` : "—"}</span>
+                        </div>
+                        <h4>${icon} ${escapeHtml(t(edition.name, lang))}</h4>
+                        <p class="sp-ed-sub">${escapeHtml(t(edition.subtitle, lang))}</p>
+                        ${release ? `
+                          <div class="sp-ed-meta">
+                            <span>${escapeHtml(release.fileSizeLabel)}</span>
+                            <span>${escapeHtml(release.releaseDate)}</span>
+                          </div>
+                          <div class="sp-ed-actions">
+                            <a class="sp-btn ${edition.recommended ? "sp-btn-gold" : "sp-btn-outline"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
+                              ${icon} ${escapeHtml(btnPrefix)} (${escapeHtml(release.fileSizeLabel)})
+                            </a>
+                            ${renderVerifyDetails(release.sha256, lang, { fileName: release.fileName, releaseDate: release.releaseDate })}
+                          </div>
+                        ` : ""}
+                      </article>
+                    `;
+                  }).join("")}
+                </div>
               </div>
-              <div class="sp-editions-grid">
-                ${items.map(({ edition, release }) => `
-                  <article class="sp-edition-card ${edition.recommended ? "is-rec" : ""}">
-                    <div class="sp-ed-top">
-                      ${edition.badge ? `<span class="sp-ed-badge">${escapeHtml(t(edition.badge, lang))}</span>` : `<span></span>`}
-                      <span class="sp-ver-tag">${release ? `v${escapeHtml(release.version)}` : "—"}</span>
-                    </div>
-                    <h4>${escapeHtml(t(edition.name, lang))}</h4>
-                    <p class="sp-ed-sub">${escapeHtml(t(edition.subtitle, lang))}</p>
-                    ${release ? `
-                      <div class="sp-ed-meta">
-                        <span>${escapeHtml(release.releaseDate)}</span>
-                        <span>${escapeHtml(release.fileSizeLabel)}</span>
-                        <span>${escapeHtml(release.fileName)}</span>
-                      </div>
-                      <p class="sp-ed-notes">${escapeHtml(t(release.changelog, lang))}</p>
-                      <div class="sp-ed-actions">
-                        <a class="sp-btn ${edition.recommended ? "sp-btn-gold" : "sp-btn-outline"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
-                          ${isAr ? "تحميل مباشر" : "Download"} (${escapeHtml(release.fileSizeLabel)})
-                        </a>
-                        ${renderVerifyDetails(release.sha256, lang)}
-                      </div>
-                    ` : ""}
-                  </article>
-                `).join("")}
-              </div>
-            </div>
-          `).join("")}
+            `;
+          }).join("")}
         </section>
 
         <section id="gallery" class="sp-section">
           <div class="sp-section-head">
             <div>
-              <h2>${isAr ? "لقطات واقعية من داخل البرنامج" : "Real Screenshots & Previews"}</h2>
-              <p>${isAr ? "اختر المنصة وتصفح الصور بالحجم الكامل." : "Switch platforms and click any screenshot to inspect full size."}</p>
+              <h2>${isAr ? "لقطات حقيقية من داخل البرنامج" : "Real Screenshots & Previews"}</h2>
+              <p>${isAr ? "الأولوية للقطات المطابقة للوضع (فاتح/داكن) واللغة الحالية — واضغط على أي صورة للتكبير." : "Matching theme & language shots appear first — tap any screenshot to enlarge."}</p>
             </div>
           </div>
           <div class="sp-tabs" role="tablist">
@@ -159,7 +178,7 @@ async function boot() {
             ${tabShots.map((s, idx) => `
               <button type="button" class="sp-shot-btn" data-shot-idx="${idx}">
                 ${renderDeviceFrame({
-                  title: s.theme === "light" ? "Star Player · Arctic Light" : "Star Player · Dark",
+                  title: `Star Player · ${s.theme === "light" ? "Light" : "Dark"}${s.lang && s.lang !== "any" ? ` · ${s.lang === "en" ? "EN" : "عربي"}` : ""}`,
                   badge: s.platform === "windows" ? "Windows" : "Android",
                   src: s.src,
                   alt: s.alt,
@@ -173,7 +192,7 @@ async function boot() {
 
         <section class="sp-section">
           <div class="sp-section-head">
-            <div><h2>${isAr ? "لماذا يفضل المستخدمون Star Player؟" : "Why Users Love Star Player"}</h2></div>
+            <div><h2>${isAr ? "ليه الناس بتحب Star Player؟" : "Why People Love Star Player"}</h2></div>
           </div>
           <div class="sp-features-grid">
             ${(product.features || []).map((f) => `
@@ -188,7 +207,7 @@ async function boot() {
 
         <section class="sp-section">
           <div class="sp-section-head">
-            <div><h2>${isAr ? "أهم اختصارات لوحة المفاتيح (الكمبيوتر)" : "Essential Keyboard Shortcuts (Windows PC)"}</h2></div>
+            <div><h2>${isAr ? "أهم اختصارات لوحة المفاتيح" : "Quick Keyboard Shortcuts"}</h2></div>
           </div>
           <div class="sp-shortcuts-grid">
             ${(product.shortcuts || []).map((sc) => `
@@ -217,7 +236,7 @@ async function boot() {
 
         <section class="sp-section">
           <div class="sp-section-head">
-            <div><h2>${isAr ? "الأسئلة الشائعة" : "Frequently Asked Questions"}</h2></div>
+            <div><h2>${isAr ? "أسئلة تهمك قبل التحميل" : "Helpful Questions"}</h2></div>
           </div>
           <div class="sp-faq-list">
             ${(product.faqs || []).map((fq, idx) => `
@@ -232,14 +251,13 @@ async function boot() {
         ${archived.length > 0 ? `
           <section class="sp-section">
             <details class="sp-history-box">
-              <summary>${isAr ? "أرشيف الإصدارات السابقة" : "Archived Release History"} (${archived.length})</summary>
+              <summary>${isAr ? "الإصدارات الأقدم" : "Older Releases"} (${archived.length})</summary>
               <div class="sp-table-wrap">
                 <table class="sp-history-table">
                   <thead>
                     <tr>
                       <th>${isAr ? "الإصدار" : "Version"}</th>
-                      <th>${isAr ? "المنصة" : "Platform"}</th>
-                      <th>${isAr ? "الملف" : "File"}</th>
+                      <th>${isAr ? "الجهاز" : "Device"}</th>
                       <th>${isAr ? "التاريخ" : "Date"}</th>
                       <th>${isAr ? "الحجم" : "Size"}</th>
                       <th>${isAr ? "رابط" : "Link"}</th>
@@ -249,8 +267,7 @@ async function boot() {
                     ${archived.map((r) => `
                       <tr>
                         <td class="mono">v${escapeHtml(r.version)}</td>
-                        <td>${escapeHtml(r.platform)}</td>
-                        <td class="mono">${escapeHtml(r.fileName)}</td>
+                        <td>${platformIcon(r.platform)} ${escapeHtml(r.platform)}</td>
                         <td class="mono">${escapeHtml(r.releaseDate)}</td>
                         <td class="mono">${escapeHtml(r.fileSizeLabel)}</td>
                         <td><a href="${escapeHtml(r.downloadUrl)}" target="_blank" rel="noopener noreferrer">${isAr ? "تحميل" : "Download"}</a></td>
@@ -265,7 +282,7 @@ async function boot() {
 
         <section class="sp-section">
           <div class="sp-section-head">
-            <div><h2>${isAr ? "اكتشف باقي برامج DMM" : "Explore More DMM Software"}</h2></div>
+            <div><h2>${isAr ? "تطبيقات تانية هتعجبك" : "More Helpful DMM Apps"}</h2></div>
           </div>
           ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
         </section>

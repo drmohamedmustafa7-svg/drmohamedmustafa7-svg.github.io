@@ -6,54 +6,54 @@
   "route": "./magic-download-manager.html",
   "legacyRoutes": ["./mdm.html"],
   "tagline": {
-    "ar": "أقصى سرعة لخط الإنترنت — استكمال تلقائي والتقاط فوري للفيديوهات",
-    "en": "Full line speed — resilient resume and 1-click web video capture"
+    "ar": "حمّل ملفاتك وفيديوهاتك بأقصى سرعة — وما تقلقش لو النت فصل",
+    "en": "Download files & videos faster — and pick right back up if Wi-Fi drops"
   },
   "shortDescription": {
-    "ar": "اختصر وقت الانتظار وحمّل ملفاتك وفيديوهاتك بأقصى سرعة خطك في ~5 MB ذاكرة فقط — مع استكمال فوري عند انقطاع الشبكة.",
-    "en": "Cut waiting time and capture files and videos at full speed using ~5 MB RAM — with instant resume after drops."
+    "ar": "اختصر وقت انتظار التحميل، كمّل الملفات الكبيرة من مكان ما وقفت، خفيف جداً على جهازك، ويلتقط روابط الفيديو من المتصفح تلقائياً.",
+    "en": "Cut waiting time, resume big files if your connection drops, stay super light on your PC, and catch browser video links automatically."
   },
   "longDescription": {
-    "ar": "استفد من كامل سرعة الإنترنت لديك وحمّل ملفاتك وفيديوهاتك في وقت أقل وبأعلى استقرار — مع 11 ثيماً فاتحاً وداكناً، و7 أنماط أيقونات، واستكمال تلقائي عند انقطاع الشبكة.",
-    "en": "Unlock your connection's full speed with rock-solid stability — featuring 11 light & dark themes, 7 icon styles, browser video capture, and automatic resume after network drops."
+    "ar": "برنامج تحميل سريع وسهل للكمبيوتر (ويندوز) يستفيد من كامل سرعة الإنترنت عندك بدون ما يبطئ جهازك. يحفظ الفيديوهات والبرامج والملفات الكبيرة، يكمل التحميل تلقائياً لو النت قطع، وينظم كل حاجة في مجلدات مرتبة لوحده.",
+    "en": "A fast, effortless downloader for Windows PC that uses your full internet speed without slowing down your computer. Save videos, apps, and large files, resume automatically after drops, and keep everything sorted into tidy folders."
   },
   "category": {
-    "ar": "إدارة التحميلات والأداء",
-    "en": "Downloads & Performance"
+    "ar": "تسريع وتنظيم التحميلات",
+    "en": "Fast Downloads & Organization"
   },
   "badges": [
-    { "ar": "ويندوز 64 بت", "en": "Windows 64-bit" },
+    { "ar": "للكمبيوتر (ويندوز فقط)", "en": "Windows PC Only" },
     { "ar": "تحديث تلقائي", "en": "Auto-Update" }
   ],
   "assets": {
     "logo": "./assets/mdm-logo.png",
     "favicon": "./assets/mdm-icon.ico",
-    "heroImage": "./assets/screens/mdm-1.png",
+    "heroImage": "./assets/screens/mdm-dark-ar.png",
     "heroImageByTheme": {
       "dark": "./assets/screens/mdm-1.png",
       "light": "./assets/screens/mdm-3.png"
     },
+    "heroImageMatrix": {
+      "dark": {
+        "ar": "./assets/screens/mdm-dark-ar.png",
+        "en": "./assets/screens/mdm-1.png"
+      },
+      "light": {
+        "ar": "./assets/screens/mdm-3.png",
+        "en": "./assets/screens/mdm-light-en.png"
+      }
+    },
     "screenshots": [
       {
-        "src": "./assets/screens/mdm-1.png",
+        "src": "./assets/screens/mdm-dark-ar.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
-        "alt": "Magic Download Manager Main UI — Dark Mode",
+        "lang": "ar",
+        "alt": "Magic Download Manager — Arabic Dark Mode",
         "caption": {
-          "ar": "الواجهة الرئيسية في الوضع الداكن: تابع كل تحميلاتك ونظّم ملفاتك في مجلدات واضحة تلقائياً",
-          "en": "Main UI in Dark Mode: track every download and keep files neatly sorted automatically"
-        }
-      },
-      {
-        "src": "./assets/screens/mdm-hero.png",
-        "platform": "windows",
-        "group": "desktop",
-        "theme": "dark",
-        "alt": "Magic Download Manager Showcase Overview",
-        "caption": {
-          "ar": "نظرة شاملة: استهلاك ~5 MB RAM فقط، 128 قناة تحميل، و11 ثيماً فاتحاً وداكناً",
-          "en": "Overview: ~5 MB RAM footprint, 128 download threads, and 11 light & dark themes"
+          "ar": "الواجهة العربية (الوضع الداكن): تصميم مريح وأيقونات واضحة لتنظيم كل تحميلاتك",
+          "en": "Arabic main UI (Dark Mode): eye-friendly layout with clear icons to manage every file"
         }
       },
       {
@@ -61,10 +61,35 @@
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
-        "alt": "Magic Download Manager Arabic Main UI — Light Mode",
+        "lang": "ar",
+        "alt": "Magic Download Manager — Arabic Light Mode",
         "caption": {
-          "ar": "الواجهة العربية في الوضع الفاتح: وضوح تام وتنظيم احترافي للتحميلات والتصنيفات",
-          "en": "Arabic main UI in Light Mode: crystal clarity with organized queues and categories"
+          "ar": "الواجهة العربية (الوضع الفاتح): وضوح كامل مع ترتيب تلقائي للملفات في تصنيفات",
+          "en": "Arabic main UI (Light Mode): crisp overview with automatic file categories"
+        }
+      },
+      {
+        "src": "./assets/screens/mdm-1.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "en",
+        "alt": "Magic Download Manager — English Dark Mode",
+        "caption": {
+          "ar": "الواجهة الإنجليزية (الوضع الداكن): تابع تقدم كل ملف وحالته بسهولة تامة",
+          "en": "English main UI (Dark Mode): track every download's status and folder at a glance"
+        }
+      },
+      {
+        "src": "./assets/screens/mdm-light-en.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "en",
+        "alt": "Magic Download Manager — English Light Mode",
+        "caption": {
+          "ar": "الواجهة الإنجليزية (الوضع الفاتح): هادئة وخفيفة جداً على الجهاز أثناء الشغل اليومي",
+          "en": "English main UI (Light Mode): clean, bright, and feather-light during everyday work"
         }
       },
       {
@@ -72,10 +97,23 @@
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
-        "alt": "Magic Download Manager Live Progress — Light Mode",
+        "lang": "en",
+        "alt": "Magic Download Manager Progress Window",
         "caption": {
-          "ar": "نافذة تفاصيل التحميل في الوضع الفاتح: راقب السرعة الفعلية وتقدم كل اتصال لحظياً",
-          "en": "Download progress window in Light Mode: monitor live speed and per-connection chunks"
+          "ar": "نافذة متابعة التحميل: اعرف السرعة الفعلية والوقت المتبقي لحظة بلحظة",
+          "en": "Download progress window: see real-time speed and remaining time clearly"
+        }
+      },
+      {
+        "src": "./assets/screens/mdm-hero.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "any",
+        "alt": "Magic Download Manager Overview",
+        "caption": {
+          "ar": "مظهر متجدد بألوان فاتحة وداكنة متعددة تناسب ذوقك وراحتك",
+          "en": "Multiple light and dark looks to match your personal comfort and style"
         }
       }
     ]
@@ -99,180 +137,180 @@
   "platforms": [
     {
       "id": "windows",
-      "label": { "ar": "الكمبيوتر (ويندوز x64)", "en": "Windows PC (x64)" },
-      "shortLabel": { "ar": "Windows x64", "en": "Windows x64" },
-      "requirements": { "ar": "Windows 10 أو Windows 11 (64 بت) بدون حاجة لأي أطر تشغيل إضافية", "en": "Windows 10 or Windows 11 (64-bit). Zero extra runtime frameworks required." }
+      "label": { "ar": "🖥️ للكمبيوتر (ويندوز فقط)", "en": "🖥️ Windows PC Only" },
+      "shortLabel": { "ar": "كمبيوتر ويندوز فقط", "en": "Windows PC Only" },
+      "requirements": { "ar": "يعمل على أجهزة الكمبيوتر واللابتوب (ويندوز 10 أو 11) — لا توجد نسخة للموبايل حالياً", "en": "For Windows 10 / 11 PCs & laptops — no mobile version currently" }
     }
   ],
   "editions": [
     {
       "id": "windows-full-setup",
       "platform": "windows",
-      "name": { "ar": "النسخة الكاملة (Full Setup)", "en": "Full Setup Edition" },
+      "name": { "ar": "للكمبيوتر (ويندوز) — النسخة الكاملة", "en": "Windows PC — Full Edition" },
       "subtitle": {
-        "ar": "الأفضل لأغلب الأجهزة — شاملة أدوات تحميل الفيديوهات ودمج الصوت وتكامل المتصفحات والتحديث التلقائي.",
-        "en": "Best for most PCs — includes web-video capture, audio merging, browser integration & auto-updater."
+        "ar": "الأنسب لمعظم المستخدمين — شاملة تحميل الفيديوهات والملفات وتكامل المتصفح والتحديث التلقائي.",
+        "en": "Best for most users — includes web video saving, browser link capture & auto-updates."
       },
       "recommended": true,
       "packageType": "installer-exe",
       "architecture": "x64",
-      "badge": { "ar": "الأفضل لأغلب الأجهزة", "en": "Recommended" },
+      "badge": { "ar": "الأفضل للكمبيوتر", "en": "Best for PC" },
       "highlights": {
-        "ar": ["تحميل ملفات بأقصى سرعة + استكمال تلقائي", "أدوات تحميل ودمج الفيديوهات مدمجة", "تكامل مباشر مع المتصفحات وتحديث تلقائي"],
-        "en": ["Full-speed segmented downloads + resume", "Web-video & audio-merge tools included", "Browser integration & built-in auto-update"]
+        "ar": ["تحميل بأقصى سرعة مع استكمال لو النت فصل", "حفظ الفيديوهات من المواقع بجودة عالية", "ربط سهل مع متصفحك وتحديث تلقائي"],
+        "en": ["Full-speed downloads with auto-resume", "Save web videos in crisp quality", "Easy browser link capture & auto-update"]
       }
     },
     {
       "id": "windows-lite-setup",
       "platform": "windows",
-      "name": { "ar": "نسخة الملفات المباشرة (Lite Setup)", "en": "Direct Files Edition (Lite Setup)" },
+      "name": { "ar": "للكمبيوتر (ويندوز) — النسخة الخفيفة", "en": "Windows PC — Light Edition" },
       "subtitle": {
-        "ar": "صغيرة الحجم جداً ومثالية لمن يريد تحميل الملفات العادية فقط بأسرع وأخف تثبيت ممكن.",
-        "en": "Tiny footprint ideal if you only download regular direct files with the lightest possible installer."
+        "ar": "حجمها صغير جداً ومناسبة لو بتحمل ملفات عادية وبرامج فقط بدون أدوات الفيديو.",
+        "en": "Tiny download ideal if you only grab regular files and apps without video tools."
       },
       "recommended": false,
       "packageType": "installer-exe",
       "architecture": "x64",
-      "badge": { "ar": "خفيفة جداً", "en": "Ultra-Light" },
+      "badge": { "ar": "حجم صغير جداً", "en": "Tiny Size" },
       "highlights": {
-        "ar": ["حجم تثبيت صغير للغاية", "سرعة واستقرار ممتازة للملفات المباشرة", "أقل استهلاك للمساحة والذاكرة"],
-        "en": ["Minimal installer size", "Fast, resilient direct file downloads", "Lowest disk and memory footprint"]
+        "ar": ["حجم صغير جداً وسريعة في التثبيت", "ممتازة لتحميل الملفات المباشرة", "أقل استهلاك للمساحة على جهازك"],
+        "en": ["Super small and fast to install", "Great for everyday direct files", "Minimal space used on your PC"]
       }
     },
     {
       "id": "windows-portable",
       "platform": "windows",
-      "name": { "ar": "النسخة المحمولة (Portable ZIP)", "en": "Portable Edition (ZIP)" },
+      "name": { "ar": "للكمبيوتر (ويندوز) — بدون تثبيت (محمولة)", "en": "Windows PC — Portable (No Install)" },
       "subtitle": {
-        "ar": "فك الضغط وشغّل فوراً من أي مجلد أو فلاشة بدون تثبيت على النظام.",
-        "en": "Extract and launch immediately from any folder or USB drive with zero installation."
+        "ar": "فك الضغط وشغّل فوراً من أي مجلد أو فلاشة بدون تثبيت على الكمبيوتر.",
+        "en": "Unzip and launch straight from any folder or USB drive without installing."
       },
       "recommended": false,
       "packageType": "portable-zip",
       "architecture": "x64",
-      "badge": { "ar": "بدون تثبيت", "en": "Portable" },
+      "badge": { "ar": "بدون تثبيت", "en": "No Install" },
       "highlights": {
-        "ar": ["لا يحتاج صلاحيات تثبيت", "مثالي للتشغيل من USB", "كامل القدرات في مجلد مستقل"],
-        "en": ["No installation required", "Ideal for USB drives", "Self-contained folder"]
+        "ar": ["لا يحتاج خطوات تثبيت", "سهل تنقّله على فلاشة USB", "كل أدواتك جاهزة داخل مجلد واحد"],
+        "en": ["Zero installation steps", "Easy to carry on a USB drive", "All tools ready in one folder"]
       }
     }
   ],
   "highlights": [
-    { "ar": "أنهِ تحميلاتك الكبيرة بسرعة مضاعفة واستكمل من حيث توقفت", "en": "Finish large downloads much faster and resume after drops" },
-    { "ar": "احفظ فيديوهات الإنترنت بجودتها الكاملة بضغطة واحدة", "en": "Save web videos in full quality with a single click" },
-    { "ar": "خفيف للغاية (~5 MB RAM) ولا يبطئ جهازك أبداً", "en": "Ultra-light (~5 MB RAM) so your PC never slows down" }
+    { "ar": "خلص تحميل ملفاتك الكبيرة بسرعة عالية وكمّل لو النت فصل", "en": "Finish big downloads faster and resume right after Wi-Fi drops" },
+    { "ar": "احفظ الفيديوهات من مواقعك المفضلة بضغطة واحدة", "en": "Save videos from favorite websites in a single click" },
+    { "ar": "خفيف جداً على جهازك وما يبطئش الشغل أو الألعاب", "en": "So light on your PC you won't even notice it running" }
   ],
   "features": [
     {
       "id": "speed",
       "icon": "⚡",
-      "title": { "ar": "وقت انتظار أقل بكثير", "en": "Far Less Waiting Time" },
+      "title": { "ar": "انتظار أقل بكتير", "en": "Far Less Waiting Around" },
       "description": {
-        "ar": "يقسم الملفات بذكاء ليصل بك لأقصى سرعة خط الإنترنت، ويعوّض تلقائياً عن أي اتصال بطيء.",
-        "en": "Splits downloads smartly to reach your full connection speed and automatically compensates for slow paths."
+        "ar": "يستغل سرعة خط الإنترنت بالكامل عشان ملفاتك الكبيرة تنزل في وقت أقل وبأعلى استقرار.",
+        "en": "Uses your full connection speed so large downloads finish much sooner and more reliably."
+      }
+    },
+    {
+      "id": "resume",
+      "icon": "🔄",
+      "title": { "ar": "ما تعيدش التحميل من الأول", "en": "Never Restart From Zero" },
+      "description": {
+        "ar": "لو الكهرباء قطعت أو النت فصل في نص التحميل، يكمل من مكان ما وقف بمجرد ما ترجع.",
+        "en": "If the power flickers or Wi-Fi drops halfway through, it picks right back up where it left off."
       }
     },
     {
       "id": "video",
       "icon": "🎬",
-      "title": { "ar": "احتفظ بفيديوهاتك للمشاهدة لاحقاً", "en": "Keep Web Videos for Offline Viewing" },
+      "title": { "ar": "احتفظ بفيديوهاتك بدون نت", "en": "Keep Videos for Offline Watching" },
       "description": {
-        "ar": "احفظ الفيديوهات والبثوث بأعلى جودة وصوت متكامل لتشاهدها في أي وقت بدون إنترنت.",
-        "en": "Save videos and streams in crisp quality with merged audio so you can watch anytime offline."
+        "ar": "حمّل الفيديوهات بالصوت والصورة بأعلى جودة عشان تتفرج عليها لاحقاً في أي وقت من غير إنترنت.",
+        "en": "Save videos with merged audio in crisp quality so you can watch anytime without internet."
       }
     },
     {
       "id": "browsers",
       "icon": "🌐",
-      "title": { "ar": "يعمل مع متصفحك المفضل فوراً", "en": "Works With Your Browser Instantly" },
+      "title": { "ar": "يلتقط الروابط من متصفحك تلقائياً", "en": "Catches Links Automatically" },
       "description": {
-        "ar": "يتكامل بسلاسة مع Space Browser و Chrome و Edge و Brave و Firefox دون أي خطوات معقدة.",
-        "en": "Integrates smoothly with Space Browser, Chrome, Edge, Brave, and Firefox without complex setup."
+        "ar": "يتكامل بسهولة مع Space Browser و Chrome و Edge و Brave و Firefox بدون خطوات معقدة.",
+        "en": "Works seamlessly with Space Browser, Chrome, Edge, Brave, and Firefox right out of the box."
       }
     },
     {
       "id": "lightweight",
-      "icon": "🚀",
-      "title": { "ar": "خفيف لا يبطئ جهازك أبداً", "en": "Ultra-Light — Never Slows Your PC" },
+      "icon": "🪶",
+      "title": { "ar": "خفيف جداً على الجهاز", "en": "Feather-Light on Your PC" },
       "description": {
-        "ar": "يعمل بهدوء في الخلفية بأقل استهلاك للذاكرة حتى أثناء اللعب أو العمل على برامج ثقيلة.",
-        "en": "Runs quietly in the background using minimal memory even while gaming or multitasking."
+        "ar": "شغال بهدوء في الخلفية ومش بيسحب من سرعة الكمبيوتر وأنت شغال أو بتلعب.",
+        "en": "Runs quietly in the background without slowing down work, browsing, or games."
       }
     },
     {
       "id": "scheduler",
       "icon": "📅",
-      "title": { "ar": "جدول تحميلاتك كما يناسبك", "en": "Schedule Downloads Around Your Day" },
+      "title": { "ar": "جدول تحميلاتك على وقتك", "en": "Schedule Around Your Day" },
       "description": {
-        "ar": "اترك الملفات الكبيرة تتحمل ليلاً، وحدّد سرعة قصوى حتى لا يؤثر التحميل على تصفحك اليومي.",
-        "en": "Let large downloads finish overnight and cap speed so everyday browsing stays snappy."
-      }
-    },
-    {
-      "id": "updates",
-      "icon": "🔄",
-      "title": { "ar": "محدّث وآمن تلقائياً", "en": "Updated & Verified Automatically" },
-      "description": {
-        "ar": "يصلك إشعار بكل نسخة جديدة مع فحص سلامة تلقائي وتحديث مباشر يحفظ قائمة تحميلاتك.",
-        "en": "Notifies you of new releases, verifies file integrity, and upgrades while preserving your queue."
+        "ar": "سيب الملفات الكبيرة تنزل بالليل، أو حدّد سرعة للتحميل عشان تصفحك يفضل سريع طول اليوم.",
+        "en": "Let huge files finish overnight and cap speed anytime so browsing stays snappy."
       }
     }
   ],
   "guideSteps": [
     {
-      "title": { "ar": "التثبيت أو التشغيل المحمول", "en": "Install or Run Portable" },
+      "title": { "ar": "اختار النسخة المناسبة للكمبيوتر", "en": "Pick Your Windows Edition" },
       "description": {
-        "ar": "حمّل النسخة الكاملة وثبّتها بضغطتين، أو استخدم النسخة المحمولة للتشغيل المباشر من أي فلاشة.",
-        "en": "Install the Full edition in two clicks, or extract the Portable edition to run from any USB drive."
+        "ar": "معظم المستخدمين يختاروا \"النسخة الكاملة\" لأنها فيها كل المزايا جاهزة — والبرنامج للكمبيوتر ويندوز فقط.",
+        "en": "Most users pick the Full Edition with every feature ready — note this app is for Windows PCs only."
       }
     },
     {
-      "title": { "ar": "اربط متصفحك", "en": "Connect Your Browser" },
+      "title": { "ar": "اربطه بمتصفحك", "en": "Connect Your Browser" },
       "description": {
-        "ar": "فعّل الإضافة على متصفحك ليظهر زر التحميل فوق الفيديوهات ويلتقط روابط الملفات تلقائياً.",
-        "en": "Enable the extension to show a 1-click download button over web videos and catch file links automatically."
+        "ar": "بعد التثبيت فعّل الإضافة ليظهر زرار التحميل فوق الفيديوهات ويلتقط روابط الملفات لوحده.",
+        "en": "Turn on the helper add-on so a handy download button appears on web videos and links."
       }
     },
     {
-      "title": { "ar": "حمّل بأقصى سرعة", "en": "Download at Full Speed" },
+      "title": { "ar": "ابدأ التحميل براحتك", "en": "Download Stress-Free" },
       "description": {
-        "ar": "انسخ أي رابط ليبدأ فوراً، ونظّم ملفاتك في تصنيفات واضحة أو طوابير تحميل مجدولة.",
-        "en": "Copy any link to start instantly, and organize files in categories or scheduled queues."
+        "ar": "انسخ أي رابط وابدأ التحميل فوراً، وتقدر توقفه وتكمله في أي وقت.",
+        "en": "Copy any link to start right away, and pause or resume whenever you like."
       }
     },
     {
-      "title": { "ar": "استمتع بالتحديث التلقائي", "en": "Enjoy Automatic Updates" },
+      "title": { "ar": "يتحدّث لوحده بأمان", "en": "Updates Safely" },
       "description": {
-        "ar": "عند إصدار أي نسخة جديدة سيظهر لك إشعار داخل البرنامج — وافق ليتم التحديث فوراً بأمان.",
-        "en": "When a new version ships, click Yes inside the app to upgrade immediately and safely."
+        "ar": "لما تنزل نسخة جديدة بيوصلك إشعار جوه البرنامج — وافق وبيحدّث نفسه وقائمة تحميلاتك تفضل زي ما هي.",
+        "en": "When an update arrives, confirm inside the app and your download list stays completely safe."
       }
     }
   ],
   "faqs": [
     {
-      "question": { "ar": "ما الفرق بين النسخة الكاملة ونسخة الملفات المباشرة؟", "en": "What is the difference between Full and Direct Files editions?" },
+      "question": { "ar": "هل فيه نسخة للموبايل؟", "en": "Is there a mobile version?" },
       "answer": {
-        "ar": "النسخة الكاملة جاهزة بكل أدوات تحميل الفيديوهات من المواقع، بينما نسخة الملفات المباشرة صغيرة جداً ومناسبة لمن يريد تحميل الملفات العادية فقط.",
-        "en": "The Full edition includes ready-to-use tools for web videos, while Direct Files is tiny and ideal if you only download regular files."
+        "ar": "لا حالياً — Magic Download Manager متاح لأجهزة الكمبيوتر واللابتوب (ويندوز 10 و 11) فقط.",
+        "en": "Not right now — Magic Download Manager is available for Windows 10 and 11 PCs only."
       }
     },
     {
-      "question": { "ar": "ما هي متطلبات التشغيل؟", "en": "What are the system requirements?" },
+      "question": { "ar": "إيه الفرق بين النسخة الكاملة والخفيفة؟", "en": "What is the difference between Full and Light editions?" },
       "answer": {
-        "ar": "يعمل على Windows 10 و Windows 11 (64 بت) بدون الحاجة لأي برامج إضافية.",
-        "en": "Windows 10 or Windows 11 (64-bit). Zero extra runtime frameworks required."
+        "ar": "الكاملة فيها كل حاجة بما فيها تحميل الفيديوهات من المواقع، والخفيفة حجمها صغير جداً لتحميل الملفات العادية فقط.",
+        "en": "Full includes video-saving tools for websites; Light is ultra-small for downloading regular direct files only."
       }
     },
     {
-      "question": { "ar": "ماذا لو ظهرت رسالة Windows SmartScreen عند التشغيل؟", "en": "Why does Windows SmartScreen appear on first run?" },
+      "question": { "ar": "ماذا أفعل لو ظهرت رسالة أمان ويندوز عند أول تشغيل؟", "en": "What if Windows asks before opening it the first time?" },
       "answer": {
-        "ar": "لأن الملفات مستقلة بدون شهادة مدفوعة، اضغط More info ثم Run anyway — ويمكنك مطابقة بصمة التحقق الموجودة هنا للتأكد التام.",
-        "en": "Independent unsigned binaries trigger SmartScreen initially. Click More info -> Run anyway and verify the checksum shown above."
+        "ar": "دي رسالة طبيعية للبرامج المستقلة — اضغط More info وبعدين Run anyway وهيشتغل فوراً.",
+        "en": "That is normal for independent apps — click More info, then Run anyway to open it immediately."
       }
     }
   ],
   "supportLinks": [
-    { "label": { "ar": "إصدارات GitHub", "en": "GitHub Releases" }, "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases" }
+    { "label": { "ar": "جميع الإصدارات الرسمية", "en": "All Official Releases" }, "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases" }
   ],
   "releasesFile": "./products/magic-download-manager/releases.json",
   "legacyUpdateManifests": ["./updates/mdm.json"],

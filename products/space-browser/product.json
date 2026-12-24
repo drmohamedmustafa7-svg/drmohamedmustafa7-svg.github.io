@@ -6,43 +6,138 @@
   "route": "./space-browser.html",
   "legacyRoutes": [],
   "tagline": {
-    "ar": "تصفح سريع، هادئ وبلا إعلانات — مع مزامنة مشفّرة بين الكمبيوتر والموبايل",
-    "en": "Fast, calm, ad-free browsing — with encrypted sync between PC and Android"
+    "ar": "تصفح سريع وهادئ بدون إعلانات مزعجة — على الكمبيوتر والموبايل",
+    "en": "Fast, calm browsing without annoying ads — on PC and Android"
   },
   "shortDescription": {
-    "ar": "ودّع الإعلانات المزعجة والتتبع واستعد سرعة تصفحك وخصوصيتك الكاملة، مع خزنة كلمات مرور ومزامنة آمنة بين كل أجهزتك.",
-    "en": "Leave intrusive ads and tracking behind — enjoy clean speed, an encrypted password vault, and E2EE sync across your devices."
+    "ar": "افتح مواقعك بسرعة وبدون نوافذ مزعجة، وفّر باقة الإنترنت والبطارية، واحفظ كلمات سرك ومفضلاتك معك في كل مكان بأمان.",
+    "en": "Open sites fast without popups, save data and battery, and keep your bookmarks and passwords safely synced across devices."
   },
   "longDescription": {
-    "ar": "متصفح صُمم ليحمي وقتك وتركيزك وخصوصيتك — يفتح المواقع بسرعة بدون إعلانات مزعجة، ينظّم حساباتك وملفاتك بذكاء، ويتكامل بضغطة واحدة مع Star Player و Magic Download Manager.",
-    "en": "Built to protect your time, focus, and privacy — loads pages fast without distracting ads, organizes your accounts effortlessly, and connects seamlessly with Star Player and Magic Download Manager."
+    "ar": "متصفح يومي صُمم عشان يريح عينيك ويحافظ على وقتك وتركيزك. يمنع الإعلانات المزعجة قبل ما تظهر، يرتب تبويباتك بهدوء، يحفظ حساباتك وكلمات سرك بأمان، ويخليك تفتح الفيديو في Star Player أو تحمله بسرعة في Magic Download بضغطة واحدة.",
+    "en": "An everyday browser designed to save your time and protect your focus. Blocks distracting ads before they load, keeps tabs tidy, safeguards your logins, and sends videos straight to Star Player or Magic Download in one click."
   },
   "category": {
-    "ar": "التصفح والخصوصية",
-    "en": "Browsing & Privacy"
+    "ar": "تصفح الإنترنت والخصوصية",
+    "en": "Web Browsing & Privacy"
   },
   "badges": [
-    { "ar": "حجب إعلانات Space Shield", "en": "Space Shield Ad-Block" },
-    { "ar": "مزامنة E2EE مشفّرة", "en": "E2EE Sync" }
+    { "ar": "بدون إعلانات مزعجة", "en": "Ad-Free Browsing" },
+    { "ar": "مزامنة آمنة لأجهزتك", "en": "Private Device Sync" }
   ],
   "assets": {
     "logo": "./assets/space-logo.png",
     "favicon": "./assets/space-logo.png",
-    "heroImage": "./assets/screens/space-pc-1.png",
+    "heroImage": "./assets/screens/space-newtab-dark-ar.png",
     "heroImageByTheme": {
       "dark": "./assets/screens/space-pc-1.png",
-      "light": "./assets/screens/space-pc-2.png"
+      "light": "./assets/screens/space-newtab-light-en.png"
+    },
+    "heroImageMatrix": {
+      "dark": {
+        "ar": "./assets/screens/space-newtab-dark-ar.png",
+        "en": "./assets/screens/space-pc-1.png"
+      },
+      "light": {
+        "ar": "./assets/screens/space-newtab-light-ar.png",
+        "en": "./assets/screens/space-newtab-light-en.png"
+      }
     },
     "screenshots": [
+      {
+        "src": "./assets/screens/space-newtab-dark-ar.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "Space Browser New Tab — Arabic Dark Mode",
+        "caption": {
+          "ar": "الصفحة الرئيسية بالعربية (الوضع الداكن): تصفح سريع ودرع حماية مدمج بالأيقونة الجديدة",
+          "en": "Arabic New Tab (Dark Mode): clean speed with built-in ad protection and the new icon"
+        }
+      },
+      {
+        "src": "./assets/screens/space-settings-dark-ar.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "Space Browser Settings — Arabic Dark Mode",
+        "caption": {
+          "ar": "الإعدادات بالعربية (الوضع الداكن): بدّل المظهر واللغة ومحرك البحث في ثوانٍ",
+          "en": "Arabic Settings (Dark Mode): switch theme, language, and search engine effortlessly"
+        }
+      },
       {
         "src": "./assets/screens/space-pc-1.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
-        "alt": "Space Browser New Tab — Dark Mode",
+        "lang": "en",
+        "alt": "Space Browser New Tab — English Dark Mode",
         "caption": {
-          "ar": "الواجهة الرئيسية في الوضع الداكن: سرعة وهدوء مع درع Space Shield وحساب البيانات الموفّرة",
-          "en": "New Tab in Dark Mode: calm, uncluttered speed with Space Shield and live data savings"
+          "ar": "الصفحة الرئيسية بالإنجليزية (الوضع الداكن): مظهر هادئ وعداد للبيانات اللي وفّرتها",
+          "en": "English New Tab (Dark Mode): calm layout with live blocked ads and data saved"
+        }
+      },
+      {
+        "src": "./assets/screens/space-settings-dark-en.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "en",
+        "alt": "Space Browser Settings — English Dark Mode",
+        "caption": {
+          "ar": "الإعدادات بالإنجليزية (الوضع الداكن): تحكم بسيط وواضح في خصوصيتك وتجربتك",
+          "en": "English Settings (Dark Mode): simple, clear controls for privacy and appearance"
+        }
+      },
+      {
+        "src": "./assets/screens/space-newtab-light-ar.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "ar",
+        "alt": "Space Browser New Tab — Arabic Light Mode",
+        "caption": {
+          "ar": "الصفحة الرئيسية بالعربية (الوضع الفاتح): نقاء مريح للعين في ضوء النهار",
+          "en": "Arabic New Tab (Light Mode): crisp, airy clarity designed for daytime browsing"
+        }
+      },
+      {
+        "src": "./assets/screens/space-settings-light-ar.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "ar",
+        "alt": "Space Browser Settings — Arabic Light Mode",
+        "caption": {
+          "ar": "الإعدادات بالعربية (الوضع الفاتح): خيارات مفهومة وبسيطة بدون أي تعقيد",
+          "en": "Arabic Settings (Light Mode): clear everyday options without technical clutter"
+        }
+      },
+      {
+        "src": "./assets/screens/space-newtab-light-en.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "en",
+        "alt": "Space Browser New Tab — English Light Mode",
+        "caption": {
+          "ar": "الصفحة الرئيسية بالإنجليزية (الوضع الفاتح): وصول فوري لمواقعك المفضلة بدون زحمة",
+          "en": "English New Tab (Light Mode): instant access to your favorite sites, clutter-free"
+        }
+      },
+      {
+        "src": "./assets/screens/space-settings-light-en.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "en",
+        "alt": "Space Browser Settings — English Light Mode",
+        "caption": {
+          "ar": "الإعدادات بالإنجليزية (الوضع الفاتح): تحكم كامل في المظهر وحجب الإعلانات واللغة",
+          "en": "English Settings (Light Mode): effortless theme, language, and ad-blocking controls"
         }
       },
       {
@@ -50,32 +145,11 @@
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
-        "alt": "Space Browser Android UI — Dark Mode",
+        "lang": "ar",
+        "alt": "Space Browser Android App — Arabic Dark Mode",
         "caption": {
-          "ar": "نسخة الموبايل في الوضع الداكن: تصفح نظيف بلا إعلانات وزر مباشر للتشغيل في Star Player",
-          "en": "Android edition in Dark Mode: clean ad-free browsing with direct Play in Star Player pill"
-        }
-      },
-      {
-        "src": "./assets/screens/space-pc-2.png",
-        "platform": "windows",
-        "group": "desktop",
-        "theme": "light",
-        "alt": "Space Browser Settings — Frost Light Mode",
-        "caption": {
-          "ar": "إعدادات المتصفح في الوضع الفاتح (Frost Light): تحكم بسيط وواضح في الثيم واللغة والخصوصية",
-          "en": "Settings in Frost Light Mode: clear, effortless control over theme, language & privacy"
-        }
-      },
-      {
-        "src": "./assets/screens/space-pc-3.png",
-        "platform": "windows",
-        "group": "desktop",
-        "theme": "light",
-        "alt": "Space Sync E2EE — Frost Light Mode",
-        "caption": {
-          "ar": "المزامنة المشفّرة في الوضع الفاتح: اربط أجهزتك بعبارتك السرية وحدك بدون وسطاء",
-          "en": "Encrypted E2EE Sync in Frost Light Mode: link your devices with your own secret phrase"
+          "ar": "نسخة الموبايل (أندرويد): تصفح نظيف بدون إعلانات مع إضافات ودعم مباشر لبرامجك",
+          "en": "Android mobile app: clean ad-free browsing with add-ons and companion app shortcuts"
         }
       }
     ]
@@ -99,194 +173,194 @@
   "platforms": [
     {
       "id": "windows",
-      "label": { "ar": "الكمبيوتر (ويندوز)", "en": "Windows PC" },
-      "shortLabel": { "ar": "Windows", "en": "Windows" },
-      "requirements": { "ar": "Windows 10 / 11 (64 بت) — محرك ويب حديث متوافق مع الإضافات", "en": "Windows 10 / 11 (64-bit) — modern web engine with extension support" }
+      "label": { "ar": "🖥️ للكمبيوتر (ويندوز)", "en": "🖥️ Windows PC" },
+      "shortLabel": { "ar": "كمبيوتر ويندوز", "en": "Windows PC" },
+      "requirements": { "ar": "مخصّص لأجهزة الكمبيوتر واللابتوب (ويندوز 10 أو 11) — لا يصلح للموبايل", "en": "For Windows 10 / 11 desktops & laptops — not for phones" }
     },
     {
       "id": "android",
-      "label": { "ar": "أندرويد (الهواتف والتابلت)", "en": "Android (Phones & Tablets)" },
-      "shortLabel": { "ar": "Android", "en": "Android" },
-      "requirements": { "ar": "Android مع GeckoView — يدعم الإضافات الحقيقية وحجب الإعلانات", "en": "Android powered by GeckoView — live extensions & ad-blocking" }
+      "label": { "ar": "📱 للموبايل (أندرويد)", "en": "📱 Android Phone" },
+      "shortLabel": { "ar": "موبايل أندرويد", "en": "Android" },
+      "requirements": { "ar": "مخصّص لهواتف وتابلت أندرويد — يدعم الإضافات وحجب الإعلانات", "en": "For Android phones & tablets — supports add-ons and ad-blocking" }
     }
   ],
   "editions": [
     {
       "id": "windows-setup",
       "platform": "windows",
-      "name": { "ar": "مثبّت ويندوز (Setup.exe)", "en": "Windows PC Setup (EXE)" },
+      "name": { "ar": "للكمبيوتر (ويندوز) — تثبيت عادي", "en": "Windows PC — Standard Setup" },
       "subtitle": {
-        "ar": "الأفضل لأغلب الأجهزة — التجربة الكاملة مع التحديث التلقائي وتكامل Star Player و MDM.",
-        "en": "Best for most PCs — full desktop experience with auto-update and Star Player & MDM handoff."
+        "ar": "الأنسب لمعظم أجهزة الكمبيوتر — يتثبّت بسهولة ويتحدث تلقائياً.",
+        "en": "Best for most PCs — easy install with automatic updates."
       },
       "recommended": true,
       "packageType": "installer-exe",
       "architecture": "x64",
-      "badge": { "ar": "الأفضل لأغلب الأجهزة", "en": "Recommended" }
+      "badge": { "ar": "الأفضل للكمبيوتر", "en": "Best for PC" }
     },
     {
       "id": "windows-portable",
       "platform": "windows",
-      "name": { "ar": "النسخة المحمولة للكمبيوتر (Portable ZIP)", "en": "Portable Windows Edition (ZIP)" },
+      "name": { "ar": "للكمبيوتر (ويندوز) — بدون تثبيت (محمولة)", "en": "Windows PC — Portable (No Install)" },
       "subtitle": {
-        "ar": "احمل متصفحك وإعداداتك في فلاشة وشغّله على أي جهاز ويندوز فوراً بدون تثبيت.",
-        "en": "Carry your browser on a USB drive and launch anywhere on Windows without installing."
+        "ar": "خذه معاك على فلاشة وشغّله على أي كمبيوتر ويندوز فوراً بدون تثبيت.",
+        "en": "Carry it on a USB drive and launch on any Windows PC without installing."
       },
       "recommended": false,
       "packageType": "portable-zip",
       "architecture": "x64",
-      "badge": { "ar": "بدون تثبيت", "en": "Portable" }
+      "badge": { "ar": "بدون تثبيت", "en": "No Install" }
     },
     {
       "id": "android-arm64",
       "platform": "android",
-      "name": { "ar": "للهواتف الحديثة (ARM64 APK)", "en": "Modern Phones (ARM64 APK)" },
+      "name": { "ar": "للموبايل (أندرويد) — للهواتف الحديثة", "en": "Android Phone — Modern Phones" },
       "subtitle": {
-        "ar": "أعلى أداء وأصغر حجم مع دعم كامل للإضافات الحقيقية على هواتف الأندرويد الحديثة.",
-        "en": "Top speed and smaller download size with full live extensions for modern Android phones."
+        "ar": "الأخف والأسرع لمعظم موبايلات أندرويد الحديثة وبحجم أصغر.",
+        "en": "Smaller, faster download ideal for most modern Android phones."
       },
       "recommended": true,
       "packageType": "apk",
       "architecture": "arm64-v8a",
-      "badge": { "ar": "موصى به للهواتف", "en": "Recommended" }
+      "badge": { "ar": "الأفضل للموبايل", "en": "Best for Phone" }
     },
     {
       "id": "android-universal",
       "platform": "android",
-      "name": { "ar": "جميع الهواتف والتابلت (Universal APK)", "en": "All Phones & Tablets (Universal APK)" },
+      "name": { "ar": "للموبايل (أندرويد) — نسخة شاملة", "en": "Android Phone — All Phones & Tablets" },
       "subtitle": {
-        "ar": "النسخة الشاملة التي تعمل على جميع الهواتف والأجهزة اللوحية وجميع المعالجات بدون استثناء.",
-        "en": "Universal Android build compatible with all other phones, tablets, and architectures."
+        "ar": "تشتغل على كل الهواتف والتابلت بما فيها الموبايلات الأقدم لو النسخة الأساسية مشتغلتش.",
+        "en": "Works on all Android phones & tablets, including older devices."
       },
       "recommended": false,
       "packageType": "apk",
       "architecture": "universal",
-      "badge": { "ar": "توافق شامل", "en": "Universal" }
+      "badge": { "ar": "توافق شامل", "en": "All Devices" }
     }
   ],
   "highlights": [
-    { "ar": "صفحات أنظف وأسرع بدون إعلانات عربية أو عالمية مزعجة", "en": "Cleaner, faster pages free of Arabic & global ads" },
-    { "ar": "افصل حسابات العمل والحياة الشخصية بسهولة بدون تسجيل خروج", "en": "Separate work and personal accounts without logging out" },
-    { "ar": "كلمات مرورك وذكاء اصطناعي خاص تحت سيطرتك وحدك", "en": "Passwords and private AI kept strictly under your control" }
+    { "ar": "مواقع أسرع وأنضف بدون إعلانات أو نوافذ منبثقة مزعجة", "en": "Faster, cleaner pages free of ads and popups" },
+    { "ar": "خفيف على جهازك وبطاريتك ويوفر باقة الإنترنت", "en": "Light on battery and helps save your internet data" },
+    { "ar": "حافظ على كلمات سرك ومفضلاتك متزامنة بين الكمبيوتر والموبايل", "en": "Keep passwords & bookmarks safely synced across devices" }
   ],
   "features": [
     {
       "id": "adblock",
       "icon": "🛡️",
-      "title": { "ar": "راحة عينيك وباقة الإنترنت", "en": "Easier on Your Eyes & Data Plan" },
+      "title": { "ar": "تصفح هادئ ووفّر باقتك", "en": "Calm Browsing That Saves Data" },
       "description": {
-        "ar": "يمنع الإعلانات العربية والعالمية والنوافذ المنبثقة قبل ظهورها، فتفتح الصفحات فوراً وتوفر استهلاك الإنترنت والبطارية.",
-        "en": "Stops Arabic and global ads and popups before they load, giving you instant pages and longer battery life."
+        "ar": "يمنع الإعلانات المزعجة والنوافذ المنبثقة قبل ما تظهر، فتفتح المواقع بسرعة ويطول عمر البطارية.",
+        "en": "Stops distracting ads and popups before they appear so pages load quicker and battery lasts longer."
       }
     },
     {
       "id": "vertical-tabs",
       "icon": "📑",
-      "title": { "ar": "تركيز أعلى وتنظيم بلا فوضى", "en": "Sharper Focus, Zero Tab Chaos" },
+      "title": { "ar": "رتّب شغلك بدون لخبطة", "en": "Stay Organized With Less Clutter" },
       "description": {
-        "ar": "رتّب عملك في تبويبات رأسية واضحة، وافتح أكثر من حساب بدون تسجيل خروج، واعرض صفحتين جنباً إلى جنب لإنجاز أسرع.",
-        "en": "Organize work in clean vertical tabs, keep multiple accounts logged in separately, and view two pages side by side."
+        "ar": "افتح حساب الشغل والحساب الشخصي في نفس الوقت بدون تسجيل خروج، واعرض صفحتين جنب بعض لإنجاز أسرع.",
+        "en": "Keep work and personal accounts open side by side without constantly logging in and out."
       }
     },
     {
       "id": "space-vault",
       "icon": "🔐",
-      "title": { "ar": "أمان تام لحساباتك وكلمات مرورك", "en": "Peace of Mind for Every Login" },
+      "title": { "ar": "خزنة آمنة لكلمات سرك", "en": "Safe Place for Your Passwords" },
       "description": {
-        "ar": "احفظ كلمات مرورك مشفّرة على جهازك، أنشئ كلمات قوية بضغطة، واعرف إن كانت أي كلمة قد تسرّبت قبل أن تتعرض للخطر.",
-        "en": "Store passwords encrypted on your device, create strong ones in a click, and check for leaks safely."
+        "ar": "احفظ كلمات مرورك مقفولة على جهازك فقط، وولّد كلمات قوية بسهولة عشان حساباتك تفضل في أمان.",
+        "en": "Keep every login safely locked on your own device and generate strong passwords in a single tap."
       }
     },
     {
       "id": "private-ai",
       "icon": "✨",
-      "title": { "ar": "افهم وأنجز أسرع بمساعدك الخاص", "en": "Understand & Work Faster With Private AI" },
+      "title": { "ar": "ترجمة وتلخيص فوري", "en": "Quick Summaries & Translations" },
       "description": {
-        "ar": "لخّص المقالات الطويلة وترجم أي نص محدد فوراً — على جهازك مباشرة أو بمفتاحك الخاص دون مشاركة بياناتك مع وسطاء.",
-        "en": "Summarize long pages and translate selections directly on your device or using your own key — no middlemen."
+        "ar": "لخّص المقالات الطويلة وترجم أي فقرة بسهولة وأنت تتصفح بدون ما تنسخ الكلام لمواقع تانية.",
+        "en": "Summarize long reads and translate any paragraph right on the page without switching apps."
       }
     },
     {
       "id": "ecosystem-handoff",
       "icon": "⚡",
-      "title": { "ar": "مشاهدة وتحميل بضغطة واحدة", "en": "One-Click Viewing & Downloading" },
+      "title": { "ar": "مشاهدة وتحميل بضغطة واحدة", "en": "One-Tap Watch & Save" },
       "description": {
-        "ar": "بمجرد تشغيل أي فيديو على صفحة، يتيح لك إرساله فوراً إلى Star Player للمشاهدة المريحة أو Magic Download لحفظه بأقصى سرعة.",
-        "en": "Send any detected page video straight to Star Player for comfortable playback or Magic Download to keep offline."
+        "ar": "لو بتتفرج على فيديو، ابعته فوراً لبرنامج Star Player عشان تشوفه براحتك أو لـ Magic Download لحفظه على جهازك.",
+        "en": "Send any web video straight to Star Player for relaxed viewing or Magic Download to keep it offline."
       }
     },
     {
       "id": "e2ee-sync",
       "icon": "🔄",
-      "title": { "ar": "مفضلاتك معك في كل مكان بأمان", "en": "Your Bookmarks Everywhere, Encrypted" },
+      "title": { "ar": "مفضلاتك معاك في كل مكان", "en": "Your Favorites on Every Device" },
       "description": {
-        "ar": "زامِن بياناتك بين الكمبيوتر والموبايل بعبارة سرية خاصة بك وحدك — لا أحد غيرك يستطيع قراءتها.",
-        "en": "Sync between PC and Android using a private recovery phrase only you hold — nobody else can read it."
+        "ar": "اربط موبايلك بالكمبيوتر بعبارة سرية خاصة بيك وحدك، فتلاقي مواقعك وحساباتك جاهزة في أي جهاز.",
+        "en": "Link your phone and PC with your own private phrase so bookmarks and logins follow you safely."
       }
     }
   ],
   "guideSteps": [
     {
-      "title": { "ar": "اختر النسخة المناسبة لجهازك", "en": "Pick Your Device Edition" },
+      "title": { "ar": "اختار نسخة جهازك", "en": "Pick Your Device" },
       "description": {
-        "ar": "حمّل نسخة الكمبيوتر (ويندوز)، أو نسخة الهواتف الحديثة، أو النسخة الشاملة لجميع الهواتف الأخرى والتابلت.",
-        "en": "Download Windows PC for desktop, Modern Phones for newer Android devices, or Universal for all other phones and tablets."
+        "ar": "لو فاتح من كمبيوتر ويندوز اختار قسم الكمبيوتر، ولو من موبايل أندرويد اختار قسم الموبايل.",
+        "en": "Pick a Windows edition for your laptop or PC, or an Android edition for your phone or tablet."
       }
     },
     {
-      "title": { "ar": "انقل بياناتك بسهولة", "en": "Bring Your Data Over" },
+      "title": { "ar": "انقل مواقعك المفضلة", "en": "Bring Your Bookmarks" },
       "description": {
-        "ar": "يمكنك استيراد مفضلاتك وإضافاتك من متصفحك القديم خلال ثوانٍ لتشعر وكأنك في مكانك المعتاد.",
-        "en": "Import bookmarks and familiar extensions from your previous browser in seconds."
+        "ar": "انقل مفضلاتك وإضافاتك اللي متعود عليها من متصفحك القديم في ثواني معدودة.",
+        "en": "Bring over your favorite sites and add-ons from your old browser in just a few clicks."
       }
     },
     {
-      "title": { "ar": "اربط موبايلك بالكمبيوتر", "en": "Link Your Phone Securely" },
+      "title": { "ar": "اربط الكمبيوتر بالموبايل", "en": "Connect Your Phone" },
       "description": {
-        "ar": "امسح رمز QR أو استخدم عبارة الاسترداد السرية لتصل مفضلاتك وكلمات مرورك لهاتفك مشفّرة بالكامل.",
-        "en": "Scan the QR code or enter your recovery phrase to sync bookmarks and passwords encrypted end-to-end."
+        "ar": "امسح الكود السريع أو دخل عبارتك الخاصة عشان مفضلاتك تبقى معاك بأمان على الجهازين.",
+        "en": "Scan the quick code or enter your phrase to keep both devices privately in sync."
       }
     },
     {
-      "title": { "ar": "استمتع بالتحديثات التلقائية", "en": "Enjoy Automatic Improvements" },
+      "title": { "ar": "تحديثات سهلة وتلقائية", "en": "Effortless Auto-Updates" },
       "description": {
-        "ar": "عند توفر تحسينات جديدة يخبرك المتصفح تلقائياً ويحدّث نفسه بأمان مع بقاء كل بياناتك.",
-        "en": "Space Browser notifies you when updates arrive and upgrades safely while keeping everything intact."
+        "ar": "كل ما تنزل نسخة جديدة بيوصلك إشعار مباشر، وبيتحدّث البرنامج من غير ما يضيع أي حاجة من بياناتك.",
+        "en": "Whenever improvements arrive, the browser updates smoothly without losing any of your stuff."
       }
     }
   ],
   "faqs": [
     {
-      "question": { "ar": "هل بياناتي وكلمات مروري مرسلة لأي سيرفر خارجي؟", "en": "Are my data or passwords sent to any third-party server?" },
+      "question": { "ar": "أحمّل أنهي نسخة لو أنا على الموبايل؟", "en": "Which download is for my phone?" },
       "answer": {
-        "ar": "أبداً — كل شيء محفوظ ومشفّر على جهازك، وحتى عند تفعيل المزامنة بين الكمبيوتر والموبايل تبقى البيانات مشفّرة بعبارتك السرية وحدك.",
-        "en": "Never. Everything stays encrypted on your device, and optional PC-to-phone sync stays locked under your own secret phrase."
+        "ar": "اختار من قسم \"للموبايل (أندرويد)\" — النسخة الأولى لأغلب الهواتف الحديثة، ولو جهازك قديم وما اشتغلتش اختار \"النسخة الشاملة\".",
+        "en": "Use the Android Phone section — pick Modern Phones for most newer phones, or All Phones & Tablets if you have an older device."
       }
     },
     {
-      "question": { "ar": "هل يقبل إضافات Chrome المألوفة؟", "en": "Can I use familiar Chrome extensions?" },
+      "question": { "ar": "هل الإضافات اللي بحبها بتشتغل عليه؟", "en": "Will my favorite browser add-ons work?" },
       "answer": {
-        "ar": "نعم، يعمل بمحرك ويب حديث متوافق مع أغلب إضافات المتجر ومواقع الويب المعقدة مثل يوتيوب ومنصات الدراسة والعمل.",
-        "en": "Yes — it runs on a modern web engine compatible with popular extensions and everyday sites like YouTube and work tools."
+        "ar": "أيوة! تقدر تضيف أشهر الإضافات بسهولة سواء على الكمبيوتر أو الموبايل.",
+        "en": "Yes! Popular browser add-ons install smoothly on both Windows PC and Android."
       }
     },
     {
-      "question": { "ar": "ما الفرق بين نسخة الكمبيوتر والنسخة المحمولة؟", "en": "What is the difference between Windows Setup and Portable?" },
+      "question": { "ar": "ليه رقم نسخة الكمبيوتر مختلف عن نسخة الموبايل؟", "en": "Why does Windows show a newer version than Android?" },
       "answer": {
-        "ar": "نسخة الكمبيوتر تُثبَّت كمتصفحك الأساسي مع التحديث التلقائي، أما المحمولة فتعمل من أي مجلد أو فلاشة بدون تثبيت.",
-        "en": "Setup integrates as your regular desktop browser with auto-updates, while Portable runs from any folder or USB without installing."
+        "ar": "لأن كل جهاز له تحديثاته المستقلة، ودايماً بنعرض لك هنا أحدث نسخة شغّالة ومتجربة فعلياً لكل جهاز عشان ما تحمّلش أي ملف غير جاهز.",
+        "en": "Each device updates on its own schedule. We always show the newest working, verified version for each platform."
       }
     },
     {
-      "question": { "ar": "لماذا يظهر إصدار Windows (v3.0.0) أعلى من Android (v2.8.1)؟", "en": "Why is Windows on v3.0.0 while Android is on v2.8.1?" },
+      "question": { "ar": "هل بياناتي وكلمات سري آمنة؟", "en": "Are my passwords and data safe?" },
       "answer": {
-        "ar": "لكل منصة دورة إصدار مستقلة. حزم Android v3.0.0 لم تُرفع بعد، لذلك يعرض الموقع أحدث إصدار موثّق وشغّال فعلياً لكل منصة بدقة دون أي روابط معطوبة.",
-        "en": "Each platform ships independently. Android v3.0.0 APKs are not yet uploaded, so the site accurately serves the latest verified working build per platform."
+        "ar": "أيوة تماماً — بياناتك بتتحفظ مقفولة على جهازك أنت فقط، ومحدش غيرك يقدر يطلع عليها حتى لو فعلت المزامنة.",
+        "en": "Yes — everything stays locked on your own device and remains private even when you sync between PC and phone."
       }
     }
   ],
   "supportLinks": [
-    { "label": { "ar": "إصدارات GitHub", "en": "GitHub Releases" }, "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases" }
+    { "label": { "ar": "جميع الإصدارات الرسمية", "en": "All Official Releases" }, "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases" }
   ],
   "releasesFile": "./products/space-browser/releases.json",
   "legacyUpdateManifests": [

@@ -4,77 +4,127 @@ import {
   onLangChange,
   getTheme,
   onThemeChange,
+  detectUserPlatform,
+  platformIcon,
   renderDeviceFrame,
 } from "../shared/shell.js";
 import {
   loadActiveEcosystemBundles,
   t,
   escapeHtml,
+  getLatestReleasesByPlatform,
   summarizePlatformVersions,
-  getHeroImageForTheme,
-  getPrimaryDownload,
+  getHeroImageForContext,
 } from "../shared/data-loader.js";
+
+const AUTOPLAY_MS = 5500;
 
 const COPY = {
   ar: {
-    pageTitle: "برامج د. محمد مصطفى (DMM) — سرعة، خصوصية، وتجربة بلا إعلانات",
-    eyebrow: "مجموعة برمجيات DMM الرسمية — للكمبيوتر والموبايل",
-    heroTitle: "برامج صُنعت لتُبهرك في كل يوم",
-    heroLead:
-      "تصفح بلا إعلانات، مشاهدة سينمائية مريحة، تحميل بأقصى سرعة خطك، وتحرير وتحويل PDF مع OCR عربي/إنجليزي بدون إنترنت — كل ذلك مجاناً تماماً وبخصوصية مطلقة.",
-    ctaExplore: "استكشف برامجنا وحمّل الآن",
-    ctaStory: "كيف تعمل البرامج معاً؟",
-    stageOpen: "افتح صفحة البرنامج",
+    pageTitle: "برامج د. محمد مصطفى (DMM) — متجر التطبيقات الرسمي",
+    eyebrow: "متجر برامج DMM — مجانية وبدون إعلانات",
+    heroTitle: "تطبيقات تخلي يومك أسهل وأسرع",
+    heroLead: "اختار برنامجك للكمبيوتر أو الموبايل من مكان واحد — كل التطبيقات واضحة، سهلة الاستخدام، وبتشتغل بخصوصية تامة من غير اشتراكات.",
+    dockTitle: "تطبيقاتنا",
+    dockHint: "اضغط للمعاينة",
+    openApp: "افتح صفحة البرنامج",
+    pickEdition: "اختر نسختك للتحميل",
+    quickLook: "نظرة سريعة",
+    shelfHeading: "تصفّح تطبيقاتنا",
+    shelfSub: "كل تطبيق تحته كل النسخ المتاحة له (للكمبيوتر أو الموبايل) بوضوح تام عشان تحمّل النسخة الصح لجهازك من أول مرة.",
+    deviceHintWindows: "✨ يبدو أنك تستخدم كمبيوتر ويندوز — ظللنا لك نسخ الكمبيوتر باللون الذهبي.",
+    deviceHintAndroid: "✨ يبدو أنك تستخدم موبايل أندرويد — ظللنا لك نسخ الموبايل باللون الذهبي.",
+    deviceHintOther: "اختار 🖥️ للكمبيوتر ويندوز أو 📱 للموبايل أندرويد حسب جهازك.",
+    availableDownloads: "اختار نسختك المناسبة لجهازك:",
+    forDevice: "مناسبة لجهازك",
+    winOnly: "🖥️ للكمبيوتر ويندوز فقط",
+    winAndAndroid: "🖥️ كمبيوتر + 📱 موبايل",
     trust: [
-      { icon: "🎁", title: "مجاني بدون اشتراكات", desc: "حمّل واستخدم كل المزايا بحرية بدون حسابات أو رسوم مخفية." },
-      { icon: "🛡️", title: "خصوصية كاملة بلا إعلانات", desc: "لا تتبع ولا رفع لملفاتك إلى أي سحابة خارجية بدون إذنك." },
-      { icon: "🔒", title: "ملفات موثّقة SHA-256", desc: "تحقق من سلامة وأصالة كل نسخة قبل تثبيتها على جهازك." },
-      { icon: "🔄", title: "تحديث تلقائي آمن", desc: "يحدّث كل برنامج نفسه مع الحفاظ على كل إعداداتك وبياناتك." },
+      { icon: "🎁", title: "مجانية بالكامل", desc: "حمّل واستخدم كل المميزات بحرية بدون اشتراك شهري أو رسوم." },
+      { icon: "🛡️", title: "بدون إعلانات أو إزعاج", desc: "برامج هادية تحترم خصوصيتك ووقتك بدون نوافذ مزعجة." },
+      { icon: "✅", title: "نسخ واضحة لكل جهاز", desc: "كل برنامج تحته نسخ الكمبيوتر والموبايل مفصولة عشان ما تتلخبطش." },
+      { icon: "🔄", title: "تحديثات سهلة وتلقائية", desc: "لما تنزل نسخة جديدة بيوصلك تنبيه وتحدّثه من غير ما يضيع شغلك." },
     ],
-    appsHeading: "استكشف برامجنا",
-    appsSub: "اختر البرنامج المناسب لاحتياجك اليومي — كل لقطة شاشة تتكيّف تلقائياً مع الوضع الفاتح والداكن الذي تختاره.",
-    openDetails: "المميزات والنسخ",
-    quickDownload: "تحميل سريع",
-    storyHeading: "يومك الرقمي أسهل حين تعمل برامجك معاً",
-    storySub: "بدلاً من تشتّت عشرات الأدوات الثقيلة، كل تطبيق في المنظومة يكمّل الآخر بسلاسة حقيقية.",
-    story: [
-      { step: "01", id: "space-browser", title: "تصفّح بهدوء تام", desc: "ابدأ في Space Browser بدون إعلانات أو تتبع، ومزامنة مشفّرة بين كمبيوترك وموبايلك." },
-      { step: "02", id: "star-player", title: "شاهد واستمع بلمسة", desc: "أرسل أي فيديو أو بث من المتصفح مباشرة إلى Star Player للكمبيوتر أو الموبايل أو التلفاز." },
-      { step: "03", id: "magic-download-manager", title: "حمّل بأقصى سرعة", desc: "التقط الملفات والفيديوهات في Magic Download Manager واستكمل أي تحميل متوقف في ~5 MB RAM." },
-      { step: "04", id: "pdf-planet", title: "أنجز مستنداتك أوفلاين", desc: "حرّر وحوّل PDF إلى Office وشغّل OCR عربي/إنجليزي محلياً بالكامل داخل PDF Planet." },
+    ecoHeading: "برامج بتكمّل بعض في يومك",
+    ecoSub: "مش لازم تتنقل بين عشرات المواقع والتطبيقات — كل حاجة بتشتغل مع بعض بسلاسة.",
+    ecoSteps: [
+      { icon: "🌐", title: "تصفّح براحتك", desc: "افتح مواقعك بسرعة وبدون إعلانات مزعجة باستخدام Space Browser." },
+      { icon: "⚡", title: "حمّل أو شاهد فوراً", desc: "لو قابلك فيديو، ابعته بضغطة لـ Star Player للمشاهدة أو لـ Magic Download لحفظه." },
+      { icon: "📄", title: "أنجز ملفاتك بخصوصية", desc: "عدّل وحوّل وادمج ملفات الـ PDF بتاعتك بدون نت في PDF Planet." },
     ],
-    errorMsg: "تعذر تحميل بيانات البرامج حالياً. يرجى تحديث الصفحة.",
+    modalClose: "إغلاق",
+    modalPickHeading: "اختار النسخة المناسبة لجهازك",
+    modalFullPage: "افتح الصفحة الكاملة للبرنامج",
+    errorMsg: "تعذّر تحميل بيانات البرامج حالياً. حدّث الصفحة وجرب تاني.",
   },
   en: {
-    pageTitle: "DMM Software — Pure Speed, Complete Privacy, Zero Ads",
-    eyebrow: "Official DMM Software Suite — Desktop & Mobile",
-    heroTitle: "Software Crafted to Impress Every Day",
-    heroLead:
-      "Ad-free browsing, cinema-grade playback, full-speed downloads, and 100% offline PDF editing & AR/EN OCR — completely free, fast, and built around your privacy.",
-    ctaExplore: "Explore & Download",
-    ctaStory: "How They Work Together",
-    stageOpen: "Open product page",
+    pageTitle: "DMM Apps — Official App Store",
+    eyebrow: "Official DMM Apps — Free & Ad-Free",
+    heroTitle: "Everyday apps made to feel effortless",
+    heroLead: "Discover fast, friendly apps for your PC and phone in one place — private by default, easy to use, and free with no subscriptions.",
+    dockTitle: "Our Apps",
+    dockHint: "Tap to preview",
+    openApp: "Open App Page",
+    pickEdition: "Choose Edition & Download",
+    quickLook: "Quick Look",
+    shelfHeading: "Explore Our Apps",
+    shelfSub: "Every app lists all of its available Windows and Android editions clearly so you always grab the right download for your device.",
+    deviceHintWindows: "✨ Looks like you're on Windows — PC downloads are highlighted for you.",
+    deviceHintAndroid: "✨ Looks like you're on Android — phone downloads are highlighted for you.",
+    deviceHintOther: "Pick 🖥️ for Windows PC or 📱 for Android phone based on your device.",
+    availableDownloads: "Pick the right download for your device:",
+    forDevice: "Matches your device",
+    winOnly: "🖥️ Windows PC Only",
+    winAndAndroid: "🖥️ PC + 📱 Phone",
     trust: [
-      { icon: "🎁", title: "Free, Zero Subscriptions", desc: "Use every feature freely with no mandatory accounts or hidden fees." },
-      { icon: "🛡️", title: "Privacy First, Zero Ads", desc: "No tracking and no silent uploads of your documents or browsing." },
-      { icon: "🔒", title: "Verified SHA-256 Builds", desc: "Verify authenticity and integrity for published packages before installing." },
-      { icon: "🔄", title: "Safe Auto-Updates", desc: "Every app upgrades in place while keeping your settings and playlists intact." },
+      { icon: "🎁", title: "Completely Free", desc: "Enjoy every feature freely with zero subscriptions or hidden fees." },
+      { icon: "🛡️", title: "Calm & Ad-Free", desc: "Built to respect your privacy and focus with no annoying popups." },
+      { icon: "✅", title: "Clear Device Labels", desc: "PC and phone downloads are unmistakably labeled so nobody guesses." },
+      { icon: "🔄", title: "Effortless Updates", desc: "Updates arrive right inside the app without ever wiping your stuff." },
     ],
-    appsHeading: "Explore Our Software",
-    appsSub: "Pick the right app for your daily workflow — screenshots automatically match the Light or Dark theme you choose.",
-    openDetails: "Explore & Editions",
-    quickDownload: "Quick Download",
-    storyHeading: "Better Together Across Your Entire Day",
-    storySub: "Replace cluttered, bloated apps with focused tools built to hand off work seamlessly.",
-    story: [
-      { step: "01", id: "space-browser", title: "Browse Without Noise", desc: "Start inside Space Browser with built-in ad blocking and end-to-end encrypted sync." },
-      { step: "02", id: "star-player", title: "Watch & Listen Instantly", desc: "Hand off web videos directly to Star Player on Windows, Android, Smart TV, or car screens." },
-      { step: "03", id: "magic-download-manager", title: "Download at Full Speed", desc: "Capture streams and files in Magic Download Manager with instant resume in ~5 MB RAM." },
-      { step: "04", id: "pdf-planet", title: "Master PDFs Offline", desc: "Edit real PDF text, convert to Office, and run AR/EN OCR 100% locally in PDF Planet." },
+    ecoHeading: "Apps that work hand in hand",
+    ecoSub: "Skip juggling dozens of random tools — everything connects smoothly for everyday tasks.",
+    ecoSteps: [
+      { icon: "🌐", title: "Browse Without Clutter", desc: "Open sites faster and calmer with ad-free Space Browser." },
+      { icon: "⚡", title: "Watch or Save in One Click", desc: "Send any web video straight to Star Player or Magic Download." },
+      { icon: "📄", title: "Finish Documents Offline", desc: "Edit, merge, and convert PDFs privately with PDF Planet." },
     ],
-    errorMsg: "Unable to load software catalog right now. Please refresh the page.",
+    modalClose: "Close",
+    modalPickHeading: "Pick the right edition for your device",
+    modalFullPage: "Open Full App Page",
+    errorMsg: "Unable to load apps right now. Please refresh the page.",
   },
 };
+
+function shortEditionLabel(edition, lang) {
+  const isAr = lang === "ar";
+  if (edition.platform === "windows") {
+    if (edition.id.includes("portable")) return isAr ? "ويندوز — محمولة" : "Windows — Portable";
+    if (edition.id.includes("lite")) return isAr ? "ويندوز — خفيفة" : "Windows — Light";
+    if (edition.id.includes("full")) return isAr ? "ويندوز — كاملة" : "Windows — Full";
+    return isAr ? "ويندوز — تثبيت" : "Windows — Setup";
+  }
+  if (edition.platform === "android") {
+    if (edition.id.includes("universal")) return isAr ? "أندرويد — شاملة" : "Android — Universal";
+    if (edition.id.includes("arm64")) return isAr ? "أندرويد — حديثة" : "Android — Modern";
+    return isAr ? "أندرويد — موبايل" : "Android — Mobile";
+  }
+  return t(edition.name, lang);
+}
+
+function shortEditionHint(edition, lang) {
+  const isAr = lang === "ar";
+  if (edition.platform === "windows") {
+    if (edition.id.includes("portable")) return isAr ? "بدون تثبيت / فلاشة" : "No install / USB";
+    if (edition.id.includes("lite")) return isAr ? "حجم صغير للملفات" : "Tiny direct-file build";
+    return isAr ? "للكمبيوتر واللابتوب" : "For laptop & desktop";
+  }
+  if (edition.platform === "android") {
+    if (edition.id.includes("universal")) return isAr ? "هواتف أقدم وشاشات" : "Older phones & TV";
+    return isAr ? "لأغلب الهواتف" : "Most phones";
+  }
+  return "";
+}
 
 async function boot() {
   const root = document.getElementById("home-root");
@@ -84,84 +134,326 @@ async function boot() {
     state = await loadActiveEcosystemBundles();
   } catch (err) {
     console.error(err);
-    const lang = getLang();
-    root.innerHTML = `<div class="container"><div class="shell-state-box">${escapeHtml(COPY[lang].errorMsg)}</div></div>`;
+    root.innerHTML = `<div class="container"><div class="shell-state-box">${escapeHtml(COPY[getLang()].errorMsg)}</div></div>`;
     return;
   }
 
-  let selectedStageId = state.bundles[0]?.product.id || null;
+  const bundles = state.bundles;
+  const userPlatform = detectUserPlatform();
+  let activeIdx = 0;
+  let paused = false;
+  let modalProductId = null;
+  let autoTimer = null;
+
+  const prefersReducedMotion = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+  function ensureModal() {
+    let el = document.getElementById("storeQuickModal");
+    if (el) return el;
+    el = document.createElement("div");
+    el.id = "storeQuickModal";
+    el.className = "store-modal-backdrop";
+    el.setAttribute("role", "dialog");
+    el.setAttribute("aria-modal", "true");
+    el.addEventListener("click", (e) => {
+      if (e.target === el) closeModal();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && el.classList.contains("is-open")) closeModal();
+    });
+    document.body.appendChild(el);
+    return el;
+  }
+
+  function openModal(productId) {
+    modalProductId = productId;
+    paused = true;
+    renderModal();
+    ensureModal().classList.add("is-open");
+    syncProgressBar();
+  }
+
+  function closeModal() {
+    modalProductId = null;
+    paused = false;
+    const el = document.getElementById("storeQuickModal");
+    if (el) el.classList.remove("is-open");
+    restartAutoplay();
+  }
+
+  function renderModal() {
+    if (!modalProductId) return;
+    const el = ensureModal();
+    const bundle = bundles.find((b) => b.product.id === modalProductId);
+    if (!bundle) return;
+    const { product, releases } = bundle;
+    const lang = getLang();
+    const theme = getTheme();
+    const c = COPY[lang];
+    const heroSrc = getHeroImageForContext(product, theme, lang);
+    const groups = getLatestReleasesByPlatform(product, releases);
+
+    el.innerHTML = `
+      <div class="store-modal">
+        <button type="button" class="store-modal-close" aria-label="${escapeHtml(c.modalClose)}" id="storeModalCloseBtn">×</button>
+        <div class="store-modal-head">
+          <img src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)}" />
+          <div>
+            <h3>${escapeHtml(product.name)}</h3>
+            <span>${escapeHtml(t(product.category, lang))}</span>
+          </div>
+        </div>
+        ${heroSrc ? `<div class="store-modal-shot"><img src="${escapeHtml(heroSrc)}" alt="${escapeHtml(product.name)}" /></div>` : ""}
+        <p class="store-modal-desc">${escapeHtml(t(product.longDescription, lang))}</p>
+        ${(product.highlights || []).length ? `
+          <ul class="store-modal-highlights">
+            ${product.highlights.map((h) => `<li>${escapeHtml(t(h, lang))}</li>`).join("")}
+          </ul>` : ""}
+        <div style="margin-bottom:10px;font-size:14px;font-weight:800;">${escapeHtml(c.modalPickHeading)}:</div>
+        ${groups.map(({ platform, items }) => `
+          <div class="store-modal-dl-group">
+            <h4>${escapeHtml(t(platform.label, lang))}</h4>
+            <div class="store-modal-dl-grid">
+              ${items.map(({ edition, release }) => {
+                if (!release) return "";
+                const isMatch = userPlatform && edition.platform === userPlatform;
+                return `
+                  <a class="store-dl-btn ${isMatch ? "is-device-match" : ""}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
+                    <span class="store-dl-left">
+                      <span class="store-dl-ico" aria-hidden="true">${platformIcon(edition.platform)}</span>
+                      <span class="store-dl-text">
+                        <strong>${isMatch ? "✨ " : ""}${escapeHtml(shortEditionLabel(edition, lang))}</strong>
+                        <small>${escapeHtml(shortEditionHint(edition, lang))}</small>
+                      </span>
+                    </span>
+                    <span class="store-dl-size">${escapeHtml(release.fileSizeLabel)}</span>
+                  </a>
+                `;
+              }).join("")}
+            </div>
+          </div>
+        `).join("")}
+        <div class="store-modal-foot">
+          <button type="button" class="store-btn store-btn-secondary" id="storeModalDoneBtn">${escapeHtml(c.modalClose)}</button>
+          <a class="store-btn store-btn-primary" href="${escapeHtml(product.route)}">${escapeHtml(c.modalFullPage)}</a>
+        </div>
+      </div>
+    `;
+
+    el.querySelector("#storeModalCloseBtn").addEventListener("click", closeModal);
+    el.querySelector("#storeModalDoneBtn").addEventListener("click", closeModal);
+  }
+
+  function clearAutoplay() {
+    if (autoTimer) {
+      clearInterval(autoTimer);
+      autoTimer = null;
+    }
+  }
+
+  function syncProgressBar() {
+    const bar = root.querySelector(".store-spotlight-progress > span");
+    const spot = root.querySelector(".store-spotlight");
+    if (spot) spot.classList.toggle("is-paused", paused);
+    if (!bar) return;
+    bar.classList.remove("is-running");
+    void bar.offsetWidth;
+    if (!prefersReducedMotion && bundles.length > 1) {
+      bar.classList.add("is-running");
+    }
+  }
+
+  function restartAutoplay() {
+    clearAutoplay();
+    syncProgressBar();
+    if (prefersReducedMotion || bundles.length <= 1) return;
+    autoTimer = setInterval(() => {
+      if (paused || document.hidden) return;
+      activeIdx = (activeIdx + 1) % bundles.length;
+      updateSpotlightOnly();
+    }, AUTOPLAY_MS);
+  }
+
+  function spotlightHtml(lang, theme) {
+    const c = COPY[lang];
+    const active = bundles[activeIdx] || bundles[0];
+    if (!active) return "";
+    const { product, releases } = active;
+    const heroSrc = getHeroImageForContext(product, theme, lang);
+    const summaries = summarizePlatformVersions(product, releases);
+    const topVer = summaries[0]?.versionLabel || "";
+    const hasWin = (product.platforms || []).some((p) => p.id === "windows");
+    const hasAnd = (product.platforms || []).some((p) => p.id === "android");
+    const devText = hasWin && hasAnd ? c.winAndAndroid : c.winOnly;
+    const modeLabel = `${theme === "light" ? "Light" : "Dark"} · ${lang === "ar" ? "عربي" : "EN"}`;
+
+    return `
+      <div class="store-spotlight-progress" aria-hidden="true"><span></span></div>
+      <div class="store-spot-top">
+        <div class="store-spot-identity">
+          <img class="store-spot-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)}" />
+          <div>
+            <span class="store-spot-kicker">${escapeHtml(t(product.category, lang))}</span>
+            <h2>${escapeHtml(product.name)}</h2>
+          </div>
+        </div>
+        <div class="store-spot-nav">
+          <button type="button" class="store-nav-btn" data-spot-step="-1" aria-label="Previous">‹</button>
+          <button type="button" class="store-nav-btn" data-spot-step="1" aria-label="Next">›</button>
+        </div>
+      </div>
+      ${heroSrc ? `
+        <a class="store-spot-frame-link" href="${escapeHtml(product.route)}">
+          ${renderDeviceFrame({
+            title: `${product.name} — ${modeLabel}`,
+            badge: topVer,
+            src: heroSrc,
+            alt: `${product.name} preview`,
+            aspectClass: "store-spot-aspect",
+          })}
+        </a>` : ""}
+      <div class="store-spot-footer">
+        <div class="store-spot-copy">
+          <p>${escapeHtml(t(product.tagline, lang))}</p>
+          <div class="store-spot-chips">
+            <span class="store-chip is-ok">${escapeHtml(devText)}</span>
+            ${topVer ? `<span class="store-chip mono" dir="ltr">${escapeHtml(topVer)}</span>` : ""}
+          </div>
+        </div>
+        <div class="store-spot-actions">
+          <button type="button" class="store-btn store-btn-primary" data-quick-open="${escapeHtml(product.id)}">${escapeHtml(c.pickEdition)}</button>
+          <a class="store-btn store-btn-secondary" href="${escapeHtml(product.route)}">${escapeHtml(c.openApp)}</a>
+        </div>
+      </div>
+    `;
+  }
+
+  function updateSpotlightOnly() {
+    const lang = getLang();
+    const theme = getTheme();
+    const active = bundles[activeIdx] || bundles[0];
+    const spotEl = root.querySelector(".store-spotlight");
+    if (spotEl && active) {
+      spotEl.style.setProperty("--spot-accent", active.product.design?.accent || "#3b82f6");
+      spotEl.innerHTML = spotlightHtml(lang, theme);
+      bindSpotlightControls();
+    }
+    root.querySelectorAll(".store-dock-item").forEach((btn, i) => {
+      btn.classList.toggle("is-active", i === activeIdx);
+      btn.setAttribute("aria-selected", String(i === activeIdx));
+    });
+    syncProgressBar();
+  }
+
+  function bindSpotlightControls() {
+    root.querySelectorAll("[data-spot-step]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        const delta = Number(btn.getAttribute("data-spot-step") || 1);
+        activeIdx = (activeIdx + delta + bundles.length) % bundles.length;
+        updateSpotlightOnly();
+        restartAutoplay();
+      });
+    });
+    root.querySelectorAll("[data-quick-open]").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        openModal(btn.getAttribute("data-quick-open"));
+      });
+    });
+  }
 
   function render() {
     const lang = getLang();
     const theme = getTheme();
     const c = COPY[lang];
+    const arrow = lang === "ar" ? "←" : "→";
     document.title = c.pageTitle;
 
-    const stageBundle =
-      state.bundles.find((b) => b.product.id === selectedStageId) || state.bundles[0];
-    const stageHeroSrc = stageBundle ? getHeroImageForTheme(stageBundle.product, theme) : null;
-    const stageSummaries = stageBundle
-      ? summarizePlatformVersions(stageBundle.product, stageBundle.releases)
-      : [];
-    const stageVerBadge = stageSummaries[0]?.versionLabel || "";
+    const hintText = userPlatform === "android"
+      ? c.deviceHintAndroid
+      : userPlatform === "windows"
+      ? c.deviceHintWindows
+      : c.deviceHintOther;
 
-    const stageTabsHtml = state.bundles
-      .map(({ entry, product }) => {
-        const active = product.id === stageBundle?.product.id;
+    const activeAccent = bundles[activeIdx]?.product?.design?.accent || "#3b82f6";
+
+    const dockHtml = bundles
+      .map(({ product, releases }, i) => {
+        const summaries = summarizePlatformVersions(product, releases);
+        const topVer = summaries[0]?.versionLabel || "";
         return `
           <button
             type="button"
-            class="home-stage-tab ${active ? "is-active" : ""}"
-            data-stage-id="${escapeHtml(product.id)}"
-            style="--tab-accent: ${escapeHtml(product.design?.accent || "#3b82f6")};"
+            role="tab"
+            aria-selected="${i === activeIdx}"
+            class="store-dock-item ${i === activeIdx ? "is-active" : ""}"
+            data-dock-idx="${i}"
+            style="--dock-accent: ${escapeHtml(product.design?.accent || "#3b82f6")};"
           >
-            <img src="${escapeHtml(product.assets.logo)}" alt="" />
-            <span>${escapeHtml(t(entry.navLabel, lang) || product.name)}</span>
-          </button>`;
+            <img class="store-dock-icon" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)}" />
+            <div class="store-dock-meta">
+              <strong>${escapeHtml(product.name)}</strong>
+              <span>${escapeHtml(t(product.category, lang))}</span>
+            </div>
+            ${topVer ? `<span class="store-dock-ver">${escapeHtml(topVer)}</span>` : ""}
+          </button>
+        `;
       })
       .join("");
 
-    const cardsHtml = state.bundles
+    const cardsHtml = bundles
       .map(({ product, releases }) => {
-        const heroSrc = getHeroImageForTheme(product, theme);
-        const summaries = summarizePlatformVersions(product, releases);
-        const topVer = summaries[0]?.versionLabel || "—";
-        const primaryDl = getPrimaryDownload(product, releases);
-        const highlights = (product.highlights || []).slice(0, 3);
-        const cardAccent = product.design?.accent || "#3b82f6";
+        const heroSrc = getHeroImageForContext(product, theme, lang);
+        const hasWin = (product.platforms || []).some((p) => p.id === "windows");
+        const hasAnd = (product.platforms || []).some((p) => p.id === "android");
+        const devLabel = hasWin && hasAnd ? c.winAndAndroid : c.winOnly;
+        const groups = getLatestReleasesByPlatform(product, releases);
+        const allEditions = groups.flatMap((g) => g.items).filter((i) => i.release);
 
         return `
-          <article class="home-product-card" data-product-id="${escapeHtml(product.id)}" style="--card-accent: ${escapeHtml(cardAccent)};">
+          <article class="store-app-card" data-product-id="${escapeHtml(product.id)}" style="--card-accent: ${escapeHtml(product.design?.accent || "#3b82f6")};">
             ${heroSrc ? `
-              <a class="home-card-media" href="${escapeHtml(product.route)}" aria-label="${escapeHtml(product.name)}">
-                <img src="${escapeHtml(heroSrc)}" alt="${escapeHtml(product.name)} (${escapeHtml(theme)} preview)" loading="lazy" />
+              <a class="store-card-media" href="${escapeHtml(product.route)}">
+                <img src="${escapeHtml(heroSrc)}" alt="${escapeHtml(product.name)} preview" />
+                <span class="store-media-badge">${escapeHtml(devLabel)}</span>
               </a>` : ""}
-            <div class="home-card-body">
-              <div class="home-card-head">
-                <div class="home-card-identity">
-                  <img class="home-card-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" loading="lazy" />
-                  <div class="home-card-title-group">
-                    <h3>${escapeHtml(product.name)}</h3>
-                    <span class="home-card-cat">${escapeHtml(t(product.category, lang))}</span>
-                  </div>
+            <div class="store-card-body">
+              <div class="store-card-head">
+                <img class="store-card-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)}" />
+                <div class="store-card-titles">
+                  <h3><a href="${escapeHtml(product.route)}">${escapeHtml(product.name)}</a></h3>
+                  <span class="store-card-cat">${escapeHtml(t(product.category, lang))}</span>
                 </div>
-                <span class="home-card-ver">${escapeHtml(topVer)}</span>
               </div>
 
-              <p class="home-card-desc">${escapeHtml(t(product.shortDescription, lang))}</p>
+              <p class="store-card-desc">${escapeHtml(t(product.shortDescription, lang))}</p>
 
-              ${highlights.length ? `
-                <ul class="home-card-benefits">
-                  ${highlights.map((h) => `<li>${escapeHtml(t(h, lang))}</li>`).join("")}
-                </ul>` : ""}
-
-              <div class="home-platforms-row">
-                ${summaries.map((s) => `<span class="home-platform-chip">${escapeHtml(t(s.platform.shortLabel || s.platform.label, lang))} · ${escapeHtml(s.versionLabel)}</span>`).join("")}
+              <div class="store-editions-box">
+                <span class="store-editions-label">${escapeHtml(c.availableDownloads)}</span>
+                <div class="store-editions-grid">
+                  ${allEditions.map(({ edition, release }) => {
+                    const isMatch = userPlatform && edition.platform === userPlatform;
+                    return `
+                      <a class="store-dl-btn ${isMatch ? "is-device-match" : ""}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer" title="${escapeHtml(t(edition.subtitle, lang))}">
+                        <span class="store-dl-left">
+                          <span class="store-dl-ico" aria-hidden="true">${platformIcon(edition.platform)}</span>
+                          <span class="store-dl-text">
+                            <strong>${isMatch ? "✨ " : ""}${escapeHtml(shortEditionLabel(edition, lang))}</strong>
+                            <small>${escapeHtml(shortEditionHint(edition, lang))}</small>
+                          </span>
+                        </span>
+                        <span class="store-dl-size">${escapeHtml(release.fileSizeLabel)}</span>
+                      </a>
+                    `;
+                  }).join("")}
+                </div>
               </div>
 
-              <div class="home-card-actions">
-                <a class="home-btn home-btn-primary" href="${escapeHtml(product.route)}">${escapeHtml(c.openDetails)}</a>
-                ${primaryDl ? `<a class="home-btn home-btn-secondary" href="${escapeHtml(primaryDl.release.downloadUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(c.quickDownload)} (${escapeHtml(primaryDl.release.fileSizeLabel)})</a>` : ""}
+              <div class="store-card-foot">
+                <a class="store-card-open" href="${escapeHtml(product.route)}">
+                  <span>${escapeHtml(c.openApp)}</span>
+                  <span aria-hidden="true">${arrow}</span>
+                </a>
+                <button type="button" class="store-card-quick" data-quick-open="${escapeHtml(product.id)}">${escapeHtml(c.quickLook)}</button>
               </div>
             </div>
           </article>
@@ -169,92 +461,99 @@ async function boot() {
       })
       .join("");
 
-    const storyHtml = c.story
-      .map((item) => {
-        const b = state.bundles.find((x) => x.product.id === item.id);
-        const href = b ? b.product.route : "#products";
-        return `
-          <a class="home-story-card" href="${escapeHtml(href)}">
-            <span class="home-story-step">${escapeHtml(item.step)}</span>
-            <h3>${escapeHtml(item.title)}</h3>
-            <p>${escapeHtml(item.desc)}</p>
-          </a>`;
-      })
-      .join("");
-
     root.innerHTML = `
-      <section class="home-hero">
-        <div class="container home-hero-grid">
-          <div>
-            <span class="home-eyebrow">${escapeHtml(c.eyebrow)}</span>
+      <section class="store-hero">
+        <div class="container">
+          <div class="store-hero-intro">
+            <span class="store-eyebrow">${escapeHtml(c.eyebrow)}</span>
             <h1>${escapeHtml(c.heroTitle)}</h1>
-            <p class="home-lead">${escapeHtml(c.heroLead)}</p>
-            <div class="home-cta-row">
-              <a class="home-btn home-btn-primary" href="#products">${escapeHtml(c.ctaExplore)}</a>
-              <a class="home-btn home-btn-secondary" href="#ecosystem-story">${escapeHtml(c.ctaStory)}</a>
-            </div>
+            <p>${escapeHtml(c.heroLead)}</p>
           </div>
 
-          <div class="home-stage-wrap">
-            <div class="home-stage-tabs" role="tablist" aria-label="Product Previews">
-              ${stageTabsHtml}
+          <div class="store-showcase-grid">
+            <div class="store-spotlight ${paused ? "is-paused" : ""}" style="--spot-accent: ${escapeHtml(activeAccent)};">
+              ${spotlightHtml(lang, theme)}
             </div>
-            ${stageBundle && stageHeroSrc ? renderDeviceFrame({
-              title: `${stageBundle.product.name} — ${theme === "light" ? "Light" : "Dark"}`,
-              badge: stageVerBadge,
-              src: stageHeroSrc,
-              alt: `${stageBundle.product.name} real ${theme} preview`,
-              aspectClass: "home-stage-body",
-            }) : ""}
-            ${stageBundle ? `
-              <div class="home-stage-caption">
-                <span>${escapeHtml(t(stageBundle.product.tagline, lang))}</span>
-                <a href="${escapeHtml(stageBundle.product.route)}">${escapeHtml(c.stageOpen)} ${lang === "ar" ? "←" : "→"}</a>
-              </div>` : ""}
-          </div>
-        </div>
-      </section>
 
-      <section class="home-trust" aria-label="Trust Pillars">
-        <div class="container home-trust-grid">
-          ${c.trust.map((tr) => `
-            <div class="home-trust-item">
-              <span class="home-trust-icon" aria-hidden="true">${tr.icon}</span>
-              <div>
-                <strong>${escapeHtml(tr.title)}</strong>
-                <span>${escapeHtml(tr.desc)}</span>
+            <aside class="store-dock" aria-label="${escapeHtml(c.dockTitle)}">
+              <div class="store-dock-head">
+                <span>${escapeHtml(c.dockTitle)}</span>
+                <span>${escapeHtml(c.dockHint)}</span>
               </div>
-            </div>`).join("")}
+              <div class="store-dock-list" role="tablist">${dockHtml}</div>
+            </aside>
+          </div>
         </div>
       </section>
 
-      <section id="products" class="home-section">
-        <div class="container">
-          <div class="home-section-head">
-            <h2>${escapeHtml(c.appsHeading)}</h2>
-            <p>${escapeHtml(c.appsSub)}</p>
-          </div>
-          <div class="home-products-grid">${cardsHtml}</div>
+      <section class="store-trust-strip" aria-label="Benefits">
+        <div class="container store-trust-grid">
+          ${c.trust.map((item) => `
+            <div class="store-trust-item">
+              <div class="store-trust-ico" aria-hidden="true">${item.icon}</div>
+              <div>
+                <strong>${escapeHtml(item.title)}</strong>
+                <span>${escapeHtml(item.desc)}</span>
+              </div>
+            </div>
+          `).join("")}
         </div>
       </section>
 
-      <section id="ecosystem-story" class="home-section">
+      <section id="products" class="store-section">
         <div class="container">
-          <div class="home-section-head">
-            <h2>${escapeHtml(c.storyHeading)}</h2>
-            <p>${escapeHtml(c.storySub)}</p>
+          <div class="store-section-head">
+            <div>
+              <h2>${escapeHtml(c.shelfHeading)}</h2>
+              <p>${escapeHtml(c.shelfSub)}</p>
+            </div>
+            <div class="store-device-hint">${escapeHtml(hintText)}</div>
           </div>
-          <div class="home-story-grid">${storyHtml}</div>
+          <div class="store-cards-grid">${cardsHtml}</div>
+        </div>
+      </section>
+
+      <section id="how-it-works" class="store-section">
+        <div class="container">
+          <div class="store-section-head">
+            <div>
+              <h2>${escapeHtml(c.ecoHeading)}</h2>
+              <p>${escapeHtml(c.ecoSub)}</p>
+            </div>
+          </div>
+          <div class="store-flow-grid">
+            ${c.ecoSteps.map((s) => `
+              <article class="store-flow-card">
+                <div class="store-flow-step" aria-hidden="true">${s.icon}</div>
+                <h3>${escapeHtml(s.title)}</h3>
+                <p>${escapeHtml(s.desc)}</p>
+              </article>
+            `).join("")}
+          </div>
         </div>
       </section>
     `;
 
-    root.querySelectorAll("[data-stage-id]").forEach((btn) => {
+    // Hover/focus pause on spotlight
+    const spotEl = root.querySelector(".store-spotlight");
+    if (spotEl) {
+      spotEl.addEventListener("mouseenter", () => { paused = true; spotEl.classList.add("is-paused"); });
+      spotEl.addEventListener("mouseleave", () => { if (!modalProductId) { paused = false; spotEl.classList.remove("is-paused"); } });
+      spotEl.addEventListener("focusin", () => { paused = true; spotEl.classList.add("is-paused"); });
+      spotEl.addEventListener("focusout", () => { if (!modalProductId) { paused = false; spotEl.classList.remove("is-paused"); } });
+    }
+
+    root.querySelectorAll("[data-dock-idx]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        selectedStageId = btn.dataset.stageId;
-        render();
+        activeIdx = Number(btn.getAttribute("data-dock-idx") || 0);
+        updateSpotlightOnly();
+        restartAutoplay();
       });
     });
+
+    bindSpotlightControls();
+    if (modalProductId) renderModal();
+    restartAutoplay();
   }
 
   render();

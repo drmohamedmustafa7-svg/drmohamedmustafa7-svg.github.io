@@ -4,6 +4,8 @@ import {
   onLangChange,
   getTheme,
   onThemeChange,
+  detectUserPlatform,
+  platformIcon,
   bindCopyButtons,
   openLightbox,
   renderDeviceFrame,
@@ -16,8 +18,8 @@ import {
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
-  getHeroImageForTheme,
-  getScreenshotsForTheme,
+  getHeroImageForContext,
+  getScreenshotsForContext,
 } from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "space-browser";
@@ -38,7 +40,8 @@ async function boot() {
   }
 
   const { product, releases } = bundle;
-  let showAllThemes = false;
+  const userPlatform = detectUserPlatform();
+  let showAllShots = false;
 
   function render() {
     const lang = getLang();
@@ -48,11 +51,11 @@ async function boot() {
 
     const groups = getLatestReleasesByPlatform(product, releases);
     const archived = (releases.releases || []).filter((r) => r.status !== "current");
-    const heroSrc = getHeroImageForTheme(product, theme);
-    const visibleShots = getScreenshotsForTheme(product, theme, showAllThemes);
+    const heroSrc = getHeroImageForContext(product, theme, lang);
+    const visibleShots = getScreenshotsForContext(product, theme, lang, { includeAll: showAllShots });
     const allShots = product.assets.screenshots || [];
-    const knownIssues = releases.knownIssues || [];
     const topWinVer = groups.find((g) => g.platform.id === "windows")?.items[0]?.release?.version || "—";
+    const modeTitle = `${theme === "light" ? "Frost Light" : "Space Dark"} · ${isAr ? "عربي" : "EN"}`;
 
     root.innerHTML = `
       <div class="container">
@@ -77,18 +80,18 @@ async function boot() {
                 ${(product.highlights || []).map((h) => `<li>${escapeHtml(t(h, lang))}</li>`).join("")}
               </ul>
               <div class="sb-cta-row">
-                <a class="sb-btn sb-btn-cyan" href="#downloads">${isAr ? "اختر نسختك وحمّل الآن" : "Choose Your Edition"}</a>
-                <a class="sb-btn sb-btn-ghost" href="#gallery">${isAr ? "معرض الصور" : "View Screenshots"}</a>
+                <a class="sb-btn sb-btn-cyan" href="#downloads">${isAr ? "اختار نسختك وحمّل" : "Choose Your Edition"}</a>
+                <a class="sb-btn sb-btn-ghost" href="#gallery">${isAr ? "شاهد صور المتصفح" : "View Screenshots"}</a>
               </div>
             </div>
 
             ${heroSrc ? `
               <div class="sb-hero-stage" id="sbHeroPreview" role="button" tabindex="0">
                 ${renderDeviceFrame({
-                  title: `Space Browser — ${theme === "light" ? "Frost Light" : "Space Dark"}`,
+                  title: `Space Browser — ${modeTitle}`,
                   badge: `v${topWinVer}`,
                   src: heroSrc,
-                  alt: `Space Browser ${theme} preview`,
+                  alt: `Space Browser ${theme} ${lang} preview`,
                   aspectClass: "sb-stage-aspect",
                 })}
               </div>` : ""}
@@ -98,45 +101,54 @@ async function boot() {
         <section id="downloads" class="sb-section">
           <div class="sb-section-head">
             <div>
-              <h2>${isAr ? "التحميلات الرسمية حسب المنصة" : "Official Downloads by Platform"}</h2>
-              <p>${isAr ? "كل منصة تعرض أحدث إصدار موثّق وشغّال فعلياً مع بصمة التحقق." : "Each platform serves its latest verified live release."}</p>
+              <h2>${isAr ? "اختر النسخة المناسبة لجهازك" : "Pick the Right Download for Your Device"}</h2>
+              <p>${isAr ? "كل جهاز له قسمه الواضح: نسخ الكمبيوتر (ويندوز) 🖥️ للابتوب والكمبيوتر، ونسخ أندرويد 📱 للموبايل والتابلت." : "Every device has its own clear section: Windows PC 🖥️ for computers, Android 📱 for phones & tablets."}</p>
             </div>
           </div>
 
-          ${knownIssues.map((ki) => `<div class="sb-notice">${escapeHtml(t(ki.summary, lang))}</div>`).join("")}
+          <div class="sb-notice">${isAr
+            ? "ملاحظة: تحديثات الكمبيوتر والموبايل بتصدر بشكل منفصل — دايماً بنعرض لك هنا أحدث نسخة شغّالة ومتجربة فعلياً لكل جهاز."
+            : "Note: PC and phone updates ship separately — we always list the newest verified working version for each device."
+          }</div>
 
           ${groups.map(({ platform, items }) => {
             const pVers = [...new Set(items.map((i) => i.release?.version).filter(Boolean))].map((v) => `v${v}`).join(" / ");
+            const isMatch = userPlatform && platform.id === userPlatform;
             return `
               <div class="sb-platform-block">
                 <div class="sb-platform-head">
-                  <h3>${escapeHtml(t(platform.label, lang))}</h3>
+                  <h3>${escapeHtml(t(platform.label, lang))} ${isMatch ? `<span class="sb-badge" style="margin-inline-start:8px;">✨ ${isAr ? "مناسبة لجهازك" : "For your device"}</span>` : ""}</h3>
                   <span class="sb-platform-ver">${escapeHtml(pVers || "—")}</span>
                 </div>
                 <div class="sb-editions-grid">
-                  ${items.map(({ edition, release }) => `
-                    <article class="sb-ed-card ${edition.recommended ? "is-rec" : ""}">
-                      <div class="sb-ed-head">
-                        ${edition.badge ? `<span class="sb-badge">${escapeHtml(t(edition.badge, lang))}</span>` : `<span></span>`}
-                        <span class="sb-ver-chip">${release ? `v${escapeHtml(release.version)}` : "—"}</span>
-                      </div>
-                      <h4>${escapeHtml(t(edition.name, lang))}</h4>
-                      <p class="sb-ed-sub">${escapeHtml(t(edition.subtitle, lang))}</p>
-                      ${release ? `
-                        <div class="sb-ed-meta">
-                          <span>${escapeHtml(release.releaseDate)}</span>
-                          <span>${escapeHtml(release.fileSizeLabel)}</span>
+                  ${items.map(({ edition, release }) => {
+                    const icon = platformIcon(edition.platform);
+                    const btnPrefix = edition.platform === "android"
+                      ? (isAr ? "تحميل للموبايل أندرويد" : "Download for Android")
+                      : (isAr ? "تحميل للكمبيوتر ويندوز" : "Download for Windows");
+                    return `
+                      <article class="sb-ed-card ${edition.recommended || isMatch ? "is-rec" : ""}">
+                        <div class="sb-ed-head">
+                          ${edition.badge ? `<span class="sb-badge">${escapeHtml(t(edition.badge, lang))}</span>` : `<span></span>`}
+                          <span class="sb-ver-chip">${release ? `v${escapeHtml(release.version)}` : "—"}</span>
                         </div>
-                        <p class="sb-ed-notes">${escapeHtml(t(release.changelog, lang))}</p>
-                        <div class="sb-ed-foot">
-                          <a class="sb-btn ${edition.recommended ? "sb-btn-cyan" : "sb-btn-ghost"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
-                            ${isAr ? "تحميل مباشر" : "Download"} — ${escapeHtml(release.fileSizeLabel)}
-                          </a>
-                          ${renderVerifyDetails(release.sha256, lang)}
-                        </div>
-                      ` : ""}
-                    </article>
-                  `).join("")}
+                        <h4>${icon} ${escapeHtml(t(edition.name, lang))}</h4>
+                        <p class="sb-ed-sub">${escapeHtml(t(edition.subtitle, lang))}</p>
+                        ${release ? `
+                          <div class="sb-ed-meta">
+                            <span>${escapeHtml(release.fileSizeLabel)}</span>
+                            <span>${escapeHtml(release.releaseDate)}</span>
+                          </div>
+                          <div class="sb-ed-foot">
+                            <a class="sb-btn ${edition.recommended ? "sb-btn-cyan" : "sb-btn-ghost"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
+                              ${icon} ${escapeHtml(btnPrefix)} (${escapeHtml(release.fileSizeLabel)})
+                            </a>
+                            ${renderVerifyDetails(release.sha256, lang, { fileName: release.fileName, releaseDate: release.releaseDate })}
+                          </div>
+                        ` : ""}
+                      </article>
+                    `;
+                  }).join("")}
                 </div>
               </div>
             `;
@@ -146,19 +158,19 @@ async function boot() {
         <section id="gallery" class="sb-section">
           <div class="sb-section-head">
             <div>
-              <h2>${isAr ? "لقطات من داخل Space Browser" : "Inside Space Browser"}</h2>
-              <p>${isAr ? "تتبدّل الصور تلقائياً بين الوضع الداكن وFrost Light حسب اختيارك." : "Screenshots automatically match Dark Mode and Frost Light."}</p>
+              <h2>${isAr ? "شاهد Space Browser بالأيقونة الجديدة" : "Inside Space Browser"}</h2>
+              <p>${isAr ? "الصور بتتغير تلقائياً حسب الوضع (فاتح/داكن) واللغة (عربي/إنجليزي)." : "Screenshots automatically match your chosen theme and language."}</p>
             </div>
             <div class="sb-filter-pills" role="tablist">
-              <button type="button" class="sb-filter-btn ${!showAllThemes ? "is-active" : ""}" data-gallery-mode="match">${isAr ? "الثيم الحالي" : "Current Theme"}</button>
-              <button type="button" class="sb-filter-btn ${showAllThemes ? "is-active" : ""}" data-gallery-mode="all">${isAr ? "كل الوضعين" : "All Themes"}</button>
+              <button type="button" class="sb-filter-btn ${!showAllShots ? "is-active" : ""}" data-gallery-mode="match">${isAr ? "الوضع واللغة الحالية" : "Current View"}</button>
+              <button type="button" class="sb-filter-btn ${showAllShots ? "is-active" : ""}" data-gallery-mode="all">${isAr ? "كل الصور" : "All Screenshots"}</button>
             </div>
           </div>
           <div class="sb-gallery-grid">
             ${visibleShots.map((s, idx) => `
               <button type="button" class="sb-shot-card" data-shot-idx="${idx}">
                 ${renderDeviceFrame({
-                  title: s.theme === "light" ? "Space Browser · Frost Light" : "Space Browser · Dark",
+                  title: `Space Browser · ${s.theme === "light" ? "Frost Light" : "Dark"} · ${s.lang === "en" ? "EN" : "عربي"}`,
                   badge: s.platform === "windows" ? "Windows" : "Android",
                   src: s.src,
                   alt: s.alt,
@@ -172,7 +184,7 @@ async function boot() {
 
         <section class="sb-section">
           <div class="sb-section-head">
-            <div><h2>${isAr ? "كيف يغيّر Space Browser تجربتك اليومية؟" : "How Space Browser Improves Your Day"}</h2></div>
+            <div><h2>${isAr ? "هيفيدك في إيه كل يوم؟" : "How It Makes Every Day Better"}</h2></div>
           </div>
           <div class="sb-feat-grid">
             ${(product.features || []).map((f) => `
@@ -202,7 +214,7 @@ async function boot() {
 
         <section class="sb-section">
           <div class="sb-section-head">
-            <div><h2>${isAr ? "الأسئلة الشائعة" : "Frequently Asked Questions"}</h2></div>
+            <div><h2>${isAr ? "أسئلة تهمك قبل التحميل" : "Helpful Questions"}</h2></div>
           </div>
           <div class="sb-faq-list">
             ${(product.faqs || []).map((fq, i) => `
@@ -217,14 +229,13 @@ async function boot() {
         ${archived.length > 0 ? `
           <section class="sb-section">
             <details class="sb-history">
-              <summary>${isAr ? "سجل الإصدارات السابقة" : "Release History"} (${archived.length})</summary>
+              <summary>${isAr ? "الإصدارات الأقدم" : "Older Releases"} (${archived.length})</summary>
               <div class="sb-table-wrap">
                 <table class="sb-table">
                   <thead>
                     <tr>
                       <th>${isAr ? "الإصدار" : "Version"}</th>
-                      <th>${isAr ? "المنصة" : "Platform"}</th>
-                      <th>${isAr ? "الملف" : "File"}</th>
+                      <th>${isAr ? "الجهاز" : "Device"}</th>
                       <th>${isAr ? "التاريخ" : "Date"}</th>
                       <th>${isAr ? "الحجم" : "Size"}</th>
                       <th>${isAr ? "رابط" : "Link"}</th>
@@ -234,8 +245,7 @@ async function boot() {
                     ${archived.map((r) => `
                       <tr>
                         <td class="mono">v${escapeHtml(r.version)}</td>
-                        <td>${escapeHtml(r.platform)}</td>
-                        <td class="mono">${escapeHtml(r.fileName)}</td>
+                        <td>${platformIcon(r.platform)} ${escapeHtml(r.platform)}</td>
                         <td class="mono">${escapeHtml(r.releaseDate)}</td>
                         <td class="mono">${escapeHtml(r.fileSizeLabel)}</td>
                         <td><a href="${escapeHtml(r.downloadUrl)}" target="_blank" rel="noopener noreferrer">${isAr ? "تحميل" : "Download"}</a></td>
@@ -250,7 +260,7 @@ async function boot() {
 
         <section class="sb-section">
           <div class="sb-section-head">
-            <div><h2>${isAr ? "اكتشف باقي برامج DMM" : "Explore More DMM Software"}</h2></div>
+            <div><h2>${isAr ? "تطبيقات تانية هتعجبك" : "More Helpful DMM Apps"}</h2></div>
           </div>
           ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
         </section>
@@ -261,7 +271,7 @@ async function boot() {
 
     root.querySelectorAll("[data-gallery-mode]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        showAllThemes = btn.dataset.galleryMode === "all";
+        showAllShots = btn.dataset.galleryMode === "all";
         render();
       });
     });

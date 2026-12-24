@@ -70,6 +70,12 @@ export function validateProducts(rootDir = process.cwd(), onlyProductId = null) 
     if (prod.assets?.heroImage) assetPaths.push(["assets.heroImage", prod.assets.heroImage]);
     if (prod.assets?.heroImageByTheme?.dark) assetPaths.push(["assets.heroImageByTheme.dark", prod.assets.heroImageByTheme.dark]);
     if (prod.assets?.heroImageByTheme?.light) assetPaths.push(["assets.heroImageByTheme.light", prod.assets.heroImageByTheme.light]);
+    for (const th of ["dark", "light"]) {
+      for (const lg of ["ar", "en"]) {
+        const val = prod.assets?.heroImageMatrix?.[th]?.[lg];
+        if (val) assetPaths.push([`assets.heroImageMatrix.${th}.${lg}`, val]);
+      }
+    }
     for (const [i, sc] of (prod.assets?.screenshots || []).entries()) {
       assetPaths.push([`assets.screenshots[${i}].src`, sc.src]);
       if (!platformIds.has(sc.platform)) {

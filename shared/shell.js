@@ -144,15 +144,36 @@ export function closeLightbox() {
   if (lightboxState.el) lightboxState.el.classList.remove("is-open");
 }
 
-export function renderVerifyDetails(sha256, lang) {
-  if (!sha256) return "";
+export function detectUserPlatform() {
+  const ua = (navigator.userAgent || "").toLowerCase();
+  if (ua.includes("android")) return "android";
+  if (ua.includes("windows")) return "windows";
+  return null;
+}
+
+export function platformIcon(platformId) {
+  if (platformId === "android") return "📱";
+  if (platformId === "windows") return "🖥️";
+  return "📦";
+}
+
+export function renderVerifyDetails(sha256, lang, { fileName = "", releaseDate = "" } = {}) {
+  if (!sha256 && !fileName && !releaseDate) return "";
   const isAr = lang === "ar";
+  const summaryLabel = isAr
+    ? "تفاصيل الملف والتحقق من سلامته"
+    : "File details & safety check";
   return `
     <details class="shell-verify-details">
-      <summary>🔒 ${isAr ? "التحقق من سلامة الملف (SHA-256)" : "Verify file integrity (SHA-256)"}</summary>
-      <div class="shell-hash-row">
-        <code class="shell-hash-code">${escapeHtml(sha256)}</code>
-        <button type="button" class="shell-copy-btn" data-copy-value="${escapeHtml(sha256)}">${isAr ? "نسخ" : "Copy"}</button>
+      <summary>🔒 ${escapeHtml(summaryLabel)}</summary>
+      <div class="shell-verify-body">
+        ${fileName ? `<div class="shell-verify-meta"><span>${isAr ? "اسم الملف:" : "File:"}</span> <code class="mono" dir="ltr">${escapeHtml(fileName)}</code></div>` : ""}
+        ${releaseDate ? `<div class="shell-verify-meta"><span>${isAr ? "تاريخ الإصدار:" : "Released:"}</span> <span class="mono" dir="ltr">${escapeHtml(releaseDate)}</span></div>` : ""}
+        ${sha256 ? `
+          <div class="shell-hash-row">
+            <code class="shell-hash-code">${escapeHtml(sha256)}</code>
+            <button type="button" class="shell-copy-btn" data-copy-value="${escapeHtml(sha256)}">${isAr ? "نسخ" : "Copy"}</button>
+          </div>` : ""}
       </div>
     </details>
   `;

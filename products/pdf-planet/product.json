@@ -6,24 +6,24 @@
   "route": "./pdf-planet.html",
   "legacyRoutes": [],
   "tagline": {
-    "ar": "كل أدوات PDF وتحويل Office وOCR عربي/إنجليزي — بدون إنترنت أو اشتراكات",
-    "en": "Every PDF, Office conversion & AR/EN OCR tool — 100% offline, zero subscriptions"
+    "ar": "كل أدوات الـ PDF في مكان واحد — بدون إنترنت وبخصوصية كاملة",
+    "en": "Every PDF tool in one simple app — offline and completely private"
   },
   "shortDescription": {
-    "ar": "اقرأ وحرّر النص الأصلي، ادمج وقسّم واضغط الملفات، حوّل إلى Word وExcel وPowerPoint، وشغّل OCR عربي وإنجليزي مباشرة على جهازك بخصوصية تامة.",
-    "en": "Edit real PDF text, merge, split & compress, export to Word, Excel & PowerPoint, and run Arabic/English OCR privately on your device."
+    "ar": "حوّل ملفاتك لـ Word و Excel و PowerPoint، عدّل الكلام مباشرة، اقرأ النص من الصور، وادمج واضغط ملفاتك بسهولة وبدون اشتراكات.",
+    "en": "Turn PDFs into Word, Excel & PowerPoint, edit text directly, read text from scans, and merge or compress files free and offline."
   },
   "longDescription": {
-    "ar": "جناح PDF احترافي شامل يعمل بالكامل على جهازك بدون سحابة أو اشتراكات: قراءة ذكية مع BiDi عربي سليم، تحرير النص الأصلي الحقيقي بدون مربعات بيضاء، دمج وتقسيم ومعالجة دفعية، تحويل Office، تعرّف ضوئي OCR عربي/إنجليزي، تشفير AES-256، وطمس آمن حقيقي — مع تطبيق أندرويد بلا صلاحية INTERNET نهائياً.",
-    "en": "A complete bilingual PDF suite running strictly on your device with no cloud or subscriptions: accurate Arabic BiDi reading, true existing-text editing without whiteout boxes, merge/split/batch tools, Office conversion, Arabic/English local OCR, AES-256 encryption, and true redaction — plus an Android app with ZERO INTERNET permission."
+    "ar": "تطبيق عربي وإنجليزي متكامل لكل تعاملاتك اليومية مع ملفات الـ PDF — سواء على الكمبيوتر أو الموبايل. عدّل كلامك، ادمج أوراقك، صغّر حجم الملفات قبل إرسالها، وحوّلها لبرامج الأوفيس أو الصور مباشرة على جهازك بدون رفع أي ملف على الإنترنت وبدون أي اشتراك شهري.",
+    "en": "An everyday bilingual PDF companion for both Windows PC and Android. Edit text directly, combine or split documents, shrink big files before sharing, and convert to Office formats right on your device — never uploaded, never locked behind a subscription."
   },
   "category": {
-    "ar": "المستندات والإنتاجية",
-    "en": "Documents & Productivity"
+    "ar": "المستندات والعمل اليومي",
+    "en": "Documents & Daily Work"
   },
   "badges": [
-    { "ar": "محلي 100%", "en": "100% Offline" },
-    { "ar": "عربي RTL / English LTR", "en": "Arabic RTL / English LTR" }
+    { "ar": "بدون إنترنت", "en": "Works Offline" },
+    { "ar": "عربي وإنجليزي", "en": "Arabic & English" }
   ],
   "assets": {
     "logo": "./assets/pdf-planet-logo.png",
@@ -33,16 +33,27 @@
       "dark": "./assets/screens/pdf-planet-dark-1.png",
       "light": "./assets/screens/pdf-planet-light-1.png"
     },
+    "heroImageMatrix": {
+      "dark": {
+        "ar": "./assets/screens/pdf-planet-dark-1.png",
+        "en": "./assets/screens/pdf-planet-dark-en-1.png"
+      },
+      "light": {
+        "ar": "./assets/screens/pdf-planet-light-1.png",
+        "en": "./assets/screens/pdf-planet-light-en-1.png"
+      }
+    },
     "screenshots": [
       {
         "src": "./assets/screens/pdf-planet-dark-1.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
-        "alt": "PDF Planet Desktop Home Workspace — Dark Mode",
+        "lang": "ar",
+        "alt": "PDF Planet Home Workspace — Arabic Dark Mode",
         "caption": {
-          "ar": "الواجهة الرئيسية في الوضع الداكن: وصول فوري لكل أدوات التحويل والتحرير والـ OCR محلياً",
-          "en": "Home workspace in Dark Mode: instant 1-click access to offline editing, conversion & OCR"
+          "ar": "الشاشة الرئيسية بالعربية (الوضع الداكن): كل أدواتك اليومية في أزرار واضحة وسريعة",
+          "en": "Arabic home workspace (Dark Mode): everyday PDF tools in clear one-click cards"
         }
       },
       {
@@ -50,10 +61,11 @@
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
-        "alt": "PDF Planet Desktop Convert Ribbon — Dark Mode",
+        "lang": "ar",
+        "alt": "PDF Planet Convert Tools — Arabic Dark Mode",
         "caption": {
-          "ar": "شريط التحويل الكامل في الوضع الداكن: Word وPowerPoint وExcel والصور وPDF/A وOCR عربي/إنجليزي",
-          "en": "Full Convert Ribbon in Dark Mode: Word, PowerPoint, Excel, Images, PDF/A & AR/EN OCR"
+          "ar": "أدوات التحويل بالعربية (الوضع الداكن): حوّل لـ Word و Excel و PowerPoint وصور بضغطة واحدة",
+          "en": "Arabic Convert bar (Dark Mode): convert to Word, Excel, PowerPoint, and images in one click"
         }
       },
       {
@@ -61,10 +73,11 @@
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
-        "alt": "PDF Planet Desktop Home Workspace — Light Mode",
+        "lang": "ar",
+        "alt": "PDF Planet Home Workspace — Arabic Light Mode",
         "caption": {
-          "ar": "الواجهة الرئيسية في الوضع الفاتح: تصميم واضح ومريح للعين لإنجاز مستنداتك اليومية بسرعة",
-          "en": "Home workspace in Light Mode: clean, crisp document studio built for comfortable daily work"
+          "ar": "الشاشة الرئيسية بالعربية (الوضع الفاتح): تصميم هادئ ومريح للعين أثناء الشغل أو المذاكرة",
+          "en": "Arabic home workspace (Light Mode): calm, bright layout built for reading and daily work"
         }
       },
       {
@@ -72,10 +85,59 @@
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
-        "alt": "PDF Planet Desktop Convert Ribbon — Light Mode",
+        "lang": "ar",
+        "alt": "PDF Planet Convert Tools — Arabic Light Mode",
         "caption": {
-          "ar": "شريط التحويل الكامل في الوضع الفاتح: حوّل مستنداتك بدون رفعها لأي سيرفر خارجي",
-          "en": "Full Convert Ribbon in Light Mode: convert documents locally without uploading a single byte"
+          "ar": "أدوات التحويل بالعربية (الوضع الفاتح): كل التحويلات تتم على جهازك بدون رفع ملفاتك لأي موقع",
+          "en": "Arabic Convert bar (Light Mode): convert privately without uploading files anywhere"
+        }
+      },
+      {
+        "src": "./assets/screens/pdf-planet-dark-en-1.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "en",
+        "alt": "PDF Planet Home Workspace — English Dark Mode",
+        "caption": {
+          "ar": "الشاشة الرئيسية بالإنجليزية (الوضع الداكن): وصول سريع لكل الأدوات في مكان واحد",
+          "en": "English home workspace (Dark Mode): every everyday tool right at your fingertips"
+        }
+      },
+      {
+        "src": "./assets/screens/pdf-planet-dark-en-2.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "en",
+        "alt": "PDF Planet Convert Tools — English Dark Mode",
+        "caption": {
+          "ar": "شريط التحويل بالإنجليزية (الوضع الداكن): تحويل مباشر لـ Office والصور والنصوص",
+          "en": "English Convert bar (Dark Mode): instant export to Office, images, and searchable PDFs"
+        }
+      },
+      {
+        "src": "./assets/screens/pdf-planet-light-en-1.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "en",
+        "alt": "PDF Planet Home Workspace — English Light Mode",
+        "caption": {
+          "ar": "الشاشة الرئيسية بالإنجليزية (الوضع الفاتح): بسيطة وسلسة للعمل اليومي السريع",
+          "en": "English home workspace (Light Mode): clean, bright workspace for effortless document tasks"
+        }
+      },
+      {
+        "src": "./assets/screens/pdf-planet-light-en-2.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "en",
+        "alt": "PDF Planet Convert Tools — English Light Mode",
+        "caption": {
+          "ar": "شريط التحويل بالإنجليزية (الوضع الفاتح): حول ملفاتك بسرعة وأمان تام على جهازك",
+          "en": "English Convert bar (Light Mode): convert quickly and privately straight on your PC"
         }
       }
     ]
@@ -99,162 +161,185 @@
   "platforms": [
     {
       "id": "windows",
-      "label": { "ar": "الكمبيوتر (ويندوز x64)", "en": "Windows Desktop (x64)" },
-      "shortLabel": { "ar": "Windows x64", "en": "Windows x64" },
-      "requirements": { "ar": "Windows 10 / 11 (64 بت) — يشمل PDFium و QPDF 12.4 و Tesseract 5.5 محلياً", "en": "Windows 10 / 11 (64-bit) — bundles PDFium, QPDF 12.4 & Tesseract 5.5 offline" }
+      "label": { "ar": "🖥️ للكمبيوتر (ويندوز)", "en": "🖥️ Windows PC" },
+      "shortLabel": { "ar": "كمبيوتر ويندوز", "en": "Windows PC" },
+      "requirements": { "ar": "يعمل على أجهزة الكمبيوتر واللابتوب (ويندوز 10 أو 11) — لا يصلح للموبايل", "en": "For desktop & laptop PCs (Windows 10 / 11) — not for phones" }
     },
     {
       "id": "android",
-      "label": { "ar": "أندرويد (Offline APK)", "en": "Android (Offline APK)" },
-      "shortLabel": { "ar": "Android", "en": "Android" },
-      "requirements": { "ar": "Kotlin + Jetpack Compose + PDFBox-Android — بدون صلاحية INTERNET نهائياً", "en": "Kotlin + Jetpack Compose + PDFBox-Android — ZERO INTERNET permission" }
+      "label": { "ar": "📱 للموبايل (أندرويد)", "en": "📱 Android Phone" },
+      "shortLabel": { "ar": "موبايل أندرويد", "en": "Android" },
+      "requirements": { "ar": "مخصّص لهواتف وتابلت أندرويد — يعمل بالكامل بدون إنترنت", "en": "Made for Android phones & tablets — works fully offline" }
     }
   ],
   "editions": [
     {
       "id": "windows-setup",
       "platform": "windows",
-      "name": { "ar": "مثبّت ويندوز (Setup.exe)", "en": "Windows Setup (EXE)" },
+      "name": { "ar": "للكمبيوتر (ويندوز) — تثبيت عادي", "en": "Windows PC — Standard Setup" },
       "subtitle": {
-        "ar": "الأفضل لأغلب المستخدمين — يثبّت PDFium و QPDF 12.4 و Tesseract 5.5 للعمل أوفلاين فوراً.",
-        "en": "Best for most PCs — bundles PDFium, QPDF 12.4 & Tesseract 5.5 ready to work offline."
+        "ar": "الأنسب لمعظم أجهزة الكمبيوتر واللابتوب — تثبيت سهل وبضغطتين فقط مع كل الأدوات جاهزة.",
+        "en": "Best for most PCs and laptops — easy two-click setup with every tool ready to use."
       },
       "recommended": true,
       "packageType": "installer-exe",
       "architecture": "x64",
-      "badge": { "ar": "الأفضل لأغلب الأجهزة", "en": "Recommended" }
+      "badge": { "ar": "الأفضل للكمبيوتر", "en": "Best for PC" }
     },
     {
       "id": "windows-portable",
       "platform": "windows",
-      "name": { "ar": "النسخة المحمولة (Portable ZIP)", "en": "Portable Edition (ZIP)" },
+      "name": { "ar": "للكمبيوتر (ويندوز) — بدون تثبيت (محمولة)", "en": "Windows PC — Portable (No Install)" },
       "subtitle": {
-        "ar": "تشغيل مباشر من أي مجلد أو فلاشة بدون تثبيت — تضم كل المحركات المحلية.",
-        "en": "Run straight from any folder or USB drive with no installation — all offline engines included."
+        "ar": "فك الضغط وشغّله فوراً من أي مجلد أو فلاشة بدون تثبيته على الجهاز.",
+        "en": "Unzip and launch straight from any folder or USB drive without installing."
       },
       "recommended": false,
       "packageType": "portable-zip",
       "architecture": "x64",
-      "badge": { "ar": "بدون تثبيت", "en": "Portable" }
+      "badge": { "ar": "بدون تثبيت", "en": "No Install" }
     },
     {
       "id": "android-apk",
       "platform": "android",
-      "name": { "ar": "تطبيق أندرويد (Offline APK)", "en": "Android App (Offline APK)" },
+      "name": { "ar": "للموبايل (أندرويد) — تطبيق الهاتف", "en": "Android Phone — Mobile App" },
       "subtitle": {
-        "ar": "مبني بـ Kotlin + Jetpack Compose بدون صلاحية INTERNET نهائياً — يدعم العربية والإنجليزية وRTL.",
-        "en": "Native Kotlin + Jetpack Compose with ZERO INTERNET permission — Arabic RTL & English LTR."
+        "ar": "اقرأ مستنداتك ونظّمها ووقّع عليها وشاركها من موبايلك بسهولة وبدون إنترنت نهائياً.",
+        "en": "Read, organize, sign, and share PDFs from your phone easily — completely offline."
       },
       "recommended": true,
       "packageType": "apk",
       "architecture": "android",
-      "badge": { "ar": "ZERO INTERNET", "en": "ZERO INTERNET" }
+      "badge": { "ar": "للموبايل", "en": "For Phone" }
     }
   ],
   "highlights": [
-    { "ar": "تحرير النص الأصلي الحقيقي (بدون مربعات بيضاء) مع دعم العربية", "en": "True PDF content editing (zero whiteout boxes) with Arabic support" },
-    { "ar": "تحويل Word / Excel / PowerPoint / صور محلياً 100%", "en": "100% offline Word, Excel, PowerPoint & image conversion" },
-    { "ar": "OCR عربي/إنجليزي مدمج وتطبيق أندرويد بلا صلاحية INTERNET", "en": "Bundled AR/EN OCR & Android APK with ZERO INTERNET permission" }
+    { "ar": "حوّل ملفاتك لـ Word و Excel و PowerPoint وصور بضغطة واحدة", "en": "Convert PDFs to Word, Excel, PowerPoint & images in one click" },
+    { "ar": "عدّل الكلام المكتوب، ادمج وقسّم أوراقك، وصغّر حجم الملف فوراً", "en": "Edit existing text, merge or split pages, and shrink big files" },
+    { "ar": "ملفاتك تبقى على جهازك وحدك — بدون إنترنت أو اشتراك شهري", "en": "Your documents stay on your device — no internet, no subscription" }
   ],
-  "engines": [
+  "quickBenefits": [
     {
-      "name": "PDFium",
-      "role": { "ar": "العرض وتحرير النص الأصلي الحقيقي بدون مربعات بيضاء", "en": "Rendering & true existing-text editing without whiteout boxes" }
+      "icon": "📄",
+      "title": { "ar": "تحويل فوري لبرامج الأوفيس", "en": "Instant Office Conversion" },
+      "description": {
+        "ar": "حوّل ملفات الـ PDF إلى Word أو Excel أو PowerPoint أو صور جاهزة للمشاركة في ثوانٍ.",
+        "en": "Turn PDFs into editable Word, Excel, PowerPoint, or crisp image files in seconds."
+      }
     },
     {
-      "name": "QPDF 12.4",
-      "role": { "ar": "التشفير AES-256، الصلاحيات، الدمج، الضغط الهيكلي", "en": "AES-256 encryption, permissions & lossless structural operations" }
+      "icon": "✍️",
+      "title": { "ar": "تعديل حقيقي للكلام", "en": "Real Text Editing" },
+      "description": {
+        "ar": "عدّل الكلمات والأخطاء داخل الملف نفسه وأضف ملاحظاتك وتوقيعك بكل سهولة.",
+        "en": "Fix typos right inside the document, highlight key lines, and drop in your signature."
+      }
     },
     {
-      "name": "Tesseract 5.5",
-      "role": { "ar": "OCR عربي وإنجليزي محلي بالكامل بدون إنترنت", "en": "100% offline Arabic & English optical character recognition" }
+      "icon": "🔍",
+      "title": { "ar": "قراءة الكلام من الصور", "en": "Read Text From Scans" },
+      "description": {
+        "ar": "حوّل الأوراق المصوّرة والكتب الممسوحة ضوئياً إلى ملفات تقدر تبحث فيها وتنسخ منها.",
+        "en": "Turn photographed pages and scans into clean documents you can search and copy from."
+      }
     },
     {
-      "name": "PDFBox-Android",
-      "role": { "ar": "معالجة PDF بدون فقدان جودة على أندرويد بلا صلاحية INTERNET", "en": "Lossless Apache-2.0 PDF processing on Android with ZERO INTERNET" }
+      "icon": "🔒",
+      "title": { "ar": "خصوصية وهدوء كامل", "en": "Complete Privacy" },
+      "description": {
+        "ar": "احمِ ملفاتك بكلمة سر واخفِ البيانات الحساسة نهائياً — كل شيء يتم على جهازك فقط.",
+        "en": "Lock files with a password and hide private details permanently — strictly on your device."
+      }
     }
   ],
   "features": [
     {
       "id": "arabic-reader",
-      "tag": { "ar": "قراءة", "en": "Reading" },
-      "title": { "ar": "قراءة وبحث عربي BiDi دقيق", "en": "Accurate Arabic BiDi Reader" },
+      "tag": { "ar": "قراءة مريحة", "en": "Reading" },
+      "title": { "ar": "قراءة وبحث عربي سليم ومريح", "en": "Comfortable Arabic & English Reading" },
       "description": {
-        "ar": "أوضاع مفرد/صفحتان/متواصل، مصغرات، فهرس Outline، وإعادة ترتيب منطقي للنصوص العربية مع تجاهل التشكيل والهمزات أثناء البحث.",
-        "en": "Single, two-page, and continuous modes, thumbnails, bookmarks/outline, and logical Arabic text extraction with tashkeel/hamza-tolerant search."
+        "ar": "تصفح صفحة واحدة أو صفحتين أو قراءة متواصلة، وابحث عن أي كلمة عربية بسهولة حتى لو اختلفت الهمزات أو التشكيل.",
+        "en": "Read single pages, two-page spreads, or scroll continuously, with forgiving Arabic & English text search."
       }
     },
     {
       "id": "iso-annotations",
-      "tag": { "ar": "تحرير", "en": "Editing" },
-      "title": { "ar": "تحرير النص الأصلي وتعليقات ISO", "en": "True Text Editing & ISO Annotations" },
+      "tag": { "ar": "تعديل وملاحظات", "en": "Editing" },
+      "title": { "ar": "عدّل النصوص وأضف ملاحظاتك وتوقيعك", "en": "Edit Text, Highlight & Sign" },
       "description": {
-        "ar": "تحرير النص الأصلي الحقيقي، تمييز، تسطير، شطب، ملاحظات، أشكال، قلم حر، وتوقيع مرئي مع حفظ ذري Save As.",
-        "en": "True existing-text editing, highlight, underline, strikeout, sticky notes, shapes, freehand ink, visual signatures, and atomic Save As."
+        "ar": "ظلّل الجمل المهمة، اكتب تعليقاتك، ارسم بالقلم الحر، عدّل الكلمات الأصلية، وحط توقيعك على العقود بضغطة.",
+        "en": "Highlight important lines, add notes, sketch freely, fix existing wording, and sign forms effortlessly."
       }
     },
     {
       "id": "page-organizer",
-      "tag": { "ar": "تنظيم", "en": "Organization" },
-      "title": { "ar": "منظّم الصفحات والمعالجة الدفعية Batch", "en": "Page Organizer & Batch Center" },
+      "tag": { "ar": "ترتيب الصفحات", "en": "Organizing" },
+      "title": { "ar": "ادمج وقسّم ورتّب أوراقك بسرعة", "en": "Merge, Split & Reorder Pages" },
       "description": {
-        "ar": "دمج، تقسيم، استخراج، إعادة ترتيب، تدوير، قص، ترقيم الصفحات، إنشاء PDF فارغ، وتحويل صور متعددة إلى PDF.",
-        "en": "Merge, split, extract, reorder, rotate, crop, page numbers, blank PDFs, image-to-PDF, thumbnail grid, and batch processing."
+        "ar": "اجمع عدة ملفات في ملف واحد، اسحب الصفحات لتغيير ترتيبها، احذف الصفحات الزيادة، وطبّق أوامرك على عدة ملفات مرة واحدة.",
+        "en": "Combine several PDFs into one, drag pages into order, remove extras, or process a whole batch at once."
       }
     },
     {
       "id": "conversions",
-      "tag": { "ar": "تحويل", "en": "Conversion" },
-      "title": { "ar": "تحويل محلي شامل", "en": "Local Format Conversion" },
+      "tag": { "ar": "تحويل الملفات", "en": "Conversion" },
+      "title": { "ar": "حوّل بين الـ PDF والأوفيس والصور", "en": "Convert Between PDF, Office & Images" },
       "description": {
-        "ar": "تحويل PDF إلى DOCX/XLSX/PPTX/HTML/SVG/TXT/PNG/JPG/TIFF/PDF-A، وتحويل الصور والملفات النصية وOffice إلى PDF بدون سحابة.",
-        "en": "Export PDF to DOCX/XLSX/PPTX/HTML/SVG/TXT/PNG/JPG/TIFF/PDF-A, and convert images, TXT, HTML, and Office docs back to PDF offline."
+        "ar": "صدّر ملفاتك لـ Word و Excel و PowerPoint و صور واضحة، أو اجمع صورك وملفاتك النصية في ملف PDF مرتّب.",
+        "en": "Export to Word, Excel, PowerPoint, and crisp images, or bundle photos and notes into one neat PDF."
       }
     },
     {
       "id": "offline-ocr",
-      "tag": { "ar": "OCR", "en": "OCR" },
-      "title": { "ar": "OCR عربي وإنجليزي بدون إنترنت", "en": "Offline Arabic & English OCR" },
+      "tag": { "ar": "الصور الممسوحة", "en": "Scans" },
+      "title": { "ar": "حوّل الأوراق المصوّرة لنص قابل للبحث", "en": "Make Scanned Pages Searchable" },
       "description": {
-        "ar": "محرك Tesseract 5.5 مدمج مع نماذج العربية والإنجليزية لتحويل المستندات المصورة إلى PDF قابل للبحث مع نسبة ثقة ومراجعة يدوية.",
-        "en": "Bundled Tesseract 5.5 with AR & EN models turns scanned PDFs into searchable PDFs with confidence metrics and review."
+        "ar": "عندك مستند مصوّر بكاميرا أو سكانر؟ البرنامج يقرأ الكلام العربي والإنجليزي تلقائياً ويخليه جاهز للبحث والنسخ.",
+        "en": "Have a photographed document? The app reads Arabic and English text automatically so you can search and copy it."
       }
     },
     {
       "id": "security-redaction",
-      "tag": { "ar": "أمان", "en": "Security" },
-      "title": { "ar": "تشفير AES-256 وطمس آمن حقيقي", "en": "AES-256 & True Redaction" },
+      "tag": { "ar": "حماية وأمان", "en": "Privacy" },
+      "title": { "ar": "اقفل ملفاتك واخفِ بياناتك الخاصة", "en": "Lock Files & Hide Sensitive Info" },
       "description": {
-        "ar": "حماية بكلمة مرور وصلاحيات عبر QPDF، وطمس حقيقي يدمّر النص الأصلي تحت المستطيل الأسود ويتحقق آلياً من خلو الملف منه.",
-        "en": "Password & permissions encryption via QPDF, plus true raster redaction that destroys underlying text and auto-verifies zero residual content."
+        "ar": "أضف كلمة مرور لحماية مستنداتك المهمة، أو اطمس أي أرقام أو أسماء حساسة نهائياً قبل ما تشارك الملف مع أي حد.",
+        "en": "Protect important files with a password and permanently blackout private details before sharing."
       }
     }
   ],
   "faqs": [
     {
-      "question": { "ar": "هل يرفع PDF Planet ملفاتي لأي سيرفر؟", "en": "Does PDF Planet ever upload my files?" },
+      "question": { "ar": "هل ملفاتي بتترفع على الإنترنت؟", "en": "Are my files ever uploaded online?" },
       "answer": {
-        "ar": "أبداً. نسخة ويندوز تعمل محلياً 100% (مقيدة بـ 127.0.0.1 فقط)، وتطبيق الأندرويد لا يطلب صلاحية android.permission.INTERNET نهائياً.",
-        "en": "Never. Windows runs 100% locally (strictly bound to 127.0.0.1) and the Android APK declares ZERO android.permission.INTERNET."
+        "ar": "أبداً — كل عمليات القراءة والتعديل والتحويل بتحصل على جهازك فقط. حتى نسخة الموبايل بتشتغل بدون إنترنت نهائياً.",
+        "en": "Never. Everything happens strictly on your device, and the mobile app works completely offline."
       }
     },
     {
-      "question": { "ar": "هل يدعم التحويل إلى Word و Excel و PowerPoint بدون إنترنت؟", "en": "Does offline conversion to Word, Excel, and PowerPoint work?" },
+      "question": { "ar": "أحمّل أنهي نسخة لو أنا فاتح من الموبايل؟", "en": "Which version should I download for my phone?" },
       "answer": {
-        "ar": "نعم، يدعم PDF Planet التحويل المحلي لصيغ DOCX و XLSX و PPTX و HTML و SVG و TXT و PNG/JPG/TIFF و PDF-A.",
-        "en": "Yes. PDF Planet supports local export to DOCX, XLSX, PPTX, HTML, SVG, TXT, PNG/JPG/TIFF, and PDF-A."
+        "ar": "لو معاك موبايل أندرويد اختار قسم \"للموبايل (أندرويد)\". أما نسخ الكمبيوتر (ويندوز) فهي مخصّصة للابتوب أو الكمبيوتر فقط.",
+        "en": "Choose the Android Phone download for mobile devices. Windows PC downloads are only for laptops and desktops."
       }
     },
     {
-      "question": { "ar": "هل تتغيّر لقطات الشاشة داخل الموقع مع الوضع الفاتح والداكن؟", "en": "Do screenshots match the selected Light or Dark theme?" },
+      "question": { "ar": "البرنامج مجاني فعلاً ولا فيه اشتراك؟", "en": "Is it really free with no subscription?" },
       "answer": {
-        "ar": "نعم! اللقطات المعروضة مأخوذة مباشرة من واجهة PDF Planet v1.1 الحقيقية في كلا الوضعين الفاتح والداكن وتتبدّل تلقائياً مع زر الثيم.",
-        "en": "Yes! These screenshots are captured directly from PDF Planet v1.1's real Light and Dark interfaces and swap automatically with the site theme."
+        "ar": "مجاني بالكامل وبدون أي حسابات أو رسوم مخفية أو علامات مائية على ملفاتك.",
+        "en": "Completely free — no account needed, no hidden fees, and no watermarks on your documents."
+      }
+    },
+    {
+      "question": { "ar": "هل فعلاً بيحوّل PDF لـ Word و Excel و PowerPoint بدون نت؟", "en": "Can it really convert to Word, Excel, and PowerPoint offline?" },
+      "answer": {
+        "ar": "أيوة! تقدر تحوّل ملفاتك لـ Word و Excel و PowerPoint وصور ونصوص وملفات جاهزة للأرشفة مباشرة على الكمبيوتر وبدون نت.",
+        "en": "Yes! Convert to Word, Excel, PowerPoint, images, and text directly on your PC with no internet required."
       }
     }
   ],
   "supportLinks": [
-    { "label": { "ar": "إصدارات GitHub", "en": "GitHub Releases" }, "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases" }
+    { "label": { "ar": "جميع الإصدارات الرسمية", "en": "All Official Releases" }, "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases" }
   ],
   "releasesFile": "./products/pdf-planet/releases.json",
   "legacyUpdateManifests": ["./updates/pdf-planet.json"],

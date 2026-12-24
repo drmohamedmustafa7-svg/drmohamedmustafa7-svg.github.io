@@ -4,6 +4,8 @@ import {
   onLangChange,
   getTheme,
   onThemeChange,
+  detectUserPlatform,
+  platformIcon,
   bindCopyButtons,
   openLightbox,
   renderDeviceFrame,
@@ -16,8 +18,8 @@ import {
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
-  getHeroImageForTheme,
-  getScreenshotsForTheme,
+  getHeroImageForContext,
+  getScreenshotsForContext,
 } from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "pdf-planet";
@@ -38,7 +40,8 @@ async function boot() {
   }
 
   const { product, releases } = bundle;
-  let showAllThemes = false;
+  const userPlatform = detectUserPlatform();
+  let showAllShots = false;
 
   function render() {
     const lang = getLang();
@@ -48,11 +51,12 @@ async function boot() {
 
     const groups = getLatestReleasesByPlatform(product, releases);
     const archived = (releases.releases || []).filter((r) => r.status !== "current");
-    const engines = product.engines || [];
-    const heroSrc = getHeroImageForTheme(product, theme);
-    const visibleShots = getScreenshotsForTheme(product, theme, showAllThemes);
+    const benefits = product.quickBenefits || [];
+    const heroSrc = getHeroImageForContext(product, theme, lang);
+    const visibleShots = getScreenshotsForContext(product, theme, lang, { includeAll: showAllShots });
     const allShots = product.assets.screenshots || [];
     const latestVer = groups.flatMap((g) => g.items).find((i) => i.release)?.release?.version || "—";
+    const modeTitle = `${theme === "light" ? "Light" : "Dark"} · ${isAr ? "عربي" : "EN"}`;
 
     root.innerHTML = `
       <div class="container">
@@ -74,45 +78,109 @@ async function boot() {
               </div>
               <p class="pp-lead">${escapeHtml(t(product.longDescription, lang))}</p>
               <div class="pp-guarantees">
-                <span class="pp-tag">${isAr ? "محلي 100% — بدون سحابة" : "100% Offline — Zero Cloud"}</span>
-                <span class="pp-tag is-warm">${isAr ? "ZERO INTERNET على أندرويد" : "ZERO INTERNET on Android"}</span>
-                <span class="pp-tag">${isAr ? "عربي RTL / English LTR" : "Arabic RTL / English LTR"}</span>
+                <span class="pp-tag">${isAr ? "يعمل بالكامل بدون إنترنت" : "Works Fully Offline"}</span>
+                <span class="pp-tag is-warm">${isAr ? "مجاني بدون اشتراكات" : "Free — No Subscription"}</span>
+                <span class="pp-tag">${isAr ? "عربي وإنجليزي" : "Arabic & English"}</span>
               </div>
               <div class="pp-cta-row">
-                <a class="pp-btn pp-btn-emerald" href="#downloads">${isAr ? "اختر نسختك وحمّل الآن" : "Choose Edition & Download"}</a>
-                <a class="pp-btn pp-btn-outline" href="#gallery">${isAr ? "شاهد الواجهة الحقيقية" : "View Real UI"}</a>
+                <a class="pp-btn pp-btn-emerald" href="#downloads">${isAr ? "اختار نسختك وحمّل" : "Choose Your Edition"}</a>
+                <a class="pp-btn pp-btn-outline" href="#gallery">${isAr ? "شاهد صور البرنامج" : "View Screenshots"}</a>
               </div>
             </div>
 
             ${heroSrc ? `
               <div class="pp-hero-stage" id="ppHeroStage" role="button" tabindex="0">
                 ${renderDeviceFrame({
-                  title: `PDF Planet — ${theme === "light" ? "Light Mode" : "Dark Mode"}`,
+                  title: `PDF Planet — ${modeTitle}`,
                   badge: `v${latestVer}`,
                   src: heroSrc,
-                  alt: `PDF Planet real ${theme} interface`,
+                  alt: `PDF Planet ${theme} ${lang} interface`,
                   aspectClass: "pp-stage-aspect",
                 })}
               </div>` : ""}
           </div>
         </section>
 
+        ${benefits.length ? `
+          <section class="pp-section">
+            <div class="pp-engines-grid">
+              ${benefits.map((b) => `
+                <article class="pp-engine-card">
+                  <div style="font-size:24px;margin-bottom:8px;" aria-hidden="true">${escapeHtml(b.icon)}</div>
+                  <strong style="font-family:inherit;direction:inherit;">${escapeHtml(t(b.title, lang))}</strong>
+                  <span>${escapeHtml(t(b.description, lang))}</span>
+                </article>
+              `).join("")}
+            </div>
+          </section>` : ""}
+
+        <section id="downloads" class="pp-section">
+          <div class="pp-section-head">
+            <div>
+              <h2>${isAr ? "اختر النسخة المناسبة لجهازك" : "Pick the Right Download for Your Device"}</h2>
+              <p>${isAr ? "انتبه: نسخ الكمبيوتر (ويندوز) 🖥️ للابتوب والكمبيوتر فقط — لو فاتح من الموبايل اختار قسم أندرويد 📱." : "Tip: Windows PC 🖥️ downloads are for laptops and desktops only — choose Android 📱 for phones."}</p>
+            </div>
+          </div>
+
+          ${groups.map(({ platform, items }) => {
+            const isMatch = userPlatform && platform.id === userPlatform;
+            return `
+              <div class="pp-platform-block">
+                <div class="pp-platform-head">
+                  <h3>${escapeHtml(t(platform.label, lang))} ${isMatch ? `<span class="pp-ed-badge" style="margin-inline-start:8px;">✨ ${isAr ? "مناسبة لجهازك الحالي" : "For your device"}</span>` : ""}</h3>
+                  <span>${escapeHtml(t(platform.requirements, lang))}</span>
+                </div>
+                <div class="pp-editions-grid">
+                  ${items.map(({ edition, release }) => {
+                    const icon = platformIcon(edition.platform);
+                    const btnPrefix = edition.platform === "android"
+                      ? (isAr ? "تحميل للموبايل أندرويد" : "Download for Android")
+                      : (isAr ? "تحميل للكمبيوتر ويندوز" : "Download for Windows");
+                    return `
+                      <article class="pp-ed-card ${edition.recommended || isMatch ? "is-rec" : ""}">
+                        <div class="pp-ed-top">
+                          ${edition.badge ? `<span class="pp-ed-badge">${escapeHtml(t(edition.badge, lang))}</span>` : `<span></span>`}
+                          <span class="pp-ver">${release ? `v${escapeHtml(release.version)}` : "—"}</span>
+                        </div>
+                        <h4>${icon} ${escapeHtml(t(edition.name, lang))}</h4>
+                        <p class="pp-ed-sub">${escapeHtml(t(edition.subtitle, lang))}</p>
+                        ${release ? `
+                          <div class="pp-ed-meta">
+                            <span>${escapeHtml(release.fileSizeLabel)}</span>
+                            <span>${escapeHtml(release.releaseDate)}</span>
+                          </div>
+                          <div class="pp-ed-foot">
+                            <a class="pp-btn ${edition.recommended ? "pp-btn-emerald" : "pp-btn-outline"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
+                              ${icon} ${escapeHtml(btnPrefix)} (${escapeHtml(release.fileSizeLabel)})
+                            </a>
+                            ${renderVerifyDetails(release.sha256, lang, { fileName: release.fileName, releaseDate: release.releaseDate })}
+                          </div>
+                        ` : ""}
+                      </article>
+                    `;
+                  }).join("")}
+                </div>
+              </div>
+            `;
+          }).join("")}
+        </section>
+
         <section id="gallery" class="pp-section">
           <div class="pp-section-head">
             <div>
-              <h2>${isAr ? "لقطات حقيقية من داخل PDF Planet" : "Real PDF Planet Screenshots"}</h2>
-              <p>${isAr ? "تتبدّل اللقطات تلقائياً مع الوضع الفاتح والداكن الذي تختاره — اضغط على أي صورة للتكبير." : "Screenshots automatically match your active Light or Dark theme — click any image to enlarge."}</p>
+              <h2>${isAr ? "لقطات حقيقية من داخل البرنامج" : "Real Screenshots From Inside the App"}</h2>
+              <p>${isAr ? "الصور بتتغير تلقائياً مع الوضع (فاتح/داكن) واللغة (عربي/إنجليزي) اللي اخترتها." : "Screenshots automatically match your chosen theme and language."}</p>
             </div>
             <div class="pp-filter-pills" role="tablist">
-              <button type="button" class="pp-filter-btn ${!showAllThemes ? "is-active" : ""}" data-gallery-mode="match">${isAr ? "الثيم الحالي" : "Current Theme"}</button>
-              <button type="button" class="pp-filter-btn ${showAllThemes ? "is-active" : ""}" data-gallery-mode="all">${isAr ? "كل الوضعين" : "All Themes"}</button>
+              <button type="button" class="pp-filter-btn ${!showAllShots ? "is-active" : ""}" data-gallery-mode="match">${isAr ? "الوضع واللغة الحالية" : "Current View"}</button>
+              <button type="button" class="pp-filter-btn ${showAllShots ? "is-active" : ""}" data-gallery-mode="all">${isAr ? "كل الصور" : "All Screenshots"}</button>
             </div>
           </div>
           <div class="pp-gallery-grid">
             ${visibleShots.map((s, idx) => `
               <button type="button" class="pp-shot-btn" data-shot-idx="${idx}">
                 ${renderDeviceFrame({
-                  title: s.theme === "light" ? "PDF Planet · Light" : "PDF Planet · Dark",
+                  title: `PDF Planet · ${s.theme === "light" ? "Light" : "Dark"} · ${s.lang === "en" ? "EN" : "عربي"}`,
                   badge: s.platform === "windows" ? "Windows" : "Android",
                   src: s.src,
                   alt: s.alt,
@@ -124,69 +192,10 @@ async function boot() {
           </div>
         </section>
 
-        <section id="downloads" class="pp-section">
-          <div class="pp-section-head">
-            <div>
-              <h2>${isAr ? "الإصدارات والتحميل المباشر" : "Official Editions & Downloads"}</h2>
-              <p>${isAr ? "حزم موثّقة تعمل فوراً على جهازك بدون اتصال بالإنترنت أو اشتراكات." : "Verified packages ready to run 100% offline with zero subscriptions."}</p>
-            </div>
-          </div>
-
-          ${groups.map(({ platform, items }) => `
-            <div class="pp-platform-block">
-              <div class="pp-platform-head">
-                <h3>${escapeHtml(t(platform.label, lang))}</h3>
-                <span>${escapeHtml(t(platform.requirements, lang))}</span>
-              </div>
-              <div class="pp-editions-grid">
-                ${items.map(({ edition, release }) => `
-                  <article class="pp-ed-card ${edition.recommended ? "is-rec" : ""}">
-                    <div class="pp-ed-top">
-                      ${edition.badge ? `<span class="pp-ed-badge">${escapeHtml(t(edition.badge, lang))}</span>` : `<span></span>`}
-                      <span class="pp-ver">${release ? `v${escapeHtml(release.version)}` : "—"}</span>
-                    </div>
-                    <h4>${escapeHtml(t(edition.name, lang))}</h4>
-                    <p class="pp-ed-sub">${escapeHtml(t(edition.subtitle, lang))}</p>
-                    ${release ? `
-                      <div class="pp-ed-meta">
-                        <span>${escapeHtml(release.releaseDate)}</span>
-                        <span>${escapeHtml(release.fileSizeLabel)}</span>
-                      </div>
-                      <p class="pp-ed-notes">${escapeHtml(t(release.changelog, lang))}</p>
-                      <div class="pp-ed-foot">
-                        <a class="pp-btn ${edition.recommended ? "pp-btn-emerald" : "pp-btn-outline"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
-                          ${isAr ? "تحميل مباشر" : "Download"} — ${escapeHtml(release.fileSizeLabel)}
-                        </a>
-                        ${renderVerifyDetails(release.sha256, lang)}
-                      </div>
-                    ` : ""}
-                  </article>
-                `).join("")}
-              </div>
-            </div>
-          `).join("")}
-        </section>
-
-        <section id="engines" class="pp-section">
-          <div class="pp-section-head">
-            <div>
-              <h2>${isAr ? "قوة محلية مدمجة بدون أي سيرفر خارجي" : "Bundled Offline Engine Stack"}</h2>
-            </div>
-          </div>
-          <div class="pp-engines-grid">
-            ${engines.map((e) => `
-              <article class="pp-engine-card">
-                <strong>${escapeHtml(e.name)}</strong>
-                <span>${escapeHtml(t(e.role, lang))}</span>
-              </article>
-            `).join("")}
-          </div>
-        </section>
-
         <section id="capabilities" class="pp-section">
           <div class="pp-section-head">
             <div>
-              <h2>${isAr ? "كل أدوات المستندات التي تحتاجها يومياً" : "Every PDF Tool You Need Daily"}</h2>
+              <h2>${isAr ? "إزاي PDF Planet بيساعدك في يومك؟" : "How PDF Planet Helps Every Day"}</h2>
             </div>
           </div>
           <div class="pp-cap-grid">
@@ -202,7 +211,7 @@ async function boot() {
 
         <section class="pp-section">
           <div class="pp-section-head">
-            <div><h2>${isAr ? "الأسئلة الشائعة" : "Frequently Asked Questions"}</h2></div>
+            <div><h2>${isAr ? "أسئلة تهمك قبل التحميل" : "Helpful Questions"}</h2></div>
           </div>
           <div class="pp-faq-list">
             ${(product.faqs || []).map((fq, i) => `
@@ -217,14 +226,13 @@ async function boot() {
         ${archived.length > 0 ? `
           <section class="pp-section">
             <details class="pp-history">
-              <summary>${isAr ? "سجل الإصدارات السابقة" : "Archived Release History"} (${archived.length})</summary>
+              <summary>${isAr ? "الإصدارات الأقدم" : "Older Releases"} (${archived.length})</summary>
               <div class="pp-table-wrap">
                 <table class="pp-table">
                   <thead>
                     <tr>
                       <th>${isAr ? "الإصدار" : "Version"}</th>
-                      <th>${isAr ? "المنصة" : "Platform"}</th>
-                      <th>${isAr ? "الملف" : "File"}</th>
+                      <th>${isAr ? "الجهاز" : "Device"}</th>
                       <th>${isAr ? "التاريخ" : "Date"}</th>
                       <th>${isAr ? "الحجم" : "Size"}</th>
                       <th>${isAr ? "رابط" : "Link"}</th>
@@ -234,8 +242,7 @@ async function boot() {
                     ${archived.map((r) => `
                       <tr>
                         <td class="mono">v${escapeHtml(r.version)}</td>
-                        <td>${escapeHtml(r.platform)}</td>
-                        <td class="mono">${escapeHtml(r.fileName)}</td>
+                        <td>${platformIcon(r.platform)} ${escapeHtml(r.platform)}</td>
                         <td class="mono">${escapeHtml(r.releaseDate)}</td>
                         <td class="mono">${escapeHtml(r.fileSizeLabel)}</td>
                         <td><a href="${escapeHtml(r.downloadUrl)}" target="_blank" rel="noopener noreferrer">${isAr ? "تحميل" : "Download"}</a></td>
@@ -250,7 +257,7 @@ async function boot() {
 
         <section class="pp-section">
           <div class="pp-section-head">
-            <div><h2>${isAr ? "اكتشف باقي برامج DMM" : "Explore More DMM Software"}</h2></div>
+            <div><h2>${isAr ? "تطبيقات تانية هتعجبك" : "More Helpful DMM Apps"}</h2></div>
           </div>
           ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
         </section>
@@ -261,7 +268,7 @@ async function boot() {
 
     root.querySelectorAll("[data-gallery-mode]").forEach((btn) => {
       btn.addEventListener("click", () => {
-        showAllThemes = btn.dataset.galleryMode === "all";
+        showAllShots = btn.dataset.galleryMode === "all";
         render();
       });
     });
@@ -270,7 +277,6 @@ async function boot() {
     root.querySelectorAll("[data-shot-idx]").forEach((btn) => {
       btn.addEventListener("click", () => openLightbox(lbItems, Number(btn.dataset.shotIdx)));
     });
-
     const heroStage = root.querySelector("#ppHeroStage");
     if (heroStage) {
       const openAll = () => {
