@@ -1,12 +1,13 @@
 {
     "app_id":  "star-player-pc",
     "name":  "Star Player",
-    "version":  "7.4.1",
-    "release_date":  "2026-12-23",
-    "download_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.4/STAR_Player_v7.4_Setup.exe",
-    "url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.4/STAR_Player_v7.4_Setup.exe",
-    "sha256":  "023471b9facba9fbe5e437b1e1602e4bf6edfaf4ffa8c722e1c4249585ca6c7c",
+    "version":  "7.5",
+    "build_code":  8400,
+    "release_date":  "2026-12-25",
+    "download_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.5/STAR_Player_v7.5_Setup.exe",
+    "url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.5/STAR_Player_v7.5_Setup.exe",
+    "sha256":  "424dee0c7d8a955e9189a661b70811ea3e864eb4f6272939b41ac13a0e21768f",
     "size_mb":  63.2,
-    "notes_ar":  "تحديث Star Player 7.4.1 للكمبيوتر: إصلاح دقة عداد العناصر الجديدة أثناء المزامنة ليطابق تبويب New بدقة، تحديث تبويب New والشارات لحظياً أثناء المزامنة بدون وميض، إخفاء شارة Loading فوق القنوات والأفلام والمسلسلات أثناء المزامنة في الخلفية، وإلغاء الظهور التلقائي لنافذة ملخص المزامنة بعد كل كود.",
-    "notes_en":  "Star Player 7.4.1 for Windows PC: Fixes sync new-item counts to match the New tab exactly, updates badges and the New tab live during sync without flicker, suppresses Loading overlays on Channels/Movies/Series during background sync, and disables the automatic sync summary popup after each code."
+    "notes_ar":  "إصدار Star Player 7.5 للكمبيوتر: تشفير كلمات مرور Xtream بـ Windows DPAPI مع ترحيل تلقائي آمن، تفعيل TLS الصارم افتراضياً مع خيار اختياري في الإعدادات، سجل أخطاء دوّار وملفات Crash Minidump، إزالة جميع الخيوط المنفصلة (.detach)، دعم build_code وتعريب نافذتي About وUpdates، وتفكيك قاعدة البيانات وواجهة IPTV لثبات أعلى.",
+    "notes_en":  "Star Player 7.5 for Windows PC: Windows DPAPI encryption for Xtream passwords with automatic legacy migration, strict TLS by default with Settings opt-in, rotating diagnostics log \u0026 crash minidumps, zero detached threads (ManagedTaskRunner), build_code updater + Arabic About/Updates dialogs, and modularized DB \u0026 IPTV UI."
 }
