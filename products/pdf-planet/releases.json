@@ -3,11 +3,53 @@
     "productId":  "pdf-planet",
     "updatedAt":  "2026-12-25",
     "latestByEdition":  {
-                            "windows-setup":  "pdf-planet-1.2.1-windows-setup",
-                            "windows-portable":  "pdf-planet-1.2.1-windows-portable",
+                            "windows-setup":  "pdf-planet-1.2.2-windows-setup",
+                            "windows-portable":  "pdf-planet-1.2.2-windows-portable",
                             "android-apk":  "pdf-planet-1.2.1-android-apk"
                         },
     "releases":  [
+                     {
+                         "releaseId":  "pdf-planet-1.2.2-windows-setup",
+                         "productId":  "pdf-planet",
+                         "tag":  "pdf-planet-v1.2.2",
+                         "platform":  "windows",
+                         "edition":  "windows-setup",
+                         "version":  "1.2.2",
+                         "releaseDate":  "2026-12-25",
+                         "fileName":  "PDF_Planet_v1.2.2_Setup.exe",
+                         "fileSizeBytes":  35519086,
+                         "fileSizeLabel":  "33.87 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.2/PDF_Planet_v1.2.2_Setup.exe",
+                         "sha256":  "c58c558eba05b9479c26586b660b0a0c13e9dba9d27605321db99acfaa50a574",
+                         "changelog":  {
+                                           "ar":  "تحديث PDF Planet v1.2.2 للويندوز: إصلاح جذري لتحويل الجداول العربية والأفقية (PDF ← Word وExcel) بدون برامج خارجية — إعادة بناء كاشف الجداول والبطاقات المتجاورة (1×2) مع الترويسة ثلاثية الأعمدة وألوان الخلايا، اتجاه صفحة landscape في Word، بدء Excel مباشرة من العمود A بدون عمود الصفحة مع دمج الصفحتين، إزالة المسافات غير الفاصلة (NBSP) ورموز PUA، إصلاح عكس لا/لأ/لإ والحروف المشكّلة، وضبط المسافات والرقم 11 (11:00 / 11:34) وموازنة الأقواس (Modular).",
+                                           "en":  "PDF Planet v1.2.2 for Windows: major Arabic \u0026 landscape table conversion fixes (PDF → Word \u0026 Excel) with zero external apps — rebuilt thin-border table \u0026 nested 1×2 lab card detection with 3-column borderless letterheads and pastel cell fills, true Word landscape pages, clean Column-A Excel export (no bogus page column) with seamless multi-page Sat–Fri merging, NBSP/PUA stripping, Lam-Alef reversal fix, tiny vocalized-glyph merge pass, median-height spacing with digit-1 (11:00 / 11:34) \u0026 Arabic-Indic zero guards, and balanced (Modular)/(RTL) parentheses."
+                                       },
+                         "channel":  "stable",
+                         "status":  "current",
+                         "isLatestForEdition":  true
+                     },
+                     {
+                         "releaseId":  "pdf-planet-1.2.2-windows-portable",
+                         "productId":  "pdf-planet",
+                         "tag":  "pdf-planet-v1.2.2",
+                         "platform":  "windows",
+                         "edition":  "windows-portable",
+                         "version":  "1.2.2",
+                         "releaseDate":  "2026-12-25",
+                         "fileName":  "PDF_Planet_v1.2.2_Portable.zip",
+                         "fileSizeBytes":  49036448,
+                         "fileSizeLabel":  "46.76 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.2/PDF_Planet_v1.2.2_Portable.zip",
+                         "sha256":  "01b623cf7048e96b092510245d2a32774553e8afe2e0a17795f460adcbd66c1c",
+                         "changelog":  {
+                                           "ar":  "النسخة المحمولة PDF Planet v1.2.2 (بدون تثبيت): كافة إصلاحات تحويل الجداول العربية والأفقية (PDF ← Word وExcel) بدون برامج خارجية — جداول بطاقات متداخلة (1×2)، اتجاه landscape في Word، دمج Excel من العمود A، وإصلاحات عميقة للـ BiDi والمسافات والأقواس والأرقام العربية.",
+                                           "en":  "Portable PDF Planet v1.2.2 (zero install): includes all standalone Arabic \u0026 landscape table conversion fixes (PDF → Word \u0026 Excel), nested 1×2 lab card tables, Word landscape pages, Column-A merged Excel export, and deep BiDi/spacing/parenthesis/Arabic-Indic digit fixes."
+                                       },
+                         "channel":  "stable",
+                         "status":  "current",
+                         "isLatestForEdition":  true
+                     },
                      {
                          "releaseId":  "pdf-planet-1.2.1-windows-setup",
                          "productId":  "pdf-planet",
@@ -26,8 +68,8 @@
                                            "en":  "PDF Planet v1.2.1 for Windows: 100% standalone bidirectional conversions without LibreOffice, MS Office, or Edge (spatial PDF table extraction to native Word \u003cw:tbl\u003e/\u003cw:bidiVisual/\u003e and RTL Excel, plus pure-Rust OOXML/HTML/TXT/RTF to Arabic PDF), fixed Arabic edit font scale (1.000x) and Unicode Text Boxes (zero ???? or duplicate Latin text), live Win32 DWM dark/light caption bar theming, DPI work-area centered sizing, and cleaner chrome without 100% Offline badges."
                                        },
                          "channel":  "stable",
-                         "status":  "current",
-                         "isLatestForEdition":  true
+                         "status":  "previous",
+                         "isLatestForEdition":  false
                      },
                      {
                          "releaseId":  "pdf-planet-1.2.1-windows-portable",
@@ -47,8 +89,8 @@
                                            "en":  "Portable PDF Planet v1.2.1 (zero install): 100% standalone Arabic \u0026 table conversions (Word/Excel/PowerPoint/HTML/TXT ↔ PDF), fixed 1.000x Arabic edit scale \u0026 Unicode Text Boxes, DWM theme-matched caption bar, and clean work-area window sizing."
                                        },
                          "channel":  "stable",
-                         "status":  "current",
-                         "isLatestForEdition":  true
+                         "status":  "previous",
+                         "isLatestForEdition":  false
                      },
                      {
                          "releaseId":  "pdf-planet-1.2.1-android-apk",
