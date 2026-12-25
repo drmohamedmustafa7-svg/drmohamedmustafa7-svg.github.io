@@ -68,7 +68,7 @@
                                            "en":  "PDF Planet v1.2.1 for Windows: 100% standalone bidirectional conversions without LibreOffice, MS Office, or Edge (spatial PDF table extraction to native Word \u003cw:tbl\u003e/\u003cw:bidiVisual/\u003e and RTL Excel, plus pure-Rust OOXML/HTML/TXT/RTF to Arabic PDF), fixed Arabic edit font scale (1.000x) and Unicode Text Boxes (zero ???? or duplicate Latin text), live Win32 DWM dark/light caption bar theming, DPI work-area centered sizing, and cleaner chrome without 100% Offline badges."
                                        },
                          "channel":  "stable",
-                         "status":  "previous",
+                         "status": "archived",
                          "isLatestForEdition":  false
                      },
                      {
@@ -89,7 +89,7 @@
                                            "en":  "Portable PDF Planet v1.2.1 (zero install): 100% standalone Arabic \u0026 table conversions (Word/Excel/PowerPoint/HTML/TXT ↔ PDF), fixed 1.000x Arabic edit scale \u0026 Unicode Text Boxes, DWM theme-matched caption bar, and clean work-area window sizing."
                                        },
                          "channel":  "stable",
-                         "status":  "previous",
+                         "status": "archived",
                          "isLatestForEdition":  false
                      },
                      {
