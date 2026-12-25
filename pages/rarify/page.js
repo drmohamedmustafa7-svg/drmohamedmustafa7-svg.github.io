@@ -28,6 +28,8 @@ import {
 } from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "rarify";
+const ASSET_REV = "20261225-3";
+const bust = (url) => (url ? `${url}${url.includes("?") ? "&" : "?"}v=${ASSET_REV}` : "");
 
 async function boot() {
   const root = document.getElementById("rarify-root");
@@ -90,7 +92,7 @@ async function boot() {
           <div class="rf-hero-grid">
             <div>
               <div class="rf-identity">
-                <img class="rf-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
+                <img class="rf-logo" src="${escapeHtml(bust(product.assets.logo))}" alt="${escapeHtml(product.name)} Logo" />
                 <div>
                   <span class="rf-kicker">${escapeHtml(t(product.category, lang))}</span>
                   <h1>${escapeHtml(product.name)}</h1>
@@ -116,7 +118,7 @@ async function boot() {
               ${previewDevice === "mobile" && mobilePromoSrc ? `
                 <div class="rf-hero-stage rf-mobile-stage" id="rfHeroStage" role="button" tabindex="0">
                   ${renderMobilePromoFrame({
-                    src: mobilePromoSrc,
+                    src: bust(mobilePromoSrc),
                     alt: `Rarify Android interface ${theme}`,
                     badge: `📱 ${isAr ? "أندرويد" : "Android"} · v${latestVer}`,
                     aspectClass: "rf-stage-aspect",
@@ -127,8 +129,8 @@ async function boot() {
                   ${renderDualDeviceFrame({
                     title: `Rarify — ${modeTitle}`,
                     badge: `v${latestVer}`,
-                    desktopSrc,
-                    mobileScreenSrc,
+                    desktopSrc: bust(desktopSrc),
+                    mobileScreenSrc: bust(mobileScreenSrc),
                     alt: `Rarify desktop ${theme} interface`,
                     phoneAlt: `Rarify Android preview`,
                     aspectClass: "rf-stage-aspect",
@@ -233,7 +235,7 @@ async function boot() {
               <button type="button" class="rf-shot-btn ${isPromo ? "rf-mobile-stage" : ""}" data-shot-idx="${idx}">
                 ${isPromo
                   ? renderMobilePromoFrame({
-                      src: s.src,
+                      src: bust(s.src),
                       alt: s.alt,
                       badge: `${devLabel} · ${themeLabel}`,
                       aspectClass: "rf-stage-aspect",
@@ -241,7 +243,7 @@ async function boot() {
                   : renderDeviceFrame({
                       title: `Rarify · ${themeLabel}`,
                       badge: isAr ? "ويندوز" : "Windows",
-                      src: s.src,
+                      src: bust(s.src),
                       alt: s.alt,
                       aspectClass: "rf-stage-aspect",
                     })}
@@ -339,14 +341,14 @@ async function boot() {
       });
     });
 
-    const lbItems = visibleShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
+    const lbItems = visibleShots.map((s) => ({ src: bust(s.src), alt: s.alt, caption: t(s.caption, lang) }));
     root.querySelectorAll("[data-shot-idx]").forEach((btn) => {
       btn.addEventListener("click", () => openLightbox(lbItems, Number(btn.dataset.shotIdx)));
     });
     const heroStage = root.querySelector("#rfHeroStage");
     if (heroStage) {
       const openAll = () => {
-        const allLb = allShots.map((s) => ({ src: s.src, alt: s.alt, caption: t(s.caption, lang) }));
+        const allLb = allShots.map((s) => ({ src: bust(s.src), alt: s.alt, caption: t(s.caption, lang) }));
         const start = Math.max(0, allShots.findIndex((s) => s.src === activeHeroSrc));
         openLightbox(allLb, start);
       };
