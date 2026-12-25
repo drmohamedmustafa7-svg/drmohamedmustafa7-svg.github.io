@@ -9,9 +9,6 @@ import {
   platformIcon,
   bindCopyButtons,
   openLightbox,
-  renderDeviceFrame,
-  renderDualDeviceFrame,
-  renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
 } from "../../shared/shell.js";
@@ -23,13 +20,100 @@ import {
   getLatestReleasesByPlatform,
   getHeroImageForContext,
   getMobilePromoForContext,
-  getMobileScreenForContext,
   getScreenshotsForContext,
 } from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "rarify";
-const ASSET_REV = "20261225-3";
+const ASSET_REV = "20261225-4";
 const bust = (url) => (url ? `${url}${url.includes("?") ? "&" : "?"}v=${ASSET_REV}` : "");
+
+function renderWin11Frame({ logoSrc, title, badge = "", src, alt, aspectClass = "" }) {
+  return `
+    <div class="rf-win-frame">
+      <div class="rf-win-bar">
+        <div class="rf-win-left">
+          <img class="rf-win-ico" src="${escapeHtml(logoSrc)}" alt="" />
+          <span class="rf-win-title">${escapeHtml(title)}</span>
+          ${badge ? `<span class="rf-win-badge">${escapeHtml(badge)}</span>` : ""}
+        </div>
+        <div class="rf-win-controls" aria-hidden="true">
+          <span>&#x2500;</span>
+          <span class="is-sq">&#x25A1;</span>
+          <span class="is-x">&#x00D7;</span>
+        </div>
+      </div>
+      <div class="rf-win-body ${escapeHtml(aspectClass)}">
+        <img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" />
+      </div>
+    </div>
+  `;
+}
+
+function formatArchivedPlatform(r, isAr) {
+  const ed = r.edition || "";
+  if (r.platform === "android") {
+    return isAr ? "أندرويد — APK" : "Android — APK";
+  }
+  if (ed.includes("portable")) {
+    return isAr ? "ويندوز — محمولة" : "Windows — Portable";
+  }
+  if (ed.includes("setup")) {
+    return isAr ? "ويندوز — مثبّت" : "Windows — Setup";
+  }
+  return r.platform === "windows" ? (isAr ? "ويندوز" : "Windows") : r.platform;
+}
+
+function buildFormatRows(isAr) {
+  return [
+    {
+      fmt: "7z",
+      create: { ok: true, label: isAr ? "مدعوم" : "Supported" },
+      extract: { ok: true, label: isAr ? "مدعوم" : "Supported" },
+      crypto: { ok: true, label: "AES-256" },
+      headers: { ok: true, label: isAr ? "إخفاء الأسماء" : "Hidden Names" },
+      note: isAr
+        ? "أفضل ضغط وخصوصية كاملة لإخفاء أسماء الملفات"
+        : "Best ratio and full filename privacy",
+    },
+    {
+      fmt: "ZIP",
+      create: { ok: true, label: isAr ? "مدعوم" : "Supported" },
+      extract: { ok: true, label: isAr ? "مدعوم" : "Supported" },
+      crypto: { ok: true, label: "AES-256" },
+      headers: { ok: false, warn: true, label: isAr ? "ظاهرة (تحويل لـ 7z)" : "Visible (7z switch)" },
+      note: isAr
+        ? "أوسع توافق مع تنبيه ذكي للتحويل إلى 7z"
+        : "Widest compatibility with 1-click 7z guard",
+    },
+    {
+      fmt: "TAR.ZST / GZ / XZ / BZ2",
+      create: { ok: true, label: isAr ? "مدعوم" : "Supported" },
+      extract: { ok: true, label: isAr ? "مدعوم" : "Supported" },
+      crypto: { neutral: true, label: "—" },
+      headers: { neutral: true, label: isAr ? "تدفق برام ثابت" : "Bounded Streaming" },
+      note: isAr
+        ? "سرعة عالية واستهلاك ذاكرة منخفض للأرشيفات الضخمة"
+        : "High-speed low-RAM streaming for large archives",
+    },
+    {
+      fmt: "RAR / RAR5",
+      create: { ok: false, label: isAr ? "غير متاح" : "Read-only" },
+      extract: { ok: true, label: isAr ? "قراءة وفك واختبار" : "Read, Test & Extract" },
+      crypto: { ok: true, label: isAr ? "محمية ومقسمة" : "Encrypted & Split" },
+      headers: { neutral: true, label: isAr ? "رخصة UnRAR" : "UnRAR License" },
+      note: isAr
+        ? "التزام كامل برخصة UnRAR الرسمية"
+        : "Strict UnRAR license compliance",
+    },
+  ];
+}
+
+function renderStatusCell(cell) {
+  if (cell.warn) return `<span class="rf-mat-pill is-warn">⚠ ${escapeHtml(cell.label)}</span>`;
+  if (cell.neutral) return `<span class="rf-mat-pill is-neutral">${escapeHtml(cell.label)}</span>`;
+  if (cell.ok) return `<span class="rf-mat-pill is-ok">✓ ${escapeHtml(cell.label)}</span>`;
+  return `<span class="rf-mat-pill is-no">✕ ${escapeHtml(cell.label)}</span>`;
+}
 
 async function boot() {
   const root = document.getElementById("rarify-root");
@@ -58,14 +142,15 @@ async function boot() {
     document.title = `${product.name} — ${t(product.tagline, lang)} | DMM`;
 
     const groups = getLatestReleasesByPlatform(product, releases);
+    const currentReleases = (releases.releases || []).filter((r) => r.status === "current");
     const archived = (releases.releases || []).filter((r) => r.status !== "current");
     const benefits = product.quickBenefits || [];
     const highlights = product.highlights || [];
     const badges = product.badges || [];
     const desktopSrc = getHeroImageForContext(product, theme, lang);
     const mobilePromoSrc = getMobilePromoForContext(product, theme, lang);
-    const mobileScreenSrc = getMobileScreenForContext(product, theme, lang);
     const allShots = product.assets.screenshots || [];
+    const logoUrl = bust(product.assets.logo);
 
     let visibleShots = allShots;
     if (galleryMode === "match") {
@@ -76,9 +161,21 @@ async function boot() {
       visibleShots = getScreenshotsForContext(product, theme, lang, { includeAll: true }).filter((s) => s.group === "desktop");
     }
 
-    const latestVer = groups.flatMap((g) => g.items).find((i) => i.release)?.release?.version || "—";
-    const modeTitle = theme === "light" ? "Light" : "Dark";
+    const latestRel = groups.flatMap((g) => g.items).find((i) => i.release)?.release;
+    const latestVer = latestRel?.version || "—";
+    const latestDate = latestRel?.releaseDate || "";
+    const modeTitle = theme === "light" ? (isAr ? "فاتح" : "Light") : (isAr ? "داكن" : "Dark");
     const activeHeroSrc = previewDevice === "mobile" ? mobilePromoSrc : desktopSrc;
+
+    // Deduplicate current release notes for What's New card
+    const winSetupNote = currentReleases.find((r) => r.edition === "windows-setup") || currentReleases.find((r) => r.platform === "windows");
+    const androidNote = currentReleases.find((r) => r.platform === "android");
+    const whatsNewItems = [
+      winSetupNote ? { icon: "🖥️", label: isAr ? "ويندوز (مثبّت / محمولة)" : "Windows (Setup / Portable)", text: t(winSetupNote.changelog, lang) } : null,
+      androidNote ? { icon: "📱", label: isAr ? "أندرويد (ARM64)" : "Android (ARM64)", text: t(androidNote.changelog, lang) } : null,
+    ].filter((item) => item && item.text);
+
+    const formatRows = buildFormatRows(isAr);
 
     root.innerHTML = `
       <div class="container">
@@ -92,10 +189,13 @@ async function boot() {
           <div class="rf-hero-grid">
             <div>
               <div class="rf-identity">
-                <img class="rf-logo" src="${escapeHtml(bust(product.assets.logo))}" alt="${escapeHtml(product.name)} Logo" />
+                <img class="rf-logo" src="${escapeHtml(logoUrl)}" alt="${escapeHtml(product.name)} Logo" />
                 <div>
                   <span class="rf-kicker">${escapeHtml(t(product.category, lang))}</span>
-                  <h1>${escapeHtml(product.name)}</h1>
+                  <div class="rf-title-row">
+                    <h1>${escapeHtml(product.name)}</h1>
+                    ${latestVer !== "—" ? `<span class="rf-hero-ver" dir="ltr">v${escapeHtml(latestVer)}</span>` : ""}
+                  </div>
                 </div>
               </div>
               <p class="rf-lead">${escapeHtml(t(product.longDescription, lang))}</p>
@@ -109,33 +209,27 @@ async function boot() {
             </div>
 
             <div>
-              <div style="display:flex;justify-content:center;margin-bottom:12px;">
+              <div class="rf-switcher-row">
                 <div class="device-switcher" role="tablist">
                   <button type="button" class="device-switch-btn ${previewDevice === "desktop" ? "is-active" : ""}" data-hero-dev="desktop">🖥️ ${isAr ? "الكمبيوتر" : "Desktop"}</button>
                   <button type="button" class="device-switch-btn ${previewDevice === "mobile" ? "is-active" : ""}" data-hero-dev="mobile">📱 ${isAr ? "الموبايل" : "Mobile"}</button>
                 </div>
               </div>
               ${previewDevice === "mobile" && mobilePromoSrc ? `
-                <div class="rf-hero-stage rf-mobile-stage" id="rfHeroStage" role="button" tabindex="0">
-                  ${renderMobilePromoFrame({
-                    src: bust(mobilePromoSrc),
-                    alt: `Rarify Android interface ${theme}`,
-                    badge: `📱 ${isAr ? "أندرويد" : "Android"} · v${latestVer}`,
-                    aspectClass: "rf-stage-aspect",
-                  })}
+                <div class="rf-hero-stage" id="rfHeroStage" role="button" tabindex="0">
+                  <div class="rf-promo-card rf-stage-aspect">
+                    <img src="${escapeHtml(bust(mobilePromoSrc))}" alt="Rarify Android interface ${escapeHtml(theme)}" />
+                  </div>
                 </div>
               ` : desktopSrc ? `
-                <div class="rf-hero-stage" id="rfHeroStage" role="button" tabindex="0" style="padding-bottom:14px;">
-                  ${renderDualDeviceFrame({
+                <div class="rf-hero-stage" id="rfHeroStage" role="button" tabindex="0">
+                  ${renderWin11Frame({
+                    logoSrc: logoUrl,
                     title: `Rarify — ${modeTitle}`,
-                    badge: `v${latestVer}`,
-                    desktopSrc: bust(desktopSrc),
-                    mobileScreenSrc: bust(mobileScreenSrc),
-                    alt: `Rarify desktop ${theme} interface`,
-                    phoneAlt: `Rarify Android preview`,
+                    badge: latestVer !== "—" ? `v${latestVer}` : "",
+                    src: bust(desktopSrc),
+                    alt: `Rarify Windows desktop ${theme} interface`,
                     aspectClass: "rf-stage-aspect",
-                    phoneClickAttr: `data-hero-dev="mobile"`,
-                    phoneHint: isAr ? "اعرض صور الموبايل" : "Switch to Mobile view",
                   })}
                 </div>` : ""}
             </div>
@@ -173,7 +267,7 @@ async function boot() {
             return `
               <div class="rf-platform-block">
                 <div class="rf-platform-head">
-                  <h3>${escapeHtml(t(platform.label, lang))} ${isMatch ? `<span class="rf-ed-badge" style="margin-inline-start:8px;">✨ ${isAr ? "مناسبة لجهازك الحالي" : "For your device"}</span>` : ""}</h3>
+                  <h3>${escapeHtml(t(platform.label, lang))} ${isMatch ? `<span class="rf-ed-badge rf-match-pill">✨ ${isAr ? "مناسبة لجهازك الحالي" : "For your device"}</span>` : ""}</h3>
                   <span>${escapeHtml(t(platform.requirements, lang))}</span>
                 </div>
                 <div class="rf-editions-grid">
@@ -197,7 +291,8 @@ async function boot() {
                           </div>
                           <div class="rf-ed-foot">
                             <a class="rf-btn ${edition.recommended ? "rf-btn-primary" : "rf-btn-outline"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
-                              ${icon} ${escapeHtml(btnPrefix)} (${escapeHtml(release.fileSizeLabel)})
+                              <span>${icon} ${escapeHtml(btnPrefix)}</span>
+                              <span class="rf-btn-size" dir="ltr">(${escapeHtml(release.fileSizeLabel)})</span>
                             </a>
                             ${renderVerifyDetails(release.sha256, lang, { fileName: release.fileName, releaseDate: release.releaseDate })}
                           </div>
@@ -209,6 +304,26 @@ async function boot() {
               </div>
             `;
           }).join("")}
+
+          ${whatsNewItems.length ? `
+            <article class="rf-whats-new">
+              <div class="rf-wn-head">
+                <div class="rf-wn-title">
+                  <span class="rf-wn-pill">✨ ${isAr ? "جديد الإصدار" : "What's New"}</span>
+                  <h3 dir="ltr">v${escapeHtml(latestVer)}</h3>
+                </div>
+                ${latestDate ? `<span class="rf-wn-date mono" dir="ltr">${escapeHtml(latestDate)}</span>` : ""}
+              </div>
+              <div class="rf-wn-grid">
+                ${whatsNewItems.map((item) => `
+                  <div class="rf-wn-item">
+                    <strong>${item.icon} ${escapeHtml(item.label)}</strong>
+                    <p>${escapeHtml(item.text)}</p>
+                  </div>
+                `).join("")}
+              </div>
+            </article>
+          ` : ""}
         </section>
 
         <section id="gallery" class="rf-section">
@@ -232,22 +347,24 @@ async function boot() {
                 : (isAr ? "🖥️ ويندوز" : "🖥️ Windows");
               const themeLabel = s.theme === "light" ? (isAr ? "فاتح" : "Light") : (isAr ? "داكن" : "Dark");
               return `
-              <button type="button" class="rf-shot-btn ${isPromo ? "rf-mobile-stage" : ""}" data-shot-idx="${idx}">
+              <button type="button" class="rf-shot-btn" data-shot-idx="${idx}">
                 ${isPromo
-                  ? renderMobilePromoFrame({
-                      src: bust(s.src),
-                      alt: s.alt,
-                      badge: `${devLabel} · ${themeLabel}`,
-                      aspectClass: "rf-stage-aspect",
-                    })
-                  : renderDeviceFrame({
+                  ? `<div class="rf-shot-media rf-stage-aspect"><img src="${escapeHtml(bust(s.src))}" alt="${escapeHtml(s.alt)}" /></div>`
+                  : renderWin11Frame({
+                      logoSrc: logoUrl,
                       title: `Rarify · ${themeLabel}`,
                       badge: isAr ? "ويندوز" : "Windows",
                       src: bust(s.src),
                       alt: s.alt,
                       aspectClass: "rf-stage-aspect",
                     })}
-                <span class="rf-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
+                <div class="rf-shot-meta">
+                  <div class="rf-shot-chips">
+                    <span class="rf-shot-chip">${escapeHtml(devLabel)}</span>
+                    <span class="rf-shot-chip is-muted">${escapeHtml(themeLabel)}</span>
+                  </div>
+                  <span class="rf-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
+                </div>
               </button>
             `;
             }).join("")}
@@ -264,6 +381,55 @@ async function boot() {
                 ${f.tag ? `<span class="rf-cap-tag">${escapeHtml(t(f.tag, lang))}</span>` : ""}
                 <h3>${escapeHtml(t(f.title, lang))}</h3>
                 <p>${escapeHtml(t(f.description, lang))}</p>
+              </article>
+            `).join("")}
+          </div>
+        </section>
+
+        <section id="formats" class="rf-section">
+          <div class="rf-section-head">
+            <div>
+              <h2>${isAr ? "الصيغ المدعومة ومستوى التشفير" : "Supported Formats & Encryption Matrix"}</h2>
+              <p>${isAr ? "مقارنة واضحة لقدرات الإنشاء والفك والتشفير وحماية أسماء الملفات لكل صيغة." : "Clear breakdown of create, extract, encryption, and header privacy support per format."}</p>
+            </div>
+          </div>
+          <div class="rf-matrix-wrap">
+            <table class="rf-matrix-table">
+              <thead>
+                <tr>
+                  <th>${isAr ? "الصيغة" : "Format"}</th>
+                  <th>${isAr ? "إنشاء" : "Create"}</th>
+                  <th>${isAr ? "فك واختبار" : "Extract & Test"}</th>
+                  <th>${isAr ? "التشفير" : "Encryption"}</th>
+                  <th>${isAr ? "الخصوصية / الملاحظات" : "Headers / Notes"}</th>
+                </tr>
+              </thead>
+              <tbody>
+                ${formatRows.map((row) => `
+                  <tr>
+                    <td><strong class="mono" dir="ltr">${escapeHtml(row.fmt)}</strong></td>
+                    <td>${renderStatusCell(row.create)}</td>
+                    <td>${renderStatusCell(row.extract)}</td>
+                    <td>${renderStatusCell(row.crypto)}</td>
+                    <td>${renderStatusCell(row.headers)}</td>
+                  </tr>
+                `).join("")}
+              </tbody>
+            </table>
+          </div>
+          <div class="rf-matrix-cards">
+            ${formatRows.map((row) => `
+              <article class="rf-matrix-card">
+                <div class="rf-matrix-card-head">
+                  <strong class="mono" dir="ltr">${escapeHtml(row.fmt)}</strong>
+                  ${renderStatusCell(row.crypto)}
+                </div>
+                <p>${escapeHtml(row.note)}</p>
+                <div class="rf-matrix-card-grid">
+                  <div><span>${isAr ? "إنشاء:" : "Create:"}</span> ${renderStatusCell(row.create)}</div>
+                  <div><span>${isAr ? "فك واختبار:" : "Extract:"}</span> ${renderStatusCell(row.extract)}</div>
+                  <div class="is-full"><span>${isAr ? "الخصوصية:" : "Headers:"}</span> ${renderStatusCell(row.headers)}</div>
+                </div>
               </article>
             `).join("")}
           </div>
@@ -292,7 +458,7 @@ async function boot() {
                   <thead>
                     <tr>
                       <th>${isAr ? "الإصدار" : "Version"}</th>
-                      <th>${isAr ? "الجهاز" : "Device"}</th>
+                      <th>${isAr ? "النسخة" : "Edition"}</th>
                       <th>${isAr ? "التاريخ" : "Date"}</th>
                       <th>${isAr ? "الحجم" : "Size"}</th>
                       <th>${isAr ? "رابط" : "Link"}</th>
@@ -301,15 +467,30 @@ async function boot() {
                   <tbody>
                     ${archived.map((r) => `
                       <tr>
-                        <td class="mono">v${escapeHtml(r.version)}</td>
-                        <td>${platformIcon(r.platform)} ${escapeHtml(r.platform)}</td>
-                        <td class="mono">${escapeHtml(r.releaseDate)}</td>
-                        <td class="mono">${escapeHtml(r.fileSizeLabel)}</td>
+                        <td class="mono" dir="ltr">v${escapeHtml(r.version)}</td>
+                        <td>${platformIcon(r.platform)} ${escapeHtml(formatArchivedPlatform(r, isAr))}</td>
+                        <td class="mono" dir="ltr">${escapeHtml(r.releaseDate)}</td>
+                        <td class="mono" dir="ltr">${escapeHtml(r.fileSizeLabel)}</td>
                         <td><a href="${escapeHtml(r.downloadUrl)}" target="_blank" rel="noopener noreferrer">${isAr ? "تحميل" : "Download"}</a></td>
                       </tr>
                     `).join("")}
                   </tbody>
                 </table>
+              </div>
+              <div class="rf-history-cards">
+                ${archived.map((r) => `
+                  <div class="rf-history-card">
+                    <div class="rf-history-card-top">
+                      <span class="mono rf-ver" dir="ltr">v${escapeHtml(r.version)}</span>
+                      <span class="mono rf-hist-date" dir="ltr">${escapeHtml(r.releaseDate)}</span>
+                    </div>
+                    <div class="rf-history-card-mid">
+                      <span>${platformIcon(r.platform)} ${escapeHtml(formatArchivedPlatform(r, isAr))}</span>
+                      <span class="mono" dir="ltr">${escapeHtml(r.fileSizeLabel)}</span>
+                    </div>
+                    <a class="rf-hist-dl" href="${escapeHtml(r.downloadUrl)}" target="_blank" rel="noopener noreferrer">${isAr ? "تحميل الملف" : "Download"}</a>
+                  </div>
+                `).join("")}
               </div>
             </details>
           </section>
@@ -319,7 +500,9 @@ async function boot() {
           <div class="rf-section-head">
             <div><h2>${isAr ? "برامج تانية من منظومة DMM" : "More DMM Ecosystem Apps"}</h2></div>
           </div>
-          ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
+          <div class="rf-related-wrap">
+            ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
+          </div>
         </section>
       </div>
     `;

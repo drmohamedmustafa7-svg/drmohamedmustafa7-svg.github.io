@@ -60,7 +60,7 @@ const COPY = {
     ecoSteps: [
       { icon: "🌐", title: "تصفّح براحتك", desc: "افتح مواقعك بسرعة وبدون إعلانات مزعجة باستخدام Space Browser." },
       { icon: "⚡", title: "حمّل أو شاهد فوراً", desc: "لو قابلك فيديو، ابعته بضغطة لـ Star Player للمشاهدة أو لـ Magic Download لحفظه." },
-      { icon: "📄", title: "أنجز ملفاتك بخصوصية", desc: "عدّل وحوّل وادمج ملفات الـ PDF بتاعتك بدون نت في PDF Planet." },
+      { icon: "📄", title: "أنجز ملفاتك بخصوصية", desc: "عدّل وحوّل ملفات PDF في PDF Planet، واضغط وفك أرشيفاتك بسرعة في Rarify بدون إنترنت." },
     ],
     modalClose: "إغلاق",
     modalPickHeading: "اختار النسخة المناسبة لجهازك",
@@ -101,7 +101,7 @@ const COPY = {
     ecoSteps: [
       { icon: "🌐", title: "Browse Without Clutter", desc: "Open sites faster and calmer with ad-free Space Browser." },
       { icon: "⚡", title: "Watch or Save in One Click", desc: "Send any web video straight to Star Player or Magic Download." },
-      { icon: "📄", title: "Finish Documents Offline", desc: "Edit, merge, and convert PDFs privately with PDF Planet." },
+      { icon: "📄", title: "Finish Files Privately", desc: "Edit and convert PDFs with PDF Planet, or compress and extract archives offline with Rarify." },
     ],
     modalClose: "Close",
     modalPickHeading: "Pick the right edition for your device",
@@ -494,15 +494,17 @@ async function boot() {
         return `
           <article class="store-app-card" data-product-id="${escapeHtml(product.id)}" style="--card-accent: ${escapeHtml(product.design?.accent || "#3b82f6")};">
             ${cardImg ? `
+              <div class="store-card-media-bar">
+                ${supportsMobile ? `
+                  <button type="button" class="store-card-flip-btn" data-card-flip="${escapeHtml(product.id)}" aria-label="${escapeHtml(cardDev === "mobile" ? c.flipToDesktop : c.flipToMobile)}">
+                    ${escapeHtml(cardDev === "mobile" ? c.flipToDesktop : c.flipToMobile)}
+                  </button>` : `<span></span>`}
+                <span class="store-media-badge">${escapeHtml(devLabel)}</span>
+              </div>
               <div class="store-card-media-wrap">
                 <a class="store-card-media ${cardDev === "mobile" ? "is-mobile-promo" : ""}" href="${escapeHtml(product.route)}">
                   <img src="${escapeHtml(cardImg)}" alt="${escapeHtml(product.name)} ${cardDev} preview" />
                 </a>
-                ${supportsMobile ? `
-                  <button type="button" class="store-card-flip-btn" data-card-flip="${escapeHtml(product.id)}" aria-label="${escapeHtml(cardDev === "mobile" ? c.flipToDesktop : c.flipToMobile)}">
-                    ${escapeHtml(cardDev === "mobile" ? c.flipToDesktop : c.flipToMobile)}
-                  </button>` : ""}
-                <span class="store-media-badge">${escapeHtml(devLabel)}</span>
                 ${phonePeekSrc ? `
                   <button type="button" class="store-card-phone-peek" data-card-flip="${escapeHtml(product.id)}" title="${escapeHtml(c.flipToMobile)}" aria-label="${escapeHtml(c.flipToMobile)}">
                     <img src="${escapeHtml(phonePeekSrc)}" alt="${escapeHtml(product.name)} mobile preview" />
@@ -660,7 +662,29 @@ async function boot() {
     restartAutoplay();
   }
 
+  function preloadOppositeThemeImages() {
+    const oppTheme = getTheme() === "dark" ? "light" : "dark";
+    const lang = getLang();
+    const seen = new Set();
+    for (const { product } of bundles) {
+      const urls = [
+        getHeroImageForContext(product, oppTheme, lang),
+        hasMobileVisuals(product) ? getMobilePromoForContext(product, oppTheme, lang) : "",
+      ];
+      for (const u of urls) {
+        if (u && !seen.has(u)) {
+          seen.add(u);
+          const img = new Image();
+          img.decoding = "async";
+          img.src = u;
+        }
+      }
+    }
+  }
+
   render();
+  const schedulePreload = window.requestIdleCallback || ((cb) => setTimeout(cb, 600));
+  schedulePreload(preloadOppositeThemeImages);
   onLangChange(render);
   onThemeChange(render);
 }

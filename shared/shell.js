@@ -315,7 +315,7 @@ export async function initShell({ activeRoute = "./index.html", activeProductId 
       footerEl.className = "shell-footer";
       footerEl.innerHTML = `
         <div class="container shell-footer-inner">
-          <div><strong dir="auto">${escapeHtml(ownerText)}</strong> — ${escapeHtml(copyRight)}</div>
+          <div>© 2026 <strong dir="auto">${escapeHtml(ownerText)}</strong> — ${escapeHtml(copyRight)}</div>
           <div class="shell-footer-links">
             <a href="./index.html">${escapeHtml(homeLabel)}</a>
             <a href="https://github.com/${escapeHtml(registry.ecosystem.repository)}/tree/main/docs/product-management" target="_blank" rel="noopener noreferrer">${escapeHtml(docsLabel)}</a>

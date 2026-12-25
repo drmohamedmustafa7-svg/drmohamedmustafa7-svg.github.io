@@ -10,11 +10,11 @@
     "en": "Fast, bounded-memory archive manager — clean, secure, and fully offline"
   },
   "shortDescription": {
-    "ar": "اضغط وفك واختبر ملفات 7z وZIP وTAR.ZST وTAR.GZ وTAR.XZ وافتح أرشيفات RAR/RAR5 بتشفير AES-256 وأداء ثابت على الكمبيوتر والموبايل.",
+    "ar": "اضغط وفك واختبر ملفات 7z، ZIP، TAR.ZST، TAR.GZ، TAR.XZ وافتح أرشيفات RAR / RAR5 بتشفير AES-256 وأداء ثابت على الكمبيوتر والموبايل.",
     "en": "Compress, extract, and verify 7z, ZIP, TAR.ZST, TAR.GZ & TAR.XZ — plus read and extract RAR/RAR5 — with AES-256 encryption on Windows & Android."
   },
   "longDescription": {
-    "ar": "مدير أرشيفات احترافي مبني بمحرك Rust فائق السرعة وواجهة عصرية سهلة الاستخدام على ويندوز وأندرويد. يدعم الضغط والفك والاختبار والتحقق من سلامة الملفات (CRC32 وSHA-256 وBLAKE2b) مع حماية ضد أخطار Zip-Slip وقنابل الضغط واستهلاك منخفض وثابت للذاكرة حتى مع الأرشيفات الضخمة.",
+    "ar": "مدير أرشيفات احترافي مبني بمحرك Rust فائق السرعة وواجهة عصرية سهلة الاستخدام على ويندوز وأندرويد. يدعم الضغط والفك والاختبار والتحقق من سلامة الملفات (CRC32، SHA-256، BLAKE2b) مع حماية ضد أخطار Zip-Slip وقنابل الضغط واستهلاك منخفض وثابت للذاكرة حتى مع الأرشيفات الضخمة.",
     "en": "A modern cross-platform archive manager powered by a high-speed Rust engine and a clean dual-mode interface for Windows PC and Android. Compress, extract, test, and checksum archives with Zip-Slip and archive-bomb defenses, cooperative pause/resume/cancel, and strictly bounded memory even on multi-gigabyte archives."
   },
   "category": {
@@ -30,44 +30,44 @@
   "assets": {
     "logo": "./assets/rarify-icon.png",
     "favicon": "./assets/rarify-icon.png",
-    "heroImage": "./assets/screens/rarify/desktop-dark-1.png",
+    "heroImage": "./assets/screens/rarify-v2/desktop-dark-1.png",
     "heroImageByTheme": {
-      "dark": "./assets/screens/rarify/desktop-dark-1.png",
-      "light": "./assets/screens/rarify/desktop-light-1.png"
+      "dark": "./assets/screens/rarify-v2/desktop-dark-1.png",
+      "light": "./assets/screens/rarify-v2/desktop-light-1.png"
     },
     "heroImageMatrix": {
       "dark": {
-        "ar": "./assets/screens/rarify/desktop-dark-1.png",
-        "en": "./assets/screens/rarify/desktop-dark-en-1.png"
+        "ar": "./assets/screens/rarify-v2/desktop-dark-1.png",
+        "en": "./assets/screens/rarify-v2/desktop-dark-en-1.png"
       },
       "light": {
-        "ar": "./assets/screens/rarify/desktop-light-1.png",
-        "en": "./assets/screens/rarify/desktop-light-en-1.png"
+        "ar": "./assets/screens/rarify-v2/desktop-light-1.png",
+        "en": "./assets/screens/rarify-v2/desktop-light-en-1.png"
       }
     },
     "mobileHeroMatrix": {
       "dark": {
-        "ar": "./assets/screens/rarify/mobile-promo-dark-ar.png",
-        "en": "./assets/screens/rarify/mobile-promo-dark-en.png"
+        "ar": "./assets/screens/rarify-v2/mobile-promo-dark-ar.png",
+        "en": "./assets/screens/rarify-v2/mobile-promo-dark-en.png"
       },
       "light": {
-        "ar": "./assets/screens/rarify/mobile-promo-light-ar.png",
-        "en": "./assets/screens/rarify/mobile-promo-light-en.png"
+        "ar": "./assets/screens/rarify-v2/mobile-promo-light-ar.png",
+        "en": "./assets/screens/rarify-v2/mobile-promo-light-en.png"
       }
     },
     "mobileScreenMatrix": {
       "dark": {
-        "ar": "./assets/screens/rarify/mobile-screen-dark-ar.png",
-        "en": "./assets/screens/rarify/mobile-screen-dark-en.png"
+        "ar": "./assets/screens/rarify-v2/mobile-screen-dark-ar.png",
+        "en": "./assets/screens/rarify-v2/mobile-screen-dark-en.png"
       },
       "light": {
-        "ar": "./assets/screens/rarify/mobile-screen-light-ar.png",
-        "en": "./assets/screens/rarify/mobile-screen-light-en.png"
+        "ar": "./assets/screens/rarify-v2/mobile-screen-light-ar.png",
+        "en": "./assets/screens/rarify-v2/mobile-screen-light-en.png"
       }
     },
     "screenshots": [
       {
-        "src": "./assets/screens/rarify/desktop-promo-dark-ar.png",
+        "src": "./assets/screens/rarify-v2/desktop-promo-dark-ar.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -79,7 +79,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/mobile-promo-dark-ar.png",
+        "src": "./assets/screens/rarify-v2/mobile-promo-dark-ar.png",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -91,7 +91,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/desktop-dark-1.png",
+        "src": "./assets/screens/rarify-v2/desktop-dark-1.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -103,7 +103,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/desktop-dark-2.png",
+        "src": "./assets/screens/rarify-v2/desktop-dark-2.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -115,7 +115,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/desktop-promo-light-ar.png",
+        "src": "./assets/screens/rarify-v2/desktop-promo-light-ar.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -127,7 +127,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/mobile-promo-light-ar.png",
+        "src": "./assets/screens/rarify-v2/mobile-promo-light-ar.png",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -139,7 +139,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/desktop-light-1.png",
+        "src": "./assets/screens/rarify-v2/desktop-light-1.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -151,7 +151,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/desktop-light-2.png",
+        "src": "./assets/screens/rarify-v2/desktop-light-2.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -163,7 +163,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/desktop-promo-dark-en.png",
+        "src": "./assets/screens/rarify-v2/desktop-promo-dark-en.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -175,7 +175,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/mobile-promo-dark-en.png",
+        "src": "./assets/screens/rarify-v2/mobile-promo-dark-en.png",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -187,7 +187,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/desktop-dark-en-1.png",
+        "src": "./assets/screens/rarify-v2/desktop-dark-en-1.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -199,7 +199,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/desktop-dark-en-2.png",
+        "src": "./assets/screens/rarify-v2/desktop-dark-en-2.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -211,7 +211,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/desktop-promo-light-en.png",
+        "src": "./assets/screens/rarify-v2/desktop-promo-light-en.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -223,7 +223,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/mobile-promo-light-en.png",
+        "src": "./assets/screens/rarify-v2/mobile-promo-light-en.png",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -235,7 +235,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/desktop-light-en-1.png",
+        "src": "./assets/screens/rarify-v2/desktop-light-en-1.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -247,7 +247,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify/desktop-light-en-2.png",
+        "src": "./assets/screens/rarify-v2/desktop-light-en-2.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -271,7 +271,7 @@
       "primary": "#22D3EE",
       "secondary": "#34D399"
     },
-    "accent": "#22D3EE",
+    "accent": "#0E7490",
     "surface": "#0D1E23",
     "pageCss": "./pages/rarify/page.css",
     "pageJs": "./pages/rarify/page.js"
@@ -339,7 +339,7 @@
   ],
   "highlights": [
     { "ar": "محرك Rust سريع جداً مع استهلاك ذاكرة منخفض وثابت حتى للملفات الضخمة", "en": "High-speed Rust core with strictly bounded memory even on multi-gigabyte archives" },
-    { "ar": "دعم إنشاء وفك 7z وZIP وTAR.ZST وTAR.GZ وTAR.XZ + فتح وفك RAR/RAR5", "en": "Create & extract 7z, ZIP, TAR.ZST, TAR.GZ & TAR.XZ — plus read & extract RAR/RAR5" },
+    { "ar": "دعم إنشاء وفك 7z، ZIP، TAR.ZST، TAR.GZ، TAR.XZ — مع فتح وفك RAR / RAR5", "en": "Create & extract 7z, ZIP, TAR.ZST, TAR.GZ & TAR.XZ — plus read & extract RAR/RAR5" },
     { "ar": "تشفير AES-256 وحماية ضد Zip-Slip وقنابل الضغط — بالكامل بدون إنترنت", "en": "AES-256 encryption plus Zip-Slip and archive-bomb guards — completely offline" }
   ],
   "quickBenefits": [
@@ -355,7 +355,7 @@
       "icon": "📦",
       "title": { "ar": "أشهر صيغ الأرشيفات", "en": "Popular Archive Formats" },
       "description": {
-        "ar": "إنشاء وفك 7z وZIP وTAR.ZST وTAR.GZ وTAR.XZ وTAR.BZ2، وقراءة واختبار وفك أرشيفات RAR وRAR5.",
+        "ar": "إنشاء وفك 7z، ZIP، TAR.ZST، TAR.GZ، TAR.XZ، TAR.BZ2 — وقراءة واختبار وفك أرشيفات RAR / RAR5.",
         "en": "Create & extract 7z, ZIP, TAR.ZST, TAR.GZ, TAR.XZ & TAR.BZ2, plus inspect, test, and extract RAR/RAR5."
       }
     },
@@ -371,7 +371,7 @@
       "icon": "🛡️",
       "title": { "ar": "حماية أمنية مدمجة", "en": "Built-In Safety Guards" },
       "description": {
-        "ar": "حجب مسارات Zip-Slip الخبيثة وقنابل الضغط والتحقق من CRC32 وSHA-256 وBLAKE2b قبل الاعتماد.",
+        "ar": "حجب مسارات Zip-Slip الخبيثة وقنابل الضغط والتحقق من CRC32، SHA-256، BLAKE2b قبل الاعتماد.",
         "en": "Blocks Zip-Slip path traversal and compression bombs, with CRC32, SHA-256, and BLAKE2b verification."
       }
     }
@@ -418,7 +418,7 @@
       "tag": { "ar": "توافق RAR", "en": "RAR Support" },
       "title": { "ar": "قراءة واختبار وفك RAR / RAR5", "en": "Read, Test & Extract RAR / RAR5" },
       "description": {
-        "ar": "افتح أرشيفات RAR وRAR5 العادية والمقسمة والمحمية بكلمة سر واستخرجها ومعاينتها بأمان مع الالتزام الكامل برخصة UnRAR.",
+        "ar": "افتح أرشيفات RAR / RAR5 العادية والمقسمة والمحمية بكلمة سر واستخرجها ومعاينتها بأمان مع الالتزام الكامل برخصة UnRAR.",
         "en": "Inspect, test, preview, and extract plain, solid, multi-part, and encrypted RAR/RAR5 archives in strict compliance with the UnRAR license."
       }
     },
@@ -427,7 +427,7 @@
       "tag": { "ar": "سلامة الملفات", "en": "Verification" },
       "title": { "ar": "فحص سلامة الأرشيف وحساب البصمات", "en": "Integrity Tests & Checksums" },
       "description": {
-        "ar": "اختبر أي أرشيف قبل فكه للتأكد من خلوه من التلف، واحسب بصمات CRC32 وSHA-256 وBLAKE2b مباشرة داخل التطبيق.",
+        "ar": "اختبر أي أرشيف قبل فكه للتأكد من خلوه من التلف، واحسب بصمات CRC32، SHA-256، BLAKE2b مباشرة داخل التطبيق.",
         "en": "Test archive integrity without writing files to disk, and compute CRC32, SHA-256, and BLAKE2b checksums built in."
       }
     }
@@ -436,7 +436,7 @@
     {
       "question": { "ar": "هل يدعم Rarify إنشاء أو تعديل ملفات RAR؟", "en": "Can Rarify create or modify RAR files?" },
       "answer": {
-        "ar": "لا — التزاماً برخصة UnRAR الرسمية، Rarify يقرأ ويختبر ويعاين ويفك أرشيفات RAR وRAR5 فقط. لإنشاء أرشيف جديد استخدم 7z أو ZIP أو TAR.ZST لأنها أسرع وأقوى وأكثر أماناً.",
+        "ar": "لا — التزاماً برخصة UnRAR الرسمية، Rarify يقرأ ويختبر ويعاين ويفك أرشيفات RAR / RAR5 فقط. لإنشاء أرشيف جديد استخدم 7z، ZIP، TAR.ZST لأنها أسرع وأقوى وأكثر أماناً.",
         "en": "No — in strict compliance with the UnRAR license, Rarify only reads, lists, tests, previews, and extracts RAR/RAR5 archives. For creating new archives, use 7z, ZIP, or TAR.ZST."
       }
     },
