@@ -3,11 +3,74 @@
   "productId": "rarify",
   "updatedAt": "2026-12-25",
   "latestByEdition": {
-    "windows-setup": "rarify-1.0.0-windows-setup",
-    "windows-portable": "rarify-1.0.0-windows-portable",
-    "android-arm64": "rarify-1.0.0-android-arm64"
+    "windows-setup": "rarify-1.1.0-windows-setup",
+    "windows-portable": "rarify-1.1.0-windows-portable",
+    "android-arm64": "rarify-1.1.0-android-arm64"
   },
   "releases": [
+    {
+      "releaseId": "rarify-1.1.0-windows-setup",
+      "productId": "rarify",
+      "tag": "rarify-v1.1.0",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "1.1.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.1.0_Setup.exe",
+      "fileSizeBytes": 12871165,
+      "fileSizeLabel": "12.27 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.0/Rarify_v1.1.0_Setup.exe",
+      "sha256": "6960144e772f3a303e770acf3f147ba3d60abf60ea3b825d2a74cef2ad29d435",
+      "changelog": {
+        "ar": "تحديث Rarify v1.1.0 للكمبيوتر (ويندوز 10/11 — 64-بت — مثبت قياسي): إصلاح تخطيط أزرار نوافذ الضغط والفك على الشاشات الضيقة، إقلاع آمن مع شاشة خطأ تشخيصية بدل التوقف، ومزامنة موحّدة لرقم الإصدار مع نسخة أندرويد (مع تضمين LICENSE-UNRAR.txt وRarifyContextMenu.dll).",
+        "en": "Rarify v1.1.0 for Windows 10/11 (x64 Standard Setup): responsive action-button wrapping in Compress and Extract dialogs, safe bootstrap loading/retry UI, snackbar queue cleanup, and version parity with the Android v1.1.0 release (bundles LICENSE-UNRAR.txt and RarifyContextMenu.dll)."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "rarify-1.1.0-windows-portable",
+      "productId": "rarify",
+      "tag": "rarify-v1.1.0",
+      "platform": "windows",
+      "edition": "windows-portable",
+      "version": "1.1.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.1.0_Portable.zip",
+      "fileSizeBytes": 15055242,
+      "fileSizeLabel": "14.36 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.0/Rarify_v1.1.0_Portable.zip",
+      "sha256": "de35da2120382155c7591da35197f8e315b5154a1b28fd9aff3b8e6b9ea9fb7e",
+      "changelog": {
+        "ar": "النسخة المحمولة من Rarify v1.1.0 للويندوز (بدون تثبيت): تشمل تحسينات الإقلاع الآمن وتخطيط النوافذ الجديدة مع نفس محرك Rust السريع وLICENSE-UNRAR.txt وRarifyContextMenu.dll.",
+        "en": "Portable Rarify v1.1.0 for Windows x64 (zero install): includes safe startup UI and responsive dialog fixes alongside the full Rust engine, LICENSE-UNRAR.txt, and RarifyContextMenu.dll."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "rarify-1.1.0-android-arm64",
+      "productId": "rarify",
+      "tag": "rarify-v1.1.0",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "1.1.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.1.0_Android_arm64.apk",
+      "fileSizeBytes": 24079032,
+      "fileSizeLabel": "22.96 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.0/Rarify_v1.1.0_Android_arm64.apk",
+      "sha256": "237d08ac9e9a0eb0150ce893c2699c58d3ce81f1df781be5e0638eda11436a14",
+      "changelog": {
+        "ar": "تحديث رئيسي لنسخة أندرويد (v1.1.0): إصلاح سبب تجمد الشاشة السوداء/البيضاء عند الفتح عبر الربط الثابت لمكتبة libc++ (صفر رموز C++ مفقودة)، إضافة أيقونة تكيفية كاملة وشاشة Splash لأندرويد 12+ بدون إطار أبيض، إضافة شاشة طلب صلاحية إدارة جميع الملفات، ومكتبة أرشيفات تفحص الهاتف بالكامل بكاش محلي دائم ومزامنة تراكمية سريعة مع تبويبي Archives وFiles (موقَّع بمفتاح تجريبي للتثبيت المباشر).",
+        "en": "Major Android release (v1.1.0): fixes startup splash freeze by statically linking libc++ (0 unresolved C++ symbols), adds proper Adaptive Icon and Android 12+ splash themes (no white frame), adds upfront All Files Access storage permission onboarding, and introduces a full-device Archive Scanner with persistent incremental disk cache and 2-tab Archives / Files navigation (debug-signed for direct sideloading)."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
     {
       "releaseId": "rarify-1.0.0-windows-setup",
       "productId": "rarify",
@@ -26,8 +89,8 @@
         "en": "Initial official release of Rarify v1.0.0 for Windows 10/11 (x64 Standard Setup): high-speed bounded-memory Rust engine, Simple & Dual-Pane Power modes, read/write 7z, ZIP, TAR.ZST, TAR.GZ, TAR.XZ & TAR.BZ2, read/test/extract RAR/RAR5 (UnRAR license compliant), AES-256 encryption with header-privacy guard, and Zip-Slip / archive-bomb defenses."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "rarify-1.0.0-windows-portable",
@@ -47,8 +110,8 @@
         "en": "Portable Rarify v1.0.0 for Windows x64 (zero install): unzip and run rarify.exe straight from any folder or USB drive with the full Rust engine, security guards, and bundled LICENSE-UNRAR.txt."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "rarify-1.0.0-android-arm64",
@@ -68,8 +131,8 @@
         "en": "Rarify v1.0.0 for Android 8.0+ (ARM64, 16 KB page-size aligned): fully offline bounded-memory engine with thumb-friendly UI, compress/extract/test/checksums, RAR/RAR5 read/extract, and AES-256 encryption (debug-signed for direct sideloading)."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     }
   ]
 }

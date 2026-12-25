@@ -119,10 +119,10 @@
         "group": "mobile",
         "theme": "dark",
         "lang": "any",
-        "alt": "Rarify Android Mobile Interface — Dark Theme",
+        "alt": "Rarify Android Archives Library — Dark Theme",
         "caption": {
-          "ar": "نسخة أندرويد (الداكن): تصفح سريع وتحديد متعدد مع شريط إجراءات سفلي للضغط والفك والاختبار",
-          "en": "Android Mobile Interface (Dark): thumb-friendly selection and bottom bar for compress, extract, and test"
+          "ar": "نسخة أندرويد (مكتبة الأرشيفات - الداكن): فحص كامل للهاتف مع كاش محلي دائم ومزامنة سريعة للملفات الجديدة وتصفية حسب الصيغة",
+          "en": "Android Archives Library (Dark): full-device archive scanner with persistent incremental cache, instant search, and format filters"
         }
       },
       {
@@ -131,10 +131,10 @@
         "group": "mobile",
         "theme": "light",
         "lang": "any",
-        "alt": "Rarify Android Mobile Interface — Light Theme",
+        "alt": "Rarify Android Files Browser — Light Theme",
         "caption": {
-          "ar": "نسخة أندرويد (الفاتح): تصميم واضح وسهل لإدارة الملفات المضغوطة مباشرة من هاتفك بدون نت",
-          "en": "Android Mobile Interface (Light): clean offline archive handling right from your phone"
+          "ar": "نسخة أندرويد (متصفح الملفات - الفاتح): وصول سريع للمجلدات مع شريط إجراءات سفلي للضغط والفك والاختبار بدون نت",
+          "en": "Android Files Browser (Light): quick storage shortcuts and thumb-friendly bottom bar for offline archive actions"
         }
       }
     ]
@@ -207,8 +207,8 @@
       "platform": "android",
       "name": { "ar": "للموبايل (أندرويد) — تطبيق الهاتف ARM64", "en": "Android Phone — ARM64 App" },
       "subtitle": {
-        "ar": "تطبيق أندرويد خفيف وسريع يعمل بالكامل على جهازك مع دعم متوافق لصفحات الذاكرة 16 KB.",
-        "en": "Fast, lightweight Android APK aligned for modern 16 KB page-size devices — fully offline."
+        "ar": "تطبيق أندرويد خفيف مع أيقونة تكيفية وإقلاع سريع، وصلاحية تصفح كاملة ومكتبة أرشيفات بكاش محلي دائم يفحص الهاتف ويضيف الجديد فقط.",
+        "en": "Fast offline ARM64 APK (16 KB page-size aligned) with adaptive icon, smooth startup, and cached full-device archive scanner."
       },
       "recommended": true,
       "packageType": "apk",
