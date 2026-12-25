@@ -5,7 +5,7 @@
     "latestByEdition":  {
                             "windows-setup":  "space-browser-3.0.0-windows-setup",
                             "windows-portable":  "space-browser-3.0.0-windows-portable",
-                            "android-arm64":  "space-browser-3.0.1-android-arm64"
+                            "android-arm64":  "space-browser-3.0.2-android-arm64"
                         },
     "knownIssues":  [
 
