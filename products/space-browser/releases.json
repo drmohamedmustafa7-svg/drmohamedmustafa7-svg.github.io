@@ -1,412 +1,435 @@
 {
-  "schemaVersion": "1.0.0",
-  "productId": "space-browser",
-  "updatedAt": "2026-12-25",
-  "latestByEdition": {
-    "windows-setup": "space-browser-3.0.0-windows-setup",
-    "windows-portable": "space-browser-3.0.0-windows-portable",
-    "android-arm64": "space-browser-3.0.1-android-arm64"
-  },
-  "knownIssues": [],
-  "releases": [
-    {
-      "releaseId": "space-browser-3.0.1-android-arm64",
-      "productId": "space-browser",
-      "tag": "space-browser-android-v3.0.1",
-      "platform": "android",
-      "edition": "android-arm64",
-      "version": "3.0.1",
-      "releaseDate": "2026-12-25",
-      "fileName": "Space_Browser_v3.0.1_Android.apk",
-      "fileSizeBytes": 200631101,
-      "fileSizeLabel": "191.34 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-android-v3.0.1/Space_Browser_v3.0.1_Android.apk",
-      "sha256": "906599267da915ea452684e11dc0cee0bd42f4eb2896b6c048f498c7e87057cb",
-      "changelog": {
-        "ar": "الإصدار 3.0.1 للموبايل (للهواتف الحديثة arm64): دمج شريط العنوان وشريط الأدوات في شريط واحد أنيق (قابل للاختيار بالأعلى أو بالأسفل أو شريطين)، إبقاء شريط العنوان ظاهراً دائماً على الصفحة الرئيسية دون اختفاء، وإصلاح استجابة الضغط على شريط بحث Space لفتح الإدخال ولوحة المفاتيح فوراً.",
-        "en": "Space Browser 3.0.1 for Android (Modern Phones arm64): Unified single top/bottom toolbar combining address bar and quick actions (selectable Top, Bottom, or Dual Bars), always-visible omnibox on the Start Page, and fixed Start Page search pill tap to immediately focus the omnibox and open the keyboard."
-      },
-      "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
-    },
-    {
-      "releaseId": "space-browser-3.0.0-android-arm64",
-      "productId": "space-browser",
-      "tag": "space-browser-v3.0",
-      "platform": "android",
-      "edition": "android-arm64",
-      "version": "3.0.0",
-      "releaseDate": "2026-12-24",
-      "fileName": "Space_Browser_v3.0.0_Android.apk",
-      "fileSizeBytes": 200614717,
-      "fileSizeLabel": "191.32 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v3.0/Space_Browser_v3.0.0_Android.apk",
-      "sha256": "794591cb19cec2cfe41b12955ea0bb7d50851c69bee1101a1c9ad8d70d5848b4",
-      "changelog": {
-        "ar": "الإصدار 3.0.0 للموبايل (للهواتف الحديثة arm64): إصلاح جذري لعطل الإغلاق المفاجئ عند الفتح (تجاوز حد 255 معامل لـ AppStringsKt في أندرويد ART)، تحسين شامل للتصميم وإزالة التكرار وتعديل اتجاه أزرار الشريط السفلي، عرض أيقونات المواقع الفعلية في الاختصارات وشريط العنوان والتبويبات والمفضلة والسجل، شريط تبويبات علوي اختياري مثل الكمبيوتر، مدير تنزيلات بـ MediaStore/206، خزنة كلمات المرور، ومزامنة E2EE.",
-        "en": "Space Browser 3.0.0 for Android (Modern Phones arm64): root-cause fix for immediate startup VerifyError crash, redesigned clutter-free Home UI with real website favicons across Speed Dials, Omnibox, Tab Strip, Bookmarks & History, optional desktop-style top tab strip, rebuilt MediaStore/206 downloader, Keystore SpaceVault, and two-way E2EE Sync."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-3.0.0-windows-setup",
-      "productId": "space-browser",
-      "tag": "space-browser-v3.0",
-      "platform": "windows",
-      "edition": "windows-setup",
-      "version": "3.0.0",
-      "releaseDate": "2026-12-24",
-      "fileName": "Space_Browser_v3.0.0_Setup.exe",
-      "fileSizeBytes": 3203746,
-      "fileSizeLabel": "3.06 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v3.0/Space_Browser_v3.0.0_Setup.exe",
-      "sha256": "3725f9d9236507b44537e1241fe28fc121ac79f11135e6b78adb181c018fb50d",
-      "changelog": {
-        "ar": "الإصدار 3.0.0 للكمبيوتر (ويندوز): مدير تنزيلات محصّن ضد الانهيار مع استئناف حقيقي 206 If-Range/ETag وإيقاف مؤقت/استئناف/إعادة محاولة وحفظ السجل الدائم، مجلدات المفضلة مع البحث والاستيراد/التصدير HTML، بحث ومسح السجل حسب الوقت، تكرار واستعادة التبويبات المغلقة، خزنة SpaceVault المشفرة، ومزامنة E2EE ثنائية الاتجاه.",
-        "en": "Space Browser 3.0.0 for Windows PC: rebuilt crash-proof Download Manager with strict 206 If-Range/ETag resume, pause/resume/retry and persistent history, bookmark folders/search/HTML import-export, time-range history clear, tab duplicate/reopen-closed, encrypted SpaceVault, and two-way E2EE Space Sync."
-      },
-      "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
-    },
-    {
-      "releaseId": "space-browser-3.0.0-windows-portable",
-      "productId": "space-browser",
-      "tag": "space-browser-v3.0",
-      "platform": "windows",
-      "edition": "windows-portable",
-      "version": "3.0.0",
-      "releaseDate": "2026-12-24",
-      "fileName": "Space_Browser_v3.0.0_Portable.zip",
-      "fileSizeBytes": 1325063,
-      "fileSizeLabel": "1.26 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v3.0/Space_Browser_v3.0.0_Portable.zip",
-      "sha256": "039ea9159d2336c1f12d0f4fa73eda392ea81113179b9e40c8e95157f4263f5f",
-      "changelog": {
-        "ar": "الإصدار 3.0.0 للكمبيوتر (ويندوز): مدير تنزيلات محصّن ضد الانهيار مع استئناف حقيقي 206 If-Range/ETag وإيقاف مؤقت/استئناف/إعادة محاولة وحفظ السجل الدائم، مجلدات المفضلة مع البحث والاستيراد/التصدير HTML، بحث ومسح السجل حسب الوقت، تكرار واستعادة التبويبات المغلقة، خزنة SpaceVault المشفرة، ومزامنة E2EE ثنائية الاتجاه.",
-        "en": "Space Browser 3.0.0 for Windows PC: rebuilt crash-proof Download Manager with strict 206 If-Range/ETag resume, pause/resume/retry and persistent history, bookmark folders/search/HTML import-export, time-range history clear, tab duplicate/reopen-closed, encrypted SpaceVault, and two-way E2EE Space Sync."
-      },
-      "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
-    },
-    {
-      "releaseId": "space-browser-2.8.1-android-arm64",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.8.1",
-      "platform": "android",
-      "edition": "android-arm64",
-      "version": "2.8.1",
-      "releaseDate": "2026-12-23",
-      "fileName": "Space_Browser_v2.8.1_Android.apk",
-      "fileSizeBytes": 200289029,
-      "fileSizeLabel": "191.01 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8.1/Space_Browser_v2.8.1_Android.apk",
-      "sha256": "6432ab890f601f8f37c20767f4b015274cfef1516cd5d4d3152f39e14d624285",
-      "changelog": {
-        "ar": "الإصدار 2.8.1 (تحديث إصلاح عاجل): إصلاح جذري لمشكلة عدم فتح المواقع والشاشة البيضاء على الأندرويد (تثبيت سطح GeckoView، تفعيل الجلسة، إضافة زر الانتقال السريع وشاشة أخطاء واضحة، وإصلاح اعتراض الروابط)، وضع شريط الأدوات فوق شريط العنوان في وضع الكل بالأعلى على الموبايل، وإصلاح صيغة أيقونة ويندوز (BMP+PNG) وتحديث كاش أيقونة سطح المكتب تلقائياً.",
-        "en": "Space Browser 2.8.1 (Hotfix Release): Root-cause fix for Android mobile page loading & blank screen (persistent GeckoView surface, proper session activation, Go button + Enter key handling, non-hijacking ad-block filter, real onLoadError page), mobile toolbar positioned above the address bar in All-at-Top mode, plus hybrid BMP+PNG Windows ICO format and automatic desktop shortcut icon cache refresh."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.8.1-windows-setup",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.8.1",
-      "platform": "windows",
-      "edition": "windows-setup",
-      "version": "2.8.1",
-      "releaseDate": "2026-12-23",
-      "fileName": "Space_Browser_v2.8.1_Setup.exe",
-      "fileSizeBytes": 3179335,
-      "fileSizeLabel": "3.03 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8.1/Space_Browser_v2.8.1_Setup.exe",
-      "sha256": "6ffeb5cd9d50161018da9b3fd627e6c168dc22848e5c7827f0c3202d70b65d33",
-      "changelog": {
-        "ar": "الإصدار 2.8.1 (تحديث إصلاح عاجل): إصلاح جذري لمشكلة عدم فتح المواقع والشاشة البيضاء على الأندرويد (تثبيت سطح GeckoView، تفعيل الجلسة، إضافة زر الانتقال السريع وشاشة أخطاء واضحة، وإصلاح اعتراض الروابط)، وضع شريط الأدوات فوق شريط العنوان في وضع الكل بالأعلى على الموبايل، وإصلاح صيغة أيقونة ويندوز (BMP+PNG) وتحديث كاش أيقونة سطح المكتب تلقائياً.",
-        "en": "Space Browser 2.8.1 (Hotfix Release): Root-cause fix for Android mobile page loading & blank screen (persistent GeckoView surface, proper session activation, Go button + Enter key handling, non-hijacking ad-block filter, real onLoadError page), mobile toolbar positioned above the address bar in All-at-Top mode, plus hybrid BMP+PNG Windows ICO format and automatic desktop shortcut icon cache refresh."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.8.1-windows-portable",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.8.1",
-      "platform": "windows",
-      "edition": "windows-portable",
-      "version": "2.8.1",
-      "releaseDate": "2026-12-23",
-      "fileName": "Space_Browser_v2.8.1_Portable.zip",
-      "fileSizeBytes": 1283593,
-      "fileSizeLabel": "1.22 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8.1/Space_Browser_v2.8.1_Portable.zip",
-      "sha256": "2002f5b50c3b4141f1241d991c9e576761da3272614dd34cea2673b8d4614fc7",
-      "changelog": {
-        "ar": "الإصدار 2.8.1 (تحديث إصلاح عاجل): إصلاح جذري لمشكلة عدم فتح المواقع والشاشة البيضاء على الأندرويد (تثبيت سطح GeckoView، تفعيل الجلسة، إضافة زر الانتقال السريع وشاشة أخطاء واضحة، وإصلاح اعتراض الروابط)، وضع شريط الأدوات فوق شريط العنوان في وضع الكل بالأعلى على الموبايل، وإصلاح صيغة أيقونة ويندوز (BMP+PNG) وتحديث كاش أيقونة سطح المكتب تلقائياً.",
-        "en": "Space Browser 2.8.1 (Hotfix Release): Root-cause fix for Android mobile page loading & blank screen (persistent GeckoView surface, proper session activation, Go button + Enter key handling, non-hijacking ad-block filter, real onLoadError page), mobile toolbar positioned above the address bar in All-at-Top mode, plus hybrid BMP+PNG Windows ICO format and automatic desktop shortcut icon cache refresh."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.8.0-windows-setup",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.8",
-      "platform": "windows",
-      "edition": "windows-setup",
-      "version": "2.8.0",
-      "releaseDate": "2026-12-23",
-      "fileName": "Space_Browser_v2.8_Setup.exe",
-      "fileSizeBytes": 3160898,
-      "fileSizeLabel": "3.01 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8/Space_Browser_v2.8_Setup.exe",
-      "sha256": "885923a44fa69738da55f8f1e295d21c2cf5a5a462a14d845d63b7d0cf8bdb36",
-      "changelog": {
-        "ar": "أيقونة المجرة الملونة الجديدة (#13)، وضع ليلي ذكي حقيقي لصفحات التصفح، وضع الكل بالأعلى، ومتجر إضافات.",
-        "en": "Multicolor Galaxy icon (#13), Smart Dark mode for web pages, All-at-Top toolbar mode, and extension store."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.8.0-windows-portable",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.8",
-      "platform": "windows",
-      "edition": "windows-portable",
-      "version": "2.8.0",
-      "releaseDate": "2026-12-23",
-      "fileName": "Space_Browser_v2.8_Portable.zip",
-      "fileSizeBytes": 1284674,
-      "fileSizeLabel": "1.23 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8/Space_Browser_v2.8_Portable.zip",
-      "sha256": "a0cf55e2812d3a032e854f11db6fc13422ff020b75f5743da3bdc9f760be9523",
-      "changelog": {
-        "ar": "النسخة المحمولة من Space Browser v2.8.0.",
-        "en": "Portable edition of Space Browser v2.8.0."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.8.0-android-arm64",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.8",
-      "platform": "android",
-      "edition": "android-arm64",
-      "version": "2.8.0",
-      "releaseDate": "2026-12-23",
-      "fileName": "Space_Browser_v2.8_Android.apk",
-      "fileSizeBytes": 200289029,
-      "fileSizeLabel": "191.0 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8/Space_Browser_v2.8_Android.apk",
-      "sha256": "cf6bf670e6bc65c078911bde2c563fd54146f05380ae7d480e52bc638fb023d5",
-      "changelog": {
-        "ar": "نسخة أندرويد من Space Browser v2.8.0.",
-        "en": "Android edition of Space Browser v2.8.0."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.7.0-windows-setup",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.7",
-      "platform": "windows",
-      "edition": "windows-setup",
-      "version": "2.7.0",
-      "releaseDate": "2026-12-22",
-      "fileName": "Space_Browser_v2.7_Setup.exe",
-      "fileSizeBytes": 3360601,
-      "fileSizeLabel": "3.20 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Setup.exe",
-      "sha256": "3b65cb48e0f38c42f9c8afe19a46892ac99ac0b5eda2732f1621bee6a42f6d3d",
-      "changelog": {
-        "ar": "إصلاحات قائمة اليمين وDPI على الكمبيوتر مع تحسينات الأندرويد.",
-        "en": "PC menu/DPI fixes and Android improvements."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.7.0-windows-portable",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.7",
-      "platform": "windows",
-      "edition": "windows-portable",
-      "version": "2.7.0",
-      "releaseDate": "2026-12-22",
-      "fileName": "Space_Browser_v2.7_Portable.zip",
-      "fileSizeBytes": 1423395,
-      "fileSizeLabel": "1.36 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Portable.zip",
-      "sha256": "01f2dae6896e7801712fce96595e7a07647902a237a5a647a210d7d254e4c038",
-      "changelog": {
-        "ar": "النسخة المحمولة من Space Browser v2.7.0.",
-        "en": "Portable edition of Space Browser v2.7.0."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.7.0-android-arm64",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.7",
-      "platform": "android",
-      "edition": "android-arm64",
-      "version": "2.7.0",
-      "releaseDate": "2026-12-22",
-      "fileName": "Space_Browser_v2.7_Android.apk",
-      "fileSizeBytes": 188983622,
-      "fileSizeLabel": "180.2 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Android.apk",
-      "sha256": "6804f6dd5136db0ce3b2dd7d82c0ec56babc519cfa0e39b40d76ba08fb20ee89",
-      "changelog": {
-        "ar": "نسخة أندرويد Space Browser v2.7.0.",
-        "en": "Android edition of Space Browser v2.7.0."
-      },
-      "channel": "stable",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.6.0-windows-setup",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.6",
-      "platform": "windows",
-      "edition": "windows-setup",
-      "version": "2.6.0",
-      "releaseDate": "2026-12-22",
-      "fileName": "Space_Browser_v2.6_Setup.exe",
-      "fileSizeBytes": 3357608,
-      "fileSizeLabel": "3.20 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Setup.exe",
-      "sha256": "59fddb48e5732ee53d929b338e1271aeb23030e40e90738f17b50e02b614e8e7",
-      "changelog": {
-        "ar": "أيقونات حقيقية للإضافات على الكمبيوتر ومحرك GeckoView 136 على الأندرويد.",
-        "en": "Real extension icons on Windows and GeckoView 136 on Android."
-      },
-      "channel": "legacy",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.6.0-windows-portable",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.6",
-      "platform": "windows",
-      "edition": "windows-portable",
-      "version": "2.6.0",
-      "releaseDate": "2026-12-22",
-      "fileName": "Space_Browser_v2.6_Portable.zip",
-      "fileSizeBytes": 1421090,
-      "fileSizeLabel": "1.36 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Portable.zip",
-      "sha256": "cefcc242905ef5e62435fc537d23451903605725ea33302a9c3fb9adf02b174d",
-      "changelog": {
-        "ar": "النسخة المحمولة Space Browser v2.6.0.",
-        "en": "Portable edition of Space Browser v2.6.0."
-      },
-      "channel": "legacy",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.6.0-android-arm64",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.6",
-      "platform": "android",
-      "edition": "android-arm64",
-      "version": "2.6.0",
-      "releaseDate": "2026-12-22",
-      "fileName": "Space_Browser_v2.6_Android.apk",
-      "fileSizeBytes": 188885318,
-      "fileSizeLabel": "180.1 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Android.apk",
-      "sha256": "bd7528d1d656456899dda2fed00e3619e95801997cf11c8a7e36d83cafd5071d",
-      "changelog": {
-        "ar": "نسخة أندرويد Pro Space Browser v2.6.0.",
-        "en": "Android Pro edition of Space Browser v2.6.0."
-      },
-      "channel": "legacy",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.5.0-windows-setup",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.5",
-      "platform": "windows",
-      "edition": "windows-setup",
-      "version": "2.5.0",
-      "releaseDate": "2026-12-22",
-      "fileName": "Space_Browser_v2.5_Setup.exe",
-      "fileSizeBytes": 3352566,
-      "fileSizeLabel": "3.20 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Setup.exe",
-      "sha256": "d839d5613ede8787120bf81c87f2db41f9c84642460822cb172d20623a28dfb9",
-      "changelog": {
-        "ar": "إطلاق درع Space Shield v2 بحجب الإعلانات والمتتبعات العربية والعالمية.",
-        "en": "Introduced Space Shield v2 blocking Arabic & global ads/trackers."
-      },
-      "channel": "legacy",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.5.0-windows-portable",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.5",
-      "platform": "windows",
-      "edition": "windows-portable",
-      "version": "2.5.0",
-      "releaseDate": "2026-12-22",
-      "fileName": "Space_Browser_v2.5_Portable.zip",
-      "fileSizeBytes": 1412392,
-      "fileSizeLabel": "1.35 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Portable.zip",
-      "sha256": "3da166f6f66a576a2be1539c614a8453ea65c6e625875e258759ce1eb8fc8f08",
-      "changelog": {
-        "ar": "النسخة المحمولة Space Browser v2.5.0.",
-        "en": "Portable edition of Space Browser v2.5.0."
-      },
-      "channel": "legacy",
-      "status": "archived",
-      "isLatestForEdition": false
-    },
-    {
-      "releaseId": "space-browser-2.5.0-android-arm64",
-      "productId": "space-browser",
-      "tag": "space-browser-v2.5",
-      "platform": "android",
-      "edition": "android-arm64",
-      "version": "2.5.0",
-      "releaseDate": "2026-12-22",
-      "fileName": "Space_Browser_v2.5_Android.apk",
-      "fileSizeBytes": 10734166,
-      "fileSizeLabel": "10.24 MB",
-      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Android.apk",
-      "sha256": "a118c529d93e1745a225e14ba786f8a93307c1c36d6dfc8cf7ad297ab9924f7a",
-      "changelog": {
-        "ar": "نسخة أندرويد Space Browser v2.5.0.",
-        "en": "Android edition of Space Browser v2.5.0."
-      },
-      "channel": "legacy",
-      "status": "archived",
-      "isLatestForEdition": false
-    }
-  ]
+    "schemaVersion":  "1.0.0",
+    "productId":  "space-browser",
+    "updatedAt":  "2026-12-25",
+    "latestByEdition":  {
+                            "windows-setup":  "space-browser-3.0.0-windows-setup",
+                            "windows-portable":  "space-browser-3.0.0-windows-portable",
+                            "android-arm64":  "space-browser-3.0.1-android-arm64"
+                        },
+    "knownIssues":  [
+
+                    ],
+    "releases":  [
+                     {
+                         "releaseId":  "space-browser-3.0.2-android-arm64",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-android-v3.0.2",
+                         "platform":  "android",
+                         "edition":  "android-arm64",
+                         "version":  "3.0.2",
+                         "releaseDate":  "2026-12-25",
+                         "fileName":  "Space_Browser_v3.0.2_Android.apk",
+                         "fileSizeBytes":  200647613,
+                         "fileSizeLabel":  "191.35 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-android-v3.0.2/Space_Browser_v3.0.2_Android.apk",
+                         "sha256":  "db710286292c397ecc128241d152a4849b5ecb5d318debe4c0db4c7edc176a3c",
+                         "changelog":  {
+                                           "ar":  "الإصدار 3.0.2 للموبايل (للهواتف الحديثة arm64): تحويل صندوق البحث داخل الصفحة الرئيسية إلى حقل كتابة مباشر ومستقل باقتراحات فورية وزر بحث ومسح (بدلاً من تحويل التركيز لشريط العنوان)، وإضافة خدمة تحديثات خلفية قابلة للاستئناف (SpaceUpdateService) عبر HTTP Range مع إشعار نظام مباشر (إيقاف مؤقت / استئناف / إلغاء) وفحص SHA-256 دون إعادة التحميل من الصفر.",
+                                           "en":  "Space Browser 3.0.2 for Android (Modern Phones arm64): Real inline Start Page search box with instant suggestions, clear, and submit buttons (no longer redirects focus to the top address bar), plus a resumable foreground update service (SpaceUpdateService) with HTTP Range resume, live notification controls (Pause / Resume / Cancel), and SHA-256 verification."
+                                       },
+                         "channel":  "stable",
+                         "status":  "current",
+                         "isLatestForEdition":  true
+                     },
+                     {
+                         "releaseId":  "space-browser-3.0.1-android-arm64",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-android-v3.0.1",
+                         "platform":  "android",
+                         "edition":  "android-arm64",
+                         "version":  "3.0.1",
+                         "releaseDate":  "2026-12-25",
+                         "fileName":  "Space_Browser_v3.0.1_Android.apk",
+                         "fileSizeBytes":  200631101,
+                         "fileSizeLabel":  "191.34 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-android-v3.0.1/Space_Browser_v3.0.1_Android.apk",
+                         "sha256":  "906599267da915ea452684e11dc0cee0bd42f4eb2896b6c048f498c7e87057cb",
+                         "changelog":  {
+                                           "ar":  "الإصدار 3.0.1 للموبايل (للهواتف الحديثة arm64): دمج شريط العنوان وشريط الأدوات في شريط واحد أنيق (قابل للاختيار بالأعلى أو بالأسفل أو شريطين)، إبقاء شريط العنوان ظاهراً دائماً على الصفحة الرئيسية دون اختفاء، وإصلاح استجابة الضغط على شريط بحث Space لفتح الإدخال ولوحة المفاتيح فوراً.",
+                                           "en":  "Space Browser 3.0.1 for Android (Modern Phones arm64): Unified single top/bottom toolbar combining address bar and quick actions (selectable Top, Bottom, or Dual Bars), always-visible omnibox on the Start Page, and fixed Start Page search pill tap to immediately focus the omnibox and open the keyboard."
+                                       },
+                         "channel":  "stable",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-3.0.0-android-arm64",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v3.0",
+                         "platform":  "android",
+                         "edition":  "android-arm64",
+                         "version":  "3.0.0",
+                         "releaseDate":  "2026-12-24",
+                         "fileName":  "Space_Browser_v3.0.0_Android.apk",
+                         "fileSizeBytes":  200614717,
+                         "fileSizeLabel":  "191.32 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v3.0/Space_Browser_v3.0.0_Android.apk",
+                         "sha256":  "794591cb19cec2cfe41b12955ea0bb7d50851c69bee1101a1c9ad8d70d5848b4",
+                         "changelog":  {
+                                           "ar":  "الإصدار 3.0.0 للموبايل (للهواتف الحديثة arm64): إصلاح جذري لعطل الإغلاق المفاجئ عند الفتح (تجاوز حد 255 معامل لـ AppStringsKt في أندرويد ART)، تحسين شامل للتصميم وإزالة التكرار وتعديل اتجاه أزرار الشريط السفلي، عرض أيقونات المواقع الفعلية في الاختصارات وشريط العنوان والتبويبات والمفضلة والسجل، شريط تبويبات علوي اختياري مثل الكمبيوتر، مدير تنزيلات بـ MediaStore/206، خزنة كلمات المرور، ومزامنة E2EE.",
+                                           "en":  "Space Browser 3.0.0 for Android (Modern Phones arm64): root-cause fix for immediate startup VerifyError crash, redesigned clutter-free Home UI with real website favicons across Speed Dials, Omnibox, Tab Strip, Bookmarks \u0026 History, optional desktop-style top tab strip, rebuilt MediaStore/206 downloader, Keystore SpaceVault, and two-way E2EE Sync."
+                                       },
+                         "channel":  "stable",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-3.0.0-windows-setup",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v3.0",
+                         "platform":  "windows",
+                         "edition":  "windows-setup",
+                         "version":  "3.0.0",
+                         "releaseDate":  "2026-12-24",
+                         "fileName":  "Space_Browser_v3.0.0_Setup.exe",
+                         "fileSizeBytes":  3203746,
+                         "fileSizeLabel":  "3.06 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v3.0/Space_Browser_v3.0.0_Setup.exe",
+                         "sha256":  "3725f9d9236507b44537e1241fe28fc121ac79f11135e6b78adb181c018fb50d",
+                         "changelog":  {
+                                           "ar":  "الإصدار 3.0.0 للكمبيوتر (ويندوز): مدير تنزيلات محصّن ضد الانهيار مع استئناف حقيقي 206 If-Range/ETag وإيقاف مؤقت/استئناف/إعادة محاولة وحفظ السجل الدائم، مجلدات المفضلة مع البحث والاستيراد/التصدير HTML، بحث ومسح السجل حسب الوقت، تكرار واستعادة التبويبات المغلقة، خزنة SpaceVault المشفرة، ومزامنة E2EE ثنائية الاتجاه.",
+                                           "en":  "Space Browser 3.0.0 for Windows PC: rebuilt crash-proof Download Manager with strict 206 If-Range/ETag resume, pause/resume/retry and persistent history, bookmark folders/search/HTML import-export, time-range history clear, tab duplicate/reopen-closed, encrypted SpaceVault, and two-way E2EE Space Sync."
+                                       },
+                         "channel":  "stable",
+                         "status":  "current",
+                         "isLatestForEdition":  true
+                     },
+                     {
+                         "releaseId":  "space-browser-3.0.0-windows-portable",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v3.0",
+                         "platform":  "windows",
+                         "edition":  "windows-portable",
+                         "version":  "3.0.0",
+                         "releaseDate":  "2026-12-24",
+                         "fileName":  "Space_Browser_v3.0.0_Portable.zip",
+                         "fileSizeBytes":  1325063,
+                         "fileSizeLabel":  "1.26 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v3.0/Space_Browser_v3.0.0_Portable.zip",
+                         "sha256":  "039ea9159d2336c1f12d0f4fa73eda392ea81113179b9e40c8e95157f4263f5f",
+                         "changelog":  {
+                                           "ar":  "الإصدار 3.0.0 للكمبيوتر (ويندوز): مدير تنزيلات محصّن ضد الانهيار مع استئناف حقيقي 206 If-Range/ETag وإيقاف مؤقت/استئناف/إعادة محاولة وحفظ السجل الدائم، مجلدات المفضلة مع البحث والاستيراد/التصدير HTML، بحث ومسح السجل حسب الوقت، تكرار واستعادة التبويبات المغلقة، خزنة SpaceVault المشفرة، ومزامنة E2EE ثنائية الاتجاه.",
+                                           "en":  "Space Browser 3.0.0 for Windows PC: rebuilt crash-proof Download Manager with strict 206 If-Range/ETag resume, pause/resume/retry and persistent history, bookmark folders/search/HTML import-export, time-range history clear, tab duplicate/reopen-closed, encrypted SpaceVault, and two-way E2EE Space Sync."
+                                       },
+                         "channel":  "stable",
+                         "status":  "current",
+                         "isLatestForEdition":  true
+                     },
+                     {
+                         "releaseId":  "space-browser-2.8.1-android-arm64",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.8.1",
+                         "platform":  "android",
+                         "edition":  "android-arm64",
+                         "version":  "2.8.1",
+                         "releaseDate":  "2026-12-23",
+                         "fileName":  "Space_Browser_v2.8.1_Android.apk",
+                         "fileSizeBytes":  200289029,
+                         "fileSizeLabel":  "191.01 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8.1/Space_Browser_v2.8.1_Android.apk",
+                         "sha256":  "6432ab890f601f8f37c20767f4b015274cfef1516cd5d4d3152f39e14d624285",
+                         "changelog":  {
+                                           "ar":  "الإصدار 2.8.1 (تحديث إصلاح عاجل): إصلاح جذري لمشكلة عدم فتح المواقع والشاشة البيضاء على الأندرويد (تثبيت سطح GeckoView، تفعيل الجلسة، إضافة زر الانتقال السريع وشاشة أخطاء واضحة، وإصلاح اعتراض الروابط)، وضع شريط الأدوات فوق شريط العنوان في وضع الكل بالأعلى على الموبايل، وإصلاح صيغة أيقونة ويندوز (BMP+PNG) وتحديث كاش أيقونة سطح المكتب تلقائياً.",
+                                           "en":  "Space Browser 2.8.1 (Hotfix Release): Root-cause fix for Android mobile page loading \u0026 blank screen (persistent GeckoView surface, proper session activation, Go button + Enter key handling, non-hijacking ad-block filter, real onLoadError page), mobile toolbar positioned above the address bar in All-at-Top mode, plus hybrid BMP+PNG Windows ICO format and automatic desktop shortcut icon cache refresh."
+                                       },
+                         "channel":  "stable",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.8.1-windows-setup",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.8.1",
+                         "platform":  "windows",
+                         "edition":  "windows-setup",
+                         "version":  "2.8.1",
+                         "releaseDate":  "2026-12-23",
+                         "fileName":  "Space_Browser_v2.8.1_Setup.exe",
+                         "fileSizeBytes":  3179335,
+                         "fileSizeLabel":  "3.03 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8.1/Space_Browser_v2.8.1_Setup.exe",
+                         "sha256":  "6ffeb5cd9d50161018da9b3fd627e6c168dc22848e5c7827f0c3202d70b65d33",
+                         "changelog":  {
+                                           "ar":  "الإصدار 2.8.1 (تحديث إصلاح عاجل): إصلاح جذري لمشكلة عدم فتح المواقع والشاشة البيضاء على الأندرويد (تثبيت سطح GeckoView، تفعيل الجلسة، إضافة زر الانتقال السريع وشاشة أخطاء واضحة، وإصلاح اعتراض الروابط)، وضع شريط الأدوات فوق شريط العنوان في وضع الكل بالأعلى على الموبايل، وإصلاح صيغة أيقونة ويندوز (BMP+PNG) وتحديث كاش أيقونة سطح المكتب تلقائياً.",
+                                           "en":  "Space Browser 2.8.1 (Hotfix Release): Root-cause fix for Android mobile page loading \u0026 blank screen (persistent GeckoView surface, proper session activation, Go button + Enter key handling, non-hijacking ad-block filter, real onLoadError page), mobile toolbar positioned above the address bar in All-at-Top mode, plus hybrid BMP+PNG Windows ICO format and automatic desktop shortcut icon cache refresh."
+                                       },
+                         "channel":  "stable",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.8.1-windows-portable",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.8.1",
+                         "platform":  "windows",
+                         "edition":  "windows-portable",
+                         "version":  "2.8.1",
+                         "releaseDate":  "2026-12-23",
+                         "fileName":  "Space_Browser_v2.8.1_Portable.zip",
+                         "fileSizeBytes":  1283593,
+                         "fileSizeLabel":  "1.22 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8.1/Space_Browser_v2.8.1_Portable.zip",
+                         "sha256":  "2002f5b50c3b4141f1241d991c9e576761da3272614dd34cea2673b8d4614fc7",
+                         "changelog":  {
+                                           "ar":  "الإصدار 2.8.1 (تحديث إصلاح عاجل): إصلاح جذري لمشكلة عدم فتح المواقع والشاشة البيضاء على الأندرويد (تثبيت سطح GeckoView، تفعيل الجلسة، إضافة زر الانتقال السريع وشاشة أخطاء واضحة، وإصلاح اعتراض الروابط)، وضع شريط الأدوات فوق شريط العنوان في وضع الكل بالأعلى على الموبايل، وإصلاح صيغة أيقونة ويندوز (BMP+PNG) وتحديث كاش أيقونة سطح المكتب تلقائياً.",
+                                           "en":  "Space Browser 2.8.1 (Hotfix Release): Root-cause fix for Android mobile page loading \u0026 blank screen (persistent GeckoView surface, proper session activation, Go button + Enter key handling, non-hijacking ad-block filter, real onLoadError page), mobile toolbar positioned above the address bar in All-at-Top mode, plus hybrid BMP+PNG Windows ICO format and automatic desktop shortcut icon cache refresh."
+                                       },
+                         "channel":  "stable",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.8.0-windows-setup",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.8",
+                         "platform":  "windows",
+                         "edition":  "windows-setup",
+                         "version":  "2.8.0",
+                         "releaseDate":  "2026-12-23",
+                         "fileName":  "Space_Browser_v2.8_Setup.exe",
+                         "fileSizeBytes":  3160898,
+                         "fileSizeLabel":  "3.01 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8/Space_Browser_v2.8_Setup.exe",
+                         "sha256":  "885923a44fa69738da55f8f1e295d21c2cf5a5a462a14d845d63b7d0cf8bdb36",
+                         "changelog":  {
+                                           "ar":  "أيقونة المجرة الملونة الجديدة (#13)، وضع ليلي ذكي حقيقي لصفحات التصفح، وضع الكل بالأعلى، ومتجر إضافات.",
+                                           "en":  "Multicolor Galaxy icon (#13), Smart Dark mode for web pages, All-at-Top toolbar mode, and extension store."
+                                       },
+                         "channel":  "stable",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.8.0-windows-portable",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.8",
+                         "platform":  "windows",
+                         "edition":  "windows-portable",
+                         "version":  "2.8.0",
+                         "releaseDate":  "2026-12-23",
+                         "fileName":  "Space_Browser_v2.8_Portable.zip",
+                         "fileSizeBytes":  1284674,
+                         "fileSizeLabel":  "1.23 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8/Space_Browser_v2.8_Portable.zip",
+                         "sha256":  "a0cf55e2812d3a032e854f11db6fc13422ff020b75f5743da3bdc9f760be9523",
+                         "changelog":  {
+                                           "ar":  "النسخة المحمولة من Space Browser v2.8.0.",
+                                           "en":  "Portable edition of Space Browser v2.8.0."
+                                       },
+                         "channel":  "stable",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.8.0-android-arm64",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.8",
+                         "platform":  "android",
+                         "edition":  "android-arm64",
+                         "version":  "2.8.0",
+                         "releaseDate":  "2026-12-23",
+                         "fileName":  "Space_Browser_v2.8_Android.apk",
+                         "fileSizeBytes":  200289029,
+                         "fileSizeLabel":  "191.0 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.8/Space_Browser_v2.8_Android.apk",
+                         "sha256":  "cf6bf670e6bc65c078911bde2c563fd54146f05380ae7d480e52bc638fb023d5",
+                         "changelog":  {
+                                           "ar":  "نسخة أندرويد من Space Browser v2.8.0.",
+                                           "en":  "Android edition of Space Browser v2.8.0."
+                                       },
+                         "channel":  "stable",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.7.0-windows-setup",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.7",
+                         "platform":  "windows",
+                         "edition":  "windows-setup",
+                         "version":  "2.7.0",
+                         "releaseDate":  "2026-12-22",
+                         "fileName":  "Space_Browser_v2.7_Setup.exe",
+                         "fileSizeBytes":  3360601,
+                         "fileSizeLabel":  "3.20 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Setup.exe",
+                         "sha256":  "3b65cb48e0f38c42f9c8afe19a46892ac99ac0b5eda2732f1621bee6a42f6d3d",
+                         "changelog":  {
+                                           "ar":  "إصلاحات قائمة اليمين وDPI على الكمبيوتر مع تحسينات الأندرويد.",
+                                           "en":  "PC menu/DPI fixes and Android improvements."
+                                       },
+                         "channel":  "stable",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.7.0-windows-portable",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.7",
+                         "platform":  "windows",
+                         "edition":  "windows-portable",
+                         "version":  "2.7.0",
+                         "releaseDate":  "2026-12-22",
+                         "fileName":  "Space_Browser_v2.7_Portable.zip",
+                         "fileSizeBytes":  1423395,
+                         "fileSizeLabel":  "1.36 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Portable.zip",
+                         "sha256":  "01f2dae6896e7801712fce96595e7a07647902a237a5a647a210d7d254e4c038",
+                         "changelog":  {
+                                           "ar":  "النسخة المحمولة من Space Browser v2.7.0.",
+                                           "en":  "Portable edition of Space Browser v2.7.0."
+                                       },
+                         "channel":  "stable",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.7.0-android-arm64",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.7",
+                         "platform":  "android",
+                         "edition":  "android-arm64",
+                         "version":  "2.7.0",
+                         "releaseDate":  "2026-12-22",
+                         "fileName":  "Space_Browser_v2.7_Android.apk",
+                         "fileSizeBytes":  188983622,
+                         "fileSizeLabel":  "180.2 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.7/Space_Browser_v2.7_Android.apk",
+                         "sha256":  "6804f6dd5136db0ce3b2dd7d82c0ec56babc519cfa0e39b40d76ba08fb20ee89",
+                         "changelog":  {
+                                           "ar":  "نسخة أندرويد Space Browser v2.7.0.",
+                                           "en":  "Android edition of Space Browser v2.7.0."
+                                       },
+                         "channel":  "stable",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.6.0-windows-setup",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.6",
+                         "platform":  "windows",
+                         "edition":  "windows-setup",
+                         "version":  "2.6.0",
+                         "releaseDate":  "2026-12-22",
+                         "fileName":  "Space_Browser_v2.6_Setup.exe",
+                         "fileSizeBytes":  3357608,
+                         "fileSizeLabel":  "3.20 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Setup.exe",
+                         "sha256":  "59fddb48e5732ee53d929b338e1271aeb23030e40e90738f17b50e02b614e8e7",
+                         "changelog":  {
+                                           "ar":  "أيقونات حقيقية للإضافات على الكمبيوتر ومحرك GeckoView 136 على الأندرويد.",
+                                           "en":  "Real extension icons on Windows and GeckoView 136 on Android."
+                                       },
+                         "channel":  "legacy",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.6.0-windows-portable",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.6",
+                         "platform":  "windows",
+                         "edition":  "windows-portable",
+                         "version":  "2.6.0",
+                         "releaseDate":  "2026-12-22",
+                         "fileName":  "Space_Browser_v2.6_Portable.zip",
+                         "fileSizeBytes":  1421090,
+                         "fileSizeLabel":  "1.36 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Portable.zip",
+                         "sha256":  "cefcc242905ef5e62435fc537d23451903605725ea33302a9c3fb9adf02b174d",
+                         "changelog":  {
+                                           "ar":  "النسخة المحمولة Space Browser v2.6.0.",
+                                           "en":  "Portable edition of Space Browser v2.6.0."
+                                       },
+                         "channel":  "legacy",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.6.0-android-arm64",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.6",
+                         "platform":  "android",
+                         "edition":  "android-arm64",
+                         "version":  "2.6.0",
+                         "releaseDate":  "2026-12-22",
+                         "fileName":  "Space_Browser_v2.6_Android.apk",
+                         "fileSizeBytes":  188885318,
+                         "fileSizeLabel":  "180.1 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.6/Space_Browser_v2.6_Android.apk",
+                         "sha256":  "bd7528d1d656456899dda2fed00e3619e95801997cf11c8a7e36d83cafd5071d",
+                         "changelog":  {
+                                           "ar":  "نسخة أندرويد Pro Space Browser v2.6.0.",
+                                           "en":  "Android Pro edition of Space Browser v2.6.0."
+                                       },
+                         "channel":  "legacy",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.5.0-windows-setup",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.5",
+                         "platform":  "windows",
+                         "edition":  "windows-setup",
+                         "version":  "2.5.0",
+                         "releaseDate":  "2026-12-22",
+                         "fileName":  "Space_Browser_v2.5_Setup.exe",
+                         "fileSizeBytes":  3352566,
+                         "fileSizeLabel":  "3.20 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Setup.exe",
+                         "sha256":  "d839d5613ede8787120bf81c87f2db41f9c84642460822cb172d20623a28dfb9",
+                         "changelog":  {
+                                           "ar":  "إطلاق درع Space Shield v2 بحجب الإعلانات والمتتبعات العربية والعالمية.",
+                                           "en":  "Introduced Space Shield v2 blocking Arabic \u0026 global ads/trackers."
+                                       },
+                         "channel":  "legacy",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.5.0-windows-portable",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.5",
+                         "platform":  "windows",
+                         "edition":  "windows-portable",
+                         "version":  "2.5.0",
+                         "releaseDate":  "2026-12-22",
+                         "fileName":  "Space_Browser_v2.5_Portable.zip",
+                         "fileSizeBytes":  1412392,
+                         "fileSizeLabel":  "1.35 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Portable.zip",
+                         "sha256":  "3da166f6f66a576a2be1539c614a8453ea65c6e625875e258759ce1eb8fc8f08",
+                         "changelog":  {
+                                           "ar":  "النسخة المحمولة Space Browser v2.5.0.",
+                                           "en":  "Portable edition of Space Browser v2.5.0."
+                                       },
+                         "channel":  "legacy",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     },
+                     {
+                         "releaseId":  "space-browser-2.5.0-android-arm64",
+                         "productId":  "space-browser",
+                         "tag":  "space-browser-v2.5",
+                         "platform":  "android",
+                         "edition":  "android-arm64",
+                         "version":  "2.5.0",
+                         "releaseDate":  "2026-12-22",
+                         "fileName":  "Space_Browser_v2.5_Android.apk",
+                         "fileSizeBytes":  10734166,
+                         "fileSizeLabel":  "10.24 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v2.5/Space_Browser_v2.5_Android.apk",
+                         "sha256":  "a118c529d93e1745a225e14ba786f8a93307c1c36d6dfc8cf7ad297ab9924f7a",
+                         "changelog":  {
+                                           "ar":  "نسخة أندرويد Space Browser v2.5.0.",
+                                           "en":  "Android edition of Space Browser v2.5.0."
+                                       },
+                         "channel":  "legacy",
+                         "status":  "archived",
+                         "isLatestForEdition":  false
+                     }
+                 ]
 }
