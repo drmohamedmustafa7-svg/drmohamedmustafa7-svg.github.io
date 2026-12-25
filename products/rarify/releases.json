@@ -3,11 +3,74 @@
   "productId": "rarify",
   "updatedAt": "2026-12-25",
   "latestByEdition": {
-    "windows-setup": "rarify-1.1.2-windows-setup",
-    "windows-portable": "rarify-1.1.2-windows-portable",
-    "android-arm64": "rarify-1.1.2-android-arm64"
+    "windows-setup": "rarify-1.1.3-windows-setup",
+    "windows-portable": "rarify-1.1.3-windows-portable",
+    "android-arm64": "rarify-1.1.3-android-arm64"
   },
   "releases": [
+    {
+      "releaseId": "rarify-1.1.3-windows-setup",
+      "productId": "rarify",
+      "tag": "rarify-v1.1.3",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "1.1.3",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.1.3_Setup.exe",
+      "fileSizeBytes": 13049198,
+      "fileSizeLabel": "12.44 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.3/Rarify_v1.1.3_Setup.exe",
+      "sha256": "5047276c062ff8ec9891f9e710c2e3555bf75c09f3e37f630ea965e926cce17d",
+      "changelog": {
+        "ar": "تحديث Rarify v1.1.3 للكمبيوتر (ويندوز — مثبت قياسي): أيقونة ثلاثية الأبعاد جديدة عالية التباين (أبيض وأحمر وأخضر وأزرق بالأمام مع المشبك المعدني والأسهم السماوية المضيئة) بملف .ico شفاف حقيقي بـ 7 مقاسات (16–256px)، مع تحديث إجباري فوري للأيقونة فوق أي إصدار قديم (كسر كاش ويندوز via rarify_icon_v113.ico، تحديث اختصارات سطح المكتب وStart Menu وشريط المهام تلقائياً، إزالة أي مفاتيح HKCU قديمة عند التثبيت كـ Admin، وتفريغ كاش Explorer بصمت بـ SHChangeNotify وie4uinit.exe).",
+        "en": "Rarify v1.1.3 for Windows x64 (Standard Setup): new high-contrast multicolor 3D icon (White, Red, Green & Blue-front folders with titanium clamp & cyan arrows) packaged as a true transparent 7-size Windows .ico (16–256px), plus guaranteed icon replacement on upgrades over older versions (cache-busting rarify_icon_v113.ico, automatic Desktop/Start Menu/Pinned Taskbar shortcut updates, stale HKCU shadow-key cleanup on Admin install, force-closing running old binaries, native WNDCLASSEX/WM_SETICON big & small icons, and silent SHChangeNotify + ie4uinit.exe cache flush)."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "rarify-1.1.3-windows-portable",
+      "productId": "rarify",
+      "tag": "rarify-v1.1.3",
+      "platform": "windows",
+      "edition": "windows-portable",
+      "version": "1.1.3",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.1.3_Portable.zip",
+      "fileSizeBytes": 15366078,
+      "fileSizeLabel": "14.65 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.3/Rarify_v1.1.3_Portable.zip",
+      "sha256": "8e17bc3ebe422a8b0d7efc5b12524131aed0e3d433cb04c50a4b15005cee265c",
+      "changelog": {
+        "ar": "النسخة المحمولة من Rarify v1.1.3 للويندوز (بدون تثبيت): تشمل الأيقونة الجديدة ثلاثية الأبعاد عالية التباين (7 مقاسات شفافة 16–256px)، ملف rarify_icon_v113.ico مرفق مع مزامنة تلقائية صامتة لمفاتيح HKCU وتنبيه ويندوز عند التشغيل لتحديث الأيقونة فوراً فوق أي نسخة محمولة قديمة.",
+        "en": "Portable Rarify v1.1.3 for Windows x64 (zero install): includes the new high-contrast multicolor 3D icon (7-size transparent .ico), bundled rarify_icon_v113.ico, native crisp Win32 titlebar/taskbar icons, and automatic silent HKCU icon registration refresh on startup when upgrading over older portable copies."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "rarify-1.1.3-android-arm64",
+      "productId": "rarify",
+      "tag": "rarify-v1.1.3",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "1.1.3",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.1.3_Android_arm64.apk",
+      "fileSizeBytes": 24347032,
+      "fileSizeLabel": "23.22 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.3/Rarify_v1.1.3_Android_arm64.apk",
+      "sha256": "7bae6335e0de4a0997c01cb2c663830a5eebc55fed9cdba381ab67e50d95963b",
+      "changelog": {
+        "ar": "تحديث Rarify v1.1.3 للموبايل (أندرويد 8.0+ / ARM64): الأيقونة الجديدة ثلاثية الأبعاد عالية التباين (أبيض وأحمر وأخضر وأزرق بالأمام) بتصميم Adaptive كامل بخلفية كحلية بدون أي إطار أبيض أو قص على الواجهات الدائرية والمربعة، مع الحفاظ على محاذاة 16 KB ودعم العربية والإنجليزية والوضع الداكن/الفاتح تلقائياً.",
+        "en": "Rarify v1.1.3 for Android 8.0+ (ARM64, 16 KB page-size aligned): ships the new high-contrast multicolor 3D icon (White, Red, Green & Blue-front folders) with full-bleed deep navy adaptive background (zero white ring, safe-zone calibrated for circular and squircle launchers). Debug-signed for direct sideloading."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
     {
       "releaseId": "rarify-1.1.2-windows-setup",
       "productId": "rarify",
@@ -26,8 +89,8 @@
         "en": "Rarify v1.1.2 for Windows x64 (Standard Setup): follows OS theme (Dark/Light) and OS language (Arabic/English) by default with persistent preferences, simplified clutter-free UI, visible tappable v1.1.2 badge opening About, unified Settings dialog (theme, language, alerts, Windows integration & About), and RTL alignment polish."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "rarify-1.1.2-windows-portable",
@@ -47,8 +110,8 @@
         "en": "Portable Rarify v1.1.2 for Windows x64 (zero install): includes OS-following theme & AR/EN localization with persistent settings, simplified UI, visible v1.1.2 badge, unified Settings & About, and HKCU Explorer integration without admin rights."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "rarify-1.1.2-android-arm64",
@@ -68,8 +131,8 @@
         "en": "Rarify v1.1.2 for Android 8.0+ (ARM64, 16 KB page-size aligned): brings the Settings gear, tappable v1.1.2 badge, and About dialog to mobile, follows OS theme & language (Arabic/English) by default with persistent overrides, simplifies the Archives bar to a single Quick Sync button, and polishes Arabic RTL alignment. Debug-signed for direct sideloading."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "rarify-1.1.1-windows-setup",
