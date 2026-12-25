@@ -3,11 +3,74 @@
   "productId": "rarify",
   "updatedAt": "2026-12-25",
   "latestByEdition": {
-    "windows-setup": "rarify-1.1.1-windows-setup",
-    "windows-portable": "rarify-1.1.1-windows-portable",
-    "android-arm64": "rarify-1.1.1-android-arm64"
+    "windows-setup": "rarify-1.1.2-windows-setup",
+    "windows-portable": "rarify-1.1.2-windows-portable",
+    "android-arm64": "rarify-1.1.2-android-arm64"
   },
   "releases": [
+    {
+      "releaseId": "rarify-1.1.2-windows-setup",
+      "productId": "rarify",
+      "tag": "rarify-v1.1.2",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "1.1.2",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.1.2_Setup.exe",
+      "fileSizeBytes": 13068915,
+      "fileSizeLabel": "12.46 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.2/Rarify_v1.1.2_Setup.exe",
+      "sha256": "7dd61af75392d96edd5d37710f64d6c655a7faa7ee9c6db0b003fbc2808e3527",
+      "changelog": {
+        "ar": "تحديث Rarify v1.1.2 للكمبيوتر (ويندوز — مثبت قياسي): يتبع مظهر النظام (داكن/فاتح) ولغة النظام (عربي/إنجليزي) تلقائياً مع حفظ اختياراتك، واجهة أنظف وأبسط بدون معلومات فنية مزعجة، إظهار رقم الإصدار v1.1.2 بشكل واضح قابل للضغط لفتح نافذة حول التطبيق، نافذة إعدادات موحدة تشمل المظهر واللغة وتكامل ويندوز، وإصلاح ترتيب أحجام الملفات في الوضع العربي.",
+        "en": "Rarify v1.1.2 for Windows x64 (Standard Setup): follows OS theme (Dark/Light) and OS language (Arabic/English) by default with persistent preferences, simplified clutter-free UI, visible tappable v1.1.2 badge opening About, unified Settings dialog (theme, language, alerts, Windows integration & About), and RTL alignment polish."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "rarify-1.1.2-windows-portable",
+      "productId": "rarify",
+      "tag": "rarify-v1.1.2",
+      "platform": "windows",
+      "edition": "windows-portable",
+      "version": "1.1.2",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.1.2_Portable.zip",
+      "fileSizeBytes": 15347844,
+      "fileSizeLabel": "14.64 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.2/Rarify_v1.1.2_Portable.zip",
+      "sha256": "e0bdbf50270d28a01fda8ed790116614c0d45df5ce42b3b7ef08afb54bcb2c27",
+      "changelog": {
+        "ar": "النسخة المحمولة من Rarify v1.1.2 للويندوز (بدون تثبيت): تشمل الوضع واللغة التلقائيين حسب النظام (عربي/إنجليزي، داكن/فاتح)، واجهة مبسطة، نافذة إعدادات وحول موحدة مع شارة الإصدار v1.1.2، مع كامل مزايا قائمة الكليك اليمين وربط الصيغ بدون صلاحيات Admin.",
+        "en": "Portable Rarify v1.1.2 for Windows x64 (zero install): includes OS-following theme & AR/EN localization with persistent settings, simplified UI, visible v1.1.2 badge, unified Settings & About, and HKCU Explorer integration without admin rights."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "rarify-1.1.2-android-arm64",
+      "productId": "rarify",
+      "tag": "rarify-v1.1.2",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "1.1.2",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.1.2_Android_arm64.apk",
+      "fileSizeBytes": 24538612,
+      "fileSizeLabel": "23.40 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.2/Rarify_v1.1.2_Android_arm64.apk",
+      "sha256": "3776c695de63f806f15e8728ef3e7caf7b0bcfa35dc27d7cff4121d0b2f48886",
+      "changelog": {
+        "ar": "تحديث Rarify v1.1.2 للموبايل (أندرويد 8.0+ / ARM64): إضافة زر الإعدادات وشارة الإصدار v1.1.2 وحول التطبيق على الموبايل أيضاً، دعم المظهر واللغة تلقائياً حسب النظام (عربي/إنجليزي، داكن/فاتح) مع حفظ الاختيار، واجهة أنظف وأسهل مع زر تحديث سريع واحد، وإصلاح ترتيب الأسماء والأحجام في اللغة العربية.",
+        "en": "Rarify v1.1.2 for Android 8.0+ (ARM64, 16 KB page-size aligned): brings the Settings gear, tappable v1.1.2 badge, and About dialog to mobile, follows OS theme & language (Arabic/English) by default with persistent overrides, simplifies the Archives bar to a single Quick Sync button, and polishes Arabic RTL alignment. Debug-signed for direct sideloading."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
     {
       "releaseId": "rarify-1.1.1-windows-setup",
       "productId": "rarify",
@@ -26,8 +89,8 @@
         "en": "Major Windows update (Rarify v1.1.1 Standard Setup): WinRAR-style functional menu bar (File, Commands, Tools, Options, Help) & big-icon toolbar with drive jumper and in-app right-click context menu, Explorer cascading right-click menu & 12-extension default archive associations (Setup + in-app Settings), click-through License Agreement page removed (LICENSE-UNRAR.txt remains bundled), compact centered DPI-safe window (960x600 clamped to work area), and completion sound + taskbar flash + banner."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "rarify-1.1.1-windows-portable",
@@ -47,8 +110,8 @@
         "en": "Portable Rarify v1.1.1 for Windows x64 (zero install): includes the new WinRAR-style menus & toolbar, compact centered DPI-safe window, completion sound/flash alerts, and in-app HKCU Settings to register Explorer right-click menu & archive associations without admin rights."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "rarify-1.1.1-android-arm64",
@@ -68,8 +131,8 @@
         "en": "Rarify v1.1.1 for Android 8.0+ (ARM64, 16 KB page-size aligned): step-by-step Back navigation (closes modals -> exits archive subfolders/archive -> walks back to previous folder -> main Archives screen -> double-back to exit), high-priority completion notifications (with Android 13+ permission request), QueueSheet & bottom-tab overflow fixes, plus all v1.1.0 fixes (static libc++, adaptive icon, cached full-device scanner). Debug-signed for direct sideloading."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "rarify-1.1.0-windows-setup",

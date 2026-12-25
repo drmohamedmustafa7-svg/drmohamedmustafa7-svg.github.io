@@ -223,25 +223,32 @@ async function boot() {
             </div>
           </div>
           <div class="rf-gallery-grid">
-            ${visibleShots.map((s, idx) => `
-              <button type="button" class="rf-shot-btn ${s.group === "mobile" ? "rf-mobile-stage" : ""}" data-shot-idx="${idx}">
-                ${s.group === "mobile"
+            ${visibleShots.map((s, idx) => {
+              const isPromo = s.group === "mobile" || s.src.includes("-promo-");
+              const devLabel = s.group === "mobile"
+                ? (isAr ? "📱 أندرويد" : "📱 Android")
+                : (isAr ? "🖥️ ويندوز" : "🖥️ Windows");
+              const themeLabel = s.theme === "light" ? (isAr ? "فاتح" : "Light") : (isAr ? "داكن" : "Dark");
+              return `
+              <button type="button" class="rf-shot-btn ${isPromo ? "rf-mobile-stage" : ""}" data-shot-idx="${idx}">
+                ${isPromo
                   ? renderMobilePromoFrame({
                       src: s.src,
                       alt: s.alt,
-                      badge: `📱 Android · ${s.theme === "light" ? "Light" : "Dark"}`,
+                      badge: `${devLabel} · ${themeLabel}`,
                       aspectClass: "rf-stage-aspect",
                     })
                   : renderDeviceFrame({
-                      title: `Rarify · ${s.theme === "light" ? "Light" : "Dark"}`,
-                      badge: "Windows",
+                      title: `Rarify · ${themeLabel}`,
+                      badge: isAr ? "ويندوز" : "Windows",
                       src: s.src,
                       alt: s.alt,
                       aspectClass: "rf-stage-aspect",
                     })}
                 <span class="rf-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
               </button>
-            `).join("")}
+            `;
+            }).join("")}
           </div>
         </section>
 

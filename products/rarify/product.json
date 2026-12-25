@@ -24,6 +24,7 @@
   "badges": [
     { "ar": "بدون إنترنت", "en": "Works Offline" },
     { "ar": "ويندوز وأندرويد", "en": "Windows & Android" },
+    { "ar": "عربي وإنجليزي", "en": "Arabic & English" },
     { "ar": "تشفير AES-256", "en": "AES-256 Encryption" }
   ],
   "assets": {
@@ -37,44 +38,68 @@
     "heroImageMatrix": {
       "dark": {
         "ar": "./assets/screens/rarify-desktop-dark-1.png",
-        "en": "./assets/screens/rarify-desktop-dark-1.png"
+        "en": "./assets/screens/rarify-desktop-dark-en-1.png"
       },
       "light": {
         "ar": "./assets/screens/rarify-desktop-light-1.png",
-        "en": "./assets/screens/rarify-desktop-light-1.png"
+        "en": "./assets/screens/rarify-desktop-light-en-1.png"
       }
     },
     "mobileHeroMatrix": {
       "dark": {
-        "ar": "./assets/screens/rarify-mobile-dark.png",
-        "en": "./assets/screens/rarify-mobile-dark.png"
+        "ar": "./assets/screens/rarify-mobile-promo-dark-ar.png",
+        "en": "./assets/screens/rarify-mobile-promo-dark-en.png"
       },
       "light": {
-        "ar": "./assets/screens/rarify-mobile-light.png",
-        "en": "./assets/screens/rarify-mobile-light.png"
+        "ar": "./assets/screens/rarify-mobile-promo-light-ar.png",
+        "en": "./assets/screens/rarify-mobile-promo-light-en.png"
       }
     },
     "mobileScreenMatrix": {
       "dark": {
-        "ar": "./assets/screens/rarify-mobile-dark.png",
-        "en": "./assets/screens/rarify-mobile-dark.png"
+        "ar": "./assets/screens/rarify-mobile-screen-dark-ar.png",
+        "en": "./assets/screens/rarify-mobile-screen-dark-en.png"
       },
       "light": {
-        "ar": "./assets/screens/rarify-mobile-light.png",
-        "en": "./assets/screens/rarify-mobile-light.png"
+        "ar": "./assets/screens/rarify-mobile-screen-light-ar.png",
+        "en": "./assets/screens/rarify-mobile-screen-light-en.png"
       }
     },
     "screenshots": [
+      {
+        "src": "./assets/screens/rarify-desktop-promo-dark-ar.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "Rarify Windows PC Promo — Arabic Dark Mode",
+        "caption": {
+          "ar": "نسخة الكمبيوتر بالعربية (الداكن): تكامل كامل مع الكليك اليمين ووضع مزدوج سريع بدون إنترنت",
+          "en": "Windows PC edition (Arabic Dark): Explorer right-click integration and fast dual-pane browser offline"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-mobile-promo-dark-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "Rarify Android Promo — Arabic Dark Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالعربية (الداكن): فحص ذكي للهاتف بكاش محلي وفك وضغط سريع بدون إنترنت",
+          "en": "Android mobile edition (Arabic Dark): smart cached phone scanner and offline archive tools"
+        }
+      },
       {
         "src": "./assets/screens/rarify-desktop-dark-1.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
-        "lang": "any",
-        "alt": "Rarify Dual-Pane Power Mode — Dark Theme",
+        "lang": "ar",
+        "alt": "Rarify Dual-Pane Workspace — Arabic Dark Mode",
         "caption": {
-          "ar": "وضع Power المزدوج (الداكن): تصفح مجلدين جنباً إلى جنب مع شريط أدوات سريع وإدارة طابور العمليات",
-          "en": "Dual-Pane Power Mode (Dark): browse two folders side by side with quick actions and live job queue"
+          "ar": "واجهة الكمبيوتر المزدوجة بالعربية (الداكن): قوائم وأزرار واضحة وسهلة الاستخدام مع عرض الإصدار والإعدادات",
+          "en": "Arabic dual-pane workspace (Dark): clean WinRAR-style menus, visible version badge, and unified Settings"
         }
       },
       {
@@ -82,11 +107,35 @@
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
-        "lang": "any",
-        "alt": "Rarify Compress Dialog & Privacy Guard — Dark Theme",
+        "lang": "ar",
+        "alt": "Rarify Compress Dialog & Privacy Guard — Arabic Dark Mode",
         "caption": {
-          "ar": "نافذة الضغط (الداكن): اختيار الصيغة ومستوى الضغط وتنبيه الخصوصية للتبديل إلى 7z مع تشفير الأسماء",
-          "en": "Compress Dialog (Dark): format & preset controls with smart privacy guard and 1-click switch to encrypted-header 7z"
+          "ar": "نافذة الضغط بالعربية (الداكن): تشفير AES-256 وتنبيه ذكي للتحويل إلى 7Z لإخفاء أسماء الملفات",
+          "en": "Arabic compress dialog (Dark): AES-256 encryption with 1-click switch to header-encrypted 7Z"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-desktop-promo-light-ar.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "ar",
+        "alt": "Rarify Windows PC Promo — Arabic Light Mode",
+        "caption": {
+          "ar": "نسخة الكمبيوتر بالعربية (الفاتح): واجهة هادئة تتبع لغة ومظهر ويندوز تلقائياً",
+          "en": "Windows PC edition (Arabic Light): clean workspace that automatically matches Windows theme and language"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-mobile-promo-light-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "ar",
+        "alt": "Rarify Android Promo — Arabic Light Mode",
+        "caption": {
+          "ar": "نسخة الموبايل بالعربية (الفاتح): تصميم بسيط وخفيف بدون إعلانات ويتبع مظهر جهازك تلقائياً",
+          "en": "Android mobile edition (Arabic Light): clean, ad-free archive app following your phone theme"
         }
       },
       {
@@ -94,11 +143,11 @@
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
-        "lang": "any",
-        "alt": "Rarify Dual-Pane Power Mode — Light Theme",
+        "lang": "ar",
+        "alt": "Rarify Dual-Pane Workspace — Arabic Light Mode",
         "caption": {
-          "ar": "وضع Power المزدوج (الفاتح): واجهة هادئة ومريحة للعين مع تحكم كامل في الضغط والفك والاختبار",
-          "en": "Dual-Pane Power Mode (Light): crisp, calm workspace built for fast everyday archive management"
+          "ar": "واجهة الكمبيوتر المزدوجة بالعربية (الفاتح): مريحة للعين وسريعة لإدارة ملفاتك المضغوطة",
+          "en": "Arabic dual-pane workspace (Light): crisp, calm everyday archive browser"
         }
       },
       {
@@ -106,35 +155,107 @@
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
-        "lang": "any",
-        "alt": "Rarify Compress Dialog & Privacy Guard — Light Theme",
+        "lang": "ar",
+        "alt": "Rarify Compress Dialog & Privacy Guard — Arabic Light Mode",
         "caption": {
-          "ar": "نافذة الضغط (الفاتح): خيارات متقدمة لتقسيم الأرشيفات والكتل الصلبة ووضع الذاكرة المنخفضة",
-          "en": "Compress Dialog (Light): clean options for splitting volumes, solid blocks, and low-RAM mobile profiles"
+          "ar": "نافذة الضغط بالعربية (الفاتح): خيارات بسيطة مع قسم متقدم للتقسيم ووضع توفير الذاكرة",
+          "en": "Arabic compress dialog (Light): simple presets plus expandable split-volume and low-memory options"
         }
       },
       {
-        "src": "./assets/screens/rarify-mobile-dark.png",
+        "src": "./assets/screens/rarify-desktop-promo-dark-en.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "en",
+        "alt": "Rarify Windows PC Promo — English Dark Mode",
+        "caption": {
+          "ar": "نسخة الكمبيوتر بالإنجليزية (الداكن): تكامل كامل مع ويندوز وتشفير AES-256 بدون إنترنت",
+          "en": "Windows PC edition (English Dark): Explorer right-click menu, dual-pane browser, and offline AES-256"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-mobile-promo-dark-en.png",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
-        "lang": "any",
-        "alt": "Rarify Android Archives Library — Dark Theme",
+        "lang": "en",
+        "alt": "Rarify Android Promo — English Dark Mode",
         "caption": {
-          "ar": "نسخة أندرويد (مكتبة الأرشيفات - الداكن): فحص كامل للهاتف مع كاش محلي دائم ومزامنة سريعة للملفات الجديدة وتصفية حسب الصيغة",
-          "en": "Android Archives Library (Dark): full-device archive scanner with persistent incremental cache, instant search, and format filters"
+          "ar": "نسخة الموبايل بالإنجليزية (الداكن): كل أرشيفات هاتفك في مكان واحد مع كاش ذكي",
+          "en": "Android mobile edition (English Dark): smart cached phone scanner right in your pocket"
         }
       },
       {
-        "src": "./assets/screens/rarify-mobile-light.png",
+        "src": "./assets/screens/rarify-desktop-dark-en-1.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "en",
+        "alt": "Rarify Dual-Pane Workspace — English Dark Mode",
+        "caption": {
+          "ar": "واجهة الكمبيوتر المزدوجة بالإنجليزية (الداكن): شريط أوامر سريع وتبديل سلس بين الوضع البسيط والمزدوج",
+          "en": "English dual-pane workspace (Dark): fast toolbar, visible v1.1.2 badge, and unified Settings"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-desktop-dark-en-2.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "en",
+        "alt": "Rarify Compress Dialog & Privacy Guard — English Dark Mode",
+        "caption": {
+          "ar": "نافذة الضغط بالإنجليزية (الداكن): تنبيه خصوصية ذكي للتحويل إلى 7Z بضغطة واحدة",
+          "en": "English compress dialog (Dark): smart privacy guard with 1-click switch to header-encrypted 7Z"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-desktop-promo-light-en.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "en",
+        "alt": "Rarify Windows PC Promo — English Light Mode",
+        "caption": {
+          "ar": "نسخة الكمبيوتر بالإنجليزية (الفاتح): أداء سريع وواجهة نظيفة تتكيف مع مظهر ولغة النظام",
+          "en": "Windows PC edition (English Light): modern archive power that adapts to your system theme and language"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-mobile-promo-light-en.png",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
-        "lang": "any",
-        "alt": "Rarify Android Files Browser — Light Theme",
+        "lang": "en",
+        "alt": "Rarify Android Promo — English Light Mode",
         "caption": {
-          "ar": "نسخة أندرويد (متصفح الملفات - الفاتح): وصول سريع للمجلدات مع شريط إجراءات سفلي للضغط والفك والاختبار بدون نت",
-          "en": "Android Files Browser (Light): quick storage shortcuts and thumb-friendly bottom bar for offline archive actions"
+          "ar": "نسخة الموبايل بالإنجليزية (الفاتح): سريعة وبسيطة وبدون إعلانات لجميع ملفاتك المضغوطة",
+          "en": "Android mobile edition (English Light): clean, fast, zero-ads archive control anywhere"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-desktop-light-en-1.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "en",
+        "alt": "Rarify Dual-Pane Workspace — English Light Mode",
+        "caption": {
+          "ar": "واجهة الكمبيوتر المزدوجة بالإنجليزية (الفاتح): تصميم واضح وسهل للعمل اليومي",
+          "en": "English dual-pane workspace (Light): crisp daylight layout built for effortless archive management"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-desktop-light-en-2.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "en",
+        "alt": "Rarify Compress Dialog & Privacy Guard — English Light Mode",
+        "caption": {
+          "ar": "نافذة الضغط بالإنجليزية (الفاتح): إعدادات واضحة للتشفير والتقسيم وتوفير الذاكرة",
+          "en": "English compress dialog (Light): straightforward presets with clean expandable options"
         }
       }
     ]
