@@ -1,0 +1,53 @@
+{
+  "schemaVersion": "1.0.0",
+  "productId": "islamic-life",
+  "updatedAt": "2026-12-25",
+  "latestByEdition": {
+    "android-arm64": "islamic-life-1.1.0-android-arm64",
+    "android-universal": "islamic-life-1.1.0-android-universal"
+  },
+  "releases": [
+    {
+      "releaseId": "islamic-life-1.1.0-android-arm64",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v1.1.0",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "1.1.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "islamic_app-v1.1.0-arm64-v8a-release.apk",
+      "fileSizeBytes": 31586680,
+      "fileSizeLabel": "30.12 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.1.0/islamic_app-v1.1.0-arm64-v8a-release.apk",
+      "sha256": "15ad40b3a3447a5079ab8efa1abe5cac5cf402155360e847bdb3ea75653036c3",
+      "changelog": {
+        "ar": "تحديث Islamic Life v1.1.0 للأندرويد (arm64-v8a — موصى به لأغلب الهواتف الحديثة): إضافة المصحف المصري الشمرلي (522 صفحة بترقيم مطابق للطباعة المطبوعة وإطار عنابي/ذهبي) والمصحف السعودي (المدينة النبوية 604 صفحة بإطار زمردي/ذهبي)، 27 إذاعة قرآن للدول العربية والإسلامية (مصر والسعودية وغيرها)، 14 قناة إسلامية مباشرة (10 بث HLS داخل التطبيق + 4 YouTube Live رسمية) مع مستورد قوائم StarPlayer M3U، وتكامل موقع MP3Quran الكامل (302 قارئ ومصحف، 205 إذاعة، 307 تفسير صوتي، 100 تدبر، 22 ترجمة صوتية، و278 قراءة بمزامنة توقيت الآيات).",
+        "en": "Islamic Life v1.1.0 for Android (arm64-v8a — recommended for modern phones): adds framed Egyptian Shamarly (522pp exact printed numbering) & Saudi Madinah (604pp) Mushafs over verbatim Tanzil CC BY 3.0, 27 Arab/Islamic country Quran radios (incl. Egypt & Saudi Arabia), 14 free-to-air Islamic Live TV channels (10 in-app ExoPlayer HLS + 4 official YouTube Live) with StarPlayer M3U importer, and full MP3Quran v3/v4 catalog (302 reciters & moshafs, 205 radios, 307 audio Tafsir episodes, 100 Tadabor clips, 22 spoken translations, and 278 timing-synced recitations)."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "islamic-life-1.1.0-android-universal",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v1.1.0",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "1.1.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "islamic_app-v1.1.0-universal-release.apk",
+      "fileSizeBytes": 79991820,
+      "fileSizeLabel": "76.29 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.1.0/islamic_app-v1.1.0-universal-release.apk",
+      "sha256": "8bd8cb1131ba84cffeba532f0a2182fe351ea10b1294547ce41230ac6ee1ee13",
+      "changelog": {
+        "ar": "النسخة الشاملة Islamic Life v1.1.0 للأندرويد (Universal APK تدعم جميع المعالجات arm64-v8a وarmeabi-v7a وx86_64): تضم كامل مزايا المصحف السعودي والشمرلي المصري، إذاعات الدول العربية والإسلامية، القنوات الإسلامية المباشرة مع مستورد M3U، وتكامل MP3Quran الكامل.",
+        "en": "Universal Android APK for Islamic Life v1.1.0 (all architectures: arm64-v8a, armeabi-v7a, x86_64): includes Saudi Madinah & Egyptian Shamarly Mushafs, Arab/Islamic country Quran radios, Live Islamic TV with M3U importer, and full MP3Quran library."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    }
+  ]
+}

@@ -1,0 +1,261 @@
+import {
+  initShell,
+  getLang,
+  onLangChange,
+  onThemeChange,
+  platformIcon,
+  bindCopyButtons,
+  renderVerifyDetails,
+  renderRelatedProductsHtml,
+} from "../../shared/shell.js";
+import {
+  loadProductBundle,
+  loadActiveEcosystemBundles,
+  t,
+  escapeHtml,
+  getLatestReleasesByPlatform,
+} from "../../shared/data-loader.js";
+
+const PRODUCT_ID = "islamic-life";
+
+async function boot() {
+  const root = document.getElementById("islamic-life-root");
+  let bundle, eco;
+  try {
+    await initShell({ activeProductId: PRODUCT_ID });
+    [bundle, eco] = await Promise.all([
+      loadProductBundle(PRODUCT_ID),
+      loadActiveEcosystemBundles(),
+    ]);
+  } catch (err) {
+    console.error(err);
+    root.innerHTML = `<div class="container"><div class="shell-state-box">Failed to load Islamic Life data.</div></div>`;
+    return;
+  }
+
+  const { product, releases } = bundle;
+
+  function render() {
+    const lang = getLang();
+    const isAr = lang === "ar";
+    document.title = `${isAr ? "حياة المسلم (Islamic Life)" : product.name} — ${t(product.tagline, lang)} | DMM`;
+
+    const groups = getLatestReleasesByPlatform(product, releases);
+    const primaryItem = groups
+      .flatMap((g) => g.items)
+      .find((i) => i.edition.recommended && i.release);
+    const latestVer = primaryItem?.release?.version || "1.1.0";
+    const benefits = product.quickBenefits || [];
+    const features = product.features || [];
+    const steps = product.guideSteps || [];
+    const faqs = product.faqs || [];
+    const supportLinks = product.supportLinks || [];
+
+    root.innerHTML = `
+      <div class="container">
+        <nav class="il-breadcrumb" aria-label="Breadcrumb">
+          <a href="./index.html">${isAr ? "الرئيسية" : "Home"}</a>
+          <span>/</span>
+          <span>${isAr ? "حياة المسلم (Islamic Life)" : escapeHtml(product.name)}</span>
+        </nav>
+
+        <section class="il-hero">
+          <div class="il-hero-grid">
+            <div>
+              <div class="il-identity">
+                <img class="il-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
+                <div>
+                  <span class="il-kicker">${escapeHtml(t(product.category, lang))}</span>
+                  <h1>${isAr ? "حياة المسلم" : escapeHtml(product.name)}</h1>
+                </div>
+              </div>
+              <p class="il-lead">${escapeHtml(t(product.longDescription, lang))}</p>
+              <div class="il-badges">
+                ${(product.badges || [])
+                  .map(
+                    (b, idx) =>
+                      `<span class="il-badge ${idx === 1 ? "is-gold" : ""}">${escapeHtml(t(b, lang))}</span>`
+                  )
+                  .join("")}
+              </div>
+              <div class="il-cta-row">
+                <a class="il-btn il-btn-primary" href="#downloads">
+                  ${platformIcon("android")} ${isAr ? "تحميل للأندرويد" : "Download for Android"} (v${escapeHtml(latestVer)})
+                </a>
+                <a class="il-btn il-btn-outline" href="#features">
+                  ${isAr ? "استكشاف المزايا" : "Explore Features"}
+                </a>
+              </div>
+            </div>
+
+            <div class="il-emblem-card">
+              <img class="il-emblem-icon" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)}" />
+              <div class="il-emblem-meta">
+                <span class="il-emblem-ver">v${escapeHtml(latestVer)} · Android API 24–36</span>
+                <span>${isAr ? "صفر مكتبات libmpv أصلية" : "Zero libmpv native libraries"}</span>
+                <span>${isAr ? "القرآن الكريم من Tanzil CC BY 3.0" : "Quran text from Tanzil CC BY 3.0"}</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        ${
+          benefits.length
+            ? `
+          <section class="il-section">
+            <div class="il-benefits-grid">
+              ${benefits
+                .map(
+                  (b) => `
+                <article class="il-benefit-card">
+                  <span class="il-benefit-icon">${escapeHtml(b.icon)}</span>
+                  <h3>${escapeHtml(t(b.title, lang))}</h3>
+                  <p>${escapeHtml(t(b.description, lang))}</p>
+                </article>
+              `
+                )
+                .join("")}
+            </div>
+          </section>`
+            : ""
+        }
+
+        <section class="il-section" id="downloads">
+          <div class="il-section-head">
+            <h2>${isAr ? "التحميل الرسمي للأندرويد" : "Official Android Downloads"}</h2>
+            <p>${isAr ? "اختر النسخة المناسبة لمعالج هاتفك مع روابط تحقق SHA-256." : "Pick the package matching your phone CPU architecture with verified SHA-256 checksums."}</p>
+          </div>
+          <div class="il-downloads-grid">
+            ${groups
+              .flatMap((g) => g.items.map((item) => ({ platform: g.platform, ...item })))
+              .map(({ platform, edition, release }) => {
+                if (!release) return "";
+                const rec = Boolean(edition.recommended);
+                return `
+                  <article class="il-download-card ${rec ? "is-recommended" : ""}">
+                    <div class="il-dl-top">
+                      <h3>${platformIcon(platform.id)} ${escapeHtml(t(edition.name, lang))}</h3>
+                      ${edition.badge ? `<span class="il-badge is-gold">${escapeHtml(t(edition.badge, lang))}</span>` : ""}
+                    </div>
+                    <p>${escapeHtml(t(edition.subtitle, lang))}</p>
+                    <div class="il-dl-meta">
+                      <span>v${escapeHtml(release.version)}</span>
+                      <span>${escapeHtml(release.fileSizeLabel)}</span>
+                      <span>${escapeHtml(release.releaseDate)}</span>
+                    </div>
+                    <a class="il-btn ${rec ? "il-btn-gold" : "il-btn-primary"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer" style="width:100%;">
+                      ${isAr ? "تحميل الآن" : "Download APK"} — ${escapeHtml(release.fileSizeLabel)}
+                    </a>
+                    ${renderVerifyDetails(release.sha256, lang, {
+                      fileName: release.fileName,
+                      releaseDate: release.releaseDate,
+                    })}
+                  </article>
+                `;
+              })
+              .join("")}
+          </div>
+          <div class="il-notice-box">
+            <strong>${isAr ? "ملاحظة حول نسخة Windows ولقطات الشاشة:" : "Windows & Screenshots Note:"}</strong>
+            ${
+              isAr
+                ? "معمارية التطبيق جاهزة لـ Windows 10/11، وبناء المثبّت المكتبي مؤجل حالياً لحين تثبيت Visual Studio 2022 C++ Build Tools. سيتم إضافة لقطات شاشة حقيقية من الهاتف بعد استكمال التجربة الميدانية."
+                : "The codebase is architected for Windows 10/11, pending Visual Studio 2022 C++ Build Tools. Real device screenshots will be added following physical phone testing."
+            }
+          </div>
+          ${
+            supportLinks.length
+              ? `
+            <div class="il-cta-row" style="margin-top:16px;">
+              ${supportLinks
+                .map(
+                  (lk) =>
+                    `<a class="il-btn il-btn-outline" href="${escapeHtml(lk.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t(lk.label, lang))}</a>`
+                )
+                .join("")}
+            </div>`
+              : ""
+          }
+        </section>
+
+        <section class="il-section" id="features">
+          <div class="il-section-head">
+            <h2>${isAr ? "المزايا الأساسية" : "Core Features"}</h2>
+            <p>${isAr ? "منظومة إسلامية شاملة تجمع التلاوة، البث المباشر، العبادات اليومية، وأدوات الحفظ والنسخ الاحتياطي." : "A comprehensive Islamic suite spanning Quran reading, live broadcasts, daily worship, memorization, and backups."}</p>
+          </div>
+          <div class="il-features-grid">
+            ${features
+              .map(
+                (f) => `
+              <article class="il-feature-card">
+                ${f.tag ? `<span class="il-feature-tag">${escapeHtml(t(f.tag, lang))}</span>` : ""}
+                <div><span class="il-feature-icon">${escapeHtml(f.icon || "✨")}</span></div>
+                <h3>${escapeHtml(t(f.title, lang))}</h3>
+                <p>${escapeHtml(t(f.description, lang))}</p>
+              </article>
+            `
+              )
+              .join("")}
+          </div>
+        </section>
+
+        ${
+          steps.length
+            ? `
+          <section class="il-section">
+            <div class="il-section-head">
+              <h2>${isAr ? "طريقة التثبيت والتحقق" : "Installation & Verification"}</h2>
+            </div>
+            <div class="il-steps-grid">
+              ${steps
+                .map(
+                  (st, idx) => `
+                <article class="il-step-card">
+                  <span class="il-step-num">${idx + 1}</span>
+                  <h3>${escapeHtml(t(st.title, lang))}</h3>
+                  <p>${escapeHtml(t(st.description, lang))}</p>
+                </article>
+              `
+                )
+                .join("")}
+            </div>
+          </section>`
+            : ""
+        }
+
+        ${
+          faqs.length
+            ? `
+          <section class="il-section">
+            <div class="il-section-head">
+              <h2>${isAr ? "أسئلة شائعة" : "Frequently Asked Questions"}</h2>
+            </div>
+            <div class="il-faq-list">
+              ${faqs
+                .map(
+                  (q) => `
+                <details class="il-faq-item">
+                  <summary>${escapeHtml(t(q.question, lang))}</summary>
+                  <p>${escapeHtml(t(q.answer, lang))}</p>
+                </details>
+              `
+                )
+                .join("")}
+            </div>
+          </section>`
+            : ""
+        }
+
+        ${renderRelatedProductsHtml(eco, PRODUCT_ID, lang)}
+      </div>
+    `;
+
+    bindCopyButtons(root);
+  }
+
+  render();
+  onLangChange(render);
+  onThemeChange(render);
+}
+
+boot();

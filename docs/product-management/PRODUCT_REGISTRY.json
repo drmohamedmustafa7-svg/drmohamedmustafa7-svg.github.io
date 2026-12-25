@@ -128,6 +128,27 @@
         "agentsTemplate": "./templates/repos/rarify/AGENTS.md",
         "notes": "Private source repository drmohamedmustafa7-svg/rarify connected to the DMM ecosystem; public Windows x64 and Android ARM64 releases are distributed through the portal."
       }
+    },
+    {
+      "id": "islamic-life",
+      "name": "Islamic Life",
+      "navLabel": { "ar": "حياة المسلم", "en": "Islamic Life" },
+      "status": "active",
+      "route": "./islamic-life.html",
+      "legacyRoutes": [],
+      "dataDir": "./products/islamic-life",
+      "productFile": "./products/islamic-life/product.json",
+      "releasesFile": "./products/islamic-life/releases.json",
+      "pageModuleDir": "./pages/islamic-life",
+      "order": 6,
+      "legacyUpdateManifests": ["./updates/islamic-life.json"],
+      "repository": {
+        "url": null,
+        "name": null,
+        "integrationStatus": "local-only",
+        "agentsTemplate": "./templates/repos/islamic-life/AGENTS.md",
+        "notes": "Android v1.1.0+4 built from local workspace d:\\islamic_app; Windows desktop build pending Visual Studio 2022 C++ Build Tools (OD-010)."
+      }
     }
   ]
 }

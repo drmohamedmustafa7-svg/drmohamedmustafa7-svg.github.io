@@ -1,0 +1,310 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "islamic-life",
+  "name": "Islamic Life",
+  "status": "active",
+  "route": "./islamic-life.html",
+  "legacyRoutes": [],
+  "tagline": {
+    "ar": "المصحف السعودي والمصري الشمرلي، إذاعات القرآن، القنوات الإسلامية المباشرة، وMP3Quran الكامل بدون حساب إجباري",
+    "en": "Saudi Madinah & Egyptian Shamarly Mushafs, Arab Quran Radios, Live Islamic TV & Full MP3Quran — Offline-First"
+  },
+  "shortDescription": {
+    "ar": "منظومة إسلامية متكاملة للأندرويد: مصحف المدينة (604 صفحة) والشمرلي المصري (522 صفحة)، 27 إذاعة قرآن للدول العربية والإسلامية، قنوات بث مباشر HLS، وتكامل كامل مع MP3Quran بدون إنترنت أو تسجيل حساب.",
+    "en": "All-in-one Android Islamic companion: Madinah (604pp) & Egyptian Shamarly (522pp) Mushafs, Arab/Islamic country Quran radios, live HLS Islamic TV, and full MP3Quran library — offline-first with no mandatory account."
+  },
+  "longDescription": {
+    "ar": "تطبيق حياة المسلم (Islamic Life) صُمم ليعمل كمنظومة إسلامية يومية متكاملة بنهج Offline-first ودون تسجيل حساب إجباري. يجمع بين المصحف السعودي (المدينة النبوية — 604 صفحة) والمصحف المصري (الشمرلي — 522 صفحة بترقيم مطابق للطبعة المطبوعة) على النص العثماني الموثّق Tanzil CC BY 3.0، ومكتبة MP3Quran الكاملة (302 قارئ ومصحف، 205 إذاعة، 307 حلقة تفسير صوتي، 100 مقطع تدبر، و22 ترجمة صوتية)، إلى جانب إذاعات القرآن الرسمية للدول العربية والإسلامية، والقنوات الإسلامية المباشرة (HLS وYouTube Live الرسمي) مع مستورد قوائم M3U، ومواقيت الصلاة والقبلة والتقويم الهجري والأذكار الموثّقة والختمات ومكتبة PDF والنسخ الاحتياطي المشفّر بـ SHA-256.",
+    "en": "Islamic Life is built as a complete, offline-first daily Islamic ecosystem with no mandatory account. It unites the Saudi Madinah Mushaf (604 pages) and Egyptian Shamarly Mushaf (522 pages matching printed pagination) rendered verbatim from Tanzil CC BY 3.0, the full MP3Quran.net v3/v4 catalog (302 reciters & moshafs, 205 radios, 307 audio Tafsir episodes, 100 Tadabor clips, and 22 spoken translations), official Arab & Islamic country Quran radios, free-to-air Islamic Live TV (in-app ExoPlayer HLS & official YouTube Live) with a StarPlayer-style M3U importer, offline prayer times, Qibla, Hijri calendar, MIT-verified Adhkar, Tasbeeh, reminders, isolated memorization & Khatma plans, PDF library, and SHA-256 verified ZIP backups."
+  },
+  "category": {
+    "ar": "التطبيقات الإسلامية",
+    "en": "Islamic Companion"
+  },
+  "badges": [
+    { "ar": "يعمل Offline-First", "en": "Offline-First" },
+    { "ar": "بدون حساب إجباري", "en": "No Mandatory Account" },
+    { "ar": "عربي RTL وإنجليزي", "en": "Arabic RTL & English" }
+  ],
+  "assets": {
+    "logo": "./assets/islamic-life-logo.png",
+    "favicon": "./assets/islamic-life-logo.png",
+    "heroImage": null,
+    "screenshots": [],
+    "missingAssetsNote": {
+      "ar": "سيتم إضافة لقطات شاشة حقيقية من الهاتف بعد استكمال التجربة الميدانية على أجهزة Android.",
+      "en": "Real device screenshots will be added after field testing on physical Android phones."
+    }
+  },
+  "design": {
+    "theme": "dark",
+    "layoutStyle": "emerald-mushaf-showcase",
+    "palette": {
+      "bg": "#0B1412",
+      "surface": "#12211D",
+      "text": "#F3F6F4",
+      "muted": "#9FB3AC",
+      "primary": "#0E6E52",
+      "secondary": "#C59B27"
+    },
+    "accent": "#0E6E52",
+    "surface": "#12211D",
+    "pageCss": "./pages/islamic-life/page.css",
+    "pageJs": "./pages/islamic-life/page.js"
+  },
+  "platforms": [
+    {
+      "id": "android",
+      "label": { "ar": "أندرويد", "en": "Android" },
+      "shortLabel": { "ar": "Android", "en": "Android" },
+      "requirements": {
+        "ar": "Android 7.0 (API 24) أو أحدث — مبني لـ API 36",
+        "en": "Android 7.0 (API 24) or higher — compiled for API 36"
+      }
+    }
+  ],
+  "editions": [
+    {
+      "id": "android-arm64",
+      "platform": "android",
+      "name": {
+        "ar": "أندرويد (arm64-v8a — خفيفة)",
+        "en": "Android APK (arm64-v8a)"
+      },
+      "subtitle": {
+        "ar": "موصى بها لأغلب الهواتف الحديثة — حجم أصغر وأداء أسرع بصفر مكتبات libmpv.",
+        "en": "Recommended for most modern Android phones — smaller footprint with zero libmpv native bloat."
+      },
+      "recommended": true,
+      "packageType": "apk",
+      "architecture": "arm64-v8a",
+      "badge": {
+        "ar": "موصى به لأغلب الهواتف",
+        "en": "Recommended (Modern Phones)"
+      }
+    },
+    {
+      "id": "android-universal",
+      "platform": "android",
+      "name": {
+        "ar": "أندرويد الشاملة (Universal APK)",
+        "en": "Android APK (Universal)"
+      },
+      "subtitle": {
+        "ar": "تدعم جميع المعالجات (arm64-v8a وarmeabi-v7a وx86_64) للأجهزة القديمة والمحاكيات.",
+        "en": "Supports all CPU architectures (arm64-v8a, armeabi-v7a, x86_64) for older phones and emulators."
+      },
+      "recommended": false,
+      "packageType": "apk",
+      "architecture": "universal",
+      "badge": {
+        "ar": "شاملة لكل المعالجات",
+        "en": "All Architectures"
+      }
+    }
+  ],
+  "highlights": [
+    {
+      "ar": "مصحف المدينة (604 صفحة) والمصحف المصري الشمرلي (522 صفحة) بترقيم مطابق للطباعة المطبوعة وإطارات زخرفية أصيلة.",
+      "en": "Madinah (604pp) & Egyptian Shamarly (522pp) Mushafs with exact printed pagination and authentic ornamental frames."
+    },
+    {
+      "ar": "تكامل كامل مع MP3Quran.net: 302 قارئ ومصحف، 205 إذاعة، 307 حلقة تفسير صوتي، 100 مقطع تدبر، و22 ترجمة صوتية.",
+      "en": "Full MP3Quran.net integration: 302 reciters & moshafs, 205 radios, 307 audio Tafsir episodes, 100 Tadabor clips, and 22 spoken translations."
+    },
+    {
+      "ar": "27 إذاعة قرآن كريم للدول العربية والإسلامية (مصر والسعودية والخليج والشام والمغرب) مع فلاتر حسب الدولة.",
+      "en": "27 live-verified Arab & Islamic country Quran radios (Egypt, Saudi Arabia, Gulf, Levant, Maghreb & Islamic world)."
+    },
+    {
+      "ar": "14 قناة إسلامية مباشرة (10 بث مباشر HLS داخل التطبيق عبر ExoPlayer + 4 قنوات YouTube Live رسمية) + مستورد StarPlayer M3U.",
+      "en": "14 free-to-air Islamic Live TV channels (10 in-app ExoPlayer HLS + 4 official YouTube Live) plus a StarPlayer M3U importer."
+    }
+  ],
+  "quickBenefits": [
+    {
+      "icon": "📖",
+      "title": { "ar": "المصحف السعودي والمصري", "en": "Saudi & Egyptian Mushafs" },
+      "description": {
+        "ar": "المدينة (604 صفحة) والشمرلي (522 صفحة) بالنص العثماني الموثّق Tanzil CC BY 3.0.",
+        "en": "Madinah (604pp) & Shamarly (522pp) over verbatim Tanzil CC BY 3.0 script."
+      }
+    },
+    {
+      "icon": "📻",
+      "title": { "ar": "إذاعات الدول وMP3Quran", "en": "Country Radios & MP3Quran" },
+      "description": {
+        "ar": "27 إذاعة للدول العربية والإسلامية إلى جانب 205 إذاعة و302 قارئ ومصحف.",
+        "en": "27 Arab & Islamic country radios alongside 205 radios & 302 reciter moshafs."
+      }
+    },
+    {
+      "icon": "📺",
+      "title": { "ar": "البث المباشر وM3U", "en": "Live TV & M3U Import" },
+      "description": {
+        "ar": "قنوات إسلامية مصرية وسعودية مجانية HLS/YouTube مع استيراد قوائم .m3u/.m3u8.",
+        "en": "Free Egyptian & Saudi Islamic HLS/YouTube channels with .m3u/.m3u8 import."
+      }
+    },
+    {
+      "icon": "🔒",
+      "title": { "ar": "خصوصية وOffline-First", "en": "Private & Offline-First" },
+      "description": {
+        "ar": "بدون حساب إجباري أو إعلانات، مع نسخ احتياطي ZIP v6 محقق بـ SHA-256.",
+        "en": "Zero mandatory login or ads, with SHA-256 verified ZIP v6 local backups."
+      }
+    }
+  ],
+  "features": [
+    {
+      "id": "mushaf-editions",
+      "icon": "📖",
+      "tag": { "ar": "القرآن الكريم", "en": "Quran & Mushaf" },
+      "title": {
+        "ar": "مصحف المدينة (604) والمصري الشمرلي (522)",
+        "en": "Madinah (604pp) & Egyptian Shamarly (522pp)"
+      },
+      "description": {
+        "ar": "إطار أخضر زمردي وذهبي لمصحف المدينة، وإطار عنابي وذهبي للشمرلي المصري (غلاف ص 1، الفاتحة ص 2، الناس ص 522) مع التبديل السلس لنفس الآية، وبحث FTS5، وتلوين تجويد خوارزمي توضيحي منفصل عن النص الأصلي، وخط AmiriQuran (SIL OFL 1.1).",
+        "en": "Emerald/gold framing for Saudi Madinah and burgundy/gold parchment framing for Egyptian Shamarly (cover p.1, Al-Fatihah p.2, An-Nas p.522), cross-edition (surah, ayah) switching, FTS5 search, optional non-mutating algorithmic Tajweed overlay, and AmiriQuran (SIL OFL 1.1)."
+      }
+    },
+    {
+      "id": "mp3quran-hub",
+      "icon": "🎧",
+      "tag": { "ar": "MP3Quran", "en": "MP3Quran" },
+      "title": {
+        "ar": "منظومة MP3Quran.net الكاملة (v3 & v4)",
+        "en": "Full MP3Quran.net Library (v3 & v4)"
+      },
+      "description": {
+        "ar": "302 قارئ ومصحف بجميع الروايات مع فلاتر، تنزيل يدعم الاستكمال الآمن (HTTP 206/If-Range)، 307 حلقة تفسير صوتي (الخلاصة من تفسير الطبري)، 100 مقطع تدبر، 22 ترجمة صوتية مع اختيار أي سورة، و278 قراءة تدعم مزامنة توقيت الآيات.",
+        "en": "302 reciters & moshafs across riwayahs with filters, resumable downloads (HTTP 206/If-Range), 307 audio Tafsir episodes (Tabari Summary), 100 Tadabor reflection clips, 22 spoken translations with Surah picker, and 278 timing-synced recitations."
+      }
+    },
+    {
+      "id": "country-radios",
+      "icon": "📻",
+      "tag": { "ar": "إذاعات", "en": "Live Radio" },
+      "title": {
+        "ar": "إذاعات القرآن للدول العربية والإسلامية",
+        "en": "Arab & Islamic Country Quran Radios"
+      },
+      "description": {
+        "ar": "27 إذاعة تم التحقق من بثها المباشر من مصر والسعودية والإمارات والبحرين وعُمان والأردن وفلسطين ولبنان وقطر والكويت وتونس والجزائر والمغرب وليبيا وباكستان وإندونيسيا وتركيا، مع فلاتر حسب الدولة وإضافة محطات مخصصة.",
+        "en": "27 live-verified streams across Egypt, Saudi Arabia, UAE, Bahrain, Oman, Jordan, Palestine, Lebanon, Qatar, Kuwait, Tunisia, Algeria, Morocco, Libya, Pakistan, Indonesia & Turkey, with country filters and custom station support."
+      }
+    },
+    {
+      "id": "live-tv-m3u",
+      "icon": "📺",
+      "tag": { "ar": "تلفاز مباشر", "en": "Live TV" },
+      "title": {
+        "ar": "القنوات الإسلامية المباشرة ومستورد StarPlayer M3U",
+        "en": "Islamic Live TV & StarPlayer M3U Importer"
+      },
+      "description": {
+        "ar": "10 قنوات مجانية بث مباشر HLS داخل التطبيق عبر ExoPlayer (القرآن الكريم مكة، السنة النبوية المدينة، اقرأ، مكة، الفتح، الهدى، البحرين، الاستقامة، العراق) مع ملء الشاشة وتبديل الأبعاد، و4 قنوات YouTube Live رسمية، واستيراد ملفات .m3u/.m3u8 للراديو والتلفاز.",
+        "en": "10 free-to-air HLS channels playing natively via ExoPlayer (Makkah Quran, Madinah Sunnah, Iqraa, Makkah TV, Alfath, Huda, Bahrain Quran, Alistiqama, Iraq Quran) with fullscreen & aspect modes, 4 official YouTube Live launches, and .m3u/.m3u8 playlist import."
+      }
+    },
+    {
+      "id": "prayer-qibla-calendar",
+      "icon": "🕌",
+      "tag": { "ar": "العبادات اليومية", "en": "Daily Worship" },
+      "title": {
+        "ar": "مواقيت الصلاة، القبلة، التقويم الهجري والويدجت",
+        "en": "Prayer Times, Qibla, Hijri Calendar & Widgets"
+      },
+      "description": {
+        "ar": "حساب فلكي Offline لمواقيت الصلاة (عدة مذاهب وطرق حساب) مع 21 مدينة جاهزة وGPS اختياري، بوصلة قبلة، تقويم هجري بتعديل يدوي (-2..+2) ومناسبات دينية، وتنبيهات محلية، و4 ويدجت أصلية للشاشة الرئيسية في Android.",
+        "en": "Offline astronomical prayer calculation (multiple methods & Asr schools), 21 preset cities plus optional GPS, Qibla compass, adjustable Hijri calendar (-2..+2) with Islamic occasions, local reminders, and 4 native Android home-screen widgets."
+      }
+    },
+    {
+      "id": "adhkar-plans-library",
+      "icon": "📿",
+      "tag": { "ar": "تنظيم وحفظ", "en": "Plans & Library" },
+      "title": {
+        "ar": "الأذكار الموثّقة، السبحة، الختمات، ومكتبة PDF",
+        "en": "Verified Adhkar, Tasbeeh, Khatma & PDF Library"
+      },
+      "description": {
+        "ar": "352 ذكراً موثّقاً بترخيص MIT مع الأذكار الشخصية، سبحة ذكية تحفظ التقدم، خطط حفظ ومراجعة وختمات متعددة معزولة عن التلاوة اليومية، قارئ PDF بدون إنترنت، ومزامنة اختيارية معطلة افتراضياً ونسخ احتياطي ZIP v6.",
+        "en": "352 MIT-verified Adhkar items plus personal dhikr, persistent Tasbeeh counter, isolated memorization & multi-plan Khatma tracking, offline PDF reader, disabled-by-default optional local-folder sync, and SHA-256 verified ZIP v6 backups."
+      }
+    }
+  ],
+  "guideSteps": [
+    {
+      "title": { "ar": "اختر نسخة APK المناسبة", "en": "Choose the Right APK" },
+      "description": {
+        "ar": "حمّل نسخة arm64-v8a (30.12 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (76.29 MB) للأجهزة الأقدم.",
+        "en": "Download arm64-v8a (30.12 MB) for modern phones, or Universal (76.29 MB) for older architectures."
+      }
+    },
+    {
+      "title": { "ar": "ثبّت التطبيق وفعّل الاستخدام بدون إنترنت", "en": "Install & Use Offline" },
+      "description": {
+        "ar": "افتح ملف APK لتثبيته على Android 7.0 أو أحدث، ويعمل المصحف ومواقيت الصلاة والأذكار فوراً دون تسجيل حساب.",
+        "en": "Open the APK on Android 7.0+ to install; Mushafs, prayer times, and Adhkar work immediately with zero login."
+      }
+    },
+    {
+      "title": { "ar": "تحقق من بصمة SHA-256", "en": "Verify SHA-256 Checksum" },
+      "description": {
+        "ar": "قارن بصمة الملف الموضحة أسفل زر التحميل للتأكد من سلامة النسخة وعدم تعديلها.",
+        "en": "Compare the SHA-256 digest below each download button to verify file integrity."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": {
+        "ar": "هل يحتاج التطبيق لإنترنت أو إنشاء حساب؟",
+        "en": "Does the app require internet or an account?"
+      },
+      "answer": {
+        "ar": "لا. المصحف السعودي والشمرلي، البحث، مواقيت الصلاة، القبلة، التقويم الهجري، الأذكار، السبحة، خطط الحفظ والختمات، ومكتبة PDF تعمل بالكامل بدون إنترنت وبدون حساب. الإنترنت يُستخدم فقط للبث الحي أو تنزيل التلاوات عند رغبتك.",
+        "en": "No. Both Mushafs, search, prayer times, Qibla, Hijri calendar, Adhkar, Tasbeeh, plans, and PDF library work 100% offline without any account. Internet is used only when streaming or downloading recitations."
+      }
+    },
+    {
+      "question": {
+        "ar": "ما مصدر نص القرآن وترقيم الشمرلي المصري؟",
+        "en": "What are the Quran text and Shamarly pagination sources?"
+      },
+      "answer": {
+        "ar": "النص القرآني منقول حرفياً دون أي تعديل من مشروع Tanzil.net بترخيص CC BY 3.0 وبخط AmiriQuran (SIL OFL 1.1)، وحدود صفحات الشمرلي (522 صفحة) هي بيانات ترقيم فقط مستخرجة بترخيص Apache-2.0 دون تضمين أي صور مصاحف محمية بحقوق نشر.",
+        "en": "Quran text is verbatim Tanzil.net (CC BY 3.0) rendered in AmiriQuran (SIL OFL 1.1). Shamarly 522-page boundaries are factual pagination data extracted under Apache-2.0 with zero copyrighted publisher scans bundled."
+      }
+    },
+    {
+      "question": {
+        "ar": "هل توجد نسخة لنظام Windows؟",
+        "en": "Is a Windows desktop version available?"
+      },
+      "answer": {
+        "ar": "معمارية التطبيق جاهزة للعمل على Windows 10/11، لكن بناء المثبّت المكتبي مؤجل حالياً لحين استكمال بيئة البناء Visual Studio 2022 C++ Build Tools.",
+        "en": "The codebase is architected for Windows 10/11, and the desktop build is currently pending Visual Studio 2022 C++ Build Tools installation."
+      }
+    }
+  ],
+  "supportLinks": [
+    {
+      "label": { "ar": "صفحة الإصدار على GitHub", "en": "GitHub Release Page" },
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v1.1.0"
+    },
+    {
+      "label": { "ar": "ملف التحقق SHA256SUMS.txt", "en": "SHA256SUMS.txt" },
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.1.0/SHA256SUMS.txt"
+    }
+  ],
+  "releasesFile": "./products/islamic-life/releases.json",
+  "legacyUpdateManifests": ["./updates/islamic-life.json"],
+  "repository": {
+    "url": null,
+    "name": null,
+    "integrationStatus": "local-only"
+  }
+}
