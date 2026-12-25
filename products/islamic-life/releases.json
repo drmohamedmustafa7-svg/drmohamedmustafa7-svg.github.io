@@ -3,10 +3,52 @@
   "productId": "islamic-life",
   "updatedAt": "2026-12-25",
   "latestByEdition": {
-    "android-arm64": "islamic-life-1.1.0-android-arm64",
-    "android-universal": "islamic-life-1.1.0-android-universal"
+    "android-arm64": "islamic-life-1.2.0-android-arm64",
+    "android-universal": "islamic-life-1.2.0-android-universal"
   },
   "releases": [
+    {
+      "releaseId": "islamic-life-1.2.0-android-arm64",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v1.2.0",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "1.2.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "islamic_app-v1.2.0-arm64-v8a-release.apk",
+      "fileSizeBytes": 33051461,
+      "fileSizeLabel": "31.52 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.2.0/islamic_app-v1.2.0-arm64-v8a-release.apk",
+      "sha256": "1ca32326ff244a1f5ca84410f79e71ebec00261d7674915d5984fbe192f832ee",
+      "changelog": {
+        "ar": "تحديث Islamic Life v1.2.0 (arm64-v8a): إصلاح جذري لخطأ SqliteException(1811) وعرض المصاحف فوراً، حذف نسختَي استيراد المصحف المصوّر، إصلاح الإغلاق المفاجئ عند زر الرجوع، توحيد الأيقونة واسم التطبيق (حياة المسلم) مع الموقع، ضبط صفحة المصحف Fit كاملة بدون تمرير + وضع الشاشة الكاملة والتكبير حتى 3×، إضافة صلاحيات إدارة الملفات والموقع التلقائي GPS، ودليل 34,302 مدينة عالمية دون إنترنت مع بحث حي عن جميع القرى والأماكن في العالم.",
+        "en": "Islamic Life v1.2.0 (arm64-v8a): fixes SqliteException(1811) FK upsert bug so Mushafs open reliably, removes the two scanned-Mushaf import placeholders, fixes unexpected back-button exits, unifies the Android icon & app name with the website, adds auto-fit full-page Mushaf layout (zero scroll) + immersive full-screen mode with 3× zoom, adds Android storage & GPS permissions onboarding, and adds a 34,302-city offline GeoNames gazetteer plus live worldwide village/town search & GPS reverse geocoding."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "islamic-life-1.2.0-android-universal",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v1.2.0",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "1.2.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "islamic_app-v1.2.0-universal-release.apk",
+      "fileSizeBytes": 81702357,
+      "fileSizeLabel": "77.92 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.2.0/islamic_app-v1.2.0-universal-release.apk",
+      "sha256": "2ae649087921018918aa522d2da73c2c0c8e4309060fcb76a9ad0d110ec76a74",
+      "changelog": {
+        "ar": "النسخة الشاملة Islamic Life v1.2.0 (Universal APK لجميع المعالجات): تتضمن كافة إصلاحات v1.2.0 (إصلاح المصاحف وخطأ SqliteException(1811)، حذف نسختَي الاستيراد المصوّر، الأيقونة الموحّدة واسم «حياة المسلم»، مصحف كامل الصفحة Fit وشاشة كاملة بتكبير 3×، صلاحيات إدارة الملفات وGPS، و34,302 مدينة عالمية + بحث القرى والأماكن).",
+        "en": "Universal Android APK for Islamic Life v1.2.0 (all CPU architectures): includes all v1.2.0 fixes (FK upsert Mushaf fix, scanned placeholder removal, unified website icon & app name, full-page fit & immersive zoomable Mushaf, storage/GPS permissions, and 34,302 offline world cities plus live village search)."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
     {
       "releaseId": "islamic-life-1.1.0-android-arm64",
       "productId": "islamic-life",
@@ -21,12 +63,12 @@
       "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.1.0/islamic_app-v1.1.0-arm64-v8a-release.apk",
       "sha256": "15ad40b3a3447a5079ab8efa1abe5cac5cf402155360e847bdb3ea75653036c3",
       "changelog": {
-        "ar": "تحديث Islamic Life v1.1.0 للأندرويد (arm64-v8a — موصى به لأغلب الهواتف الحديثة): إضافة المصحف المصري الشمرلي (522 صفحة بترقيم مطابق للطباعة المطبوعة وإطار عنابي/ذهبي) والمصحف السعودي (المدينة النبوية 604 صفحة بإطار زمردي/ذهبي)، 27 إذاعة قرآن للدول العربية والإسلامية (مصر والسعودية وغيرها)، 14 قناة إسلامية مباشرة (10 بث HLS داخل التطبيق + 4 YouTube Live رسمية) مع مستورد قوائم StarPlayer M3U، وتكامل موقع MP3Quran الكامل (302 قارئ ومصحف، 205 إذاعة، 307 تفسير صوتي، 100 تدبر، 22 ترجمة صوتية، و278 قراءة بمزامنة توقيت الآيات).",
-        "en": "Islamic Life v1.1.0 for Android (arm64-v8a — recommended for modern phones): adds framed Egyptian Shamarly (522pp exact printed numbering) & Saudi Madinah (604pp) Mushafs over verbatim Tanzil CC BY 3.0, 27 Arab/Islamic country Quran radios (incl. Egypt & Saudi Arabia), 14 free-to-air Islamic Live TV channels (10 in-app ExoPlayer HLS + 4 official YouTube Live) with StarPlayer M3U importer, and full MP3Quran v3/v4 catalog (302 reciters & moshafs, 205 radios, 307 audio Tafsir episodes, 100 Tadabor clips, 22 spoken translations, and 278 timing-synced recitations)."
+        "ar": "تحديث Islamic Life v1.1.0 للأندرويد (arm64-v8a): المصحف المصري الشمرلي (522) والمصحف السعودي (604)، 27 إذاعة قرآن للدول العربية والإسلامية، 14 قناة إسلامية مباشرة مع مستورد M3U، وتكامل MP3Quran الكامل.",
+        "en": "Islamic Life v1.1.0 for Android (arm64-v8a): framed Egyptian Shamarly (522pp) & Saudi Madinah (604pp) Mushafs, 27 Arab/Islamic country Quran radios, 14 Islamic Live TV channels with M3U import, and full MP3Quran catalog."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "islamic-life-1.1.0-android-universal",
@@ -42,12 +84,12 @@
       "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.1.0/islamic_app-v1.1.0-universal-release.apk",
       "sha256": "8bd8cb1131ba84cffeba532f0a2182fe351ea10b1294547ce41230ac6ee1ee13",
       "changelog": {
-        "ar": "النسخة الشاملة Islamic Life v1.1.0 للأندرويد (Universal APK تدعم جميع المعالجات arm64-v8a وarmeabi-v7a وx86_64): تضم كامل مزايا المصحف السعودي والشمرلي المصري، إذاعات الدول العربية والإسلامية، القنوات الإسلامية المباشرة مع مستورد M3U، وتكامل MP3Quran الكامل.",
-        "en": "Universal Android APK for Islamic Life v1.1.0 (all architectures: arm64-v8a, armeabi-v7a, x86_64): includes Saudi Madinah & Egyptian Shamarly Mushafs, Arab/Islamic country Quran radios, Live Islamic TV with M3U importer, and full MP3Quran library."
+        "ar": "النسخة الشاملة Islamic Life v1.1.0 للأندرويد (Universal APK).",
+        "en": "Universal Android APK for Islamic Life v1.1.0 (all architectures)."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     }
   ]
 }

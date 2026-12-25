@@ -105,8 +105,12 @@
   ],
   "highlights": [
     {
-      "ar": "مصحف المدينة (604 صفحة) والمصحف المصري الشمرلي (522 صفحة) بترقيم مطابق للطباعة المطبوعة وإطارات زخرفية أصيلة.",
-      "en": "Madinah (604pp) & Egyptian Shamarly (522pp) Mushafs with exact printed pagination and authentic ornamental frames."
+      "ar": "مصحف المدينة (604 صفحة) والمصحف المصري الشمرلي (522 صفحة) مع ضبط تلقائي لتظهر الصفحة كاملة Fit بدون تمرير، ووضع شاشة كاملة مع تكبير حتى 3×.",
+      "en": "Madinah (604pp) & Egyptian Shamarly (522pp) Mushafs with auto-fit full-page layout (zero scroll) and immersive full-screen mode with up to 3× zoom."
+    },
+    {
+      "ar": "دليل 34,302 مدينة عالمية (252 دولة) دون إنترنت + بحث حي عن جميع القرى والأماكن في العالم، مع تحديد الموقع التلقائي (GPS) وتصريح إدارة الملفات.",
+      "en": "Offline directory of 34,302 world cities (252 countries) plus live global village/town search, reverse-geocoded GPS auto-location, and Android file permissions."
     },
     {
       "ar": "تكامل كامل مع MP3Quran.net: 302 قارئ ومصحف، 205 إذاعة، 307 حلقة تفسير صوتي، 100 مقطع تدبر، و22 ترجمة صوتية.",
@@ -239,8 +243,8 @@
     {
       "title": { "ar": "اختر نسخة APK المناسبة", "en": "Choose the Right APK" },
       "description": {
-        "ar": "حمّل نسخة arm64-v8a (30.12 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (76.29 MB) للأجهزة الأقدم.",
-        "en": "Download arm64-v8a (30.12 MB) for modern phones, or Universal (76.29 MB) for older architectures."
+        "ar": "حمّل نسخة arm64-v8a (31.52 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (77.92 MB) للأجهزة الأقدم.",
+        "en": "Download arm64-v8a (31.52 MB) for modern phones, or Universal (77.92 MB) for older architectures."
       }
     },
     {
@@ -293,11 +297,11 @@
   "supportLinks": [
     {
       "label": { "ar": "صفحة الإصدار على GitHub", "en": "GitHub Release Page" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v1.1.0"
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v1.2.0"
     },
     {
       "label": { "ar": "ملف التحقق SHA256SUMS.txt", "en": "SHA256SUMS.txt" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.1.0/SHA256SUMS.txt"
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.2.0/SHA256SUMS.txt"
     }
   ],
   "releasesFile": "./products/islamic-life/releases.json",
