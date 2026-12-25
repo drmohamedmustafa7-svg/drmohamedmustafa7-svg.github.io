@@ -1,0 +1,75 @@
+{
+  "schemaVersion": "1.0.0",
+  "productId": "rarify",
+  "updatedAt": "2026-12-25",
+  "latestByEdition": {
+    "windows-setup": "rarify-1.0.0-windows-setup",
+    "windows-portable": "rarify-1.0.0-windows-portable",
+    "android-arm64": "rarify-1.0.0-android-arm64"
+  },
+  "releases": [
+    {
+      "releaseId": "rarify-1.0.0-windows-setup",
+      "productId": "rarify",
+      "tag": "rarify-v1.0.0",
+      "platform": "windows",
+      "edition": "windows-setup",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.0.0_Setup.exe",
+      "fileSizeBytes": 12816527,
+      "fileSizeLabel": "12.22 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.0.0/Rarify_v1.0.0_Setup.exe",
+      "sha256": "e4c892570aa1357d4e9ff8291508d8be584dd5c26292a762a18ca8745ae89a43",
+      "changelog": {
+        "ar": "الإصدار الرسمي الأول من Rarify v1.0.0 للكمبيوتر (ويندوز 10/11 بمعمارية 64-بت — مثبت قياسي): محرك Rust سريع بذاكرة منخفضة وثابتة، وضع Simple ووضع Power بلوحتين متقابلتين، دعم إنشاء وفك 7z وZIP وTAR.ZST وTAR.GZ وTAR.XZ وTAR.BZ2، قراءة واختبار وفك RAR/RAR5 (التزاماً برخصة UnRAR)، تشفير AES-256 مع حماية الخصوصية، وفحص Zip-Slip وقنابل الضغط.",
+        "en": "Initial official release of Rarify v1.0.0 for Windows 10/11 (x64 Standard Setup): high-speed bounded-memory Rust engine, Simple & Dual-Pane Power modes, read/write 7z, ZIP, TAR.ZST, TAR.GZ, TAR.XZ & TAR.BZ2, read/test/extract RAR/RAR5 (UnRAR license compliant), AES-256 encryption with header-privacy guard, and Zip-Slip / archive-bomb defenses."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "rarify-1.0.0-windows-portable",
+      "productId": "rarify",
+      "tag": "rarify-v1.0.0",
+      "platform": "windows",
+      "edition": "windows-portable",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.0.0_Portable.zip",
+      "fileSizeBytes": 14973792,
+      "fileSizeLabel": "14.28 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.0.0/Rarify_v1.0.0_Portable.zip",
+      "sha256": "0e25486d9ecb4c8320a7bcf527a2d4f647d1b385f478149e64170a16504ddfe7",
+      "changelog": {
+        "ar": "النسخة المحمولة من Rarify v1.0.0 للويندوز (بدون تثبيت): فك الضغط وشغّل rarify.exe مباشرة من أي مجلد أو فلاشة USB بنفس كامل المميزات والأمان وتضمين LICENSE-UNRAR.txt.",
+        "en": "Portable Rarify v1.0.0 for Windows x64 (zero install): unzip and run rarify.exe straight from any folder or USB drive with the full Rust engine, security guards, and bundled LICENSE-UNRAR.txt."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "rarify-1.0.0-android-arm64",
+      "productId": "rarify",
+      "tag": "rarify-v1.0.0",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "Rarify_v1.0.0_Android_arm64.apk",
+      "fileSizeBytes": 23336864,
+      "fileSizeLabel": "22.26 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.0.0/Rarify_v1.0.0_Android_arm64.apk",
+      "sha256": "913f4dcffcaadd00a53020b80bc2906c1907e1082b55eac383b760b9b40ef9ca",
+      "changelog": {
+        "ar": "تطبيق Rarify v1.0.0 للموبايل (أندرويد 8.0+ / ARM64): متوافق مع صفحات الذاكرة 16 KB، يعمل بالكامل بدون إنترنت مع استهلاك ذاكرة منخفض، واجهة سهلة للمس مع دعم الضغط والفك والاختبار ومعاينة RAR/RAR5 والتشفير AES-256 (موقَّع بمفتاح تجريبي للتثبيت المباشر).",
+        "en": "Rarify v1.0.0 for Android 8.0+ (ARM64, 16 KB page-size aligned): fully offline bounded-memory engine with thumb-friendly UI, compress/extract/test/checksums, RAR/RAR5 read/extract, and AES-256 encryption (debug-signed for direct sideloading)."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    }
+  ]
+}

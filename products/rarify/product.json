@@ -1,0 +1,357 @@
+{
+  "schemaVersion": "1.0.0",
+  "id": "rarify",
+  "name": "Rarify",
+  "status": "active",
+  "route": "./rarify.html",
+  "legacyRoutes": [],
+  "tagline": {
+    "ar": "برنامج ضغط وفك أرشيفات فائق السرعة — خفيف على الرام وبدون إنترنت",
+    "en": "Fast, bounded-memory archive manager — clean, secure, and fully offline"
+  },
+  "shortDescription": {
+    "ar": "اضغط وفك واختبر ملفات 7z وZIP وTAR.ZST وTAR.GZ وTAR.XZ وافتح أرشيفات RAR/RAR5 بتشفير AES-256 وأداء ثابت على الكمبيوتر والموبايل.",
+    "en": "Compress, extract, and verify 7z, ZIP, TAR.ZST, TAR.GZ & TAR.XZ — plus read and extract RAR/RAR5 — with AES-256 encryption on Windows & Android."
+  },
+  "longDescription": {
+    "ar": "مدير أرشيفات احترافي مبني بمحرك Rust فائق السرعة وواجهة عصرية سهلة الاستخدام على ويندوز وأندرويد. يدعم الضغط والفك والاختبار والتحقق من سلامة الملفات (CRC32 وSHA-256 وBLAKE2b) مع حماية ضد أخطار Zip-Slip وقنابل الضغط واستهلاك منخفض وثابت للذاكرة حتى مع الأرشيفات الضخمة.",
+    "en": "A modern cross-platform archive manager powered by a high-speed Rust engine and a clean dual-mode interface for Windows PC and Android. Compress, extract, test, and checksum archives with Zip-Slip and archive-bomb defenses, cooperative pause/resume/cancel, and strictly bounded memory even on multi-gigabyte archives."
+  },
+  "category": {
+    "ar": "ضغط وإدارة الأرشيفات",
+    "en": "Archive & Compression"
+  },
+  "badges": [
+    { "ar": "بدون إنترنت", "en": "Works Offline" },
+    { "ar": "ويندوز وأندرويد", "en": "Windows & Android" },
+    { "ar": "تشفير AES-256", "en": "AES-256 Encryption" }
+  ],
+  "assets": {
+    "logo": "./assets/rarify-logo.png",
+    "favicon": "./assets/rarify-logo.png",
+    "heroImage": "./assets/screens/rarify-desktop-dark-1.png",
+    "heroImageByTheme": {
+      "dark": "./assets/screens/rarify-desktop-dark-1.png",
+      "light": "./assets/screens/rarify-desktop-light-1.png"
+    },
+    "heroImageMatrix": {
+      "dark": {
+        "ar": "./assets/screens/rarify-desktop-dark-1.png",
+        "en": "./assets/screens/rarify-desktop-dark-1.png"
+      },
+      "light": {
+        "ar": "./assets/screens/rarify-desktop-light-1.png",
+        "en": "./assets/screens/rarify-desktop-light-1.png"
+      }
+    },
+    "mobileHeroMatrix": {
+      "dark": {
+        "ar": "./assets/screens/rarify-mobile-dark.png",
+        "en": "./assets/screens/rarify-mobile-dark.png"
+      },
+      "light": {
+        "ar": "./assets/screens/rarify-mobile-light.png",
+        "en": "./assets/screens/rarify-mobile-light.png"
+      }
+    },
+    "mobileScreenMatrix": {
+      "dark": {
+        "ar": "./assets/screens/rarify-mobile-dark.png",
+        "en": "./assets/screens/rarify-mobile-dark.png"
+      },
+      "light": {
+        "ar": "./assets/screens/rarify-mobile-light.png",
+        "en": "./assets/screens/rarify-mobile-light.png"
+      }
+    },
+    "screenshots": [
+      {
+        "src": "./assets/screens/rarify-desktop-dark-1.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "any",
+        "alt": "Rarify Dual-Pane Power Mode — Dark Theme",
+        "caption": {
+          "ar": "وضع Power المزدوج (الداكن): تصفح مجلدين جنباً إلى جنب مع شريط أدوات سريع وإدارة طابور العمليات",
+          "en": "Dual-Pane Power Mode (Dark): browse two folders side by side with quick actions and live job queue"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-desktop-dark-2.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "dark",
+        "lang": "any",
+        "alt": "Rarify Compress Dialog & Privacy Guard — Dark Theme",
+        "caption": {
+          "ar": "نافذة الضغط (الداكن): اختيار الصيغة ومستوى الضغط وتنبيه الخصوصية للتبديل إلى 7z مع تشفير الأسماء",
+          "en": "Compress Dialog (Dark): format & preset controls with smart privacy guard and 1-click switch to encrypted-header 7z"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-desktop-light-1.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "any",
+        "alt": "Rarify Dual-Pane Power Mode — Light Theme",
+        "caption": {
+          "ar": "وضع Power المزدوج (الفاتح): واجهة هادئة ومريحة للعين مع تحكم كامل في الضغط والفك والاختبار",
+          "en": "Dual-Pane Power Mode (Light): crisp, calm workspace built for fast everyday archive management"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-desktop-light-2.png",
+        "platform": "windows",
+        "group": "desktop",
+        "theme": "light",
+        "lang": "any",
+        "alt": "Rarify Compress Dialog & Privacy Guard — Light Theme",
+        "caption": {
+          "ar": "نافذة الضغط (الفاتح): خيارات متقدمة لتقسيم الأرشيفات والكتل الصلبة ووضع الذاكرة المنخفضة",
+          "en": "Compress Dialog (Light): clean options for splitting volumes, solid blocks, and low-RAM mobile profiles"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-mobile-dark.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "any",
+        "alt": "Rarify Android Mobile Interface — Dark Theme",
+        "caption": {
+          "ar": "نسخة أندرويد (الداكن): تصفح سريع وتحديد متعدد مع شريط إجراءات سفلي للضغط والفك والاختبار",
+          "en": "Android Mobile Interface (Dark): thumb-friendly selection and bottom bar for compress, extract, and test"
+        }
+      },
+      {
+        "src": "./assets/screens/rarify-mobile-light.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "any",
+        "alt": "Rarify Android Mobile Interface — Light Theme",
+        "caption": {
+          "ar": "نسخة أندرويد (الفاتح): تصميم واضح وسهل لإدارة الملفات المضغوطة مباشرة من هاتفك بدون نت",
+          "en": "Android Mobile Interface (Light): clean offline archive handling right from your phone"
+        }
+      }
+    ]
+  },
+  "design": {
+    "theme": "dark",
+    "layoutStyle": "vault-compression-deck",
+    "palette": {
+      "bg": "#071316",
+      "surface": "#0D1E23",
+      "text": "#ECFDF5",
+      "muted": "#94A3B8",
+      "primary": "#22D3EE",
+      "secondary": "#34D399"
+    },
+    "accent": "#22D3EE",
+    "surface": "#0D1E23",
+    "pageCss": "./pages/rarify/page.css",
+    "pageJs": "./pages/rarify/page.js"
+  },
+  "platforms": [
+    {
+      "id": "windows",
+      "label": { "ar": "🖥️ للكمبيوتر (ويندوز)", "en": "🖥️ Windows PC" },
+      "shortLabel": { "ar": "كمبيوتر ويندوز", "en": "Windows PC" },
+      "requirements": {
+        "ar": "يعمل على أجهزة الكمبيوتر واللابتوب (ويندوز 10 / 11 بمعمارية 64-بت) — غير مخصّص للموبايل",
+        "en": "For 64-bit desktop & laptop PCs (Windows 10 / 11) — not for phones"
+      }
+    },
+    {
+      "id": "android",
+      "label": { "ar": "📱 للموبايل (أندرويد)", "en": "📱 Android Phone" },
+      "shortLabel": { "ar": "موبايل أندرويد", "en": "Android" },
+      "requirements": {
+        "ar": "مخصّص لهواتف أندرويد 8.0 فأحدث (ARM64، متوافق مع صفحات الذاكرة 16 KB) — يعمل بالكامل بدون إنترنت",
+        "en": "Made for Android 8.0+ phones (ARM64, 16 KB page-size aligned) — works fully offline"
+      }
+    }
+  ],
+  "editions": [
+    {
+      "id": "windows-setup",
+      "platform": "windows",
+      "name": { "ar": "للكمبيوتر (ويندوز) — مثبت قياسي", "en": "Windows PC — Standard Setup" },
+      "subtitle": {
+        "ar": "الأنسب لمعظم أجهزة الكمبيوتر واللابتوب — تثبيت سهل وبضغطتين مع إنشاء اختصارات قائمة ابدأ وسطح المكتب.",
+        "en": "Best for most PCs and laptops — simple guided installer with Start Menu and optional desktop shortcut."
+      },
+      "recommended": true,
+      "packageType": "installer-exe",
+      "architecture": "x64",
+      "badge": { "ar": "الأفضل للكمبيوتر", "en": "Best for PC" }
+    },
+    {
+      "id": "windows-portable",
+      "platform": "windows",
+      "name": { "ar": "للكمبيوتر (ويندوز) — نسخة محمولة", "en": "Windows PC — Portable (No Install)" },
+      "subtitle": {
+        "ar": "فك الضغط وشغّل البرنامج فوراً من أي مجلد أو فلاشة USB بدون تثبيت.",
+        "en": "Unzip and launch straight from any folder or USB drive with zero installation."
+      },
+      "recommended": false,
+      "packageType": "portable-zip",
+      "architecture": "x64",
+      "badge": { "ar": "بدون تثبيت", "en": "No Install" }
+    },
+    {
+      "id": "android-arm64",
+      "platform": "android",
+      "name": { "ar": "للموبايل (أندرويد) — تطبيق الهاتف ARM64", "en": "Android Phone — ARM64 App" },
+      "subtitle": {
+        "ar": "تطبيق أندرويد خفيف وسريع يعمل بالكامل على جهازك مع دعم متوافق لصفحات الذاكرة 16 KB.",
+        "en": "Fast, lightweight Android APK aligned for modern 16 KB page-size devices — fully offline."
+      },
+      "recommended": true,
+      "packageType": "apk",
+      "architecture": "arm64-v8a",
+      "badge": { "ar": "للموبايل", "en": "For Phone" }
+    }
+  ],
+  "highlights": [
+    { "ar": "محرك Rust سريع جداً مع استهلاك ذاكرة منخفض وثابت حتى للملفات الضخمة", "en": "High-speed Rust core with strictly bounded memory even on multi-gigabyte archives" },
+    { "ar": "دعم إنشاء وفك 7z وZIP وTAR.ZST وTAR.GZ وTAR.XZ + فتح وفك RAR/RAR5", "en": "Create & extract 7z, ZIP, TAR.ZST, TAR.GZ & TAR.XZ — plus read & extract RAR/RAR5" },
+    { "ar": "تشفير AES-256 وحماية ضد Zip-Slip وقنابل الضغط — بالكامل بدون إنترنت", "en": "AES-256 encryption plus Zip-Slip and archive-bomb guards — completely offline" }
+  ],
+  "quickBenefits": [
+    {
+      "icon": "⚡",
+      "title": { "ar": "سرعة فائقة ورام قليل", "en": "Fast & Bounded Memory" },
+      "description": {
+        "ar": "ضغط وفك متدفق (Streaming) يحافظ على ذاكرة جهازك ثابتة ومنخفضة حتى مع عشرات الآلاف من الملفات.",
+        "en": "Streaming I/O keeps RAM usage tiny and predictable even on huge archives and tens of thousands of files."
+      }
+    },
+    {
+      "icon": "📦",
+      "title": { "ar": "أشهر صيغ الأرشيفات", "en": "Popular Archive Formats" },
+      "description": {
+        "ar": "إنشاء وفك 7z وZIP وTAR.ZST وTAR.GZ وTAR.XZ وTAR.BZ2، وقراءة واختبار وفك أرشيفات RAR وRAR5.",
+        "en": "Create & extract 7z, ZIP, TAR.ZST, TAR.GZ, TAR.XZ & TAR.BZ2, plus inspect, test, and extract RAR/RAR5."
+      }
+    },
+    {
+      "icon": "🔐",
+      "title": { "ar": "تشفير وخصوصية ذكية", "en": "Smart Privacy Encryption" },
+      "description": {
+        "ar": "تشفير AES-256 مع تنبيه واضح عند استخدام ZIP للتحويل بضغطة واحدة إلى 7z لإخفاء أسماء وأحجام الملفات.",
+        "en": "AES-256 encryption with a clear privacy warning and 1-click switch to header-encrypted 7z to hide filenames."
+      }
+    },
+    {
+      "icon": "🛡️",
+      "title": { "ar": "حماية أمنية مدمجة", "en": "Built-In Safety Guards" },
+      "description": {
+        "ar": "حجب مسارات Zip-Slip الخبيثة وقنابل الضغط والتحقق من CRC32 وSHA-256 وBLAKE2b قبل الاعتماد.",
+        "en": "Blocks Zip-Slip path traversal and compression bombs, with CRC32, SHA-256, and BLAKE2b verification."
+      }
+    }
+  ],
+  "features": [
+    {
+      "id": "dual-workspace",
+      "tag": { "ar": "واجهة مرنة", "en": "Workspace" },
+      "title": { "ar": "وضعان للعمل: بسيط واحترافي مزدوج", "en": "Simple & Dual-Pane Power Modes" },
+      "description": {
+        "ar": "بدّل بين وضع Simple الهادئ للاستخدام اليومي، ووضع Power بلوحتين متقابلتين لإدارة وفك الأرشيفات بين مجلدين بسهولة.",
+        "en": "Switch between clean Simple mode and Dual-Pane Power mode with F6 for fast folder-to-folder workflows."
+      }
+    },
+    {
+      "id": "smart-extract",
+      "tag": { "ar": "استخراج ذكي", "en": "Extraction" },
+      "title": { "ar": "فك ذكي يمنع الفوضى تلقائياً", "en": "Smart Extract Without Folder Clutter" },
+      "description": {
+        "ar": "يكتشف الأرشيف تلقائياً: يفك مباشرة إذا كان بداخله مجلد جذر واحد، أو ينشئ مجلداً مرتباً إذا تعددت الملفات.",
+        "en": "Automatically extracts straight out when a single root folder exists, or wraps loose files cleanly inside a folder."
+      }
+    },
+    {
+      "id": "job-queue",
+      "tag": { "ar": "تحكم كامل", "en": "Job Control" },
+      "title": { "ar": "إيقاف مؤقت واستئناف وإلغاء نظيف", "en": "Pause, Resume & Clean Cancel" },
+      "description": {
+        "ar": "طابور عمليات حي يدعم الإيقاف المؤقت والاستئناف والإلغاء مع حذف تلقائي لأي ملفات غير مكتملة.",
+        "en": "Live queue supports cooperative pause, resume, and cancel — removing partial output files automatically."
+      }
+    },
+    {
+      "id": "split-volumes",
+      "tag": { "ar": "أجزاء متعددة", "en": "Volumes" },
+      "title": { "ar": "تقسيم الأرشيفات الكبيرة وفكها تلقائياً", "en": "Split Volumes & Auto-Discovery" },
+      "description": {
+        "ar": "قسّم الملفات الضخمة إلى أجزاء (.001 / .002) لتسهيل الرفع والمشاركة، مع اكتشاف تلقائي للأجزاء عند الفك.",
+        "en": "Split large archives into .001 / .002 volumes for easier sharing, with automatic multi-part discovery on extract."
+      }
+    },
+    {
+      "id": "rar-readonly",
+      "tag": { "ar": "توافق RAR", "en": "RAR Support" },
+      "title": { "ar": "قراءة واختبار وفك RAR / RAR5", "en": "Read, Test & Extract RAR / RAR5" },
+      "description": {
+        "ar": "افتح أرشيفات RAR وRAR5 العادية والمقسمة والمحمية بكلمة سر واستخرجها ومعاينتها بأمان مع الالتزام الكامل برخصة UnRAR.",
+        "en": "Inspect, test, preview, and extract plain, solid, multi-part, and encrypted RAR/RAR5 archives in strict compliance with the UnRAR license."
+      }
+    },
+    {
+      "id": "integrity-checksums",
+      "tag": { "ar": "سلامة الملفات", "en": "Verification" },
+      "title": { "ar": "فحص سلامة الأرشيف وحساب البصمات", "en": "Integrity Tests & Checksums" },
+      "description": {
+        "ar": "اختبر أي أرشيف قبل فكه للتأكد من خلوه من التلف، واحسب بصمات CRC32 وSHA-256 وBLAKE2b مباشرة داخل التطبيق.",
+        "en": "Test archive integrity without writing files to disk, and compute CRC32, SHA-256, and BLAKE2b checksums built in."
+      }
+    }
+  ],
+  "faqs": [
+    {
+      "question": { "ar": "هل يدعم Rarify إنشاء أو تعديل ملفات RAR؟", "en": "Can Rarify create or modify RAR files?" },
+      "answer": {
+        "ar": "لا — التزاماً برخصة UnRAR الرسمية، Rarify يقرأ ويختبر ويعاين ويفك أرشيفات RAR وRAR5 فقط. لإنشاء أرشيف جديد استخدم 7z أو ZIP أو TAR.ZST لأنها أسرع وأقوى وأكثر أماناً.",
+        "en": "No — in strict compliance with the UnRAR license, Rarify only reads, lists, tests, previews, and extracts RAR/RAR5 archives. For creating new archives, use 7z, ZIP, or TAR.ZST."
+      }
+    },
+    {
+      "question": { "ar": "هل يعمل البرنامج بدون إنترنت؟ وهل تُرفع أي ملفات؟", "en": "Does it work offline and keep my files private?" },
+      "answer": {
+        "ar": "نعم، كل عمليات الضغط والفك والتشفير والفحص تتم محلياً بالكامل على جهازك بدون رفع أي ملف وبدون إعلانات أو اشتراكات.",
+        "en": "Yes. All compression, extraction, encryption, and checksum verification run 100% locally on your device with zero uploads, ads, or subscriptions."
+      }
+    },
+    {
+      "question": { "ar": "ما الفرق بين نسخة Setup ونسخة Portable للويندوز؟", "en": "What is the difference between Windows Setup and Portable?" },
+      "answer": {
+        "ar": "نسخة Setup تثبّت البرنامج بشكل رسمي مع اختصارات قائمة ابدأ وأداة إلغاء التثبيت. نسخة Portable تعمل مباشرة بعد فك الضغط من أي مجلد أو فلاشة USB.",
+        "en": "Setup installs Rarify normally with Start Menu shortcuts and an uninstaller. Portable runs directly after unzipping from any folder or USB drive."
+      }
+    },
+    {
+      "question": { "ar": "أيهما أختار لو كنت أتصفح الموقع من موبايل أندرويد؟", "en": "Which download should I pick on an Android phone?" },
+      "answer": {
+        "ar": "اختر قسم \"للموبايل (أندرويد)\" لتحميل ملف APK الخاص بالهواتف. نسخ الويندوز مخصّصة لأجهزة الكمبيوتر واللابتوب فقط. ملاحظة: ملف APK الحالي موقَّع بمفتاح تجريبي للتثبيت المباشر.",
+        "en": "Choose the Android Phone section to download the ARM64 APK. Windows builds are for PCs and laptops only. Note: the current APK is debug-signed for direct sideloading."
+      }
+    }
+  ],
+  "supportLinks": [
+    {
+      "label": { "ar": "جميع الإصدارات الرسمية", "en": "All Official Releases" },
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases"
+    }
+  ],
+  "releasesFile": "./products/rarify/releases.json",
+  "legacyUpdateManifests": [],
+  "repository": {
+    "url": "https://github.com/drmohamedmustafa7-svg/rarify",
+    "name": "drmohamedmustafa7-svg/rarify",
+    "integrationStatus": "connected"
+  }
+}

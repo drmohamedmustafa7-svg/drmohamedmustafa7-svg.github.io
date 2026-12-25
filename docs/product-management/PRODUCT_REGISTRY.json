@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-25",
   "ecosystem": {
     "name": {
       "ar": "منظومة برامج د. محمد مصطفى (DMM)",
@@ -106,6 +106,27 @@
         "integrationStatus": "manual-required",
         "agentsTemplate": "./templates/repos/magic-download-manager/AGENTS.md",
         "notes": "Private repo drmohamedmustafa7-svg/adm exists (description: download manager) but returned HTTP 403 Resource not accessible by integration from the current remote environment."
+      }
+    },
+    {
+      "id": "rarify",
+      "name": "Rarify",
+      "navLabel": { "ar": "Rarify", "en": "Rarify" },
+      "status": "active",
+      "route": "./rarify.html",
+      "legacyRoutes": [],
+      "dataDir": "./products/rarify",
+      "productFile": "./products/rarify/product.json",
+      "releasesFile": "./products/rarify/releases.json",
+      "pageModuleDir": "./pages/rarify",
+      "order": 5,
+      "legacyUpdateManifests": [],
+      "repository": {
+        "url": "https://github.com/drmohamedmustafa7-svg/rarify",
+        "name": "drmohamedmustafa7-svg/rarify",
+        "integrationStatus": "connected",
+        "agentsTemplate": "./templates/repos/rarify/AGENTS.md",
+        "notes": "Private source repository drmohamedmustafa7-svg/rarify connected to the DMM ecosystem; public Windows x64 and Android ARM64 releases are distributed through the portal."
       }
     }
   ]
