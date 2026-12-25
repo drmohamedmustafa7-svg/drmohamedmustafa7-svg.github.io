@@ -1,16 +1,16 @@
 {
-    "version":  "1.2.1",
+    "version":  "1.2.2",
     "apk_version":  "1.2.1",
     "release_date":  "2026-12-25",
-    "download_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.1/PDF_Planet_v1.2.1_Setup.exe",
-    "portable_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.1/PDF_Planet_v1.2.1_Portable.zip",
+    "download_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.2/PDF_Planet_v1.2.2_Setup.exe",
+    "portable_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.2/PDF_Planet_v1.2.2_Portable.zip",
     "apk_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.1/PDF_Planet_v1.2.1_Android.apk",
-    "sha256":  "5c4a66a588ea8252a1054d6540e2abbeb8759bbc4d4eba0ae44163b46d653dc4",
-    "portable_sha256":  "3aa7aaa35653de5a09f9d14c09f8fb9e039dac601ca6718b9838c26691da31b3",
+    "sha256":  "c58c558eba05b9479c26586b660b0a0c13e9dba9d27605321db99acfaa50a574",
+    "portable_sha256":  "01b623cf7048e96b092510245d2a32774553e8afe2e0a17795f460adcbd66c1c",
     "apk_sha256":  "c4cccfc6767aeb6181414427a685f1bca089ac1f9468f492b57942f47df93b57",
-    "size_mb":  33.84,
-    "portable_size_mb":  46.72,
+    "size_mb":  33.87,
+    "portable_size_mb":  46.76,
     "apk_size_mb":  30.31,
-    "notes_ar":  "الإصدار PDF Planet v1.2.1: تحويل مستقل تماماً بدون برامج خارجية مع استخراج الجداول العربية إلى Word وExcel، إصلاح حجم ومربعات النصوص العربية، شريط عنوان DWM متطابق مع السمة وحجم نافذة مضبوط للشاشة؛ وفي أندرويد: لغة الهاتف التلقائية، ماسح مستندات بقص منظوري رباعي الزوايا وفلاتر حيّة، مدير شامل لكل ملفات PDF، وإزالة REQUEST_INSTALL_PACKAGES مع توقيع V3.",
-    "notes_en":  "PDF Planet v1.2.1: 100% standalone conversions without external apps including Arabic table extraction to Word \u0026 Excel, fixed 1.000x Arabic edit scale \u0026 Unicode Text Boxes, DWM theme-matched caption bar \u0026 work-area sizing; Android adds auto system language, CamScanner 4-corner perspective cropper \u0026 live filters, all-device PDF manager, and clean permissions (no REQUEST_INSTALL_PACKAGES) with V3 signing."
+    "notes_ar":  "الإصدار PDF Planet v1.2.2 (ويندوز): إصلاح جذري لتحويل الجداول العربية والأفقية من PDF إلى Word وExcel بدون برامج خارجية — إعادة بناء كاشف الجداول والبطاقات المتداخلة (1×2)، الحفاظ على اتجاه landscape وألوان الخلايا والترويسة ثلاثية الأعمدة، بدء Excel من العمود A مع دمج الصفحتين، وإصلاحات عميقة للـ BiDi والمسافات والأقواس والرقم 11 (11:00 / 11:34). نسخة الأندرويد تبقى على v1.2.1.",
+    "notes_en":  "PDF Planet v1.2.2 (Windows): major Arabic \u0026 landscape table conversion fixes (PDF → Word \u0026 Excel) with zero external apps — rebuilt thin-border table \u0026 nested 1×2 lab card detection, Word landscape pages with pastel fills \u0026 3-column letterheads, clean Column-A merged Excel export, and deep BiDi/spacing/parenthesis/digit-1 (11:00 / 11:34) fixes. Android remains at v1.2.1."
 }
