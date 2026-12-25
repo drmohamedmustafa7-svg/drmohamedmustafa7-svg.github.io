@@ -494,8 +494,8 @@
       version: "7.5",
       release_date: "2026-12-25",
       download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.5/STAR_Player_v7.5_Setup.exe",
-      sha256: "424dee0c7d8a955e9189a661b70811ea3e864eb4f6272939b41ac13a0e21768f",
-      size_mb: 63.2,
+      sha256: "9f4764099c6ce8293d769acfd1dd899b7bf93979a43b728317583634fb3901eb",
+      size_mb: 63.3,
       notes_ar: "إصدار Star Player 7.5 للكمبيوتر: تشفير كلمات مرور Xtream بـ Windows DPAPI مع ترحيل تلقائي آمن، تفعيل TLS الصارم افتراضياً مع خيار اختياري في الإعدادات، سجل أخطاء دوّار وملفات Crash Minidump، إزالة جميع الخيوط المنفصلة (.detach)، دعم build_code وتعريب نافذتي About وUpdates، وتفكيك قاعدة البيانات وواجهة IPTV لثبات أعلى.",
       notes_en: "Star Player 7.5 for Windows PC: Windows DPAPI encryption for Xtream passwords with automatic legacy migration, strict TLS by default with Settings opt-in, rotating diagnostics log & crash minidumps, zero detached threads (ManagedTaskRunner), build_code updater + Arabic About/Updates dialogs, and modularized DB & IPTV UI."
     },
