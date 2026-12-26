@@ -171,8 +171,52 @@ html[data-theme="light"] .il-kicker {
   background: var(--il-surface-2);
   border: 1.5px solid var(--il-gold);
   border-radius: 22px;
-  padding: 28px 24px;
+  padding: 16px;
   text-align: center;
+  overflow: hidden;
+}
+
+.il-hero-showcase {
+  width: 100%;
+  border-radius: 14px;
+  display: block;
+  margin-bottom: 12px;
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
+}
+
+.il-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 18px;
+}
+
+.il-shot-card {
+  background: var(--il-surface);
+  border: 1px solid var(--il-border);
+  border-radius: 18px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.18s ease, border-color 0.18s ease;
+}
+
+.il-shot-card:hover {
+  transform: translateY(-2px);
+  border-color: var(--il-gold);
+}
+
+.il-shot-card img {
+  width: 100%;
+  height: auto;
+  display: block;
+  background: #07231A;
+}
+
+.il-shot-caption {
+  padding: 12px 14px;
+  color: var(--il-muted);
+  font-size: 0.88rem;
+  line-height: 1.55;
 }
 
 .il-emblem-icon {

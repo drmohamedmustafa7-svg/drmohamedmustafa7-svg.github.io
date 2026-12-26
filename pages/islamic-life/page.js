@@ -1,6 +1,7 @@
 import {
   initShell,
   getLang,
+  getTheme,
   onLangChange,
   onThemeChange,
   platformIcon,
@@ -14,6 +15,7 @@ import {
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
+  getHeroImageForContext,
 } from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "islamic-life";
@@ -29,7 +31,7 @@ async function boot() {
     ]);
   } catch (err) {
     console.error(err);
-    root.innerHTML = `<div class="container"><div class="shell-state-box">Failed to load Mawsool data.</div></div>`;
+    root.innerHTML = `<div class="container"><div class="shell-state-box">تعذّر تحميل بيانات تطبيق موصول.</div></div>`;
     return;
   }
 
@@ -37,16 +39,20 @@ async function boot() {
 
   function render() {
     const lang = getLang();
+    const theme = getTheme();
     const isAr = lang === "ar";
-    document.title = `${isAr ? "موصول (Mawsool) — نسخة الهاتف (Android)" : `${product.name} — Android Mobile Edition`} — ${t(product.tagline, lang)} | DMM`;
+    const displayName = "موصول";
+    document.title = `${displayName} — ${isAr ? "نسخة الهاتف (أندرويد)" : "Android Mobile Edition"} — ${t(product.tagline, lang)} | DMM`;
 
     const groups = getLatestReleasesByPlatform(product, releases);
     const primaryItem = groups
       .flatMap((g) => g.items)
       .find((i) => i.edition.recommended && i.release);
-    const latestVer = primaryItem?.release?.version || "1.3.0";
+    const latestVer = primaryItem?.release?.version || "1.5.0";
+    const heroImg = getHeroImageForContext(product, theme, lang);
     const benefits = product.quickBenefits || [];
     const features = product.features || [];
+    const screenshots = (product.assets && product.assets.screenshots) || [];
     const steps = product.guideSteps || [];
     const faqs = product.faqs || [];
     const supportLinks = product.supportLinks || [];
@@ -56,17 +62,17 @@ async function boot() {
         <nav class="il-breadcrumb" aria-label="Breadcrumb">
           <a href="./index.html">${isAr ? "الرئيسية" : "Home"}</a>
           <span>/</span>
-          <span>${isAr ? "موصول (Mawsool) — نسخة الهاتف" : escapeHtml(`${product.name} (Mobile)`)}</span>
+          <span>${displayName} — ${isAr ? "نسخة الهاتف" : "Android Mobile"}</span>
         </nav>
 
         <section class="il-hero">
           <div class="il-hero-grid">
             <div>
               <div class="il-identity">
-                <img class="il-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
+                <img class="il-logo" src="${escapeHtml(product.assets.logo)}" alt="${displayName}" />
                 <div>
                   <span class="il-kicker">${escapeHtml(t(product.category, lang))}</span>
-                  <h1>${isAr ? "موصول" : escapeHtml(product.name)}</h1>
+                  <h1>${displayName}</h1>
                 </div>
               </div>
               <p class="il-lead">${escapeHtml(t(product.longDescription, lang))}</p>
@@ -80,7 +86,10 @@ async function boot() {
               </div>
               <div class="il-cta-row">
                 <a class="il-btn il-btn-primary" href="#downloads">
-                  ${platformIcon("android")} ${isAr ? "تحميل نسخة الهاتف (أندرويد)" : "Download Mobile Edition (Android)"} (v${escapeHtml(latestVer)})
+                  ${platformIcon("android")} ${isAr ? "تحميل نسخة الهاتف (أندرويد)" : "Download Android Mobile"} (v${escapeHtml(latestVer)})
+                </a>
+                <a class="il-btn il-btn-outline" href="#gallery">
+                  ${isAr ? "معاينة الصور" : "View Screenshots"}
                 </a>
                 <a class="il-btn il-btn-outline" href="#features">
                   ${isAr ? "استكشاف المزايا" : "Explore Features"}
@@ -89,11 +98,15 @@ async function boot() {
             </div>
 
             <div class="il-emblem-card">
-              <img class="il-emblem-icon" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)}" />
+              ${
+                heroImg
+                  ? `<img class="il-hero-showcase" src="${escapeHtml(heroImg)}" alt="${displayName}" />`
+                  : `<img class="il-emblem-icon" src="${escapeHtml(product.assets.logo)}" alt="${displayName}" />`
+              }
               <div class="il-emblem-meta">
                 <span class="il-emblem-ver">${isAr ? `نسخة الهاتف (أندرويد) · v${escapeHtml(latestVer)} · API 24–36` : `Android Mobile · v${escapeHtml(latestVer)} · API 24–36`}</span>
-                <span>${isAr ? "وليس نسخة الكمبيوتر (Windows مؤجّل)" : "Mobile only (Windows build pending)"}</span>
-                <span>${isAr ? "القرآن الكريم من Tanzil CC BY 3.0" : "Quran text from Tanzil CC BY 3.0"}</span>
+                <span>${isAr ? "تطبيق هاتف فقط (نسخة الكمبيوتر Windows مؤجلة)" : "Mobile only (Windows build pending)"}</span>
+                <span>${isAr ? "23 أذاناً مستقلاً · 10 ويدجات بعدّاد صلاتك · داكن حقيقي وOLED" : "23 Per-Prayer Adhans · 10 Widgets w/ Countdown · Dark & OLED"}</span>
               </div>
             </div>
           </div>
@@ -112,6 +125,30 @@ async function boot() {
                   <h3>${escapeHtml(t(b.title, lang))}</h3>
                   <p>${escapeHtml(t(b.description, lang))}</p>
                 </article>
+              `
+                )
+                .join("")}
+            </div>
+          </section>`
+            : ""
+        }
+
+        ${
+          screenshots.length
+            ? `
+          <section class="il-section" id="gallery">
+            <div class="il-section-head">
+              <h2>${isAr ? "جولة مصوّرة داخل تطبيق موصول" : "Inside موصول — Screenshots Showcase"}</h2>
+              <p>${isAr ? "معاينة تصميمات موصول (الإصدار v1.5.0): اختيار أذان لكل صلاة من 23 أذاناً نقياً، 10 ويدجات بعدّاد الوقت المتبقي وشريط تقدم (أسلوب صلاتك)، وضع داكن محايد وOLED وخط Cairo، مصحف التجويد المصري بدليل الألوان، وختم الصلاة (100)." : "Preview of موصول v1.5.0: per-prayer Adhan choice across 23 clean voices, 10 widgets with Salatuk-style live countdown & progress bar, neutral Dark/OLED & Cairo font, Egyptian Tajweed Mushaf with legend, and Post-Prayer 100 Tasbeeh."}</p>
+            </div>
+            <div class="il-gallery-grid">
+              ${screenshots
+                .map(
+                  (s) => `
+                <figure class="il-shot-card">
+                  <img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.alt || displayName)}" loading="lazy" />
+                  <figcaption class="il-shot-caption">${escapeHtml(t(s.caption, lang))}</figcaption>
+                </figure>
               `
                 )
                 .join("")}
@@ -156,11 +193,11 @@ async function boot() {
               .join("")}
           </div>
           <div class="il-notice-box">
-            <strong>${isAr ? "ملاحظة حول نسخة Windows ولقطات الشاشة:" : "Windows & Screenshots Note:"}</strong>
+            <strong>${isAr ? "ملاحظة حول الأذانات ونسخة Windows:" : "Adhan Sources & Windows Note:"}</strong>
             ${
               isAr
-                ? "معمارية التطبيق جاهزة لـ Windows 10/11، وبناء المثبّت المكتبي مؤجل حالياً لحين تثبيت Visual Studio 2022 C++ Build Tools. سيتم إضافة لقطات شاشة حقيقية من الهاتف بعد استكمال التجربة الميدانية."
-                : "The codebase is architected for Windows 10/11, pending Visual Studio 2022 C++ Build Tools. Real device screenshots will be added following physical phone testing."
+                ? "مكتبة الـ 23 أذاناً نُقّيت ووُحّد مستواها الصوتي بصيغة OGG Vorbis (وتعكس وسوم Public Domain Mark 1.0 على Archive.org إعلان رافعي الملفات)، مع دعم استيراد ملف صوتي خاص مستقل لكل صلاة. معمارية التطبيق جاهزة لـ Windows 10/11 وبناء النسخة المكتبية مؤجل لحين تثبيت Visual Studio 2022 C++ Build Tools."
+                : "All 23 bundled OGG Vorbis Adhans are loudness-normalized (Archive.org Public Domain Mark 1.0 tags reflect uploader declarations), with per-prayer custom local audio import supported. Windows 10/11 desktop build awaits Visual Studio 2022 C++ Build Tools."
             }
           </div>
           ${

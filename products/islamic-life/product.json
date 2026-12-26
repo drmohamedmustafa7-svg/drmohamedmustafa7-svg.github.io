@@ -1,7 +1,7 @@
 {
   "schemaVersion": "1.0.0",
   "id": "islamic-life",
-  "name": "Mawsool",
+  "name": "موصول",
   "status": "active",
   "route": "./islamic-life.html",
   "legacyRoutes": [],
@@ -10,12 +10,12 @@
     "en": "Prayer Times, Qibla, Quran, Adhkar, Islamic Library & Tasbeeh — Android Mobile Edition"
   },
   "shortDescription": {
-    "ar": "نسخة الهاتف (أندرويد) من تطبيق موصول (Mawsool): مواقيت الصلاة مع تنبيهات الأذان وإمساكية PDF سنوية، القبلة، مصحف المدينة (604) والشمرلي المصري (522)، أذكار، سبحة، مكتبة إسلامية، وإذاعات وقنوات القرآن دون حساب إجباري.",
-    "en": "Android mobile edition of Mawsool: offline prayer times with Salatuk-style Adhan alerts & yearly RTL PDF export, Qibla, Madinah (604pp) & Egyptian Shamarly (522pp) Mushafs, Adhkar, Tasbeeh, Islamic library, and Quran radios & live TV — no mandatory account."
+    "ar": "نسخة الهاتف (أندرويد v1.5.0) من تطبيق موصول: اختيار أذان لكل صلاة من 23 أذاناً نقياً، 10 ويدجات بعدّاد الوقت المتبقي وشريط تقدم (أسلوب صلاتك)، وضع داكن حقيقي وOLED، خط Cairo، ترجمة إنجليزية كاملة، 4 مصاحف بالتجويد، ومكتبة PDF دون إنترنت.",
+    "en": "Android mobile edition (v1.5.0) of موصول: per-prayer Adhan choice across 23 clean voices, 10 widgets with Salatuk-style live countdown & progress bar, neutral Dark & OLED themes, Cairo font, 100% English UI, 4 Mushafs & offline PDF library."
   },
   "longDescription": {
-    "ar": "تطبيق موصول (Mawsool) — نسخة الهاتف (Android) صُمم ليعمل كمنظومة إسلامية يومية متكاملة بنهج Offline-first ودون تسجيل حساب إجباري. يجمع مواقيت الصلاة الدقيقة مع تنبيهات مستقلة لكل صلاة (أذان كامل، أذان مختصر، نغمة، اهتزاز، صامت) وتصدير إمساكية السنة كاملة بصيغة PDF عربية دون إنترنت، والتقويم الهجري المزدوج الملوّن، والمصحف السعودي (604 صفحة) والمصري الشمرلي (522 صفحة) على النص العثماني الموثّق Tanzil CC BY 3.0، ومكتبة MP3Quran الكاملة (302 قارئ ومصحف، 205 إذاعة، 307 تفسير صوتي، 100 تدبر، 22 ترجمة صوتية)، والقنوات الإسلامية المباشرة مع مستورد M3U، والأذكار والسبحة والختمات ومكتبة PDF والنسخ الاحتياطي المشفّر بـ SHA-256.",
-    "en": "Mawsool — Android Mobile Edition is a complete offline-first daily Islamic companion with no mandatory account. It unites offline astronomical prayer times with per-prayer alert modes (full Adhan, short Adhan, tone, vibrate, silent) and offline 12-page Arabic RTL yearly PDF export, a dual-Hijri color-coded calendar, Saudi Madinah (604pp) and Egyptian Shamarly (522pp) Mushafs over verbatim Tanzil CC BY 3.0, the full MP3Quran.net v3/v4 catalog (302 reciters & moshafs, 205 radios, 307 audio Tafsir episodes, 100 Tadabor clips, 22 spoken translations), free-to-air Islamic Live TV with M3U import, MIT-verified Adhkar, Tasbeeh, Khatma plans, PDF library, and SHA-256 verified ZIP backups."
+    "ar": "تطبيق موصول — نسخة الهاتف (Android v1.5.0) منظومة إسلامية متكاملة تعمل دون إنترنت ودون حساب إجباري. يتيح اختيار أذان ومؤذن مستقل لكل صلاة مفروضة (الفجر، الظهر، العصر، المغرب، العشاء) من مكتبة 23 أذاناً نقياً موحّد الصوت (مكة، المدينة المنورة، مصر، الأقصى، الوطن العربي، والفجر) أو ملف صوتي خاص لكل صلاة مع معاينة فورية (12 ثانية)، مع 10 ويدجات منزلية بعدّاد حي للوقت المتبقي وشريط تقدم وتحديث 7 أيام تلقائي (أسلوب صلاتك) تشمل بطاقة الرئيسية المطابقة وويدجت راديو بسطرين وروابط حية وسبحة تفاعلية وذكر اليوم. كما يوفر الوضع الداكن المحايد وOLED وخط Cairo والتحكم بحجم الخط (85%–130%)، ترجمة إنجليزية كاملة 100%، توحيد الأرقام (0123 / ٠١٢٣)، أيقونة إشعارات أحادية اللون مميزة، استعداد وإقامة ودعاء ما بعد الأذان، ملء شاشة حقيقي للبث المباشر، وسبحة كبيرة مريحة لليد الواحدة.",
+    "en": "موصول — Android Mobile Edition (v1.5.0) is a complete offline-first Islamic companion with no mandatory account. Pick an independent Adhan/muezzin per obligatory prayer (Fajr–Isha) across 23 loudness-normalized clean voices (Makkah, Madinah, Egypt, Al-Aqsa, Arab World, Fajr) or per-prayer local audio with 12s auto-preview. Enjoy 10 home widgets with Salatuk-style live countdown, progress bar & 7-day auto-rollover (exact Home Hero replica, 2-line Radio widget with live deep-links, Interactive Tasbeeh & Daily Dhikr), true neutral Dark & pure OLED themes, Cairo font & scaling (85%–130%), 100% English UI, global 0123/٠١٢٣ numerals, monochrome status-bar icon, per-prayer prep & Iqamah timers + Post-Adhan Dua, edge-to-edge Live TV fullscreen, and a large one-handed Tasbeeh pad."
   },
   "category": {
     "ar": "التطبيقات الإسلامية",
@@ -23,18 +23,109 @@
   },
   "badges": [
     { "ar": "نسخة الهاتف (أندرويد)", "en": "Android Mobile Edition" },
-    { "ar": "يعمل Offline-First", "en": "Offline-First" },
+    { "ar": "يعمل بدون إنترنت", "en": "Offline-First" },
     { "ar": "بدون حساب إجباري", "en": "No Mandatory Account" }
   ],
   "assets": {
     "logo": "./assets/islamic-life-logo.png",
     "favicon": "./assets/islamic-life-logo.png",
-    "heroImage": null,
-    "screenshots": [],
-    "missingAssetsNote": {
-      "ar": "تم الإبقاء مؤقتاً على الأيقونة الحالية لتجربة إصدار v1.3.0 أولاً، وسيتم اعتماد الشعار الجديد ولقطات الشاشة الحقيقية من الهاتف لاحقاً.",
-      "en": "The current icon is kept temporarily for v1.3.0 field testing; the final logo and real device screenshots will follow."
-    }
+    "heroImage": "./assets/screens/mawsool-hero-dark-ar.png",
+    "heroImageByTheme": {
+      "dark": "./assets/screens/mawsool-hero-dark-ar.png",
+      "light": "./assets/screens/mawsool-hero-light-ar.png"
+    },
+    "heroImageMatrix": {
+      "dark": {
+        "ar": "./assets/screens/mawsool-hero-dark-ar.png",
+        "en": "./assets/screens/mawsool-hero-dark-ar.png"
+      },
+      "light": {
+        "ar": "./assets/screens/mawsool-hero-light-ar.png",
+        "en": "./assets/screens/mawsool-hero-light-ar.png"
+      }
+    },
+    "mobileHeroMatrix": {
+      "dark": {
+        "ar": "./assets/screens/mawsool-mobile-dark.png",
+        "en": "./assets/screens/mawsool-mobile-dark.png"
+      },
+      "light": {
+        "ar": "./assets/screens/mawsool-mobile-light.png",
+        "en": "./assets/screens/mawsool-mobile-light.png"
+      }
+    },
+    "mobileScreenMatrix": {
+      "dark": {
+        "ar": "./assets/screens/mawsool-mobile-dark.png",
+        "en": "./assets/screens/mawsool-mobile-dark.png"
+      },
+      "light": {
+        "ar": "./assets/screens/mawsool-mobile-light.png",
+        "en": "./assets/screens/mawsool-mobile-light.png"
+      }
+    },
+    "screenshots": [
+      {
+        "src": "./assets/screens/mawsool-mobile-dark.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "واجهة موصول الرئيسية — طابع رمضان الأخضر والذهبي مع الإشعار الدائم",
+        "caption": {
+          "ar": "الواجهة الرئيسية (رمضاني أخضر × ذهبي): الإشعار الدائم 24 ساعة بأيقونة موصول، بطاقة الصلاة الموحّدة، و12 زراً متماثلاً تشمل السبحة والختمة والحفظ والمظهر.",
+          "en": "Home Dashboard (Ramadan Green × Gold): 24/7 prayer status bar, unified hero prayer card, and symmetric 12-tile shortcut grid."
+        }
+      },
+      {
+        "src": "./assets/screens/mawsool-mobile-light.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "ar",
+        "alt": "واجهة موصول الرئيسية — الوضع الفاتح العاجي والزمردي",
+        "caption": {
+          "ar": "الوضع الفاتح العاجي والزمردي مع إمكانية التبديل بين الأرقام الإنجليزية (0123) والعربية (٠١٢٣).",
+          "en": "Light Ivory & Emerald theme with instant switching between Western (0123) and Arabic-Indic (٠١٢٣) numerals."
+        }
+      },
+      {
+        "src": "./assets/screens/mawsool-screen-mushaf.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "any",
+        "lang": "ar",
+        "alt": "مصحف 3 (ضبط تجويد - مصري) مع دليل ألوان التجويد في الهامش السفلي",
+        "caption": {
+          "ar": "مصحف 3 (ضبط تجويد - مصري) بوضع Fit كامل الصفحة مع دليل ألوان التجويد المدمج في الهامش السفلي.",
+          "en": "Egyptian Shamarly Tajweed Mushaf (auto-fit full page) with color-coded Tajweed legend in the bottom margin."
+        }
+      },
+      {
+        "src": "./assets/screens/mawsool-screen-prayer-widgets.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "الأذان المرتفع +7dB و6 ويدجت منزلية شفافة",
+        "caption": {
+          "ar": "الأذان المرتفع عبر STREAM_ALARM بشريط صوت (10%–100%) وتضخيم +7dB، ومعاينة الويدجت الشفاف قبل إضافته للشاشة الرئيسية.",
+          "en": "Loud STREAM_ALARM Adhan with 10%–100% volume & +7dB boost, plus live transparent widget previews."
+        }
+      },
+      {
+        "src": "./assets/screens/mawsool-screen-tasbeeh-live.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "ختم الصلاة (100) والبث المباشر بتبويبين",
+        "caption": {
+          "ar": "وضع «ختم الصلاة (100)» المتدرج (33+33+33+1) بالاهتزاز، والبث المباشر بتبويبين (القنوات والراديو) وتشغيل فوري من أول ضغطة.",
+          "en": "Post-Prayer 100 sequential Tasbeeh with haptics, and 2-tab Live Broadcast hub with instant 1-tap playback."
+        }
+      }
+    ]
   },
   "design": {
     "theme": "dark",
@@ -105,137 +196,137 @@
   ],
   "highlights": [
     {
-      "ar": "الواجهة الرئيسية الموحّدة في v1.3.0: بطاقة عبادة علوية مدمجة (التاريخ + الصلاة القادمة + الصلوات الست) وشبكة أيقونات مؤطّرة ومتساوية المقاسات.",
-      "en": "Unified v1.3.0 Home Hero Card (dates + next prayer countdown + 6 equal prayer cells) and uniform framed icon shortcut grid."
+      "ar": "اختيار أذان ومؤذن مستقل لكل صلاة مفروضة (الفجر–العشاء) من مكتبة 23 أذاناً نقياً موحّد الصوت (مكة والمدينة ومصر والأقصى والوطن العربي والفجر) مع معاينة 12 ثانية وملف خاص لكل صلاة.",
+      "en": "Independent Adhan/muezzin picker per prayer (Fajr–Isha) across 23 clean loudness-normalized voices (Makkah, Madinah, Egypt, Al-Aqsa, Arab World, Fajr) with 12s auto-preview & per-prayer custom file."
     },
     {
-      "ar": "تنبيهات صلاة بأسلوب «صلاتك» (أذان كامل CC0، أذان مختصر، نغمة، اهتزاز، صامت، إيقاف) مع تنبيه قبل الصلاة وتبويب «سنوي» وتصدير إمساكية السنة كاملة بصيغة PDF عربية دون إنترنت.",
-      "en": "Salatuk-style per-prayer alert modes (full/short CC0 Adhan, tone, vibrate, silent, off), pre-prayer reminders, plus a 4th Yearly tab with offline 12-page Arabic RTL PDF export."
+      "ar": "10 ويدجات منزلية بعدّاد حي للوقت المتبقي وشريط تقدم وتحديث 7 أيام تلقائي (أسلوب صلاتك)، مع بطاقة الرئيسية المطابقة وويدجت الراديو بسطرين وروابطه الحية و7 سمات تشمل داكن محايد وOLED.",
+      "en": "10 home widgets with Salatuk-style live countdown, progress bar & 7-day auto-rollover, exact Home Hero clone, 2-line Radio widget with live deep-links, and 7 themes incl. neutral Dark & OLED."
     },
     {
-      "ar": "التقويم الهجري المزدوج الملوّن: عرض الشهرين الهجريين بفاصل / ولونين متمايزين مع محاذاة أيام الأسبوع بدءاً من السبت وإبراز بداية الشهر الهجري الجديد (☽ 1).",
-      "en": "Dual-Hijri color-coded calendar with '/' separator, Saturday-first column alignment, emerald vs amber-gold months, and highlighted new Hijri month start (☽ 1)."
+      "ar": "تحكم كامل بالمظهر والخطوط: وضع داكن حقيقي (بدون أخضر) + OLED أسود خالص + 6 ألوان + خط Cairo + حجم الخط (85%–130%) + إنجليزية كاملة 100% وتوحيد الأرقام (0123 / ٠١٢٣).",
+      "en": "Full appearance & font control: true neutral Dark + pure OLED + 6 accents + Cairo font + 85%–130% scaling + 100% English UI + global 0123/٠١٢٣ numeral switching."
     },
     {
-      "ar": "شاشة القرآن المنظّمة: 4 أزرار أقسام مؤطّرة بدون قصّ، 3 أزرار «فتح» للمصاحف (المدينة 604 والشمرلي 522 والتجويد 604) مع Fit كامل الصفحة وشاشة كاملة بتكبير 3×.",
-      "en": "Clean Quran Hub with 4 non-clipped framed section buttons, 3 prominent Open buttons (Madinah 604, Shamarly 522, Tajweed 604), auto-fit pages, and 3× zoom fullscreen."
+      "ar": "أيقونة إشعارات أحادية اللون مميزة، تذكير استعداد وإقامة مستقل لكل صلاة ودعاء ما بعد الأذان داخل إشعار الأذان المرتفع (+7dB).",
+      "en": "Monochrome status-bar icon, per-prayer prep & Iqamah timers, and Post-Adhan Dua inside the loud (+7dB) Adhan notification."
     },
     {
-      "ar": "دليل 34,302 مدينة عالمية دون إنترنت + بحث حي عن القرى والأماكن + GPS، وتكامل MP3Quran الكامل، و27 إذاعة قرآن عربية وإسلامية، و14 قناة مباشرة مع مستورد M3U.",
-      "en": "34,302 offline world cities + live village search + GPS, full MP3Quran catalog, 27 Arab/Islamic country radios, and 14 free-to-air Islamic Live TV channels with M3U import."
+      "ar": "4 مصاحف مرتّبة بضبط المحاذاة الرأسية للخط ودليل ألوان التجويد، ملء شاشة حقيقي للبث المباشر، وسبحة كبيرة مريحة لليد الواحدة مع ختم الصلاة (100).",
+      "en": "4 Mushafs with aligned typography & Tajweed legend, edge-to-edge Live TV fullscreen, and large one-handed Tasbeeh pad with Post-Prayer 100 mode."
     }
   ],
   "quickBenefits": [
     {
-      "icon": "🕌",
-      "title": { "ar": "الصلاة والأذان وPDF سنوي", "en": "Prayer, Adhan & Yearly PDF" },
+      "icon": "🔊",
+      "title": { "ar": "أذان مستقل لكل صلاة (23 صوتاً)", "en": "Per-Prayer Adhan (23 Voices)" },
       "description": {
-        "ar": "تنبيهات مستقلة لكل صلاة (أذان/اهتزاز/صامت) مع حفظ إمساكية السنة كاملة PDF دون إنترنت.",
-        "en": "Per-prayer Adhan/vibrate/silent alerts plus offline 12-page yearly Arabic RTL PDF export."
+        "ar": "اختر مؤذناً مختلفاً لكل صلاة مع معاينة فورية (12 ث) ومستوى صوت موحّد +7dB.",
+        "en": "Pick a separate muezzin per prayer with 12s preview & normalized +7dB audio."
+      }
+    },
+    {
+      "icon": "🧩",
+      "title": { "ar": "10 ويدجات بعدّاد صلاتك", "en": "10 Widgets & Live Countdown" },
+      "description": {
+        "ar": "عدّاد حي للوقت المتبقي وشريط تقدم وتحديث 7 أيام تلقائي وشفافية 0%–100%.",
+        "en": "Salatuk-style live countdown, progress bar, 7-day rollover & opacity slider."
+      }
+    },
+    {
+      "icon": "🎨",
+      "title": { "ar": "داكن حقيقي + OLED + Cairo", "en": "True Dark, OLED & Cairo" },
+      "description": {
+        "ar": "6 ألوان تصميم، تحكم كامل بالخطوط، إنجليزية 100%، وأرقام عربية/إنجليزية.",
+        "en": "6 accent colors, full font controls, 100% English UI & unified numerals."
       }
     },
     {
       "icon": "📖",
-      "title": { "ar": "المصحف السعودي والمصري", "en": "Saudi & Egyptian Mushafs" },
+      "title": { "ar": "4 مصاحف وسبحة كبيرة", "en": "4 Mushafs & Large Tasbeeh" },
       "description": {
-        "ar": "المدينة (604) والشمرلي (522) والتجويد (604) بوضع Fit كامل الصفحة وشاشة كاملة بتكبير 3×.",
-        "en": "Madinah (604), Shamarly (522), and Tajweed (604) with auto-fit pages & 3× zoom fullscreen."
-      }
-    },
-    {
-      "icon": "📅",
-      "title": { "ar": "تقويم هجري مزدوج ملوّن", "en": "Dual-Hijri Calendar" },
-      "description": {
-        "ar": "فصل بصري واضح بين الشهرين الهجريين بفاصل / ولونين مع محاذاة السبت–الجمعة.",
-        "en": "Color-coded dual Hijri months with '/' separator and true Saturday–Friday alignment."
-      }
-    },
-    {
-      "icon": "🔒",
-      "title": { "ar": "خصوصية وOffline-First", "en": "Private & Offline-First" },
-      "description": {
-        "ar": "بدون حساب إجباري أو إعلانات، مع نسخ احتياطي ZIP v6 محقق بـ SHA-256.",
-        "en": "Zero mandatory login or ads, with SHA-256 verified ZIP v6 local backups."
+        "ar": "ضبط محاذاة خط المصحف ودليل التجويد، بث مباشر ملء الشاشة، وختم الصلاة 100.",
+        "en": "Aligned Mushaf text & Tajweed legend, fullscreen Live TV & Post-Prayer 100."
       }
     }
   ],
   "features": [
     {
-      "id": "prayer-alerts-yearly-pdf",
-      "icon": "🕌",
-      "tag": { "ar": "جديد v1.3.0", "en": "New in v1.3.0" },
+      "id": "per-prayer-adhan-23",
+      "icon": "🔔",
+      "tag": { "ar": "جديد v1.5.0", "en": "New in v1.5.0" },
       "title": {
-        "ar": "تنبيهات الصلاة (بأسلوب صلاتك) وإمساكية PDF سنوية",
-        "en": "Salatuk-Style Prayer Alerts & Yearly PDF Export"
+        "ar": "أذان مستقل لكل صلاة + 23 صوتاً نقياً ومعاينة فورية",
+        "en": "Per-Prayer Adhan Picker & 23 Normalized Voices"
       },
       "description": {
-        "ar": "ضبط وضع التنبيه لكل صلاة على حدة (أذان كامل CC0، أذان مختصر، نغمة إشعار، اهتزاز فقط، إشعار صامت، أو إيقاف) مع تنبيه قبل الصلاة وزر اختبار الإشعار، بالإضافة إلى تبويب «سنوي» لإنشاء وحفظ إمساكية السنة كاملة بصيغة PDF عربية RTL من 12 صفحة دون إنترنت.",
-        "en": "Configure each prayer independently (full CC0 Adhan, short Adhan, tone, vibrate, silent, off) with pre-prayer reminders and test alert button, plus a 4th Yearly tab that generates a 12-page offline Arabic RTL A4 PDF opening right inside the built-in reader."
+        "ar": "خصّص مؤذناً مختلفاً لكل صلاة (الفجر، الظهر، العصر، المغرب، العشاء) من 23 تسجيلاً نقياً موحّد الصوت (مكة، المدينة المنورة، مصر، الأقصى، الوطن العربي، والفجر) أو ملف صوتي من جهازك، مع معاينة 12 ثانية فور الضغط، وأيقونة إشعارات أحادية اللون، واستعداد وإقامة ودعاء ما بعد الأذان.",
+        "en": "Assign a separate muezzin to each obligatory prayer (Fajr–Isha) from 23 loudness-normalized clean OGG Vorbis voices (Makkah, Madinah, Egypt, Al-Aqsa, Arab World, Fajr) or local audio, with instant 12s preview, monochrome status icon, per-prayer prep & Iqamah timers, and Post-Adhan Dua."
       }
     },
     {
-      "id": "mushaf-editions",
+      "id": "salatuk-widgets-10",
+      "icon": "🧩",
+      "tag": { "ar": "10 ويدجات", "en": "10 Widgets" },
+      "title": {
+        "ar": "10 ويدجات منزلية بعدّاد الوقت المتبقي وشريط التقدم (أسلوب صلاتك)",
+        "en": "10 Home Widgets with Live Countdown & Progress Bar"
+      },
+      "description": {
+        "ar": "عدّاد حي للوقت المتبقي وشريط تقدم وتبديل تلقائي لجدول 7 أيام دون فتح التطبيق عبر: شريط الصلوات الشفاف، جدول الصلوات الكامل، بطاقة الرئيسية المطابقة، العد التنازلي، المختصر، والمصغّر — مع ويدجت راديو بسطرين وروابطه الحية، السبحة التفاعلية، ذكر اليوم، و7 سمات تشمل داكن محايد وOLED.",
+        "en": "Live remaining-time countdown, progress bar & 7-day auto-rollover across Salatuk Glass Bar, Full Table, exact Home Hero clone, Countdown, Compact & Mini widgets — plus 2-line Radio widget with live deep-links, Interactive Tasbeeh, Daily Dhikr & 7 themes."
+      }
+    },
+    {
+      "id": "themes-fonts-english-numerals",
+      "icon": "🎨",
+      "tag": { "ar": "مظهر ولغة", "en": "Theme & UI" },
+      "title": {
+        "ar": "الوضع الداكن المحايد وOLED وخط Cairo والإنجليزية الكاملة",
+        "en": "Neutral Dark, Pure OLED, Cairo Font & 100% English"
+      },
+      "description": {
+        "ar": "وضع داكن حقيقي (رمادي فحمي بدون أي لون أخضر)، وضع OLED أسود خالص، 6 ألوان تصميم، خط Cairo (SIL OFL 1.1) والتحكم بحجم الخط (85%–130%)، ترجمة إنجليزية كاملة 100% تشمل أسماء المدن والمصاحف والويدجت، وتوحيد الأرقام (0123 / ٠١٢٣).",
+        "en": "True charcoal Dark theme (zero green tint), pure black OLED, 6 accent colors, Cairo font (SIL OFL 1.1), 85%–130% scaling, 100% English UI across cities/Mushafs/widgets, and unified 0123/٠١٢٣ numerals."
+      }
+    },
+    {
+      "id": "four-mushafs-tajweed",
       "icon": "📖",
       "tag": { "ar": "القرآن الكريم", "en": "Quran & Mushaf" },
       "title": {
-        "ar": "مصحف المدينة (604) والمصري الشمرلي (522) والتجويد",
-        "en": "Madinah (604pp), Shamarly (522pp) & Tajweed"
+        "ar": "4 مصاحف مرتّبة مع ضبط محاذاة الخط ودليل ألوان التجويد",
+        "en": "4 Mushafs with Aligned Text & Tajweed Legend"
       },
       "description": {
-        "ar": "4 أزرار أقسام مؤطّرة وواضحة بدون قصّ للنص، و3 أزرار «فتح» للمصاحف بدون تشويش تفاصيل التراخيص التقنية، مع التبديل السلس لنفس الآية وبحث FTS5 وتلوين تجويد خوارزمي منفصل عن النص الأصلي Tanzil CC BY 3.0.",
-        "en": "4 non-clipped framed section buttons and 3 prominent Open buttons without license clutter, cross-edition (surah, ayah) switching, FTS5 search, and optional non-mutating algorithmic Tajweed overlay over verbatim Tanzil CC BY 3.0."
+        "ar": "مصحف 1 (ضبط مصري - الشمرلي)، مصحف 2 (ضبط سعودي - المدينة المنورة)، مصحف 3 (ضبط تجويد - مصري)، ومصحف 4 (ضبط تجويد - سعودي) — مع ضبط المحاذاة الرأسية للخط، دليل ألوان التجويد في الهامش السفلي، ووضع Fit كامل الصفحة بتكبير 3×.",
+        "en": "Ordered 1–4 across Egyptian Shamarly, Saudi Madinah, Egyptian Tajweed & Saudi Tajweed with vertical typography alignment, bottom Tajweed color legend, auto-fit full-page layout & 3× zoom fullscreen."
       }
     },
     {
-      "id": "dual-hijri-calendar",
-      "icon": "📅",
-      "tag": { "ar": "التقويم", "en": "Calendar" },
+      "id": "live-broadcast-fullscreen-tasbeeh",
+      "icon": "📺",
+      "tag": { "ar": "بث وسبحة", "en": "Live & Tasbeeh" },
       "title": {
-        "ar": "التقويم الهجري المزدوج الملوّن ومواقيت العالم",
-        "en": "Color-Coded Dual-Hijri Calendar & World Cities"
+        "ar": "ملء شاشة حقيقي للبث المباشر وسبحة كبيرة مريحة لليد الواحدة",
+        "en": "Edge-to-Edge Live TV Fullscreen & Large Tasbeeh Pad"
       },
       "description": {
-        "ar": "ترويسة مزدوجة للشهرين الهجريين بفاصل / ولونين (زمردي وعنبري-ذهبي)، ومحاذاة أيام الأسبوع بدءاً من السبت، وإبراز بداية الشهر الهجري الجديد (☽ 1)، بجانب دليل 34,302 مدينة عالمية دون إنترنت وبحث حي عن القرى والأماكن وGPS.",
-        "en": "Dual Hijri month header with '/' separator and emerald vs amber-gold color coding, Saturday-first weekday alignment, highlighted ☽ 1 start of the new Hijri month, plus 34,302 offline world cities, live village search, and GPS reverse geocoding."
+        "ar": "وضع ملء الشاشة الحقيقي للبث المباشر بدون إطار علوي ومع السحب من الجانب للخروج من وضع ملء الشاشة أولاً، وتشغيل فوري من أول ضغطة. ومع سبحة بمساحة لمس كبيرة مريحة لليد الواحدة ونقل أزرار التحكم للأعلى ووضع ختم الصلاة (100).",
+        "en": "True edge-to-edge Live TV fullscreen with no top bar and back-swipe exit, 1-tap instant play across 27 radios & Islamic TV channels, plus an ergonomic large Tasbeeh pad and Post-Prayer 100 mode."
       }
     },
     {
-      "id": "mp3quran-hub",
-      "icon": "🎧",
-      "tag": { "ar": "MP3Quran", "en": "MP3Quran" },
+      "id": "pdf-fix-backup",
+      "icon": "📄",
+      "tag": { "ar": "مكتبة ونسخ احتياطي", "en": "Library & Backup" },
       "title": {
-        "ar": "منظومة MP3Quran.net الكاملة (v3 & v4)",
-        "en": "Full MP3Quran.net Library (v3 & v4)"
+        "ar": "قارئ PDF وإمساكية السنة كاملة دون إنترنت",
+        "en": "PDF Reader & Offline Yearly Prayer PDF"
       },
       "description": {
-        "ar": "302 قارئ ومصحف بجميع الروايات مع فلاتر، تنزيل يدعم الاستكمال الآمن (HTTP 206/If-Range)، 307 حلقة تفسير صوتي (الخلاصة من تفسير الطبري)، 100 مقطع تدبر، 22 ترجمة صوتية، و278 قراءة تدعم مزامنة توقيت الآيات.",
-        "en": "302 reciters & moshafs across riwayahs with filters, resumable downloads (HTTP 206/If-Range), 307 audio Tafsir episodes (Tabari Summary), 100 Tadabor clips, 22 spoken translations, and 278 timing-synced recitations."
-      }
-    },
-    {
-      "id": "live-tv-country-radios",
-      "icon": "📻",
-      "tag": { "ar": "إذاعات وبث مباشر", "en": "Radio & Live TV" },
-      "title": {
-        "ar": "27 إذاعة قرآن عربية وإسلامية + 14 قناة مباشرة وM3U",
-        "en": "27 Country Quran Radios + 14 Live TV Channels & M3U"
-      },
-      "description": {
-        "ar": "إذاعات القرآن الرسمية لمصر والسعودية والدول العربية والإسلامية مع فلاتر حسب الدولة، و10 قنوات مجانية بث مباشر HLS داخل التطبيق عبر ExoPlayer و4 قنوات YouTube Live رسمية مع مستورد قوائم .m3u/.m3u8.",
-        "en": "Official Quran radios across Egypt, Saudi Arabia, and 15+ Arab/Islamic countries, plus 10 in-app ExoPlayer HLS channels, 4 official YouTube Live launches, and .m3u/.m3u8 playlist import."
-      }
-    },
-    {
-      "id": "adhkar-plans-library",
-      "icon": "📿",
-      "tag": { "ar": "تنظيم وحفظ", "en": "Plans & Library" },
-      "title": {
-        "ar": "الأذكار الموثّقة، السبحة، الختمات، ومكتبة PDF",
-        "en": "Verified Adhkar, Tasbeeh, Khatma & PDF Library"
-      },
-      "description": {
-        "ar": "352 ذكراً موثّقاً بترخيص MIT مع الأذكار الشخصية، سبحة ذكية تحفظ التقدم، خطط حفظ ومراجعة وختمات متعددة معزولة عن التلاوة اليومية، قارئ PDF بدون إنترنت، ومزامنة اختيارية معطلة افتراضياً ونسخ احتياطي ZIP v6.",
-        "en": "352 MIT-verified Adhkar items plus personal dhikr, persistent Tasbeeh counter, isolated memorization & multi-plan Khatma tracking, offline PDF reader, disabled-by-default optional local sync, and SHA-256 verified ZIP v6 backups."
+        "ar": "قارئ PDF داخلي مستقر مع خيار الفتح خارجياً عبر FileProvider، وتصدير إمساكية السنة كاملة PDF عربية RTL من 12 صفحة دون إنترنت، ونسخ احتياطي ZIP v6 محقق بـ SHA-256.",
+        "en": "Stable built-in PDF viewer with FileProvider external-open fallback, offline 12-page yearly Arabic RTL PDF export, and SHA-256 verified ZIP v6 local backups."
       }
     }
   ],
@@ -243,15 +334,15 @@
     {
       "title": { "ar": "اختر ملف APK الخاص بالهاتف", "en": "Choose Your Phone APK" },
       "description": {
-        "ar": "حمّل نسخة الهاتف arm64-v8a (36.46 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (86.25 MB) للأجهزة الأقدم.",
-        "en": "Download arm64-v8a (36.46 MB) for modern Android phones, or Universal (86.25 MB) for older architectures."
+        "ar": "حمّل نسخة الهاتف arm64-v8a (50.13 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (100.56 MB) للأجهزة الأقدم.",
+        "en": "Download arm64-v8a (50.13 MB) for modern Android phones, or Universal (100.56 MB) for older architectures."
       }
     },
     {
-      "title": { "ar": "ثبّت التطبيق وفعّل الاستخدام بدون إنترنت", "en": "Install & Use Offline" },
+      "title": { "ar": "ثبّت التطبيق واسمح بالعمل في الخلفية", "en": "Install & Allow 24/7 Background" },
       "description": {
-        "ar": "افتح ملف APK لتثبيته على هواتف Android 7.0 أو أحدث، ويعمل التطبيق بالكامل دون تسجيل حساب إجباري.",
-        "en": "Open the APK on Android 7.0+ phones; all core features work immediately offline without login."
+        "ar": "افتح ملف APK لتثبيته على هواتف Android 7.0 أو أحدث، ومن شاشة الصلاحيات اسمح بالإشعارات واستثناء البطارية لعمل الأذان والإشعار الدائم 24 ساعة.",
+        "en": "Open the APK on Android 7.0+ phones; grant Notifications & Battery Optimization exemption for 24/7 Adhan & prayer bar."
       }
     },
     {
@@ -269,39 +360,39 @@
         "en": "Is this download for Android phones or Windows PC?"
       },
       "answer": {
-        "ar": "هذا الإصدار (v1.3.0) خاص بنسخة الهاتف (أندرويد — Android 7.0+) فقط. نسخة الكمبيوتر (Windows 10/11) مؤجلة حالياً لحين استكمال بيئة البناء Visual Studio 2022 C++ Build Tools.",
-        "en": "This v1.3.0 release is strictly for Android phones (Android 7.0+). The Windows 10/11 desktop build is pending Visual Studio 2022 C++ Build Tools."
+        "ar": "هذا الإصدار (v1.5.0) خاص بنسخة الهاتف (أندرويد — Android 7.0+) فقط. نسخة الكمبيوتر (Windows 10/11) مؤجلة حالياً لحين تثبيت Visual Studio 2022 C++ Build Tools.",
+        "en": "This v1.5.0 release is strictly for Android phones (Android 7.0+). The Windows 10/11 desktop build is pending Visual Studio 2022 C++ Build Tools."
       }
     },
     {
       "question": {
-        "ar": "هل يحتاج التطبيق لإنترنت أو إنشاء حساب؟",
-        "en": "Does the app require internet or an account?"
+        "ar": "هل يدعم التطبيق اللغة الإنجليزية والأرقام العربية؟",
+        "en": "Does the app support English and Arabic numerals?"
       },
       "answer": {
-        "ar": "لا. المصحف، البحث، مواقيت الصلاة، الأذان، تصدير PDF السنوي، القبلة، التقويم الهجري المزدوج، الأذكار، السبحة، خطط الحفظ والختمات، ومكتبة PDF تعمل بالكامل بدون إنترنت وبدون حساب.",
-        "en": "No. Mushafs, search, prayer times, bundled Adhan audio, yearly PDF export, Qibla, dual-Hijri calendar, Adhkar, Tasbeeh, plans, and PDF library work 100% offline with zero login."
+        "ar": "نعم، في v1.5.0 أصبحت الواجهة الإنجليزية كاملة 100% (بما فيها المدن والمصاحف والويدجت والإشعارات)، مع اختيار الأرقام الإنجليزية (0123) أو العربية (٠١٢٣) عبر كامل التطبيق والويدجت والإشعار الدائم.",
+        "en": "Yes. In v1.5.0 the English interface is 100% translated (incl. cities, Mushafs, widgets & notifications), with global 0123 or ٠١٢٣ numeral switching across the app, widgets & ongoing bar."
       }
     },
     {
       "question": {
-        "ar": "لماذا ما زالت الأيقونة القديمة موجودة في v1.3.0؟",
-        "en": "Why does v1.3.0 still use the previous icon?"
+        "ar": "هل يمكن اختيار أذان مختلف لكل صلاة؟ وما مصادر الأصوات الـ 23؟",
+        "en": "Can I pick a different Adhan for each prayer? What are the 23 voice sources?"
       },
       "answer": {
-        "ar": "تم الإبقاء على الأيقونة الحالية مؤقتاً لتجربة جميع مميزات التحديث الجديد v1.3.0 على الهاتف أولاً، وسيتم اعتماد الشعار الجديد لتطبيق «موصول» في التحديث التالي.",
-        "en": "The current icon is intentionally kept temporarily so users can test v1.3.0 features first; the finalized Mawsool logo will ship in the next update."
+        "ar": "نعم! يمكنك اختيار مؤذن أو ملف صوتي محلي مستقل لكل صلاة (الفجر، الظهر، العصر، المغرب، العشاء) مع معاينة فورية (12 ثانية). تضمّ المكتبة 23 أذاناً نقياً موحّد الصوت (مكة 3، المدينة المنورة 4، مصر 5، الوطن العربي والأقصى 5، الفجر 5، مختصر 1) مأخوذة من مصادر مفتوحة (CC0 / ملكية عامة؛ وتعكس وسوم Public Domain Mark 1.0 على Archive.org إعلان رافعيها).",
+        "en": "Yes! Pick an independent muezzin or local audio file per prayer (Fajr–Isha) with instant 12s preview. The 23 loudness-normalized clean voices (Makkah 3, Madinah 4, Egypt 5, Arab World & Al-Aqsa 5, Fajr 5, Short 1) come from CC0/Public Domain sources (Archive.org Public Domain Mark 1.0 tags reflect uploader declarations)."
       }
     }
   ],
   "supportLinks": [
     {
       "label": { "ar": "صفحة إصدار الهاتف على GitHub", "en": "GitHub Mobile Release Page" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v1.3.0"
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v1.5.0"
     },
     {
       "label": { "ar": "ملف التحقق SHA256SUMS.txt", "en": "SHA256SUMS.txt" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.3.0/SHA256SUMS.txt"
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.5.0/SHA256SUMS.txt"
     }
   ],
   "releasesFile": "./products/islamic-life/releases.json",

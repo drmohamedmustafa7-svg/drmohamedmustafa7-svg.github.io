@@ -1,12 +1,54 @@
 {
   "schemaVersion": "1.0.0",
   "productId": "islamic-life",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "latestByEdition": {
-    "android-arm64": "islamic-life-1.3.0-android-arm64",
-    "android-universal": "islamic-life-1.3.0-android-universal"
+    "android-arm64": "islamic-life-1.5.0-android-arm64",
+    "android-universal": "islamic-life-1.5.0-android-universal"
   },
   "releases": [
+    {
+      "releaseId": "islamic-life-1.5.0-android-arm64",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v1.5.0",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "1.5.0",
+      "releaseDate": "2026-12-26",
+      "fileName": "mawsool-v1.5.0-android-mobile-arm64-v8a.apk",
+      "fileSizeBytes": 52568720,
+      "fileSizeLabel": "50.13 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.5.0/mawsool-v1.5.0-android-mobile-arm64-v8a.apk",
+      "sha256": "a10baf5bf68514ff766364b389c464daec68f201f34a9e640d5fb0ce62b32f72",
+      "changelog": {
+        "ar": "موصول v1.5.0 — نسخة الهاتف (أندرويد arm64-v8a): اختيار أذان ومؤذن مستقل لكل صلاة من 23 أذاناً نقياً موحّد الصوت (مكة والمدينة ومصر والأقصى والوطن العربي والفجر) مع معاينة 12 ثانية وملف خاص لكل صلاة، 10 ويدجات منزلية بعدّاد حي للوقت المتبقي وشريط تقدم وتحديث 7 أيام تلقائي (أسلوب صلاتك) + بطاقة الرئيسية المطابقة + ويدجت راديو بسطرين وروابط حية، وضع داكن محايد وOLED و6 ألوان تصميم، خط Cairo والتحكم بحجم الخط، ترجمة إنجليزية كاملة 100%، توحيد الأرقام (0123 / ٠١٢٣)، ضبط محاذاة خط المصحف، أيقونة إشعارات أحادية اللون مميزة، استعداد وإقامة ودعاء ما بعد الأذان، ملء شاشة حقيقي للبث المباشر، وسبحة كبيرة لليد الواحدة.",
+        "en": "موصول v1.5.0 — Android Mobile Edition (arm64-v8a): per-prayer Adhan/muezzin picker across 23 normalized clean OGG Vorbis voices (Makkah, Madinah, Egypt, Al-Aqsa, Arab World, Fajr) with 12s auto-preview & per-prayer custom file, 10 home widgets with Salatuk-style live countdown, progress bar & 7-day auto-rollover (exact Home Hero replica + 2-line Radio widget with live deep-links), true neutral Dark & pure OLED themes + 6 accents, Cairo font & scaling, 100% English UI, global 0123/٠١٢٣ numerals, Mushaf alignment fix, monochrome status icon, per-prayer prep & Iqamah + Post-Adhan Dua, edge-to-edge Live TV fullscreen, and large one-handed Tasbeeh pad."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "islamic-life-1.5.0-android-universal",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v1.5.0",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "1.5.0",
+      "releaseDate": "2026-12-26",
+      "fileName": "mawsool-v1.5.0-android-mobile-universal.apk",
+      "fileSizeBytes": 105446692,
+      "fileSizeLabel": "100.56 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.5.0/mawsool-v1.5.0-android-mobile-universal.apk",
+      "sha256": "57c8ae34b1cc26483a8cdca15def31aef19504c2ca6661d5cf8b9efb8f4032bd",
+      "changelog": {
+        "ar": "موصول v1.5.0 — نسخة الهاتف الشاملة (أندرويد Universal APK لجميع المعالجات): تتضمن كافة مميزات وإصلاحات v1.5.0.",
+        "en": "موصول v1.5.0 — Universal Android Mobile APK (all CPU architectures): includes all v1.5.0 features and fixes."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
     {
       "releaseId": "islamic-life-1.3.0-android-arm64",
       "productId": "islamic-life",
@@ -25,8 +67,8 @@
         "en": "Mawsool v1.3.0 — Android Mobile Edition (arm64-v8a): rebranded to Mawsool, unified Dashboard hero card + framed icon shortcut grid, 4 non-clipped Quran Hub buttons + 3 prominent Open buttons without license clutter, clean Prayer header + Salatuk-style per-prayer CC0 Adhan/vibrate/silent alerts + 4th Yearly tab with 12-page offline Arabic RTL PDF export, and dual-Hijri color-coded Calendar with Saturday-first alignment. (Previous icon kept temporarily for field testing.)"
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "islamic-life-1.3.0-android-universal",
@@ -46,8 +88,8 @@
         "en": "Mawsool v1.3.0 — Universal Android Mobile APK (all CPU architectures): includes all v1.3.0 upgrades (unified home hero, clean Quran Hub, Salatuk-style CC0 Adhan alerts & offline yearly PDF export, and dual-Hijri color-coded calendar). Previous icon kept temporarily."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "islamic-life-1.2.0-android-arm64",

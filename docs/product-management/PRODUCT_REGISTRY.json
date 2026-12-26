@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-25",
+  "updatedAt": "2026-12-26",
   "ecosystem": {
     "name": {
       "ar": "منظومة برامج د. محمد مصطفى (DMM)",
@@ -131,8 +131,8 @@
     },
     {
       "id": "islamic-life",
-      "name": "Mawsool",
-      "navLabel": { "ar": "موصول", "en": "Mawsool" },
+      "name": "موصول",
+      "navLabel": { "ar": "موصول", "en": "موصول" },
       "status": "active",
       "route": "./islamic-life.html",
       "legacyRoutes": [],
@@ -147,7 +147,7 @@
         "name": null,
         "integrationStatus": "local-only",
         "agentsTemplate": "./templates/repos/islamic-life/AGENTS.md",
-        "notes": "Android mobile v1.3.0+6 (نسخة الهاتف — Android) built from local workspace d:\\islamic_app; Windows desktop build pending Visual Studio 2022 C++ Build Tools (OD-010)."
+        "notes": "موصول (Android mobile v1.5.0+9 — نسخة الهاتف) built from local workspace d:\\islamic_app; Windows desktop build pending Visual Studio 2022 C++ Build Tools (OD-010)."
       }
     }
   ]
