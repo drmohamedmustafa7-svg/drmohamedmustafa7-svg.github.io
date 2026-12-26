@@ -5,7 +5,7 @@
   "latestByEdition": {
     "windows-setup": "space-browser-3.1.2-windows-setup",
     "windows-portable": "space-browser-3.1.2-windows-portable",
-    "android-arm64": "space-browser-3.0.2-android-arm64"
+    "android-arm64": "space-browser-3.1.2-android-arm64"
   },
   "knownIssues": [],
   "releases": [
@@ -52,6 +52,27 @@
       "isLatestForEdition": true
     },
     {
+      "releaseId": "space-browser-3.1.2-android-arm64",
+      "productId": "space-browser",
+      "tag": "space-browser-v3.1.2",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "3.1.2",
+      "releaseDate": "2026-12-26",
+      "fileName": "Space_Browser_v3.1.2_Android.apk",
+      "fileSizeBytes": 201284297,
+      "fileSizeLabel": "191.96 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v3.1.2/Space_Browser_v3.1.2_Android.apk",
+      "sha256": "c4334479220e228a23124ed122b567c4e934aea53a2980cd019d3f64e5981b47",
+      "changelog": {
+        "ar": "الإصدار الموحّد 3.1.2 للموبايل (للهواتف الحديثة arm64): الترقية إلى محرك GeckoView 162 Stable لأداء واستقرار أعلى، تصميم كوني جديد للوضع الداكن والفاتح مع إصلاح اتجاه الأسهم بالعربية (RTL) وإزالة الإضافات من الصفحة الرئيسية، إعدادات افتراضية تلقائية للغة والثيم مع إغلاق حاجب النوافذ المنبثقة افتراضياً، تفعيل R8 وتقليص الحجم (DEX من 3 إلى 1)، وإصلاح انهيارات مواقع التحميل والإعلانات.",
+        "en": "Unified Space Browser 3.1.2 for Android (Modern Phones arm64): upgraded to GeckoView 162 Stable, redesigned cosmic Dark/Light Home UI with RTL arrow fixes and zero extensions on Home, smart defaults (system language, system theme, popup blocker OFF), R8 shrinking (DEX 3->1), faster background persistence, and download-site ad/popup crash fixes."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
       "releaseId": "space-browser-3.0.2-android-arm64",
       "productId": "space-browser",
       "tag": "space-browser-android-v3.0.2",
@@ -69,8 +90,8 @@
         "en": "Space Browser 3.0.2 for Android (Modern Phones arm64): Real inline Start Page search box with instant suggestions, clear, and submit buttons (no longer redirects focus to the top address bar), plus a resumable foreground update service (SpaceUpdateService) with HTTP Range resume, live notification controls (Pause / Resume / Cancel), and SHA-256 verification."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "space-browser-3.0.1-android-arm64",
