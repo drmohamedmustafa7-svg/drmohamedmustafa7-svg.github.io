@@ -28,46 +28,46 @@
     { "ar": "تشفير AES-256", "en": "AES-256 Encryption" }
   ],
   "assets": {
-    "logo": "./assets/rarify-icon.png",
-    "favicon": "./assets/rarify-icon.png",
-    "heroImage": "./assets/screens/rarify-v2/desktop-dark-1.png",
+    "logo": "./assets/rarify-icon-v2.png",
+    "favicon": "./assets/rarify-icon-v2.png",
+    "heroImage": "./assets/screens/rarify-v3/desktop-dark-1.png",
     "heroImageByTheme": {
-      "dark": "./assets/screens/rarify-v2/desktop-dark-1.png",
-      "light": "./assets/screens/rarify-v2/desktop-light-1.png"
+      "dark": "./assets/screens/rarify-v3/desktop-dark-1.png",
+      "light": "./assets/screens/rarify-v3/desktop-light-1.png"
     },
     "heroImageMatrix": {
       "dark": {
-        "ar": "./assets/screens/rarify-v2/desktop-dark-1.png",
-        "en": "./assets/screens/rarify-v2/desktop-dark-en-1.png"
+        "ar": "./assets/screens/rarify-v3/desktop-dark-1.png",
+        "en": "./assets/screens/rarify-v3/desktop-dark-en-1.png"
       },
       "light": {
-        "ar": "./assets/screens/rarify-v2/desktop-light-1.png",
-        "en": "./assets/screens/rarify-v2/desktop-light-en-1.png"
+        "ar": "./assets/screens/rarify-v3/desktop-light-1.png",
+        "en": "./assets/screens/rarify-v3/desktop-light-en-1.png"
       }
     },
     "mobileHeroMatrix": {
       "dark": {
-        "ar": "./assets/screens/rarify-v2/mobile-promo-dark-ar.png",
-        "en": "./assets/screens/rarify-v2/mobile-promo-dark-en.png"
+        "ar": "./assets/screens/rarify-v3/mobile-promo-dark-ar.png",
+        "en": "./assets/screens/rarify-v3/mobile-promo-dark-en.png"
       },
       "light": {
-        "ar": "./assets/screens/rarify-v2/mobile-promo-light-ar.png",
-        "en": "./assets/screens/rarify-v2/mobile-promo-light-en.png"
+        "ar": "./assets/screens/rarify-v3/mobile-promo-light-ar.png",
+        "en": "./assets/screens/rarify-v3/mobile-promo-light-en.png"
       }
     },
     "mobileScreenMatrix": {
       "dark": {
-        "ar": "./assets/screens/rarify-v2/mobile-screen-dark-ar.png",
-        "en": "./assets/screens/rarify-v2/mobile-screen-dark-en.png"
+        "ar": "./assets/screens/rarify-v3/mobile-screen-dark-ar.png",
+        "en": "./assets/screens/rarify-v3/mobile-screen-dark-en.png"
       },
       "light": {
-        "ar": "./assets/screens/rarify-v2/mobile-screen-light-ar.png",
-        "en": "./assets/screens/rarify-v2/mobile-screen-light-en.png"
+        "ar": "./assets/screens/rarify-v3/mobile-screen-light-ar.png",
+        "en": "./assets/screens/rarify-v3/mobile-screen-light-en.png"
       }
     },
     "screenshots": [
       {
-        "src": "./assets/screens/rarify-v2/desktop-promo-dark-ar.png",
+        "src": "./assets/screens/rarify-v3/desktop-promo-dark-ar.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -79,7 +79,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/mobile-promo-dark-ar.png",
+        "src": "./assets/screens/rarify-v3/mobile-promo-dark-ar.png",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -91,7 +91,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/desktop-dark-1.png",
+        "src": "./assets/screens/rarify-v3/desktop-dark-1.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -103,7 +103,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/desktop-dark-2.png",
+        "src": "./assets/screens/rarify-v3/desktop-dark-2.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -115,7 +115,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/desktop-promo-light-ar.png",
+        "src": "./assets/screens/rarify-v3/desktop-promo-light-ar.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -127,7 +127,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/mobile-promo-light-ar.png",
+        "src": "./assets/screens/rarify-v3/mobile-promo-light-ar.png",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -139,7 +139,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/desktop-light-1.png",
+        "src": "./assets/screens/rarify-v3/desktop-light-1.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -151,7 +151,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/desktop-light-2.png",
+        "src": "./assets/screens/rarify-v3/desktop-light-2.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -163,7 +163,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/desktop-promo-dark-en.png",
+        "src": "./assets/screens/rarify-v3/desktop-promo-dark-en.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -175,7 +175,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/mobile-promo-dark-en.png",
+        "src": "./assets/screens/rarify-v3/mobile-promo-dark-en.png",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -187,7 +187,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/desktop-dark-en-1.png",
+        "src": "./assets/screens/rarify-v3/desktop-dark-en-1.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -199,7 +199,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/desktop-dark-en-2.png",
+        "src": "./assets/screens/rarify-v3/desktop-dark-en-2.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -211,7 +211,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/desktop-promo-light-en.png",
+        "src": "./assets/screens/rarify-v3/desktop-promo-light-en.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -223,7 +223,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/mobile-promo-light-en.png",
+        "src": "./assets/screens/rarify-v3/mobile-promo-light-en.png",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -235,7 +235,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/desktop-light-en-1.png",
+        "src": "./assets/screens/rarify-v3/desktop-light-en-1.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -247,7 +247,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v2/desktop-light-en-2.png",
+        "src": "./assets/screens/rarify-v3/desktop-light-en-2.png",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",

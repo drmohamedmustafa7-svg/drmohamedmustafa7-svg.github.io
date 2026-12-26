@@ -24,7 +24,7 @@ import {
 } from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "rarify";
-const ASSET_REV = "20261225-4";
+const ASSET_REV = "20261226-1";
 const bust = (url) => (url ? `${url}${url.includes("?") ? "&" : "?"}v=${ASSET_REV}` : "");
 
 function renderWin11Frame({ logoSrc, title, badge = "", src, alt, aspectClass = "" }) {
@@ -338,30 +338,30 @@ async function boot() {
               <article class="rf-compare-card is-official">
                 <div class="rf-compare-card-top">
                   <span class="rf-compare-num">${isAr ? "نسخة 1 · الأساسية" : "Edition 1 · Official"}</span>
-                  <span class="rf-ver" dir="ltr">v1.1.4</span>
+                  <span class="rf-ver" dir="ltr">v1.1.5</span>
                 </div>
                 <h4>Flutter + Rust DLL</h4>
-                <p class="rf-compare-desc">${isAr ? "الواجهة الكاملة الحالية (بسيط ومزدوج، كليك يمين، ثيم ولغة النظام، والتحقق من التحديثات)." : "Full current UI (Simple & Dual-Pane, Explorer menu, auto theme/language, Check for Updates)."}</p>
+                <p class="rf-compare-desc">${isAr ? "الواجهة الكاملة الحالية (الأيقونة الحمراء، بسيط ومزدوج، كليك يمين، ثيم ولغة النظام، والتحقق من التحديثات)." : "Full current UI (Red-Front icon, Simple & Dual-Pane, Explorer menu, auto theme/language, Check for Updates)."}</p>
                 <div class="rf-compare-stats">
-                  <div class="rf-compare-stat"><span>${isAr ? "حجم الـ ZIP" : "ZIP Size"}</span><strong dir="ltr">14.77 MB</strong></div>
-                  <div class="rf-compare-stat"><span>${isAr ? "بعد الفك" : "Unpacked"}</span><strong dir="ltr">34.27 MB · 18</strong></div>
+                  <div class="rf-compare-stat"><span>${isAr ? "حجم الـ ZIP" : "ZIP Size"}</span><strong dir="ltr">14.82 MB</strong></div>
+                  <div class="rf-compare-stat"><span>${isAr ? "بعد الفك" : "Unpacked"}</span><strong dir="ltr">34.40 MB · 18</strong></div>
                 </div>
                 <div class="rf-compare-card-foot">
-                  <a class="rf-btn rf-btn-primary" href="https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.4/Rarify_v1.1.4_Portable.zip" target="_blank" rel="noopener noreferrer">
+                  <a class="rf-btn rf-btn-primary" href="https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.5/Rarify_v1.1.5_Portable.zip" target="_blank" rel="noopener noreferrer">
                     <span>🖥️ ${isAr ? "تحميل نسخة 1" : "Download Edition 1"}</span>
-                    <span class="rf-btn-size" dir="ltr">(14.77 MB)</span>
+                    <span class="rf-btn-size" dir="ltr">(14.82 MB)</span>
                   </a>
-                  ${renderVerifyDetails("bcc78002edf23b6f2aba06764ba2a049182a49b9a2e8699b671a22e9151040eb", lang, { fileName: "Rarify_v1.1.4_Portable.zip", releaseDate: "2026-12-25" })}
+                  ${renderVerifyDetails("6015068d6a10841a94064159dfd1c5229e00f0a9fd3122e8199a1b541d5b4bd6", lang, { fileName: "Rarify_v1.1.5_Portable.zip", releaseDate: "2026-12-26" })}
                 </div>
               </article>
 
               <article class="rf-compare-card is-test">
                 <div class="rf-compare-card-top">
                   <span class="rf-compare-num">${isAr ? "نسخة 2 · Rust أصلية" : "Edition 2 · Pure Rust Win32"}</span>
-                  <span class="rf-ver" dir="ltr">Test</span>
+                  <span class="rf-ver" dir="ltr">v1.1.5</span>
                 </div>
                 <h4>Pure Rust Win32 (.exe)</h4>
-                <p class="rf-compare-desc">${isAr ? "ملف تنفيذي واحد مستقل تماماً بدون أي DLLs خارجية وبدون إطار عمل إضافي — أخف حجم وأسرع إقلاع." : "Single standalone EXE with zero external DLLs and zero runtime dependencies — smallest footprint."}</p>
+                <p class="rf-compare-desc">${isAr ? "ملف تنفيذي واحد مستقل تماماً بالأيقونة الحمراء بدون أي DLLs خارجية — أخف حجم وأسرع إقلاع." : "Single standalone EXE with Red-Front icon and zero external DLLs — smallest footprint."}</p>
                 <div class="rf-compare-stats">
                   <div class="rf-compare-stat"><span>${isAr ? "حجم الـ ZIP" : "ZIP Size"}</span><strong dir="ltr">1.82 MB</strong></div>
                   <div class="rf-compare-stat"><span>${isAr ? "بعد الفك" : "Unpacked"}</span><strong dir="ltr">4.02 MB · 3</strong></div>
@@ -371,17 +371,17 @@ async function boot() {
                     <span>⚡ ${isAr ? "تحميل نسخة 2" : "Download Edition 2"}</span>
                     <span class="rf-btn-size" dir="ltr">(1.82 MB)</span>
                   </a>
-                  ${renderVerifyDetails("636ca2f02171a194f9f137dca6da5d5c1b73cd6c87888b570e7bff81d7edad41", lang, { fileName: "Rarify_Edition2_Rust_Win32_x64.zip", releaseDate: "2026-12-25" })}
+                  ${renderVerifyDetails("35a27e4aff87f39833af0ddfc66d0298ed62777a7728cf0ae2f7d429d79fb2b9", lang, { fileName: "Rarify_Edition2_Rust_Win32_x64.zip", releaseDate: "2026-12-26" })}
                 </div>
               </article>
 
               <article class="rf-compare-card is-test">
                 <div class="rf-compare-card-top">
                   <span class="rf-compare-num">${isAr ? "نسخة 3 · C++20 أصلية" : "Edition 3 · C++20 Win32"}</span>
-                  <span class="rf-ver" dir="ltr">Test</span>
+                  <span class="rf-ver" dir="ltr">v1.1.5</span>
                 </div>
                 <h4>C++20 Win32 + Core DLL</h4>
-                <p class="rf-compare-desc">${isAr ? "واجهة C++20 Win32 أصلية خفيفة جداً (ملف exe نحو 683.5 KB) متصلة بمحرك open_archiver_core.dll." : "Lightweight native C++20 Win32 GUI (~683.5 KB EXE) linked to open_archiver_core.dll."}</p>
+                <p class="rf-compare-desc">${isAr ? "واجهة C++20 Win32 أصلية خفيفة جداً بالأيقونة الحمراء (ملف exe نحو 683 KB) متصلة بمحرك open_archiver_core.dll." : "Lightweight native C++20 Win32 GUI with Red-Front icon (~683 KB EXE) linked to open_archiver_core.dll."}</p>
                 <div class="rf-compare-stats">
                   <div class="rf-compare-stat"><span>${isAr ? "حجم الـ ZIP" : "ZIP Size"}</span><strong dir="ltr">2.63 MB</strong></div>
                   <div class="rf-compare-stat"><span>${isAr ? "بعد الفك" : "Unpacked"}</span><strong dir="ltr">6.05 MB · 4</strong></div>
@@ -391,7 +391,7 @@ async function boot() {
                     <span>⚙️ ${isAr ? "تحميل نسخة 3" : "Download Edition 3"}</span>
                     <span class="rf-btn-size" dir="ltr">(2.63 MB)</span>
                   </a>
-                  ${renderVerifyDetails("5b66bed6537257a98b103f832fe0a6e28150e8f2eac6b53446cf502807e85326", lang, { fileName: "Rarify_Edition3_Cpp_Win32_x64.zip", releaseDate: "2026-12-25" })}
+                  ${renderVerifyDetails("1920c66ae5fe9111233ab6de65ff67402c25ac529a3b644b8ba41fe173b32a73", lang, { fileName: "Rarify_Edition3_Cpp_Win32_x64.zip", releaseDate: "2026-12-26" })}
                 </div>
               </article>
             </div>
