@@ -3,11 +3,74 @@
     "productId":  "pdf-planet",
     "updatedAt":  "2026-12-26",
     "latestByEdition":  {
-                            "windows-setup":  "pdf-planet-1.2.3-windows-setup",
-                            "windows-portable":  "pdf-planet-1.2.3-windows-portable",
-                            "android-apk":  "pdf-planet-1.2.3-android-apk"
+                            "windows-setup":  "pdf-planet-1.2.4-windows-setup",
+                            "windows-portable":  "pdf-planet-1.2.4-windows-portable",
+                            "android-apk":  "pdf-planet-1.2.4-android-apk"
                         },
     "releases":  [
+                     {
+                         "releaseId":  "pdf-planet-1.2.4-windows-setup",
+                         "productId":  "pdf-planet",
+                         "tag":  "pdf-planet-v1.2.4",
+                         "platform":  "windows",
+                         "edition":  "windows-setup",
+                         "version":  "1.2.4",
+                         "releaseDate":  "2026-12-26",
+                         "fileName":  "PDF_Planet_v1.2.4_Setup.exe",
+                         "fileSizeBytes":  35622161,
+                         "fileSizeLabel":  "33.97 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.4/PDF_Planet_v1.2.4_Setup.exe",
+                         "sha256":  "5385a38d4425a58c4bae86f7c8356b384dfe412448f54dbf2353bf51f9a79d48",
+                         "changelog":  {
+                                           "ar":  "إصدار PDF Planet v1.2.4 (ويندوز + أندرويد): محرك تحويل أصلي قابل للتعديل 100% بدون أي صور لقطات شاشة خلفية في Word (Flow وExact) وPowerPoint (.pptx) للمستندات الرقمية، عزل تلقائي للشعارات وأرقام الصفحات في ترويسة وتذييل Word (header1/footer1)، دعم كامل لملفات Microsoft Print To PDF (CIDFont+F*) وخط الأساس وتشكيل العربية، الأيقونة الجديدة (Layered Glass Suite #4) الموحدة على الويندوز والأندرويد والموقع، وتحديث حزمة الأندرويد v1.2.4.",
+                                           "en":  "PDF Planet v1.2.4 (Windows + Android): 100% native editable reconstruction with zero full-page screenshots on digital PDFs across Word (Flow \u0026 Exact) and PowerPoint (.pptx), automatic Word header/footer extraction for repeating logos and page numbers, true baseline \u0026 CIDFont+F* (Microsoft Print To PDF) support with native vector checkboxes and high-res embedded images, new unified Layered Glass Suite (#4) icon across Windows, Android, and Website, and Android v1.2.4 release."
+                                       },
+                         "channel":  "stable",
+                         "status":  "current",
+                         "isLatestForEdition":  true
+                     },
+                     {
+                         "releaseId":  "pdf-planet-1.2.4-windows-portable",
+                         "productId":  "pdf-planet",
+                         "tag":  "pdf-planet-v1.2.4",
+                         "platform":  "windows",
+                         "edition":  "windows-portable",
+                         "version":  "1.2.4",
+                         "releaseDate":  "2026-12-26",
+                         "fileName":  "PDF_Planet_v1.2.4_Portable.zip",
+                         "fileSizeBytes":  49200818,
+                         "fileSizeLabel":  "46.92 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.4/PDF_Planet_v1.2.4_Portable.zip",
+                         "sha256":  "2e152c03d590eb834fdb6c563cfe2284d540872251c4563060471bdebed33f0b",
+                         "changelog":  {
+                                           "ar":  "إصدار PDF Planet v1.2.4 (ويندوز + أندرويد): محرك تحويل أصلي قابل للتعديل 100% بدون أي صور لقطات شاشة خلفية في Word (Flow وExact) وPowerPoint (.pptx) للمستندات الرقمية، عزل تلقائي للشعارات وأرقام الصفحات في ترويسة وتذييل Word (header1/footer1)، دعم كامل لملفات Microsoft Print To PDF (CIDFont+F*) وخط الأساس وتشكيل العربية، الأيقونة الجديدة (Layered Glass Suite #4) الموحدة على الويندوز والأندرويد والموقع، وتحديث حزمة الأندرويد v1.2.4.",
+                                           "en":  "PDF Planet v1.2.4 (Windows + Android): 100% native editable reconstruction with zero full-page screenshots on digital PDFs across Word (Flow \u0026 Exact) and PowerPoint (.pptx), automatic Word header/footer extraction for repeating logos and page numbers, true baseline \u0026 CIDFont+F* (Microsoft Print To PDF) support with native vector checkboxes and high-res embedded images, new unified Layered Glass Suite (#4) icon across Windows, Android, and Website, and Android v1.2.4 release."
+                                       },
+                         "channel":  "stable",
+                         "status":  "current",
+                         "isLatestForEdition":  true
+                     },
+                     {
+                         "releaseId":  "pdf-planet-1.2.4-android-apk",
+                         "productId":  "pdf-planet",
+                         "tag":  "pdf-planet-v1.2.4",
+                         "platform":  "android",
+                         "edition":  "android-apk",
+                         "version":  "1.2.4",
+                         "releaseDate":  "2026-12-26",
+                         "fileName":  "PDF_Planet_v1.2.4_Android.apk",
+                         "fileSizeBytes":  32087173,
+                         "fileSizeLabel":  "30.60 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.4/PDF_Planet_v1.2.4_Android.apk",
+                         "sha256":  "5a900ac1ad9dfd4dd665c379e974acc2ca363ff6198346c19e6ccb76996bcb60",
+                         "changelog":  {
+                                           "ar":  "إصدار PDF Planet v1.2.4 (ويندوز + أندرويد): محرك تحويل أصلي قابل للتعديل 100% بدون أي صور لقطات شاشة خلفية في Word (Flow وExact) وPowerPoint (.pptx) للمستندات الرقمية، عزل تلقائي للشعارات وأرقام الصفحات في ترويسة وتذييل Word (header1/footer1)، دعم كامل لملفات Microsoft Print To PDF (CIDFont+F*) وخط الأساس وتشكيل العربية، الأيقونة الجديدة (Layered Glass Suite #4) الموحدة على الويندوز والأندرويد والموقع، وتحديث حزمة الأندرويد v1.2.4.",
+                                           "en":  "PDF Planet v1.2.4 (Windows + Android): 100% native editable reconstruction with zero full-page screenshots on digital PDFs across Word (Flow \u0026 Exact) and PowerPoint (.pptx), automatic Word header/footer extraction for repeating logos and page numbers, true baseline \u0026 CIDFont+F* (Microsoft Print To PDF) support with native vector checkboxes and high-res embedded images, new unified Layered Glass Suite (#4) icon across Windows, Android, and Website, and Android v1.2.4 release."
+                                       },
+                         "channel":  "stable",
+                         "status":  "current",
+                         "isLatestForEdition":  true
+                     },
                      {
                          "releaseId":  "pdf-planet-1.2.3-windows-setup",
                          "productId":  "pdf-planet",
@@ -24,7 +87,9 @@
                          "changelog":  {
                                            "ar":  "إصدار PDF Planet v1.2.3 (ويندوز + أندرويد): محرك تحويل مستقل 100% بدون أي برامج خارجية (يدعم Form XObjects واستخراج الصور المدمجة، وضعَي Word: Flow وExact بخلفية منزوعة النص ومربعات نص قابلة للتعديل، PowerPoint قابل للتعديل فعلياً بجداول \u003ca:tbl\u003e ومربعات نص \u003cp:sp\u003e، OCR تلقائي للصفحات الممسوحة، وكاشف جداول بدون حدود مع أرقام حقيقية في Excel)، واجهة شريط Nitro PDF Pro الجديدة + تسجيل قارئ PDF افتراضي على ويندوز، الأيقونة الجديدة (Dark Garnet + بطاقة صور نيلية)، وإصلاح أزرار الماسح والقوائم السفلية في نسخة الأندرويد.",
                                            "en":  "PDF Planet v1.2.3 (Windows + Android): 100% standalone conversion engine with zero external apps (recursive Form XObject \u0026 embedded image DOM, Word Flow \u0026 Exact modes with text-removed background + editable text boxes, TRUE editable PPTX with native \u003ca:tbl\u003e tables \u0026 \u003cp:sp\u003e text boxes, automatic Tesseract TSV OCR on scanned PDFs, borderless stream tables, numeric Excel cells), Nitro PDF Pro-style 7-tab ribbon UI + Windows Default PDF App registration, new Dark Garnet + Electric Indigo Image Card icon, and Android scanner/bottom-sheet button visibility fixes."
-                                       }
+                                       },
+                         "status":  "archived",
+                         "isLatestForEdition":  false
                      },
                      {
                          "releaseId":  "pdf-planet-1.2.3-windows-portable",
@@ -42,7 +107,9 @@
                          "changelog":  {
                                            "ar":  "إصدار PDF Planet v1.2.3 (ويندوز + أندرويد): محرك تحويل مستقل 100% بدون أي برامج خارجية (يدعم Form XObjects واستخراج الصور المدمجة، وضعَي Word: Flow وExact بخلفية منزوعة النص ومربعات نص قابلة للتعديل، PowerPoint قابل للتعديل فعلياً بجداول \u003ca:tbl\u003e ومربعات نص \u003cp:sp\u003e، OCR تلقائي للصفحات الممسوحة، وكاشف جداول بدون حدود مع أرقام حقيقية في Excel)، واجهة شريط Nitro PDF Pro الجديدة + تسجيل قارئ PDF افتراضي على ويندوز، الأيقونة الجديدة (Dark Garnet + بطاقة صور نيلية)، وإصلاح أزرار الماسح والقوائم السفلية في نسخة الأندرويد.",
                                            "en":  "PDF Planet v1.2.3 (Windows + Android): 100% standalone conversion engine with zero external apps (recursive Form XObject \u0026 embedded image DOM, Word Flow \u0026 Exact modes with text-removed background + editable text boxes, TRUE editable PPTX with native \u003ca:tbl\u003e tables \u0026 \u003cp:sp\u003e text boxes, automatic Tesseract TSV OCR on scanned PDFs, borderless stream tables, numeric Excel cells), Nitro PDF Pro-style 7-tab ribbon UI + Windows Default PDF App registration, new Dark Garnet + Electric Indigo Image Card icon, and Android scanner/bottom-sheet button visibility fixes."
-                                       }
+                                       },
+                         "status":  "archived",
+                         "isLatestForEdition":  false
                      },
                      {
                          "releaseId":  "pdf-planet-1.2.3-android-apk",
@@ -60,7 +127,9 @@
                          "changelog":  {
                                            "ar":  "إصدار PDF Planet v1.2.3 (ويندوز + أندرويد): محرك تحويل مستقل 100% بدون أي برامج خارجية (يدعم Form XObjects واستخراج الصور المدمجة، وضعَي Word: Flow وExact بخلفية منزوعة النص ومربعات نص قابلة للتعديل، PowerPoint قابل للتعديل فعلياً بجداول \u003ca:tbl\u003e ومربعات نص \u003cp:sp\u003e، OCR تلقائي للصفحات الممسوحة، وكاشف جداول بدون حدود مع أرقام حقيقية في Excel)، واجهة شريط Nitro PDF Pro الجديدة + تسجيل قارئ PDF افتراضي على ويندوز، الأيقونة الجديدة (Dark Garnet + بطاقة صور نيلية)، وإصلاح أزرار الماسح والقوائم السفلية في نسخة الأندرويد.",
                                            "en":  "PDF Planet v1.2.3 (Windows + Android): 100% standalone conversion engine with zero external apps (recursive Form XObject \u0026 embedded image DOM, Word Flow \u0026 Exact modes with text-removed background + editable text boxes, TRUE editable PPTX with native \u003ca:tbl\u003e tables \u0026 \u003cp:sp\u003e text boxes, automatic Tesseract TSV OCR on scanned PDFs, borderless stream tables, numeric Excel cells), Nitro PDF Pro-style 7-tab ribbon UI + Windows Default PDF App registration, new Dark Garnet + Electric Indigo Image Card icon, and Android scanner/bottom-sheet button visibility fixes."
-                                       }
+                                       },
+                         "status":  "archived",
+                         "isLatestForEdition":  false
                      },
                      {
                          "releaseId":  "pdf-planet-1.2.2-windows-setup",
@@ -80,8 +149,8 @@
                                            "en":  "PDF Planet v1.2.2 for Windows: major Arabic \u0026 landscape table conversion fixes (PDF → Word \u0026 Excel) with zero external apps — rebuilt thin-border table \u0026 nested 1×2 lab card detection with 3-column borderless letterheads and pastel cell fills, true Word landscape pages, clean Column-A Excel export (no bogus page column) with seamless multi-page Sat–Fri merging, NBSP/PUA stripping, Lam-Alef reversal fix, tiny vocalized-glyph merge pass, median-height spacing with digit-1 (11:00 / 11:34) \u0026 Arabic-Indic zero guards, and balanced (Modular)/(RTL) parentheses."
                                        },
                          "channel":  "stable",
-                         "status":  "current",
-                         "isLatestForEdition":  true
+                         "status":  "archived",
+                         "isLatestForEdition":  false
                      },
                      {
                          "releaseId":  "pdf-planet-1.2.2-windows-portable",
@@ -101,8 +170,8 @@
                                            "en":  "Portable PDF Planet v1.2.2 (zero install): includes all standalone Arabic \u0026 landscape table conversion fixes (PDF → Word \u0026 Excel), nested 1×2 lab card tables, Word landscape pages, Column-A merged Excel export, and deep BiDi/spacing/parenthesis/Arabic-Indic digit fixes."
                                        },
                          "channel":  "stable",
-                         "status":  "current",
-                         "isLatestForEdition":  true
+                         "status":  "archived",
+                         "isLatestForEdition":  false
                      },
                      {
                          "releaseId":  "pdf-planet-1.2.1-windows-setup",
@@ -164,8 +233,8 @@
                                            "en":  "Unified Android v1.2.1 (Android 10+ / minSdk 29): auto phone language default with manual override, CamScanner-grade scanner (auto edge detection, interactive 4-corner perspective cropper with zoom loupe, 90° rotate, live Magic Color/B\u0026W/Gray filters \u0026 brightness/contrast), all-device PDF manager across storage/Downloads/WhatsApp/Telegram with upfront permission onboarding, and removed REQUEST_INSTALL_PACKAGES with APK Signature Scheme v3 signing to avoid Play Protect warnings."
                                        },
                          "channel":  "stable",
-                         "status":  "current",
-                         "isLatestForEdition":  true
+                         "status":  "archived",
+                         "isLatestForEdition":  false
                      },
                      {
                          "releaseId":  "pdf-planet-1.2.0-windows-setup",
