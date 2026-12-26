@@ -29,7 +29,7 @@ async function boot() {
     ]);
   } catch (err) {
     console.error(err);
-    root.innerHTML = `<div class="container"><div class="shell-state-box">Failed to load Islamic Life data.</div></div>`;
+    root.innerHTML = `<div class="container"><div class="shell-state-box">Failed to load Mawsool data.</div></div>`;
     return;
   }
 
@@ -38,13 +38,13 @@ async function boot() {
   function render() {
     const lang = getLang();
     const isAr = lang === "ar";
-    document.title = `${isAr ? "حياة المسلم (Islamic Life)" : product.name} — ${t(product.tagline, lang)} | DMM`;
+    document.title = `${isAr ? "موصول (Mawsool) — نسخة الهاتف (Android)" : `${product.name} — Android Mobile Edition`} — ${t(product.tagline, lang)} | DMM`;
 
     const groups = getLatestReleasesByPlatform(product, releases);
     const primaryItem = groups
       .flatMap((g) => g.items)
       .find((i) => i.edition.recommended && i.release);
-    const latestVer = primaryItem?.release?.version || "1.1.0";
+    const latestVer = primaryItem?.release?.version || "1.3.0";
     const benefits = product.quickBenefits || [];
     const features = product.features || [];
     const steps = product.guideSteps || [];
@@ -56,7 +56,7 @@ async function boot() {
         <nav class="il-breadcrumb" aria-label="Breadcrumb">
           <a href="./index.html">${isAr ? "الرئيسية" : "Home"}</a>
           <span>/</span>
-          <span>${isAr ? "حياة المسلم (Islamic Life)" : escapeHtml(product.name)}</span>
+          <span>${isAr ? "موصول (Mawsool) — نسخة الهاتف" : escapeHtml(`${product.name} (Mobile)`)}</span>
         </nav>
 
         <section class="il-hero">
@@ -66,7 +66,7 @@ async function boot() {
                 <img class="il-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
                 <div>
                   <span class="il-kicker">${escapeHtml(t(product.category, lang))}</span>
-                  <h1>${isAr ? "حياة المسلم" : escapeHtml(product.name)}</h1>
+                  <h1>${isAr ? "موصول" : escapeHtml(product.name)}</h1>
                 </div>
               </div>
               <p class="il-lead">${escapeHtml(t(product.longDescription, lang))}</p>
@@ -80,7 +80,7 @@ async function boot() {
               </div>
               <div class="il-cta-row">
                 <a class="il-btn il-btn-primary" href="#downloads">
-                  ${platformIcon("android")} ${isAr ? "تحميل للأندرويد" : "Download for Android"} (v${escapeHtml(latestVer)})
+                  ${platformIcon("android")} ${isAr ? "تحميل نسخة الهاتف (أندرويد)" : "Download Mobile Edition (Android)"} (v${escapeHtml(latestVer)})
                 </a>
                 <a class="il-btn il-btn-outline" href="#features">
                   ${isAr ? "استكشاف المزايا" : "Explore Features"}
@@ -91,8 +91,8 @@ async function boot() {
             <div class="il-emblem-card">
               <img class="il-emblem-icon" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)}" />
               <div class="il-emblem-meta">
-                <span class="il-emblem-ver">v${escapeHtml(latestVer)} · Android API 24–36</span>
-                <span>${isAr ? "صفر مكتبات libmpv أصلية" : "Zero libmpv native libraries"}</span>
+                <span class="il-emblem-ver">${isAr ? `نسخة الهاتف (أندرويد) · v${escapeHtml(latestVer)} · API 24–36` : `Android Mobile · v${escapeHtml(latestVer)} · API 24–36`}</span>
+                <span>${isAr ? "وليس نسخة الكمبيوتر (Windows مؤجّل)" : "Mobile only (Windows build pending)"}</span>
                 <span>${isAr ? "القرآن الكريم من Tanzil CC BY 3.0" : "Quran text from Tanzil CC BY 3.0"}</span>
               </div>
             </div>
@@ -122,8 +122,8 @@ async function boot() {
 
         <section class="il-section" id="downloads">
           <div class="il-section-head">
-            <h2>${isAr ? "التحميل الرسمي للأندرويد" : "Official Android Downloads"}</h2>
-            <p>${isAr ? "اختر النسخة المناسبة لمعالج هاتفك مع روابط تحقق SHA-256." : "Pick the package matching your phone CPU architecture with verified SHA-256 checksums."}</p>
+            <h2>${isAr ? "التحميل الرسمي — نسخة الهاتف (أندرويد)" : "Official Downloads — Android Mobile Edition"}</h2>
+            <p>${isAr ? "ملفات APK خاصة بهواتف أندرويد فقط (وليست نسخة الكمبيوتر) مع روابط تحقق SHA-256." : "APK packages for Android phones only (not Windows desktop), with verified SHA-256 checksums."}</p>
           </div>
           <div class="il-downloads-grid">
             ${groups

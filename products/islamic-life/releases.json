@@ -3,10 +3,52 @@
   "productId": "islamic-life",
   "updatedAt": "2026-12-25",
   "latestByEdition": {
-    "android-arm64": "islamic-life-1.2.0-android-arm64",
-    "android-universal": "islamic-life-1.2.0-android-universal"
+    "android-arm64": "islamic-life-1.3.0-android-arm64",
+    "android-universal": "islamic-life-1.3.0-android-universal"
   },
   "releases": [
+    {
+      "releaseId": "islamic-life-1.3.0-android-arm64",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v1.3.0",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "1.3.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "mawsool-v1.3.0-android-mobile-arm64-v8a.apk",
+      "fileSizeBytes": 38235445,
+      "fileSizeLabel": "36.46 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.3.0/mawsool-v1.3.0-android-mobile-arm64-v8a.apk",
+      "sha256": "27f4a6f5d1dc1a46a41d09b475120507bab214a430ebd8dec84241486565d744",
+      "changelog": {
+        "ar": "موصول (Mawsool) v1.3.0 — نسخة الهاتف (أندرويد arm64-v8a): إعادة تسمية التطبيق إلى «موصول» (مواقيت الصلاة، القبلة، قرآن، أذكار، مكتبة إسلامية، سبحة)، بطاقة عبادة رئيسية موحّدة + شبكة أيقونات متساوية ومؤطّرة، 4 أزرار أقسام مؤطّرة بدون قصّ في شاشة القرآن مع 3 أزرار «فتح» وإخفاء تفاصيل التراخيص التقنية، إزالة (Africa/Cairo) وإضافة تنبيهات صلاة بأسلوب «صلاتك» (أذان كامل/مختصر CC0، نغمة، اهتزاز، صامت، إيقاف) مع تبويب «سنوي» وتصدير PDF عربي RTL دون إنترنت، والتقويم الهجري المزدوج الملوّن بفاصل / مع محاذاة السبت–الجمعة. (الأيقونة الحالية محفوظة مؤقتاً لتجربة الإصدار.)",
+        "en": "Mawsool v1.3.0 — Android Mobile Edition (arm64-v8a): rebranded to Mawsool, unified Dashboard hero card + framed icon shortcut grid, 4 non-clipped Quran Hub buttons + 3 prominent Open buttons without license clutter, clean Prayer header + Salatuk-style per-prayer CC0 Adhan/vibrate/silent alerts + 4th Yearly tab with 12-page offline Arabic RTL PDF export, and dual-Hijri color-coded Calendar with Saturday-first alignment. (Previous icon kept temporarily for field testing.)"
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "islamic-life-1.3.0-android-universal",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v1.3.0",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "1.3.0",
+      "releaseDate": "2026-12-25",
+      "fileName": "mawsool-v1.3.0-android-mobile-universal.apk",
+      "fileSizeBytes": 90441669,
+      "fileSizeLabel": "86.25 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.3.0/mawsool-v1.3.0-android-mobile-universal.apk",
+      "sha256": "55bf542130aef814e08287befc98f48b588d6e2e934b74e488d61336b66f19fe",
+      "changelog": {
+        "ar": "موصول (Mawsool) v1.3.0 — نسخة الهاتف الشاملة (أندرويد Universal APK لجميع المعالجات): تتضمن كافة تحديثات v1.3.0 (الواجهة الرئيسية الموحّدة، شاشة القرآن المنظّمة، تنبيهات الصلاة بأسلوب صلاتك والأذان المدمج CC0 وإمساكية PDF السنوية دون إنترنت، والتقويم الهجري المزدوج الملوّن). الأيقونة الحالية محفوظة مؤقتاً لتجربة الإصدار.",
+        "en": "Mawsool v1.3.0 — Universal Android Mobile APK (all CPU architectures): includes all v1.3.0 upgrades (unified home hero, clean Quran Hub, Salatuk-style CC0 Adhan alerts & offline yearly PDF export, and dual-Hijri color-coded calendar). Previous icon kept temporarily."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
     {
       "releaseId": "islamic-life-1.2.0-android-arm64",
       "productId": "islamic-life",
@@ -25,8 +67,8 @@
         "en": "Islamic Life v1.2.0 (arm64-v8a): fixes SqliteException(1811) FK upsert bug so Mushafs open reliably, removes the two scanned-Mushaf import placeholders, fixes unexpected back-button exits, unifies the Android icon & app name with the website, adds auto-fit full-page Mushaf layout (zero scroll) + immersive full-screen mode with 3× zoom, adds Android storage & GPS permissions onboarding, and adds a 34,302-city offline GeoNames gazetteer plus live worldwide village/town search & GPS reverse geocoding."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "islamic-life-1.2.0-android-universal",
@@ -42,12 +84,12 @@
       "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.2.0/islamic_app-v1.2.0-universal-release.apk",
       "sha256": "2ae649087921018918aa522d2da73c2c0c8e4309060fcb76a9ad0d110ec76a74",
       "changelog": {
-        "ar": "النسخة الشاملة Islamic Life v1.2.0 (Universal APK لجميع المعالجات): تتضمن كافة إصلاحات v1.2.0 (إصلاح المصاحف وخطأ SqliteException(1811)، حذف نسختَي الاستيراد المصوّر، الأيقونة الموحّدة واسم «حياة المسلم»، مصحف كامل الصفحة Fit وشاشة كاملة بتكبير 3×، صلاحيات إدارة الملفات وGPS، و34,302 مدينة عالمية + بحث القرى والأماكن).",
-        "en": "Universal Android APK for Islamic Life v1.2.0 (all CPU architectures): includes all v1.2.0 fixes (FK upsert Mushaf fix, scanned placeholder removal, unified website icon & app name, full-page fit & immersive zoomable Mushaf, storage/GPS permissions, and 34,302 offline world cities plus live village search)."
+        "ar": "النسخة الشاملة Islamic Life v1.2.0 (Universal APK لجميع المعالجات): تتضمن كافة إصلاحات v1.2.0.",
+        "en": "Universal Android APK for Islamic Life v1.2.0 (all CPU architectures)."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "islamic-life-1.1.0-android-arm64",
