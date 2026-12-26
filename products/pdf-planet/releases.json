@@ -1,13 +1,67 @@
 {
     "schemaVersion":  "1.0.0",
     "productId":  "pdf-planet",
-    "updatedAt":  "2026-12-25",
+    "updatedAt":  "2026-12-26",
     "latestByEdition":  {
-                            "windows-setup":  "pdf-planet-1.2.2-windows-setup",
-                            "windows-portable":  "pdf-planet-1.2.2-windows-portable",
-                            "android-apk":  "pdf-planet-1.2.1-android-apk"
+                            "windows-setup":  "pdf-planet-1.2.3-windows-setup",
+                            "windows-portable":  "pdf-planet-1.2.3-windows-portable",
+                            "android-apk":  "pdf-planet-1.2.3-android-apk"
                         },
     "releases":  [
+                     {
+                         "releaseId":  "pdf-planet-1.2.3-windows-setup",
+                         "productId":  "pdf-planet",
+                         "tag":  "pdf-planet-v1.2.3",
+                         "platform":  "windows",
+                         "edition":  "windows-setup",
+                         "version":  "1.2.3",
+                         "releaseDate":  "2026-12-26",
+                         "fileName":  "PDF_Planet_v1.2.3_Setup.exe",
+                         "fileSizeBytes":  35527243,
+                         "fileSizeLabel":  "33.88 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.3/PDF_Planet_v1.2.3_Setup.exe",
+                         "sha256":  "66adbc00e5983d8ff02ef2b8c072546a2a41cd1d8d8cb815ad1e4930429a03a9",
+                         "changelog":  {
+                                           "ar":  "إصدار PDF Planet v1.2.3 (ويندوز + أندرويد): محرك تحويل مستقل 100% بدون أي برامج خارجية (يدعم Form XObjects واستخراج الصور المدمجة، وضعَي Word: Flow وExact بخلفية منزوعة النص ومربعات نص قابلة للتعديل، PowerPoint قابل للتعديل فعلياً بجداول \u003ca:tbl\u003e ومربعات نص \u003cp:sp\u003e، OCR تلقائي للصفحات الممسوحة، وكاشف جداول بدون حدود مع أرقام حقيقية في Excel)، واجهة شريط Nitro PDF Pro الجديدة + تسجيل قارئ PDF افتراضي على ويندوز، الأيقونة الجديدة (Dark Garnet + بطاقة صور نيلية)، وإصلاح أزرار الماسح والقوائم السفلية في نسخة الأندرويد.",
+                                           "en":  "PDF Planet v1.2.3 (Windows + Android): 100% standalone conversion engine with zero external apps (recursive Form XObject \u0026 embedded image DOM, Word Flow \u0026 Exact modes with text-removed background + editable text boxes, TRUE editable PPTX with native \u003ca:tbl\u003e tables \u0026 \u003cp:sp\u003e text boxes, automatic Tesseract TSV OCR on scanned PDFs, borderless stream tables, numeric Excel cells), Nitro PDF Pro-style 7-tab ribbon UI + Windows Default PDF App registration, new Dark Garnet + Electric Indigo Image Card icon, and Android scanner/bottom-sheet button visibility fixes."
+                                       }
+                     },
+                     {
+                         "releaseId":  "pdf-planet-1.2.3-windows-portable",
+                         "productId":  "pdf-planet",
+                         "tag":  "pdf-planet-v1.2.3",
+                         "platform":  "windows",
+                         "edition":  "windows-portable",
+                         "version":  "1.2.3",
+                         "releaseDate":  "2026-12-26",
+                         "fileName":  "PDF_Planet_v1.2.3_Portable.zip",
+                         "fileSizeBytes":  49046684,
+                         "fileSizeLabel":  "46.77 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.3/PDF_Planet_v1.2.3_Portable.zip",
+                         "sha256":  "81df59f1b27ac7941074eb4c08ff6ccbce110a67d6b6dea33b4870d536298ae8",
+                         "changelog":  {
+                                           "ar":  "إصدار PDF Planet v1.2.3 (ويندوز + أندرويد): محرك تحويل مستقل 100% بدون أي برامج خارجية (يدعم Form XObjects واستخراج الصور المدمجة، وضعَي Word: Flow وExact بخلفية منزوعة النص ومربعات نص قابلة للتعديل، PowerPoint قابل للتعديل فعلياً بجداول \u003ca:tbl\u003e ومربعات نص \u003cp:sp\u003e، OCR تلقائي للصفحات الممسوحة، وكاشف جداول بدون حدود مع أرقام حقيقية في Excel)، واجهة شريط Nitro PDF Pro الجديدة + تسجيل قارئ PDF افتراضي على ويندوز، الأيقونة الجديدة (Dark Garnet + بطاقة صور نيلية)، وإصلاح أزرار الماسح والقوائم السفلية في نسخة الأندرويد.",
+                                           "en":  "PDF Planet v1.2.3 (Windows + Android): 100% standalone conversion engine with zero external apps (recursive Form XObject \u0026 embedded image DOM, Word Flow \u0026 Exact modes with text-removed background + editable text boxes, TRUE editable PPTX with native \u003ca:tbl\u003e tables \u0026 \u003cp:sp\u003e text boxes, automatic Tesseract TSV OCR on scanned PDFs, borderless stream tables, numeric Excel cells), Nitro PDF Pro-style 7-tab ribbon UI + Windows Default PDF App registration, new Dark Garnet + Electric Indigo Image Card icon, and Android scanner/bottom-sheet button visibility fixes."
+                                       }
+                     },
+                     {
+                         "releaseId":  "pdf-planet-1.2.3-android-apk",
+                         "productId":  "pdf-planet",
+                         "tag":  "pdf-planet-v1.2.3",
+                         "platform":  "android",
+                         "edition":  "android-apk",
+                         "version":  "1.2.3",
+                         "releaseDate":  "2026-12-26",
+                         "fileName":  "PDF_Planet_v1.2.3_Android.apk",
+                         "fileSizeBytes":  31790573,
+                         "fileSizeLabel":  "30.32 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.3/PDF_Planet_v1.2.3_Android.apk",
+                         "sha256":  "99754754cc68fe51b7493ef1fea706cf984b76726207a7852056d43bfd57e80a",
+                         "changelog":  {
+                                           "ar":  "إصدار PDF Planet v1.2.3 (ويندوز + أندرويد): محرك تحويل مستقل 100% بدون أي برامج خارجية (يدعم Form XObjects واستخراج الصور المدمجة، وضعَي Word: Flow وExact بخلفية منزوعة النص ومربعات نص قابلة للتعديل، PowerPoint قابل للتعديل فعلياً بجداول \u003ca:tbl\u003e ومربعات نص \u003cp:sp\u003e، OCR تلقائي للصفحات الممسوحة، وكاشف جداول بدون حدود مع أرقام حقيقية في Excel)، واجهة شريط Nitro PDF Pro الجديدة + تسجيل قارئ PDF افتراضي على ويندوز، الأيقونة الجديدة (Dark Garnet + بطاقة صور نيلية)، وإصلاح أزرار الماسح والقوائم السفلية في نسخة الأندرويد.",
+                                           "en":  "PDF Planet v1.2.3 (Windows + Android): 100% standalone conversion engine with zero external apps (recursive Form XObject \u0026 embedded image DOM, Word Flow \u0026 Exact modes with text-removed background + editable text boxes, TRUE editable PPTX with native \u003ca:tbl\u003e tables \u0026 \u003cp:sp\u003e text boxes, automatic Tesseract TSV OCR on scanned PDFs, borderless stream tables, numeric Excel cells), Nitro PDF Pro-style 7-tab ribbon UI + Windows Default PDF App registration, new Dark Garnet + Electric Indigo Image Card icon, and Android scanner/bottom-sheet button visibility fixes."
+                                       }
+                     },
                      {
                          "releaseId":  "pdf-planet-1.2.2-windows-setup",
                          "productId":  "pdf-planet",
@@ -68,7 +122,7 @@
                                            "en":  "PDF Planet v1.2.1 for Windows: 100% standalone bidirectional conversions without LibreOffice, MS Office, or Edge (spatial PDF table extraction to native Word \u003cw:tbl\u003e/\u003cw:bidiVisual/\u003e and RTL Excel, plus pure-Rust OOXML/HTML/TXT/RTF to Arabic PDF), fixed Arabic edit font scale (1.000x) and Unicode Text Boxes (zero ???? or duplicate Latin text), live Win32 DWM dark/light caption bar theming, DPI work-area centered sizing, and cleaner chrome without 100% Offline badges."
                                        },
                          "channel":  "stable",
-                         "status": "archived",
+                         "status":  "archived",
                          "isLatestForEdition":  false
                      },
                      {
@@ -89,7 +143,7 @@
                                            "en":  "Portable PDF Planet v1.2.1 (zero install): 100% standalone Arabic \u0026 table conversions (Word/Excel/PowerPoint/HTML/TXT ↔ PDF), fixed 1.000x Arabic edit scale \u0026 Unicode Text Boxes, DWM theme-matched caption bar, and clean work-area window sizing."
                                        },
                          "channel":  "stable",
-                         "status": "archived",
+                         "status":  "archived",
                          "isLatestForEdition":  false
                      },
                      {
