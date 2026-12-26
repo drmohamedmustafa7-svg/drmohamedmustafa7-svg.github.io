@@ -18,13 +18,13 @@
       "version": "3.1.2",
       "releaseDate": "2026-12-26",
       "fileName": "Space_Browser_v3.1.2_Setup.exe",
-      "fileSizeBytes": 3223282,
+      "fileSizeBytes": 3224188,
       "fileSizeLabel": "3.07 MB",
       "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v3.1.2/Space_Browser_v3.1.2_Setup.exe",
-      "sha256": "656ba1ceff370d528f75c5c9acf9d2dd0741116ab587584708c18fbb86517359",
+      "sha256": "17d601528e848f22dde51d70f628a3f0a6c5f7d8002ed31777a35ece68cc12dc",
       "changelog": {
-        "ar": "الإصدار الموحّد 3.1.2 للكمبيوتر (ويندوز): أيقونات المواقع الحقيقية (Real Favicons) في شريط المفضلة والتبويبات المستعادة وصفحات المفضلة والسجل مع كاش ذكي وخصوصية كاملة للتصفح الخفي، إعادة تصميم الصفحة الرئيسية 4×2 بدون زحمة، ذاكرة كاش لفرش الرسم D2D، وضع Smart Dark بدون وميض، واستبعاد صفحة الإعدادات من استعادة الجلسة.",
-        "en": "Unified Space Browser 3.1.2 for Windows PC: real website favicons across Bookmarks Bar, restored tabs, and bookmarks/history pages with LRU+disk cache and incognito privacy, redesigned clean 4x2 New Tab page, D2D brush cache, zero-flash Smart Dark, and settings excluded from session restore."
+        "ar": "الإصدار الموحّد 3.1.2 للكمبيوتر (ويندوز): إضافة زر الصفحة الرئيسية (Home) في شريط الأدوات مع اختصار Alt+Home، أيقونات المواقع الحقيقية (Real Favicons) في شريط المفضلة والتبويبات المستعادة وصفحات المفضلة والسجل مع كاش ذكي وخصوصية كاملة للتصفح الخفي، إعادة تصميم الصفحة الرئيسية 4×2 بدون زحمة، ذاكرة كاش لفرش الرسم D2D، وضع Smart Dark بدون وميض، واستبعاد صفحة الإعدادات من استعادة الجلسة.",
+        "en": "Unified Space Browser 3.1.2 for Windows PC: added toolbar Home button with Alt+Home shortcut and settings toggle, real website favicons across Bookmarks Bar, restored tabs, and bookmarks/history pages with LRU+disk cache and incognito privacy, redesigned clean 4x2 New Tab page, D2D brush cache, zero-flash Smart Dark, and settings excluded from session restore."
       },
       "channel": "stable",
       "status": "current",
@@ -39,13 +39,13 @@
       "version": "3.1.2",
       "releaseDate": "2026-12-26",
       "fileName": "Space_Browser_v3.1.2_Portable.zip",
-      "fileSizeBytes": 1355137,
+      "fileSizeBytes": 1356156,
       "fileSizeLabel": "1.29 MB",
       "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/space-browser-v3.1.2/Space_Browser_v3.1.2_Portable.zip",
-      "sha256": "39af828f8eb237ebffc3fdd250e99bc5c80d0e8da4b6d42a82bdc0523f3748fa",
+      "sha256": "df7db0a751aeda95cbc6d98b94905599628f6082acb3c124b662918e644001cf",
       "changelog": {
-        "ar": "الإصدار الموحّد 3.1.2 للكمبيوتر (ويندوز): أيقونات المواقع الحقيقية (Real Favicons) في شريط المفضلة والتبويبات المستعادة وصفحات المفضلة والسجل مع كاش ذكي وخصوصية كاملة للتصفح الخفي، إعادة تصميم الصفحة الرئيسية 4×2 بدون زحمة، ذاكرة كاش لفرش الرسم D2D، وضع Smart Dark بدون وميض، واستبعاد صفحة الإعدادات من استعادة الجلسة.",
-        "en": "Unified Space Browser 3.1.2 for Windows PC: real website favicons across Bookmarks Bar, restored tabs, and bookmarks/history pages with LRU+disk cache and incognito privacy, redesigned clean 4x2 New Tab page, D2D brush cache, zero-flash Smart Dark, and settings excluded from session restore."
+        "ar": "الإصدار الموحّد 3.1.2 للكمبيوتر (ويندوز): إضافة زر الصفحة الرئيسية (Home) في شريط الأدوات مع اختصار Alt+Home، أيقونات المواقع الحقيقية (Real Favicons) في شريط المفضلة والتبويبات المستعادة وصفحات المفضلة والسجل مع كاش ذكي وخصوصية كاملة للتصفح الخفي، إعادة تصميم الصفحة الرئيسية 4×2 بدون زحمة، ذاكرة كاش لفرش الرسم D2D، وضع Smart Dark بدون وميض، واستبعاد صفحة الإعدادات من استعادة الجلسة.",
+        "en": "Unified Space Browser 3.1.2 for Windows PC: added toolbar Home button with Alt+Home shortcut and settings toggle, real website favicons across Bookmarks Bar, restored tabs, and bookmarks/history pages with LRU+disk cache and incognito privacy, redesigned clean 4x2 New Tab page, D2D brush cache, zero-flash Smart Dark, and settings excluded from session restore."
       },
       "channel": "stable",
       "status": "current",
