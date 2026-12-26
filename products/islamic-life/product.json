@@ -10,12 +10,12 @@
     "en": "Prayer Times, Qibla, Quran, Adhkar, Islamic Library & Tasbeeh — Android Mobile Edition"
   },
   "shortDescription": {
-    "ar": "نسخة الهاتف (أندرويد v1.5.0) من تطبيق موصول: اختيار أذان لكل صلاة من 23 أذاناً نقياً، 10 ويدجات بعدّاد الوقت المتبقي وشريط تقدم (أسلوب صلاتك)، وضع داكن حقيقي وOLED، خط Cairo، ترجمة إنجليزية كاملة، 4 مصاحف بالتجويد، ومكتبة PDF دون إنترنت.",
-    "en": "Android mobile edition (v1.5.0) of موصول: per-prayer Adhan choice across 23 clean voices, 10 widgets with Salatuk-style live countdown & progress bar, neutral Dark & OLED themes, Cairo font, 100% English UI, 4 Mushafs & offline PDF library."
+    "ar": "نسخة الهاتف (أندرويد v1.6.0) من تطبيق موصول: أيقونة القبة والنبض الجديدة، 25 ويدجت منزلي و10 لوحات ألوان تنفيذية تلقائية التباين، 10 خطوط عربية، بوصلة قبلة برمز الكعبة المشرّفة، الوقت المنقضي بعد الأذان، مواقيت صلاة PDF سنوية RTL، ومفضلة موحّدة (★).",
+    "en": "Android mobile edition (v1.6.0) of موصول: new Dome & Pulse icon, 25 home widgets with 10 executive auto-contrast palettes, 10 Arabic UI fonts, Kaaba Qibla compass, elapsed time after Adhan, RTL annual Prayer Times PDF, and unified Star Favorites."
   },
   "longDescription": {
-    "ar": "تطبيق موصول — نسخة الهاتف (Android v1.5.0) منظومة إسلامية متكاملة تعمل دون إنترنت ودون حساب إجباري. يتيح اختيار أذان ومؤذن مستقل لكل صلاة مفروضة (الفجر، الظهر، العصر، المغرب، العشاء) من مكتبة 23 أذاناً نقياً موحّد الصوت (مكة، المدينة المنورة، مصر، الأقصى، الوطن العربي، والفجر) أو ملف صوتي خاص لكل صلاة مع معاينة فورية (12 ثانية)، مع 10 ويدجات منزلية بعدّاد حي للوقت المتبقي وشريط تقدم وتحديث 7 أيام تلقائي (أسلوب صلاتك) تشمل بطاقة الرئيسية المطابقة وويدجت راديو بسطرين وروابط حية وسبحة تفاعلية وذكر اليوم. كما يوفر الوضع الداكن المحايد وOLED وخط Cairo والتحكم بحجم الخط (85%–130%)، ترجمة إنجليزية كاملة 100%، توحيد الأرقام (0123 / ٠١٢٣)، أيقونة إشعارات أحادية اللون مميزة، استعداد وإقامة ودعاء ما بعد الأذان، ملء شاشة حقيقي للبث المباشر، وسبحة كبيرة مريحة لليد الواحدة.",
-    "en": "موصول — Android Mobile Edition (v1.5.0) is a complete offline-first Islamic companion with no mandatory account. Pick an independent Adhan/muezzin per obligatory prayer (Fajr–Isha) across 23 loudness-normalized clean voices (Makkah, Madinah, Egypt, Al-Aqsa, Arab World, Fajr) or per-prayer local audio with 12s auto-preview. Enjoy 10 home widgets with Salatuk-style live countdown, progress bar & 7-day auto-rollover (exact Home Hero replica, 2-line Radio widget with live deep-links, Interactive Tasbeeh & Daily Dhikr), true neutral Dark & pure OLED themes, Cairo font & scaling (85%–130%), 100% English UI, global 0123/٠١٢٣ numerals, monochrome status-bar icon, per-prayer prep & Iqamah timers + Post-Adhan Dua, edge-to-edge Live TV fullscreen, and a large one-handed Tasbeeh pad."
+    "ar": "تطبيق موصول — نسخة الهاتف (Android v1.6.0) منظومة إسلامية متكاملة تعمل دون إنترنت ودون حساب إجباري. يأتي الإصدار الجديد بأيقونة القبة الخضراء والنبض الذهبي وإشعار دائم سريع العودة يعرض الوقت المنقضي بعد الأذان (0–60 د / افتراضي 40 د) قبل التحوّل تلقائياً إلى العدّ التنازلي للصلاة القادمة. يضم 25 ويدجت منزلي (15 تصميماً جديداً: 5 شامل + 5 مختصر + 5 صغير بلا مربعات وبخط كبير واضح) مع 10 لوحات ألوان تنفيذية تلقائية التباين، و10 خطوط عربية معتمدة بنافذة معاينة حية، وبوصلة قبلة برمز الكعبة المشرّفة، وجدول مواقيت صلاة سنوي PDF عربي RTL من اليمين لليسار، ونظام المفضلة الموحّد (★) وصفحة عن البرنامج — إلى جانب 23 أذاناً مستقلاً لكل صلاة و4 مصاحف بالتجويد ومكتبة إسلامية وبث مباشر.",
+    "en": "موصول — Android Mobile Edition (v1.6.0) is a complete offline-first Islamic companion with no mandatory account. This release debuts the new high-res Dome & Pulse icon, a fast auto-reappearing ongoing notification showing elapsed time since Adhan (0–60m / default 40m) before switching to next-prayer countdown, 25 home widgets (15 new: 5 Full + 5 Compact + 5 Mini incl. boxless large-type designs) with 10 executive auto-contrast palettes, 10 verified Arabic UI fonts with live preview modal, a Kaaba-icon Qibla compass, RTL Arabic annual Prayer Times PDF, unified Star Favorites (★) hub, and a clean About screen — alongside 23 per-prayer Adhans, 4 Tajweed Mushafs, PDF library & live broadcasts."
   },
   "category": {
     "ar": "التطبيقات الإسلامية",
@@ -196,98 +196,124 @@
   ],
   "highlights": [
     {
-      "ar": "اختيار أذان ومؤذن مستقل لكل صلاة مفروضة (الفجر–العشاء) من مكتبة 23 أذاناً نقياً موحّد الصوت (مكة والمدينة ومصر والأقصى والوطن العربي والفجر) مع معاينة 12 ثانية وملف خاص لكل صلاة.",
-      "en": "Independent Adhan/muezzin picker per prayer (Fajr–Isha) across 23 clean loudness-normalized voices (Makkah, Madinah, Egypt, Al-Aqsa, Arab World, Fajr) with 12s auto-preview & per-prayer custom file."
+      "ar": "أيقونة القبة والنبض الجديدة + إشعار دائم سريع العودة يعرض «الوقت المنقضي بعد الأذان» (0–60 د / افتراضي 40 د) قبل التحوّل للعدّ التنازلي.",
+      "en": "New Dome & Pulse icon + fast auto-reappearing ongoing notification showing elapsed time since Adhan (0–60m / default 40m)."
     },
     {
-      "ar": "10 ويدجات منزلية بعدّاد حي للوقت المتبقي وشريط تقدم وتحديث 7 أيام تلقائي (أسلوب صلاتك)، مع بطاقة الرئيسية المطابقة وويدجت الراديو بسطرين وروابطه الحية و7 سمات تشمل داكن محايد وOLED.",
-      "en": "10 home widgets with Salatuk-style live countdown, progress bar & 7-day auto-rollover, exact Home Hero clone, 2-line Radio widget with live deep-links, and 7 themes incl. neutral Dark & OLED."
+      "ar": "25 ويدجت منزلي (15 تصميماً جديداً: 5 شامل + 5 مختصر + 5 صغير بلا مربعات وبخط كبير واضح) مع 10 لوحات ألوان تنفيذية تلقائية التباين.",
+      "en": "25 home widgets (15 new: 5 Full + 5 Compact + 5 Mini incl. boxless large-type designs) with 10 executive auto-contrast palettes."
     },
     {
-      "ar": "تحكم كامل بالمظهر والخطوط: وضع داكن حقيقي (بدون أخضر) + OLED أسود خالص + 6 ألوان + خط Cairo + حجم الخط (85%–130%) + إنجليزية كاملة 100% وتوحيد الأرقام (0123 / ٠١٢٣).",
-      "en": "Full appearance & font control: true neutral Dark + pure OLED + 6 accents + Cairo font + 85%–130% scaling + 100% English UI + global 0123/٠١٢٣ numeral switching."
+      "ar": "10 خطوط عربية معتمدة (SIL OFL 1.1) بنافذة معاينة حية: النظام وCairo وAmiri وTajawal وAlmarai وReadex Pro وRubik وIBM Plex Sans Arabic وNoto Naskh وNoto Kufi.",
+      "en": "10 verified Arabic UI fonts (SIL OFL 1.1) in a live-preview modal picker."
     },
     {
-      "ar": "أيقونة إشعارات أحادية اللون مميزة، تذكير استعداد وإقامة مستقل لكل صلاة ودعاء ما بعد الأذان داخل إشعار الأذان المرتفع (+7dB).",
-      "en": "Monochrome status-bar icon, per-prayer prep & Iqamah timers, and Post-Adhan Dua inside the loud (+7dB) Adhan notification."
+      "ar": "بوصلة قبلة برمز الكعبة المشرّفة واهتزاز عند التطابق، وجدول مواقيت صلاة سنوي PDF عربي RTL من اليمين لليسار.",
+      "en": "Kaaba-icon Qibla compass with alignment haptics, and right-to-left Arabic annual Prayer Times PDF."
     },
     {
-      "ar": "4 مصاحف مرتّبة بضبط المحاذاة الرأسية للخط ودليل ألوان التجويد، ملء شاشة حقيقي للبث المباشر، وسبحة كبيرة مريحة لليد الواحدة مع ختم الصلاة (100).",
-      "en": "4 Mushafs with aligned typography & Tajweed legend, edge-to-edge Live TV fullscreen, and large one-handed Tasbeeh pad with Post-Prayer 100 mode."
+      "ar": "نظام المفضلة الموحّد (★) عبر المؤذنين والقراء والإذاعات والقنوات والأذكار والكتب والمرئيات والويدجت، مع صفحة «عن البرنامج» وإعدادات أنظف.",
+      "en": "Unified Star Favorites (★) hub across all content & widgets, plus a clean Star-Player-style About screen."
     }
   ],
   "quickBenefits": [
     {
-      "icon": "🔊",
-      "title": { "ar": "أذان مستقل لكل صلاة (23 صوتاً)", "en": "Per-Prayer Adhan (23 Voices)" },
-      "description": {
-        "ar": "اختر مؤذناً مختلفاً لكل صلاة مع معاينة فورية (12 ث) ومستوى صوت موحّد +7dB.",
-        "en": "Pick a separate muezzin per prayer with 12s preview & normalized +7dB audio."
-      }
-    },
-    {
       "icon": "🧩",
-      "title": { "ar": "10 ويدجات بعدّاد صلاتك", "en": "10 Widgets & Live Countdown" },
+      "title": { "ar": "25 ويدجت + 10 لوحات ألوان", "en": "25 Widgets & 10 Palettes" },
       "description": {
-        "ar": "عدّاد حي للوقت المتبقي وشريط تقدم وتحديث 7 أيام تلقائي وشفافية 0%–100%.",
-        "en": "Salatuk-style live countdown, progress bar, 7-day rollover & opacity slider."
+        "ar": "تصاميم شاملة ومختصرة وصغيرة بلا مربعات بتباين تلقائي مضمون ومؤقّت حي.",
+        "en": "Full, Compact & Mini boxless layouts with guaranteed auto-contrast & live timer."
       }
     },
     {
-      "icon": "🎨",
-      "title": { "ar": "داكن حقيقي + OLED + Cairo", "en": "True Dark, OLED & Cairo" },
+      "icon": "⏱️",
+      "title": { "ar": "الوقت المنقضي بعد الأذان", "en": "Elapsed Time After Adhan" },
       "description": {
-        "ar": "6 ألوان تصميم، تحكم كامل بالخطوط، إنجليزية 100%، وأرقام عربية/إنجليزية.",
-        "en": "6 accent colors, full font controls, 100% English UI & unified numerals."
+        "ar": "يعرض منذ متى أذّنت الصلاة (افتراضي 40 د) ثم ينتقل تلقائياً للصلاة القادمة.",
+        "en": "Shows how long since Adhan (default 40m), then flips to next prayer countdown."
       }
     },
     {
-      "icon": "📖",
-      "title": { "ar": "4 مصاحف وسبحة كبيرة", "en": "4 Mushafs & Large Tasbeeh" },
+      "icon": "🖋️",
+      "title": { "ar": "10 خطوط عربية معتمدة", "en": "10 Verified Arabic Fonts" },
       "description": {
-        "ar": "ضبط محاذاة خط المصحف ودليل التجويد، بث مباشر ملء الشاشة، وختم الصلاة 100.",
-        "en": "Aligned Mushaf text & Tajweed legend, fullscreen Live TV & Post-Prayer 100."
+        "ar": "نافذة معاينة حية تضم Tajawal وAlmarai وReadex Pro وIBM Plex وNoto وCairo.",
+        "en": "Live-preview font picker with Tajawal, Almarai, Readex Pro, IBM Plex, Noto & Cairo."
+      }
+    },
+    {
+      "icon": "🕋",
+      "title": { "ar": "قبلة الكعبة ومفضلة (★)", "en": "Kaaba Qibla & Favorites" },
+      "description": {
+        "ar": "رمز الكعبة المشرّفة بالبوصلة، مواقيت صلاة PDF RTL، ومفضلة موحّدة لكل المحتوى.",
+        "en": "Kaaba compass icon, RTL annual Prayer Times PDF & unified Star Favorites hub."
       }
     }
   ],
   "features": [
     {
-      "id": "per-prayer-adhan-23",
-      "icon": "🔔",
-      "tag": { "ar": "جديد v1.5.0", "en": "New in v1.5.0" },
-      "title": {
-        "ar": "أذان مستقل لكل صلاة + 23 صوتاً نقياً ومعاينة فورية",
-        "en": "Per-Prayer Adhan Picker & 23 Normalized Voices"
-      },
-      "description": {
-        "ar": "خصّص مؤذناً مختلفاً لكل صلاة (الفجر، الظهر، العصر، المغرب، العشاء) من 23 تسجيلاً نقياً موحّد الصوت (مكة، المدينة المنورة، مصر، الأقصى، الوطن العربي، والفجر) أو ملف صوتي من جهازك، مع معاينة 12 ثانية فور الضغط، وأيقونة إشعارات أحادية اللون، واستعداد وإقامة ودعاء ما بعد الأذان.",
-        "en": "Assign a separate muezzin to each obligatory prayer (Fajr–Isha) from 23 loudness-normalized clean OGG Vorbis voices (Makkah, Madinah, Egypt, Al-Aqsa, Arab World, Fajr) or local audio, with instant 12s preview, monochrome status icon, per-prayer prep & Iqamah timers, and Post-Adhan Dua."
-      }
-    },
-    {
-      "id": "salatuk-widgets-10",
+      "id": "v16-widgets-executive",
       "icon": "🧩",
-      "tag": { "ar": "10 ويدجات", "en": "10 Widgets" },
+      "tag": { "ar": "جديد v1.6.0", "en": "New in v1.6.0" },
       "title": {
-        "ar": "10 ويدجات منزلية بعدّاد الوقت المتبقي وشريط التقدم (أسلوب صلاتك)",
-        "en": "10 Home Widgets with Live Countdown & Progress Bar"
+        "ar": "25 ويدجت منزلي و10 لوحات ألوان تنفيذية تلقائية التباين",
+        "en": "25 Home Widgets & 10 Executive Auto-Contrast Palettes"
       },
       "description": {
-        "ar": "عدّاد حي للوقت المتبقي وشريط تقدم وتبديل تلقائي لجدول 7 أيام دون فتح التطبيق عبر: شريط الصلوات الشفاف، جدول الصلوات الكامل، بطاقة الرئيسية المطابقة، العد التنازلي، المختصر، والمصغّر — مع ويدجت راديو بسطرين وروابطه الحية، السبحة التفاعلية، ذكر اليوم، و7 سمات تشمل داكن محايد وOLED.",
-        "en": "Live remaining-time countdown, progress bar & 7-day auto-rollover across Salatuk Glass Bar, Full Table, exact Home Hero clone, Countdown, Compact & Mini widgets — plus 2-line Radio widget with live deep-links, Interactive Tasbeeh, Daily Dhikr & 7 themes."
+        "ar": "15 تصميماً جديداً (5 شامل + 5 مختصر + 5 صغير) تشمل الجداول النظيفة بلا مربعات والوقت العملاق وبطاقة التركيز الهجرية وشريط الإشعار النحيف. اختر لوحة لون واحدة فقط (أبيض ثلجي، رملي دافئ، عاجي، زمردي، رمضاني ذهبي، داكن فحمي، OLED، أزرق ملكي، عنابي، بنفسجي) لضمان تباين مريح دائماً دون تعارض لوني.",
+        "en": "15 new prayer layouts (5 Full + 5 Compact + 5 Mini) incl. boxless clean tables, giant time tile, Hijri focus card & ultra-slim bar. Pick one executive palette and all backgrounds, cells, dividers & text adjust automatically for crisp contrast."
       }
     },
     {
-      "id": "themes-fonts-english-numerals",
-      "icon": "🎨",
-      "tag": { "ar": "مظهر ولغة", "en": "Theme & UI" },
+      "id": "v16-elapsed-notification",
+      "icon": "⏱️",
+      "tag": { "ar": "إشعار ذكي", "en": "Smart Timer" },
       "title": {
-        "ar": "الوضع الداكن المحايد وOLED وخط Cairo والإنجليزية الكاملة",
-        "en": "Neutral Dark, Pure OLED, Cairo Font & 100% English"
+        "ar": "الوقت المنقضي بعد الأذان وإشعار دائم سريع العودة",
+        "en": "Elapsed Time After Adhan & Fast Auto-Reappear Bar"
       },
       "description": {
-        "ar": "وضع داكن حقيقي (رمادي فحمي بدون أي لون أخضر)، وضع OLED أسود خالص، 6 ألوان تصميم، خط Cairo (SIL OFL 1.1) والتحكم بحجم الخط (85%–130%)، ترجمة إنجليزية كاملة 100% تشمل أسماء المدن والمصاحف والويدجت، وتوحيد الأرقام (0123 / ٠١٢٣).",
-        "en": "True charcoal Dark theme (zero green tint), pure black OLED, 6 accent colors, Cairo font (SIL OFL 1.1), 85%–130% scaling, 100% English UI across cities/Mushafs/widgets, and unified 0123/٠١٢٣ numerals."
+        "ar": "يعرض منذ متى أذّنت الصلاة الحالية (مثال: أذّنت العشاء منذ 18 د) داخل الرئيسية والويدجت والإشعار الدائم لمدة تختارها (0 / 15 / 30 / 40 / 45 / 60 دقيقة) مع سقف أمان ذكي قبل الصلاة التالية بـ 10 دقائق، ثم ينتقل تلقائياً للعدّ التنازلي. عند سحب الإشعار الدائم يعود فوراً بأيقونة موصول الجديدة.",
+        "en": "Displays elapsed time since Adhan across Dashboard, Widgets & ongoing bar (configurable 0/15/30/40/45/60m with a 10m pre-next-prayer safety cap), then flips automatically to next-prayer countdown. Swiping the bar restores it quickly with the new icon."
+      }
+    },
+    {
+      "id": "v16-fonts-about",
+      "icon": "🖋️",
+      "tag": { "ar": "خطوط ومظهر", "en": "Fonts & UI" },
+      "title": {
+        "ar": "10 خطوط عربية مع معاينة حية وصفحة «عن البرنامج»",
+        "en": "10 Arabic Fonts w/ Live Preview & Clean About Screen"
+      },
+      "description": {
+        "ar": "7 خطوط جديدة مرخّصة بـ SIL OFL 1.1 (Tajawal وAlmarai وReadex Pro وRubik وIBM Plex Sans Arabic وNoto Naskh Arabic وNoto Kufi Arabic) إلى جانب الخط الافتراضي وCairo وAmiri داخل نافذة اختيار بمعاينة حية، مع إعدادات أنظف وصفحة عن البرنامج.",
+        "en": "7 newly added SIL OFL 1.1 fonts alongside System, Cairo & Amiri inside a sleek live-preview modal picker, plus decluttered Settings and a dedicated About screen."
+      }
+    },
+    {
+      "id": "v16-qibla-pdf",
+      "icon": "🕋",
+      "tag": { "ar": "قبلة ومواقيت", "en": "Qibla & PDF" },
+      "title": {
+        "ar": "بوصلة قبلة برمز الكعبة وجدول «مواقيت صلاة» PDF RTL",
+        "en": "Kaaba Qibla Compass & RTL Annual Prayer Times PDF"
+      },
+      "description": {
+        "ar": "بوصلة قبلة متطورة بمؤشر الكعبة المشرّفة واهتزاز عند التطابق واتجاهات عربية (ش/ق/ج/غ). وتصدير جدول «مواقيت صلاة» السنوي PDF من 12 صفحة A4 بترتيب أعمدة صحيح من اليمين إلى اليسار وتوحيد الأرقام دون إنترنت.",
+        "en": "Upgraded Qibla compass with a Holy Kaaba bearing icon, alignment haptics & Arabic cardinals, plus offline 12-page A4 annual Prayer Times PDF strictly ordered right-to-left in Arabic mode."
+      }
+    },
+    {
+      "id": "v16-favorites-adhan",
+      "icon": "⭐",
+      "tag": { "ar": "مفضلة وأذان", "en": "Favorites & Adhan" },
+      "title": {
+        "ar": "نظام المفضلة الموحّد (★) و23 أذاناً مستقلاً لكل صلاة",
+        "en": "Unified Star Favorites (★) & 23 Per-Prayer Adhans"
+      },
+      "description": {
+        "ar": "ضع نجمة (★) على المؤذنين والقراء والإذاعات والقنوات والأذكار والكتب والمرئيات وتصاميم الويدجت مع صفحة مخصّصة «المفضلة». واختيار أذان ومؤذن أو ملف صوتي مستقل لكل صلاة مفروضة مع معاينة 12 ثانية وتضخيم +7dB.",
+        "en": "Star favorite muezzins, reciters, radios, live TV channels, adhkar, books, videos & widget designs in a single Favorites hub — plus independent Adhan assignment per prayer across 23 normalized voices."
       }
     },
     {
@@ -295,38 +321,12 @@
       "icon": "📖",
       "tag": { "ar": "القرآن الكريم", "en": "Quran & Mushaf" },
       "title": {
-        "ar": "4 مصاحف مرتّبة مع ضبط محاذاة الخط ودليل ألوان التجويد",
-        "en": "4 Mushafs with Aligned Text & Tajweed Legend"
+        "ar": "4 مصاحف مرتّبة مع دليل التجويد وملء شاشة للبث والسبحة",
+        "en": "4 Mushafs w/ Tajweed Legend, Live Fullscreen & Tasbeeh"
       },
       "description": {
-        "ar": "مصحف 1 (ضبط مصري - الشمرلي)، مصحف 2 (ضبط سعودي - المدينة المنورة)، مصحف 3 (ضبط تجويد - مصري)، ومصحف 4 (ضبط تجويد - سعودي) — مع ضبط المحاذاة الرأسية للخط، دليل ألوان التجويد في الهامش السفلي، ووضع Fit كامل الصفحة بتكبير 3×.",
-        "en": "Ordered 1–4 across Egyptian Shamarly, Saudi Madinah, Egyptian Tajweed & Saudi Tajweed with vertical typography alignment, bottom Tajweed color legend, auto-fit full-page layout & 3× zoom fullscreen."
-      }
-    },
-    {
-      "id": "live-broadcast-fullscreen-tasbeeh",
-      "icon": "📺",
-      "tag": { "ar": "بث وسبحة", "en": "Live & Tasbeeh" },
-      "title": {
-        "ar": "ملء شاشة حقيقي للبث المباشر وسبحة كبيرة مريحة لليد الواحدة",
-        "en": "Edge-to-Edge Live TV Fullscreen & Large Tasbeeh Pad"
-      },
-      "description": {
-        "ar": "وضع ملء الشاشة الحقيقي للبث المباشر بدون إطار علوي ومع السحب من الجانب للخروج من وضع ملء الشاشة أولاً، وتشغيل فوري من أول ضغطة. ومع سبحة بمساحة لمس كبيرة مريحة لليد الواحدة ونقل أزرار التحكم للأعلى ووضع ختم الصلاة (100).",
-        "en": "True edge-to-edge Live TV fullscreen with no top bar and back-swipe exit, 1-tap instant play across 27 radios & Islamic TV channels, plus an ergonomic large Tasbeeh pad and Post-Prayer 100 mode."
-      }
-    },
-    {
-      "id": "pdf-fix-backup",
-      "icon": "📄",
-      "tag": { "ar": "مكتبة ونسخ احتياطي", "en": "Library & Backup" },
-      "title": {
-        "ar": "قارئ PDF وإمساكية السنة كاملة دون إنترنت",
-        "en": "PDF Reader & Offline Yearly Prayer PDF"
-      },
-      "description": {
-        "ar": "قارئ PDF داخلي مستقر مع خيار الفتح خارجياً عبر FileProvider، وتصدير إمساكية السنة كاملة PDF عربية RTL من 12 صفحة دون إنترنت، ونسخ احتياطي ZIP v6 محقق بـ SHA-256.",
-        "en": "Stable built-in PDF viewer with FileProvider external-open fallback, offline 12-page yearly Arabic RTL PDF export, and SHA-256 verified ZIP v6 local backups."
+        "ar": "مصحف 1 (مصري - الشمرلي)، مصحف 2 (سعودي - المدينة المنورة)، مصحف 3 (تجويد - مصري)، ومصحف 4 (تجويد - سعودي) بوضع Fit كامل الصفحة، مع بث مباشر ملء الشاشة وسبحة كبيرة بوضع ختم الصلاة (100).",
+        "en": "4 ordered Mushafs (Egyptian Shamarly, Saudi Madinah, Egyptian Tajweed & Saudi Tajweed) with auto-fit full-page layout, edge-to-edge Live TV fullscreen & large one-handed Tasbeeh pad."
       }
     }
   ],
@@ -334,8 +334,8 @@
     {
       "title": { "ar": "اختر ملف APK الخاص بالهاتف", "en": "Choose Your Phone APK" },
       "description": {
-        "ar": "حمّل نسخة الهاتف arm64-v8a (50.13 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (100.56 MB) للأجهزة الأقدم.",
-        "en": "Download arm64-v8a (50.13 MB) for modern Android phones, or Universal (100.56 MB) for older architectures."
+        "ar": "حمّل نسخة الهاتف arm64-v8a (54.13 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (104.88 MB) للأجهزة الأقدم.",
+        "en": "Download arm64-v8a (54.13 MB) for modern Android phones, or Universal (104.88 MB) for older architectures."
       }
     },
     {
@@ -360,39 +360,39 @@
         "en": "Is this download for Android phones or Windows PC?"
       },
       "answer": {
-        "ar": "هذا الإصدار (v1.5.0) خاص بنسخة الهاتف (أندرويد — Android 7.0+) فقط. نسخة الكمبيوتر (Windows 10/11) مؤجلة حالياً لحين تثبيت Visual Studio 2022 C++ Build Tools.",
-        "en": "This v1.5.0 release is strictly for Android phones (Android 7.0+). The Windows 10/11 desktop build is pending Visual Studio 2022 C++ Build Tools."
+        "ar": "هذا الإصدار (v1.6.0) خاص بنسخة الهاتف (أندرويد — Android 7.0+) فقط. نسخة الكمبيوتر (Windows 10/11) مؤجلة حالياً لحين تثبيت Visual Studio 2022 C++ Build Tools.",
+        "en": "This v1.6.0 release is strictly for Android phones (Android 7.0+). The Windows 10/11 desktop build is pending Visual Studio 2022 C++ Build Tools."
       }
     },
     {
       "question": {
-        "ar": "هل يدعم التطبيق اللغة الإنجليزية والأرقام العربية؟",
-        "en": "Does the app support English and Arabic numerals?"
+        "ar": "كيف تعمل ميزة «الوقت المنقضي بعد الأذان»؟",
+        "en": "How does Elapsed Time After Adhan work?"
       },
       "answer": {
-        "ar": "نعم، في v1.5.0 أصبحت الواجهة الإنجليزية كاملة 100% (بما فيها المدن والمصاحف والويدجت والإشعارات)، مع اختيار الأرقام الإنجليزية (0123) أو العربية (٠١٢٣) عبر كامل التطبيق والويدجت والإشعار الدائم.",
-        "en": "Yes. In v1.5.0 the English interface is 100% translated (incl. cities, Mushafs, widgets & notifications), with global 0123 or ٠١٢٣ numeral switching across the app, widgets & ongoing bar."
+        "ar": "بعد دخول وقت الصلاة يعرض التطبيق والويدجت والإشعار الدائم منذ متى أذّنت الصلاة (افتراضياً لمدة 40 دقيقة، ويمكن تغييرها إلى 0 / 15 / 30 / 45 / 60 دقيقة من شاشة الصلاة)، مع سقف أمان ذكي يقلب تلقائياً للعدّ التنازلي قبل الصلاة التالية بـ 10 دقائق على الأقل.",
+        "en": "After Adhan starts, the Dashboard, Widgets, and ongoing bar display elapsed time (default 40m; configurable 0/15/30/45/60m in Prayer Settings), capped cleanly at 10m before the next prayer so it always flips back to countdown in time."
       }
     },
     {
       "question": {
-        "ar": "هل يمكن اختيار أذان مختلف لكل صلاة؟ وما مصادر الأصوات الـ 23؟",
-        "en": "Can I pick a different Adhan for each prayer? What are the 23 voice sources?"
+        "ar": "ما مصدر الخطوط السبعة الجديدة وأصوات الأذان الـ 23؟",
+        "en": "What are the sources for the 7 new fonts and 23 Adhan voices?"
       },
       "answer": {
-        "ar": "نعم! يمكنك اختيار مؤذن أو ملف صوتي محلي مستقل لكل صلاة (الفجر، الظهر، العصر، المغرب، العشاء) مع معاينة فورية (12 ثانية). تضمّ المكتبة 23 أذاناً نقياً موحّد الصوت (مكة 3، المدينة المنورة 4، مصر 5، الوطن العربي والأقصى 5، الفجر 5، مختصر 1) مأخوذة من مصادر مفتوحة (CC0 / ملكية عامة؛ وتعكس وسوم Public Domain Mark 1.0 على Archive.org إعلان رافعيها).",
-        "en": "Yes! Pick an independent muezzin or local audio file per prayer (Fajr–Isha) with instant 12s preview. The 23 loudness-normalized clean voices (Makkah 3, Madinah 4, Egypt 5, Arab World & Al-Aqsa 5, Fajr 5, Short 1) come from CC0/Public Domain sources (Archive.org Public Domain Mark 1.0 tags reflect uploader declarations)."
+        "ar": "جميع الخطوط السبعة الجديدة (Tajawal, Almarai, Readex Pro, Rubik, IBM Plex Sans Arabic, Noto Naskh Arabic, Noto Kufi Arabic) بالإضافة إلى Cairo وAmiri هي خطوط رسمية مرخّصة بـ SIL OFL 1.1. أما مكتبة الـ 23 أذاناً نقياً موحّد الصوت فمأخوذة من مصادر مفتوحة (CC0 / ملكية عامة؛ وتعكس وسوم Public Domain Mark 1.0 على Archive.org إعلان رافعيها) مع إمكانية استيراد ملف صوتي خاص لكل صلاة.",
+        "en": "All 7 new fonts plus Cairo and Amiri are official Google Fonts licensed under SIL OFL 1.1. The 23 normalized OGG Vorbis Adhans come from CC0/Public Domain sources (Archive.org Public Domain Mark 1.0 tags reflect uploader declarations), with per-prayer custom local import built in."
       }
     }
   ],
   "supportLinks": [
     {
       "label": { "ar": "صفحة إصدار الهاتف على GitHub", "en": "GitHub Mobile Release Page" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v1.5.0"
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v1.6.0"
     },
     {
       "label": { "ar": "ملف التحقق SHA256SUMS.txt", "en": "SHA256SUMS.txt" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.5.0/SHA256SUMS.txt"
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.6.0/SHA256SUMS.txt"
     }
   ],
   "releasesFile": "./products/islamic-life/releases.json",

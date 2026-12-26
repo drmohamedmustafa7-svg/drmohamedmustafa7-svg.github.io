@@ -48,7 +48,7 @@ async function boot() {
     const primaryItem = groups
       .flatMap((g) => g.items)
       .find((i) => i.edition.recommended && i.release);
-    const latestVer = primaryItem?.release?.version || "1.5.0";
+    const latestVer = primaryItem?.release?.version || "1.6.0";
     const heroImg = getHeroImageForContext(product, theme, lang);
     const benefits = product.quickBenefits || [];
     const features = product.features || [];
@@ -106,7 +106,7 @@ async function boot() {
               <div class="il-emblem-meta">
                 <span class="il-emblem-ver">${isAr ? `نسخة الهاتف (أندرويد) · v${escapeHtml(latestVer)} · API 24–36` : `Android Mobile · v${escapeHtml(latestVer)} · API 24–36`}</span>
                 <span>${isAr ? "تطبيق هاتف فقط (نسخة الكمبيوتر Windows مؤجلة)" : "Mobile only (Windows build pending)"}</span>
-                <span>${isAr ? "23 أذاناً مستقلاً · 10 ويدجات بعدّاد صلاتك · داكن حقيقي وOLED" : "23 Per-Prayer Adhans · 10 Widgets w/ Countdown · Dark & OLED"}</span>
+                <span>${isAr ? "25 ويدجت منزلي · 10 لوحات ألوان تنفيذية · 10 خطوط · قبلة الكعبة" : "25 Widgets · 10 Auto-Contrast Palettes · 10 Fonts · Kaaba Qibla"}</span>
               </div>
             </div>
           </div>
@@ -139,7 +139,7 @@ async function boot() {
           <section class="il-section" id="gallery">
             <div class="il-section-head">
               <h2>${isAr ? "جولة مصوّرة داخل تطبيق موصول" : "Inside موصول — Screenshots Showcase"}</h2>
-              <p>${isAr ? "معاينة تصميمات موصول (الإصدار v1.5.0): اختيار أذان لكل صلاة من 23 أذاناً نقياً، 10 ويدجات بعدّاد الوقت المتبقي وشريط تقدم (أسلوب صلاتك)، وضع داكن محايد وOLED وخط Cairo، مصحف التجويد المصري بدليل الألوان، وختم الصلاة (100)." : "Preview of موصول v1.5.0: per-prayer Adhan choice across 23 clean voices, 10 widgets with Salatuk-style live countdown & progress bar, neutral Dark/OLED & Cairo font, Egyptian Tajweed Mushaf with legend, and Post-Prayer 100 Tasbeeh."}</p>
+              <p>${isAr ? "معاينة تصميمات موصول (الإصدار v1.6.0): أيقونة القبة والنبض الجديدة، 25 ويدجت منزلي و10 لوحات ألوان تنفيذية تلقائية التباين، 10 خطوط عربية، بوصلة قبلة برمز الكعبة، الوقت المنقضي بعد الأذان، مواقيت صلاة PDF سنوية RTL، ومفضلة موحّدة (★)." : "Preview of موصول v1.6.0: new Dome & Pulse icon, 25 home widgets & 10 executive auto-contrast palettes, 10 Arabic fonts, Kaaba Qibla compass, elapsed time after Adhan, RTL annual Prayer Times PDF, and unified Star Favorites."}</p>
             </div>
             <div class="il-gallery-grid">
               ${screenshots
