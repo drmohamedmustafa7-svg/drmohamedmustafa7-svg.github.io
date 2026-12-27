@@ -1,16 +1,16 @@
 {
     "version":  "1.2.4",
-    "apk_version":  "1.2.4",
-    "release_date":  "2026-12-26",
+    "apk_version":  "1.2.5",
+    "release_date":  "2026-12-27",
     "download_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.4/PDF_Planet_v1.2.4_Setup.exe",
     "portable_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.4/PDF_Planet_v1.2.4_Portable.zip",
-    "apk_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.4/PDF_Planet_v1.2.4_Android.apk",
+    "apk_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.5/PDF_Planet_v1.2.5_Android.apk",
     "sha256":  "5385a38d4425a58c4bae86f7c8356b384dfe412448f54dbf2353bf51f9a79d48",
     "portable_sha256":  "2e152c03d590eb834fdb6c563cfe2284d540872251c4563060471bdebed33f0b",
-    "apk_sha256":  "5a900ac1ad9dfd4dd665c379e974acc2ca363ff6198346c19e6ccb76996bcb60",
+    "apk_sha256":  "83735e59eb6244a4d3b0f6e8231e52da26e4d79476d46698044c2debb05a9930",
     "size_mb":  33.97,
     "portable_size_mb":  46.92,
-    "apk_size_mb":  30.6,
-    "notes_ar":  "إصدار PDF Planet v1.2.4 (ويندوز + أندرويد): محرك تحويل أصلي قابل للتعديل 100% بدون أي صور لقطات شاشة خلفية في Word (Flow وExact) وPowerPoint (.pptx) للمستندات الرقمية، عزل تلقائي للشعارات وأرقام الصفحات في ترويسة وتذييل Word (header1/footer1)، دعم كامل لملفات Microsoft Print To PDF (CIDFont+F*) وخط الأساس وتشكيل العربية، الأيقونة الجديدة (Layered Glass Suite #4) الموحدة على الويندوز والأندرويد والموقع، وتحديث حزمة الأندرويد v1.2.4.",
-    "notes_en":  "PDF Planet v1.2.4 (Windows + Android): 100% native editable reconstruction with zero full-page screenshots on digital PDFs across Word (Flow \u0026 Exact) and PowerPoint (.pptx), automatic Word header/footer extraction for repeating logos and page numbers, true baseline \u0026 CIDFont+F* (Microsoft Print To PDF) support with native vector checkboxes and high-res embedded images, new unified Layered Glass Suite (#4) icon across Windows, Android, and Website, and Android v1.2.4 release."
+    "apk_size_mb":  43.26,
+    "notes_ar":  "تحديث PDF Planet v1.2.5 للأندرويد: تضمين محرك التحويل الأصلي الكامل للكمبيوتر (pdfplanet_core + PDFium) داخل التطبيق 100% أوفلاين — تحويل PDF إلى Word (Flow قابل للتعديل وExact مطابق للتصميم) وExcel (.xlsx) وPowerPoint (.pptx) وHTML وTXT، وتحويل ملفات Word/Excel/PowerPoint/HTML/TXT/RTF إلى PDF عربي متجه بالخط المدمج، مع التحويل مباشرة من القارئ وقوائم الملفات.",
+    "notes_en":  "PDF Planet v1.2.5 for Android: embeds the full desktop offline conversion engine (pdfplanet_core + PDFium chromium/8218 for arm64-v8a) — offline PDF to Word (Flow \u0026 Exact), Excel (.xlsx), PowerPoint (.pptx), HTML, and TXT, plus Office/Text (DOCX/XLSX/PPTX/HTML/TXT/RTF) to Arabic/English vector PDF via bundled DejaVuSans, with in-reader \u0026 per-file Convert actions."
 }
