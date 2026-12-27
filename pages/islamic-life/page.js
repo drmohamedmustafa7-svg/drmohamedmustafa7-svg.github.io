@@ -1,34 +1,22 @@
 import {
   initShell,
   getLang,
-  getTheme,
   onLangChange,
   onThemeChange,
   platformIcon,
   bindCopyButtons,
-  openLightbox,
-  renderResponsivePromoMedia,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=6";
+} from "../../shared/shell.js";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
-  getHeroImageForContext,
-  getMobileScreenForContext,
-} from "../../shared/data-loader.js?v=6";
+} from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "islamic-life";
-
-function formatEditionShort(r, isAr) {
-  const ed = r.edition || "";
-  if (ed.includes("universal")) return isAr ? "أندرويد — شاملة" : "Android — Universal";
-  if (ed.includes("arm64")) return isAr ? "أندرويد — حديثة" : "Android — Modern";
-  return isAr ? "أندرويد — تطبيق" : "Android — App";
-}
 
 async function boot() {
   const root = document.getElementById("islamic-life-root");
@@ -41,77 +29,44 @@ async function boot() {
     ]);
   } catch (err) {
     console.error(err);
-    root.innerHTML = `<div class="container"><div class="shell-state-box">تعذّر تحميل بيانات تطبيق موصول.</div></div>`;
+    root.innerHTML = `<div class="container"><div class="shell-state-box">Failed to load Islamic Life data.</div></div>`;
     return;
   }
 
   const { product, releases } = bundle;
-  let galleryTab = "all"; // "all" | "promo" | "mobile"
 
   function render() {
     const lang = getLang();
-    const theme = getTheme();
     const isAr = lang === "ar";
-    const displayName = isAr ? "موصول" : "Mawsool";
-    document.title = `${displayName} — ${t(product.tagline, lang)} | DMM`;
+    document.title = `${isAr ? "حياة المسلم (Islamic Life)" : product.name} — ${t(product.tagline, lang)} | DMM`;
 
     const groups = getLatestReleasesByPlatform(product, releases);
-    const archivedReleases = (releases.releases || []).filter((r) => r.status !== "current");
     const primaryItem = groups
       .flatMap((g) => g.items)
       .find((i) => i.edition.recommended && i.release);
-    const latestVer = primaryItem?.release?.version || "1.6.0";
-
-    const heroImg = getHeroImageForContext(product, theme, lang);
-    const heroMobileScreen = getMobileScreenForContext(product, theme, lang);
+    const latestVer = primaryItem?.release?.version || "1.1.0";
     const benefits = product.quickBenefits || [];
-    const highlights = product.highlights || [];
     const features = product.features || [];
-    const allShots = (product.assets && product.assets.screenshots) || [];
     const steps = product.guideSteps || [];
     const faqs = product.faqs || [];
-
-    const promoShots = allShots.filter((s) => {
-      if (s.group !== "promo") return false;
-      if (s.lang === "any") return true;
-      return s.lang === lang;
-    });
-    const mobileShots = allShots.filter((s) => s.group === "mobile");
-
-    const showPromos = galleryTab === "all" || galleryTab === "promo";
-    const showPhones = galleryTab === "all" || galleryTab === "mobile";
-
-    const lightboxItems = [
-      ...(showPromos ? promoShots : []),
-      ...(showPhones ? mobileShots : []),
-    ].map((s) => ({
-      src: s.src,
-      alt: s.alt || displayName,
-      caption: t(s.caption, lang),
-    }));
-
-    const promoStartIdx = 0;
-    const phoneStartIdx = showPromos ? promoShots.length : 0;
+    const supportLinks = product.supportLinks || [];
 
     root.innerHTML = `
       <div class="container">
         <nav class="il-breadcrumb" aria-label="Breadcrumb">
           <a href="./index.html">${isAr ? "الرئيسية" : "Home"}</a>
           <span>/</span>
-          <span>${escapeHtml(displayName)}</span>
+          <span>${isAr ? "حياة المسلم (Islamic Life)" : escapeHtml(product.name)}</span>
         </nav>
 
         <section class="il-hero">
           <div class="il-hero-grid">
             <div>
               <div class="il-identity">
-                <img class="il-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(displayName)}" />
+                <img class="il-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
                 <div>
                   <span class="il-kicker">${escapeHtml(t(product.category, lang))}</span>
-                  <div class="il-title-row">
-                    <h1>${escapeHtml(displayName)}</h1>
-                    <span class="il-hero-ver" dir="ltr">v${escapeHtml(latestVer)}</span>
-                  </div>
+                  <h1>${isAr ? "حياة المسلم" : escapeHtml(product.name)}</h1>
                 </div>
               </div>
               <p class="il-lead">${escapeHtml(t(product.longDescription, lang))}</p>
@@ -119,49 +74,29 @@ async function boot() {
                 ${(product.badges || [])
                   .map(
                     (b, idx) =>
-                      `<span class="il-badge ${idx === 0 ? "is-mobile" : idx === 1 ? "is-gold" : ""}">${idx === 0 ? "📱 " : ""}${escapeHtml(t(b, lang))}</span>`
+                      `<span class="il-badge ${idx === 1 ? "is-gold" : ""}">${escapeHtml(t(b, lang))}</span>`
                   )
                   .join("")}
               </div>
               <div class="il-cta-row">
                 <a class="il-btn il-btn-primary" href="#downloads">
-                  ${platformIcon("android")} ${isAr ? "حمّل التطبيق مجاناً" : "Download Free App"}
-                </a>
-                <a class="il-btn il-btn-outline" href="#gallery">
-                  ${isAr ? "معاينة الصور" : "View Gallery"}
+                  ${platformIcon("android")} ${isAr ? "تحميل للأندرويد" : "Download for Android"} (v${escapeHtml(latestVer)})
                 </a>
                 <a class="il-btn il-btn-outline" href="#features">
-                  ${isAr ? "كيف يفيدك؟" : "Benefits"}
+                  ${isAr ? "استكشاف المزايا" : "Explore Features"}
                 </a>
               </div>
             </div>
 
-            <div class="il-hero-media-col">
-              ${
-                heroImg
-                  ? `
-                <button type="button" class="il-hero-stage${heroMobileScreen ? " has-mobile-portrait" : ""}" id="ilHeroStage" aria-label="${isAr ? "تكبير الصورة الدعائية" : "Zoom promo preview"}">
-                  ${renderResponsivePromoMedia({ promoSrc: heroImg, mobileScreenSrc: heroMobileScreen, alt: displayName })}
-                  <span class="il-zoom-pill">🔍 ${isAr ? "تكبير" : "Zoom"}</span>
-                </button>`
-                  : `<img class="il-emblem-icon" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(displayName)}" />`
-              }
-              <div class="il-hero-strip">
-                <span>📱 ${isAr ? "تطبيق هاتف أندرويد فقط" : "Android Phone Only"}</span>
-                <span aria-hidden="true">·</span>
-                <span>${isAr ? "بدون إنترنت وبدون إعلانات" : "Offline & Ad-Free"}</span>
+            <div class="il-emblem-card">
+              <img class="il-emblem-icon" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)}" />
+              <div class="il-emblem-meta">
+                <span class="il-emblem-ver">v${escapeHtml(latestVer)} · Android API 24–36</span>
+                <span>${isAr ? "صفر مكتبات libmpv أصلية" : "Zero libmpv native libraries"}</span>
+                <span>${isAr ? "القرآن الكريم من Tanzil CC BY 3.0" : "Quran text from Tanzil CC BY 3.0"}</span>
               </div>
             </div>
           </div>
-
-          ${
-            highlights.length
-              ? `
-            <div class="il-highlights">
-              ${highlights.map((h) => `<div class="il-highlight-pill">✓ ${escapeHtml(t(h, lang))}</div>`).join("")}
-            </div>`
-              : ""
-          }
         </section>
 
         ${
@@ -173,7 +108,7 @@ async function boot() {
                 .map(
                   (b) => `
                 <article class="il-benefit-card">
-                  <span class="il-benefit-icon" aria-hidden="true">${escapeHtml(b.icon)}</span>
+                  <span class="il-benefit-icon">${escapeHtml(b.icon)}</span>
                   <h3>${escapeHtml(t(b.title, lang))}</h3>
                   <p>${escapeHtml(t(b.description, lang))}</p>
                 </article>
@@ -185,75 +120,10 @@ async function boot() {
             : ""
         }
 
-        ${
-          allShots.length
-            ? `
-          <section class="il-section" id="gallery">
-            <div class="il-gallery-head">
-              <div class="il-section-head" style="margin-bottom:0;">
-                <h2>${isAr ? `اكتشف ${displayName} بالصور` : `See ${displayName} in Action`}</h2>
-                <p>${isAr ? "اضغط على أي صورة لعرضها بالحجم الكامل والتنقل بينها." : "Click any preview to inspect it in full screen."}</p>
-              </div>
-              <div class="il-filter-row" role="tablist" aria-label="Gallery filter">
-                <button type="button" class="il-filter-btn ${galleryTab === "all" ? "is-active" : ""}" data-gal-tab="all">${isAr ? "الكل" : "All"}</button>
-                <button type="button" class="il-filter-btn ${galleryTab === "promo" ? "is-active" : ""}" data-gal-tab="promo">${isAr ? "بطاقات دعائية" : "Promo Banners"}</button>
-                <button type="button" class="il-filter-btn ${galleryTab === "mobile" ? "is-active" : ""}" data-gal-tab="mobile">${isAr ? "شاشات التطبيق" : "App Screens"}</button>
-              </div>
-            </div>
-
-            ${
-              showPromos && promoShots.length
-                ? `
-              <div class="il-sub-label">${isAr ? "بطاقات دعائية جاهزة للمشاركة" : "Featured Promotional Banners"}</div>
-              <div class="il-promo-grid">
-                ${promoShots
-                  .map(
-                    (s, i) => `
-                  <figure class="il-promo-card" data-lb-idx="${promoStartIdx + i}" role="button" tabindex="0">
-                    <div class="il-promo-img-wrap">
-                      <img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.alt || displayName)}" loading="lazy" />
-                      <span class="il-zoom-pill is-sm">🔍 ${isAr ? "تكبير" : "Zoom"}</span>
-                    </div>
-                    <figcaption class="il-shot-caption">${escapeHtml(t(s.caption, lang))}</figcaption>
-                  </figure>
-                `
-                  )
-                  .join("")}
-              </div>`
-                : ""
-            }
-
-            ${
-              showPhones && mobileShots.length
-                ? `
-              <div class="il-sub-label" style="margin-top:${showPromos ? "30px" : "0"};">${isAr ? "لقطات حقيقية داخل الهاتف" : "Actual Android App Screens"}</div>
-              <div class="il-phones-grid">
-                ${mobileShots
-                  .map(
-                    (s, i) => `
-                  <figure class="il-phone-card" data-lb-idx="${phoneStartIdx + i}" role="button" tabindex="0">
-                    <div class="il-phone-stage">
-                      <div class="il-phone-frame">
-                        <span class="il-phone-cam" aria-hidden="true"></span>
-                        <img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.alt || displayName)}" loading="lazy" />
-                      </div>
-                    </div>
-                    <figcaption class="il-shot-caption">${escapeHtml(t(s.caption, lang))}</figcaption>
-                  </figure>
-                `
-                  )
-                  .join("")}
-              </div>`
-                : ""
-            }
-          </section>`
-            : ""
-        }
-
         <section class="il-section" id="downloads">
           <div class="il-section-head">
-            <h2>${isAr ? "حمّل موصول على هاتفك الأندرويد" : "Download Mawsool for Android"}</h2>
-            <p>${isAr ? "نسخة مجانية بالكامل — اختر النسخة المناسبة لهاتفك وابدأ في ثوانٍ." : "Completely free — pick the best fit for your phone and start in seconds."}</p>
+            <h2>${isAr ? "التحميل الرسمي للأندرويد" : "Official Android Downloads"}</h2>
+            <p>${isAr ? "اختر النسخة المناسبة لمعالج هاتفك مع روابط تحقق SHA-256." : "Pick the package matching your phone CPU architecture with verified SHA-256 checksums."}</p>
           </div>
           <div class="il-downloads-grid">
             ${groups
@@ -268,13 +138,13 @@ async function boot() {
                       ${edition.badge ? `<span class="il-badge is-gold">${escapeHtml(t(edition.badge, lang))}</span>` : ""}
                     </div>
                     <p>${escapeHtml(t(edition.subtitle, lang))}</p>
-                    <div class="il-dl-meta" dir="ltr">
+                    <div class="il-dl-meta">
                       <span>v${escapeHtml(release.version)}</span>
                       <span>${escapeHtml(release.fileSizeLabel)}</span>
                       <span>${escapeHtml(release.releaseDate)}</span>
                     </div>
                     <a class="il-btn ${rec ? "il-btn-gold" : "il-btn-primary"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer" style="width:100%;">
-                      ${isAr ? "تحميل التطبيق" : "Download App"} — ${escapeHtml(release.fileSizeLabel)}
+                      ${isAr ? "تحميل الآن" : "Download APK"} — ${escapeHtml(release.fileSizeLabel)}
                     </a>
                     ${renderVerifyDetails(release.sha256, lang, {
                       fileName: release.fileName,
@@ -285,49 +155,33 @@ async function boot() {
               })
               .join("")}
           </div>
-
+          <div class="il-notice-box">
+            <strong>${isAr ? "ملاحظة حول نسخة Windows ولقطات الشاشة:" : "Windows & Screenshots Note:"}</strong>
+            ${
+              isAr
+                ? "معمارية التطبيق جاهزة لـ Windows 10/11، وبناء المثبّت المكتبي مؤجل حالياً لحين تثبيت Visual Studio 2022 C++ Build Tools. سيتم إضافة لقطات شاشة حقيقية من الهاتف بعد استكمال التجربة الميدانية."
+                : "The codebase is architected for Windows 10/11, pending Visual Studio 2022 C++ Build Tools. Real device screenshots will be added following physical phone testing."
+            }
+          </div>
           ${
-            archivedReleases.length
+            supportLinks.length
               ? `
-            <details class="il-archive-details">
-              <summary>📦 ${isAr ? "عرض الإصدارات الأقدم" : "Show older releases"}</summary>
-              <div class="il-archive-wrap">
-                <table class="il-archive-table">
-                  <thead>
-                    <tr>
-                      <th>${isAr ? "الإصدار" : "Version"}</th>
-                      <th>${isAr ? "النسخة" : "Edition"}</th>
-                      <th>${isAr ? "الحجم" : "Size"}</th>
-                      <th>${isAr ? "التاريخ" : "Date"}</th>
-                      <th>${isAr ? "رابط" : "Link"}</th>
-                    </tr>
-                  </thead>
-                  <tbody>
-                    ${archivedReleases
-                      .map(
-                        (r) => `
-                      <tr>
-                        <td class="mono" dir="ltr">v${escapeHtml(r.version)}</td>
-                        <td>${escapeHtml(formatEditionShort(r, isAr))}</td>
-                        <td class="mono" dir="ltr">${escapeHtml(r.fileSizeLabel)}</td>
-                        <td class="mono" dir="ltr">${escapeHtml(r.releaseDate)}</td>
-                        <td><a href="${escapeHtml(r.downloadUrl)}" target="_blank" rel="noopener noreferrer">${isAr ? "تحميل" : "Download"}</a></td>
-                      </tr>
-                    `
-                      )
-                      .join("")}
-                  </tbody>
-                </table>
-              </div>
-            </details>`
+            <div class="il-cta-row" style="margin-top:16px;">
+              ${supportLinks
+                .map(
+                  (lk) =>
+                    `<a class="il-btn il-btn-outline" href="${escapeHtml(lk.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t(lk.label, lang))}</a>`
+                )
+                .join("")}
+            </div>`
               : ""
           }
         </section>
 
         <section class="il-section" id="features">
           <div class="il-section-head">
-            <h2>${isAr ? "كيف يرافقك موصول في يومك؟" : "How Mawsool Supports Your Day"}</h2>
-            <p>${isAr ? "كل تفصيلة صُممت لتجعل عبادتك اليومية أسهل وأكثر هدوءاً وتركيزاً." : "Every detail is designed to make daily worship calmer, simpler, and easier to keep up with."}</p>
+            <h2>${isAr ? "المزايا الأساسية" : "Core Features"}</h2>
+            <p>${isAr ? "منظومة إسلامية شاملة تجمع التلاوة، البث المباشر، العبادات اليومية، وأدوات الحفظ والنسخ الاحتياطي." : "A comprehensive Islamic suite spanning Quran reading, live broadcasts, daily worship, memorization, and backups."}</p>
           </div>
           <div class="il-features-grid">
             ${features
@@ -335,7 +189,7 @@ async function boot() {
                 (f) => `
               <article class="il-feature-card">
                 ${f.tag ? `<span class="il-feature-tag">${escapeHtml(t(f.tag, lang))}</span>` : ""}
-                <div><span class="il-feature-icon" aria-hidden="true">${escapeHtml(f.icon || "✨")}</span></div>
+                <div><span class="il-feature-icon">${escapeHtml(f.icon || "✨")}</span></div>
                 <h3>${escapeHtml(t(f.title, lang))}</h3>
                 <p>${escapeHtml(t(f.description, lang))}</p>
               </article>
@@ -350,7 +204,7 @@ async function boot() {
             ? `
           <section class="il-section">
             <div class="il-section-head">
-              <h2>${isAr ? "ابدأ في دقيقة واحدة" : "Get Started in a Minute"}</h2>
+              <h2>${isAr ? "طريقة التثبيت والتحقق" : "Installation & Verification"}</h2>
             </div>
             <div class="il-steps-grid">
               ${steps
@@ -374,7 +228,7 @@ async function boot() {
             ? `
           <section class="il-section">
             <div class="il-section-head">
-              <h2>${isAr ? "أسئلة تهمك قبل التحميل" : "Helpful Questions"}</h2>
+              <h2>${isAr ? "أسئلة شائعة" : "Frequently Asked Questions"}</h2>
             </div>
             <div class="il-faq-list">
               ${faqs
@@ -392,49 +246,11 @@ async function boot() {
             : ""
         }
 
-        <section class="il-section il-related-wrap">
-          <div class="il-section-head">
-            <h2>${isAr ? "تطبيقات أخرى من منظومة DMM" : "More Apps from DMM"}</h2>
-          </div>
-          ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
-        </section>
+        ${renderRelatedProductsHtml(eco, PRODUCT_ID, lang)}
       </div>
     `;
 
     bindCopyButtons(root);
-
-    // Hero stage Lightbox trigger
-    const heroBtn = root.querySelector("#ilHeroStage");
-    if (heroBtn && heroImg) {
-      const heroIndex = lightboxItems.findIndex((it) => it.src === heroImg);
-      heroBtn.addEventListener("click", () => {
-        if (heroIndex >= 0) openLightbox(lightboxItems, heroIndex);
-        else openLightbox([{ src: heroImg, alt: displayName, caption: t(product.tagline, lang) }], 0);
-      });
-    }
-
-    // Gallery filter tabs
-    root.querySelectorAll("[data-gal-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        galleryTab = btn.getAttribute("data-gal-tab") || "all";
-        render();
-      });
-    });
-
-    // Gallery lightbox clicks & keyboard Enter/Space
-    root.querySelectorAll("[data-lb-idx]").forEach((card) => {
-      const open = () => {
-        const idx = Number(card.getAttribute("data-lb-idx") || 0);
-        openLightbox(lightboxItems, idx);
-      };
-      card.addEventListener("click", open);
-      card.addEventListener("keydown", (e) => {
-        if (e.key === "Enter" || e.key === " ") {
-          e.preventDefault();
-          open();
-        }
-      });
-    });
   }
 
   render();

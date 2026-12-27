@@ -1,224 +1,40 @@
 {
   "schemaVersion": "1.0.0",
   "id": "islamic-life",
-  "name": "موصول",
+  "name": "Islamic Life",
   "status": "active",
   "route": "./islamic-life.html",
   "legacyRoutes": [],
   "tagline": {
-    "ar": "رفيقك الهادئ للصلاة والقرآن والذكر اليومي — بدون إنترنت",
-    "en": "Your calm daily companion for prayer, Quran & remembrance — offline"
+    "ar": "المصحف السعودي والمصري الشمرلي، إذاعات القرآن، القنوات الإسلامية المباشرة، وMP3Quran الكامل بدون حساب إجباري",
+    "en": "Saudi Madinah & Egyptian Shamarly Mushafs, Arab Quran Radios, Live Islamic TV & Full MP3Quran — Offline-First"
   },
   "shortDescription": {
-    "ar": "حافظ على صلواتك في وقتها بأذان واضح، اقرأ القرآن الكريم براحة بالتجويد، وخلي أذكارك وقبلتك معك دائماً بدون إنترنت وإعلانات.",
-    "en": "Stay on time for every prayer with clear Adhan alerts, read the Quran comfortably, and keep Qibla and Adhkar with you offline — completely ad-free."
+    "ar": "منظومة إسلامية متكاملة للأندرويد: مصحف المدينة (604 صفحة) والشمرلي المصري (522 صفحة)، 27 إذاعة قرآن للدول العربية والإسلامية، قنوات بث مباشر HLS، وتكامل كامل مع MP3Quran بدون إنترنت أو تسجيل حساب.",
+    "en": "All-in-one Android Islamic companion: Madinah (604pp) & Egyptian Shamarly (522pp) Mushafs, Arab/Islamic country Quran radios, live HLS Islamic TV, and full MP3Quran library — offline-first with no mandatory account."
   },
   "longDescription": {
-    "ar": "تطبيق موصول يجمع كل ما تحتاجه لعبادتك اليومية في مكان واحد هادئ ومريح للعين، بدون إنترنت وبدون إعلانات أو حساب إجباري. يحافظ على مواعيد صلواتك بأذان واضح ومواقيت دائماً أمام عينيك، ويمنحك تجربة قراءة مطمئنة للقرآن الكريم والأذكار طوال اليوم.",
-    "en": "Mawsool brings everything for your daily worship into one calm, ad-free Android app — completely offline with no account needed. Stay effortlessly on time for every prayer, enjoy peaceful Quran reading, and keep Qibla and Adhkar right in your pocket."
+    "ar": "تطبيق حياة المسلم (Islamic Life) صُمم ليعمل كمنظومة إسلامية يومية متكاملة بنهج Offline-first ودون تسجيل حساب إجباري. يجمع بين المصحف السعودي (المدينة النبوية — 604 صفحة) والمصحف المصري (الشمرلي — 522 صفحة بترقيم مطابق للطبعة المطبوعة) على النص العثماني الموثّق Tanzil CC BY 3.0، ومكتبة MP3Quran الكاملة (302 قارئ ومصحف، 205 إذاعة، 307 حلقة تفسير صوتي، 100 مقطع تدبر، و22 ترجمة صوتية)، إلى جانب إذاعات القرآن الرسمية للدول العربية والإسلامية، والقنوات الإسلامية المباشرة (HLS وYouTube Live الرسمي) مع مستورد قوائم M3U، ومواقيت الصلاة والقبلة والتقويم الهجري والأذكار الموثّقة والختمات ومكتبة PDF والنسخ الاحتياطي المشفّر بـ SHA-256.",
+    "en": "Islamic Life is built as a complete, offline-first daily Islamic ecosystem with no mandatory account. It unites the Saudi Madinah Mushaf (604 pages) and Egyptian Shamarly Mushaf (522 pages matching printed pagination) rendered verbatim from Tanzil CC BY 3.0, the full MP3Quran.net v3/v4 catalog (302 reciters & moshafs, 205 radios, 307 audio Tafsir episodes, 100 Tadabor clips, and 22 spoken translations), official Arab & Islamic country Quran radios, free-to-air Islamic Live TV (in-app ExoPlayer HLS & official YouTube Live) with a StarPlayer-style M3U importer, offline prayer times, Qibla, Hijri calendar, MIT-verified Adhkar, Tasbeeh, reminders, isolated memorization & Khatma plans, PDF library, and SHA-256 verified ZIP backups."
   },
   "category": {
     "ar": "التطبيقات الإسلامية",
     "en": "Islamic Companion"
   },
   "badges": [
-    {
-      "ar": "للموبايل أندرويد فقط",
-      "en": "Android Phone Only"
-    },
-    {
-      "ar": "يعمل بدون إنترنت",
-      "en": "Works Offline"
-    },
-    {
-      "ar": "مجاني بدون إعلانات",
-      "en": "Free & Ad-Free"
-    }
+    { "ar": "يعمل Offline-First", "en": "Offline-First" },
+    { "ar": "بدون حساب إجباري", "en": "No Mandatory Account" },
+    { "ar": "عربي RTL وإنجليزي", "en": "Arabic RTL & English" }
   ],
   "assets": {
-    "logo": "./assets/mawsool-icon-v2.png",
-    "favicon": "./assets/mawsool-icon-v2.png",
-    "heroImage": "./assets/screens/promos-hd/mawsool-promo-dark-ar.webp",
-    "heroImageByTheme": {
-      "dark": "./assets/screens/promos-hd/mawsool-promo-dark-ar.webp",
-      "light": "./assets/screens/promos-hd/mawsool-promo-light-ar.webp"
-    },
-    "heroImageMatrix": {
-      "dark": {
-        "ar": "./assets/screens/promos-hd/mawsool-promo-dark-ar.webp",
-        "en": "./assets/screens/promos-hd/mawsool-promo-dark-en.webp"
-      },
-      "light": {
-        "ar": "./assets/screens/promos-hd/mawsool-promo-light-ar.webp",
-        "en": "./assets/screens/promos-hd/mawsool-promo-light-en.webp"
-      }
-    },
-    "mobileHeroMatrix": {
-      "dark": {
-        "ar": "./assets/screens/promos-hd/mawsool-promo-dark-ar.webp",
-        "en": "./assets/screens/promos-hd/mawsool-promo-dark-en.webp"
-      },
-      "light": {
-        "ar": "./assets/screens/promos-hd/mawsool-promo-light-ar.webp",
-        "en": "./assets/screens/promos-hd/mawsool-promo-light-en.webp"
-      }
-    },
-    "mobileScreenMatrix": {
-      "dark": {
-        "ar": "./assets/screens/promos-hd/mawsool-screen-home-dark.png",
-        "en": "./assets/screens/promos-hd/mawsool-screen-home-dark.png"
-      },
-      "light": {
-        "ar": "./assets/screens/promos-hd/mawsool-screen-home-light.png",
-        "en": "./assets/screens/promos-hd/mawsool-screen-home-light.png"
-      }
-    },
-    "screenshots": [
-      {
-        "src": "./assets/screens/promos-hd/mawsool-promo-dark-ar.webp",
-        "platform": "android",
-        "group": "promo",
-        "theme": "dark",
-        "lang": "ar",
-        "alt": "بطاقة دعائية لتطبيق موصول — الوضع الداكن",
-        "caption": {
-          "ar": "صلواتك وقرآنك وأذكارك في واجهة هادئة ومريحة للعين بدون إنترنت.",
-          "en": "Your prayers, Quran, and Adhkar together in one calm offline companion."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-promo-light-ar.webp",
-        "platform": "android",
-        "group": "promo",
-        "theme": "light",
-        "lang": "ar",
-        "alt": "بطاقة دعائية لتطبيق موصول — الوضع الفاتح العاجي",
-        "caption": {
-          "ar": "مظهر فاتح أنيق يريح عينيك طوال النهار مع خطوط عربية واضحة.",
-          "en": "A bright, soothing daylight look with crisp, easy-to-read Arabic typography."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-promo-dark-en.webp",
-        "platform": "android",
-        "group": "promo",
-        "theme": "dark",
-        "lang": "en",
-        "alt": "Mawsool Android promo banner — Dark mode",
-        "caption": {
-          "ar": "تجربة كاملة ومريحة باللغة الإنجليزية أيضاً في الوضع الداكن.",
-          "en": "A complete, serene dark-mode experience available in English too."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-promo-light-en.webp",
-        "platform": "android",
-        "group": "promo",
-        "theme": "light",
-        "lang": "en",
-        "alt": "Mawsool Android promo banner — Light mode",
-        "caption": {
-          "ar": "تصفح هادئ بالوضع الفاتح بدون إعلانات أو تسجيل دخول.",
-          "en": "Calm, clutter-free light mode with zero ads and no sign-in required."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-showcase-mushaf.webp",
-        "platform": "android",
-        "group": "promo",
-        "theme": "dark",
-        "lang": "any",
-        "alt": "قراءة القرآن الكريم بالتجويد بملء الشاشة",
-        "caption": {
-          "ar": "اقرأ القرآن الكريم براحة ووضوح بملء الشاشة مع ألوان التجويد ودليلها المبسط.",
-          "en": "Read the Quran peacefully in full screen with color-coded Tajweed guidance."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-showcase-widgets.webp",
-        "platform": "android",
-        "group": "promo",
-        "theme": "dark",
-        "lang": "any",
-        "alt": "أذان واضح وتصميمات أنيقة للشاشة الرئيسية",
-        "caption": {
-          "ar": "اسمع الأذان بوضوح واختر شكل مواقيت الصلاة الأجمل على شاشتك الرئيسية.",
-          "en": "Hear clear Adhan calls and pick the prayer widget look that fits your home screen."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-showcase-tasbeeh.webp",
-        "platform": "android",
-        "group": "promo",
-        "theme": "light",
-        "lang": "any",
-        "alt": "سبحة ختم الصلاة والبث المباشر للقرآن",
-        "caption": {
-          "ar": "سبّح بعد كل صلاة بسهولة واستمع لقنوات وإذاعات القرآن الكريم بضغطة واحدة.",
-          "en": "Count post-prayer remembrance effortlessly and tune into live Quran radio in one tap."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-screen-home-dark.png",
-        "platform": "android",
-        "group": "mobile",
-        "theme": "dark",
-        "lang": "any",
-        "alt": "الشاشة الرئيسية لموصول — الوضع الداكن",
-        "caption": {
-          "ar": "الشاشة الرئيسية في الوضع الداكن: الصلاة القادمة وكل خدماتك اليومية أمامك فوراً.",
-          "en": "Dark home screen: next prayer countdown and daily essentials right at a glance."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-screen-home-light.png",
-        "platform": "android",
-        "group": "mobile",
-        "theme": "light",
-        "lang": "any",
-        "alt": "الشاشة الرئيسية لموصول — الوضع الفاتح",
-        "caption": {
-          "ar": "الشاشة الرئيسية في الوضع الفاتح: تصميم هادئ ومرتب ومريح للقراءة.",
-          "en": "Light home screen: bright, clean, and effortless to navigate."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-screen-mushaf.png",
-        "platform": "android",
-        "group": "mobile",
-        "theme": "any",
-        "lang": "any",
-        "alt": "قراءة القرآن الكريم بألوان التجويد",
-        "caption": {
-          "ar": "صفحة مصحف واضحة ومرتبة مع دليل مبسط لألوان التجويد في الأسفل.",
-          "en": "Clear Quran page layout with a handy color-coded Tajweed guide underneath."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-screen-prayer-widgets.png",
-        "platform": "android",
-        "group": "mobile",
-        "theme": "dark",
-        "lang": "any",
-        "alt": "تنبيهات الأذان ومعاينة شاشة المواقيت",
-        "caption": {
-          "ar": "اختر صوت الأذان المفضل وشاهد شكل بطاقة المواقيت قبل إضافتها لشاشتك.",
-          "en": "Pick your favorite Adhan voice and preview your prayer widget before placing it."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-screen-tasbeeh-live.png",
-        "platform": "android",
-        "group": "mobile",
-        "theme": "dark",
-        "lang": "any",
-        "alt": "السبحة والبث المباشر",
-        "caption": {
-          "ar": "تسبيح مريح بعد الصلاة بالاهتزاز، وبث مباشر لإذاعات وقنوات القرآن الكريم.",
-          "en": "Guided post-prayer Tasbeeh with gentle feedback and live Quran broadcasts."
-        }
-      }
-    ]
+    "logo": "./assets/islamic-life-logo.png",
+    "favicon": "./assets/islamic-life-logo.png",
+    "heroImage": null,
+    "screenshots": [],
+    "missingAssetsNote": {
+      "ar": "سيتم إضافة لقطات شاشة حقيقية من الهاتف بعد استكمال التجربة الميدانية على أجهزة Android.",
+      "en": "Real device screenshots will be added after field testing on physical Android phones."
+    }
   },
   "design": {
     "theme": "dark",
@@ -239,17 +55,11 @@
   "platforms": [
     {
       "id": "android",
-      "label": {
-        "ar": "للموبايل أندرويد فقط",
-        "en": "Android Mobile Only"
-      },
-      "shortLabel": {
-        "ar": "Android",
-        "en": "Android"
-      },
+      "label": { "ar": "أندرويد", "en": "Android" },
+      "shortLabel": { "ar": "Android", "en": "Android" },
       "requirements": {
-        "ar": "يعمل على هواتف أندرويد — تطبيق هاتف فقط",
-        "en": "Made for Android phones — mobile app only"
+        "ar": "Android 7.0 (API 24) أو أحدث — مبني لـ API 36",
+        "en": "Android 7.0 (API 24) or higher — compiled for API 36"
       }
     }
   ],
@@ -258,268 +68,240 @@
       "id": "android-arm64",
       "platform": "android",
       "name": {
-        "ar": "أندرويد — للهواتف الحديثة",
-        "en": "Android — Modern Phones"
+        "ar": "أندرويد (arm64-v8a — خفيفة)",
+        "en": "Android APK (arm64-v8a)"
       },
       "subtitle": {
-        "ar": "الأنسب لمعظم الهواتف الحالية — أخف حجماً وأسرع في التحميل والتشغيل.",
-        "en": "Best for most current phones — smaller download and faster startup."
+        "ar": "موصى بها لأغلب الهواتف الحديثة — حجم أصغر وأداء أسرع بصفر مكتبات libmpv.",
+        "en": "Recommended for most modern Android phones — smaller footprint with zero libmpv native bloat."
       },
       "recommended": true,
       "packageType": "apk",
       "architecture": "arm64-v8a",
       "badge": {
-        "ar": "موصى بها لهاتفك",
-        "en": "Recommended"
+        "ar": "موصى به لأغلب الهواتف",
+        "en": "Recommended (Modern Phones)"
       }
     },
     {
       "id": "android-universal",
       "platform": "android",
       "name": {
-        "ar": "أندرويد — النسخة الشاملة",
-        "en": "Android — Universal"
+        "ar": "أندرويد الشاملة (Universal APK)",
+        "en": "Android APK (Universal)"
       },
       "subtitle": {
-        "ar": "تعمل على الهواتف الأقدم والأجهزة المتنوعة إذا لم تعمل النسخة الحديثة.",
-        "en": "Works on older phones and wider devices if the modern copy does not install."
+        "ar": "تدعم جميع المعالجات (arm64-v8a وarmeabi-v7a وx86_64) للأجهزة القديمة والمحاكيات.",
+        "en": "Supports all CPU architectures (arm64-v8a, armeabi-v7a, x86_64) for older phones and emulators."
       },
       "recommended": false,
       "packageType": "apk",
       "architecture": "universal",
       "badge": {
-        "ar": "للهواتف الأقدم",
-        "en": "Older Phones"
+        "ar": "شاملة لكل المعالجات",
+        "en": "All Architectures"
       }
     }
   ],
   "highlights": [
     {
-      "ar": "أذان واضح وتنبيهات دقيقة قبل وبعد كل صلاة",
-      "en": "Clear Adhan calls and timely reminders before and after every prayer"
+      "ar": "مصحف المدينة (604 صفحة) والمصحف المصري الشمرلي (522 صفحة) بترقيم مطابق للطباعة المطبوعة وإطارات زخرفية أصيلة.",
+      "en": "Madinah (604pp) & Egyptian Shamarly (522pp) Mushafs with exact printed pagination and authentic ornamental frames."
     },
     {
-      "ar": "قراءة مريحة للقرآن الكريم بالتجويد بملء الشاشة",
-      "en": "Peaceful full-screen Quran reading with color-coded Tajweed"
+      "ar": "تكامل كامل مع MP3Quran.net: 302 قارئ ومصحف، 205 إذاعة، 307 حلقة تفسير صوتي، 100 مقطع تدبر، و22 ترجمة صوتية.",
+      "en": "Full MP3Quran.net integration: 302 reciters & moshafs, 205 radios, 307 audio Tafsir episodes, 100 Tadabor clips, and 22 spoken translations."
     },
     {
-      "ar": "مواقيتك وأذكارك وقبلتك دائماً معك بدون إنترنت",
-      "en": "Your prayer times, Adhkar, and Qibla always ready offline"
+      "ar": "27 إذاعة قرآن كريم للدول العربية والإسلامية (مصر والسعودية والخليج والشام والمغرب) مع فلاتر حسب الدولة.",
+      "en": "27 live-verified Arab & Islamic country Quran radios (Egypt, Saudi Arabia, Gulf, Levant, Maghreb & Islamic world)."
+    },
+    {
+      "ar": "14 قناة إسلامية مباشرة (10 بث مباشر HLS داخل التطبيق عبر ExoPlayer + 4 قنوات YouTube Live رسمية) + مستورد StarPlayer M3U.",
+      "en": "14 free-to-air Islamic Live TV channels (10 in-app ExoPlayer HLS + 4 official YouTube Live) plus a StarPlayer M3U importer."
     }
   ],
   "quickBenefits": [
     {
-      "icon": "🕌",
-      "title": {
-        "ar": "لن تفوتك صلاة في يومك",
-        "en": "Never Miss a Prayer"
-      },
-      "description": {
-        "ar": "أذان مسموع بوضوح وتذكير لطيف قبل الصلاة وبعدها بصوت المؤذن اللي تفضله.",
-        "en": "Clear Adhan alerts and gentle reminders before and after every prayer with your chosen voice."
-      }
-    },
-    {
       "icon": "📖",
-      "title": {
-        "ar": "قراءة هادئة للقرآن الكريم",
-        "en": "Peaceful Quran Reading"
-      },
+      "title": { "ar": "المصحف السعودي والمصري", "en": "Saudi & Egyptian Mushafs" },
       "description": {
-        "ar": "تصفح مريح للعين بملء الشاشة مع نسخ متعددة وألوان تجويد واضحة بدون تشويش.",
-        "en": "Eye-friendly full-screen pages with Tajweed highlights and zero distractions."
+        "ar": "المدينة (604 صفحة) والشمرلي (522 صفحة) بالنص العثماني الموثّق Tanzil CC BY 3.0.",
+        "en": "Madinah (604pp) & Shamarly (522pp) over verbatim Tanzil CC BY 3.0 script."
       }
     },
     {
-      "icon": "⏱️",
-      "title": {
-        "ar": "مواقيتك أمام عينيك دائماً",
-        "en": "Times Always at a Glance"
-      },
+      "icon": "📻",
+      "title": { "ar": "إذاعات الدول وMP3Quran", "en": "Country Radios & MP3Quran" },
       "description": {
-        "ar": "اعرف الوقت المتبقي للصلاة القادمة من شاشتك الرئيسية وشريط الإشعار بدون ما تفتح التطبيق.",
-        "en": "Check the next prayer right from your home screen or notification shade without opening the app."
+        "ar": "27 إذاعة للدول العربية والإسلامية إلى جانب 205 إذاعة و302 قارئ ومصحف.",
+        "en": "27 Arab & Islamic country radios alongside 205 radios & 302 reciter moshafs."
       }
     },
     {
-      "icon": "🤲",
-      "title": {
-        "ar": "أذكارك وقبلتك في مكان واحد",
-        "en": "Qibla & Adhkar Together"
-      },
+      "icon": "📺",
+      "title": { "ar": "البث المباشر وM3U", "en": "Live TV & M3U Import" },
       "description": {
-        "ar": "بوصلة قبلة دقيقة، سبحة مريحة، وإذاعات قرآن مباشرة كلها في جيبك وقت ما تحتاجها.",
-        "en": "Accurate Qibla compass, easy Tasbeeh, and live Quran radio always within reach."
+        "ar": "قنوات إسلامية مصرية وسعودية مجانية HLS/YouTube مع استيراد قوائم .m3u/.m3u8.",
+        "en": "Free Egyptian & Saudi Islamic HLS/YouTube channels with .m3u/.m3u8 import."
+      }
+    },
+    {
+      "icon": "🔒",
+      "title": { "ar": "خصوصية وOffline-First", "en": "Private & Offline-First" },
+      "description": {
+        "ar": "بدون حساب إجباري أو إعلانات، مع نسخ احتياطي ZIP v6 محقق بـ SHA-256.",
+        "en": "Zero mandatory login or ads, with SHA-256 verified ZIP v6 local backups."
       }
     }
   ],
   "features": [
     {
-      "id": "widgets-executive",
-      "icon": "🧩",
-      "tag": {
-        "ar": "شاشتك الرئيسية",
-        "en": "Home Screen"
-      },
-      "title": {
-        "ar": "أشكال أنيقة للمواقيت على شاشتك",
-        "en": "Beautiful Prayer Widgets Your Way"
-      },
-      "description": {
-        "ar": "اختار الشكل واللون اللي يناسب ذوقك وخلفية هاتفك عشان تشوف مواقيتك بوضوح تام في أي إضاءة.",
-        "en": "Choose a layout and color style that blends with your wallpaper and stays crisp in any light."
-      }
-    },
-    {
-      "id": "elapsed-notification",
-      "icon": "⏱️",
-      "tag": {
-        "ar": "تذكير ذكي",
-        "en": "Smart Reminder"
-      },
-      "title": {
-        "ar": "تعرف وقتك قبل الصلاة وبعد الأذان",
-        "en": "Track Before & After Every Adhan"
-      },
-      "description": {
-        "ar": "يوريك فات قد إيه على الأذان عشان تلحق صلاتك بهدوء، وبعدها يحسب تلقائياً للصلاة اللي بعدها.",
-        "en": "Shows how long ago Adhan started so you never rush, then smoothly counts down to the next prayer."
-      }
-    },
-    {
-      "id": "fonts-look",
-      "icon": "🖋️",
-      "tag": {
-        "ar": "راحة العين",
-        "en": "Comfort"
-      },
-      "title": {
-        "ar": "خطوط عربية مريحة ومظهر داكن وفاتح",
-        "en": "Comfortable Fonts & Day/Night Looks"
-      },
-      "description": {
-        "ar": "بدّل بين الخطوط العربية الواضحة والوضع الليلي أو النهاري بسهولة عشان تكون القراءة مريحة في كل وقت.",
-        "en": "Pick your favorite Arabic reading font and switch between calm dark and light themes effortlessly."
-      }
-    },
-    {
-      "id": "qibla-schedule",
-      "icon": "🕋",
-      "tag": {
-        "ar": "القبلة والمواقيت",
-        "en": "Qibla & Schedule"
-      },
-      "title": {
-        "ar": "اتجاه القبلة فوراً وجدولك السنوي",
-        "en": "Instant Qibla & Yearly Prayer Table"
-      },
-      "description": {
-        "ar": "حدد اتجاه الكعبة في أي مكان باهتزاز لطيف عند التطابق، وصدّر جدول مواقيت السنة كلها للطباعة أو المشاركة.",
-        "en": "Find the Kaaba direction anywhere with a gentle chime on alignment, and save a printable yearly schedule."
-      }
-    },
-    {
-      "id": "favorites-adhan",
-      "icon": "⭐",
-      "tag": {
-        "ar": "ذوقك الخاص",
-        "en": "Personal"
-      },
-      "title": {
-        "ar": "مفضلة واحدة ومؤذن مختلف لكل صلاة",
-        "en": "Your Favorites & Per-Prayer Muezzin"
-      },
-      "description": {
-        "ar": "اجمع قراءك وإذاعاتك وأذكارك المفضلة في صفحة واحدة، وخصص صوت الأذان اللي تحبه لكل صلاة.",
-        "en": "Keep favorite reciters, stations, and adhkar in one spot and set a distinct Adhan voice for each prayer."
-      }
-    },
-    {
-      "id": "mushafs-live",
+      "id": "mushaf-editions",
       "icon": "📖",
-      "tag": {
-        "ar": "القرآن والذكر",
-        "en": "Quran & Dhikr"
-      },
+      "tag": { "ar": "القرآن الكريم", "en": "Quran & Mushaf" },
       "title": {
-        "ar": "مصاحف واضحة وسبحة وبث مباشر",
-        "en": "Clear Mushafs, Tasbeeh & Live Radio"
+        "ar": "مصحف المدينة (604) والمصري الشمرلي (522)",
+        "en": "Madinah (604pp) & Egyptian Shamarly (522pp)"
       },
       "description": {
-        "ar": "اقرأ من النسخة اللي متعود عليها بالتجويد أو بدونه، واستخدم سبحة ختم الصلاة وشغّل إذاعة القرآن بضغطة.",
-        "en": "Read the Mushaf style you love with optional Tajweed, count post-prayer dhikr, and stream Quran radio in one tap."
+        "ar": "إطار أخضر زمردي وذهبي لمصحف المدينة، وإطار عنابي وذهبي للشمرلي المصري (غلاف ص 1، الفاتحة ص 2، الناس ص 522) مع التبديل السلس لنفس الآية، وبحث FTS5، وتلوين تجويد خوارزمي توضيحي منفصل عن النص الأصلي، وخط AmiriQuran (SIL OFL 1.1).",
+        "en": "Emerald/gold framing for Saudi Madinah and burgundy/gold parchment framing for Egyptian Shamarly (cover p.1, Al-Fatihah p.2, An-Nas p.522), cross-edition (surah, ayah) switching, FTS5 search, optional non-mutating algorithmic Tajweed overlay, and AmiriQuran (SIL OFL 1.1)."
+      }
+    },
+    {
+      "id": "mp3quran-hub",
+      "icon": "🎧",
+      "tag": { "ar": "MP3Quran", "en": "MP3Quran" },
+      "title": {
+        "ar": "منظومة MP3Quran.net الكاملة (v3 & v4)",
+        "en": "Full MP3Quran.net Library (v3 & v4)"
+      },
+      "description": {
+        "ar": "302 قارئ ومصحف بجميع الروايات مع فلاتر، تنزيل يدعم الاستكمال الآمن (HTTP 206/If-Range)، 307 حلقة تفسير صوتي (الخلاصة من تفسير الطبري)، 100 مقطع تدبر، 22 ترجمة صوتية مع اختيار أي سورة، و278 قراءة تدعم مزامنة توقيت الآيات.",
+        "en": "302 reciters & moshafs across riwayahs with filters, resumable downloads (HTTP 206/If-Range), 307 audio Tafsir episodes (Tabari Summary), 100 Tadabor reflection clips, 22 spoken translations with Surah picker, and 278 timing-synced recitations."
+      }
+    },
+    {
+      "id": "country-radios",
+      "icon": "📻",
+      "tag": { "ar": "إذاعات", "en": "Live Radio" },
+      "title": {
+        "ar": "إذاعات القرآن للدول العربية والإسلامية",
+        "en": "Arab & Islamic Country Quran Radios"
+      },
+      "description": {
+        "ar": "27 إذاعة تم التحقق من بثها المباشر من مصر والسعودية والإمارات والبحرين وعُمان والأردن وفلسطين ولبنان وقطر والكويت وتونس والجزائر والمغرب وليبيا وباكستان وإندونيسيا وتركيا، مع فلاتر حسب الدولة وإضافة محطات مخصصة.",
+        "en": "27 live-verified streams across Egypt, Saudi Arabia, UAE, Bahrain, Oman, Jordan, Palestine, Lebanon, Qatar, Kuwait, Tunisia, Algeria, Morocco, Libya, Pakistan, Indonesia & Turkey, with country filters and custom station support."
+      }
+    },
+    {
+      "id": "live-tv-m3u",
+      "icon": "📺",
+      "tag": { "ar": "تلفاز مباشر", "en": "Live TV" },
+      "title": {
+        "ar": "القنوات الإسلامية المباشرة ومستورد StarPlayer M3U",
+        "en": "Islamic Live TV & StarPlayer M3U Importer"
+      },
+      "description": {
+        "ar": "10 قنوات مجانية بث مباشر HLS داخل التطبيق عبر ExoPlayer (القرآن الكريم مكة، السنة النبوية المدينة، اقرأ، مكة، الفتح، الهدى، البحرين، الاستقامة، العراق) مع ملء الشاشة وتبديل الأبعاد، و4 قنوات YouTube Live رسمية، واستيراد ملفات .m3u/.m3u8 للراديو والتلفاز.",
+        "en": "10 free-to-air HLS channels playing natively via ExoPlayer (Makkah Quran, Madinah Sunnah, Iqraa, Makkah TV, Alfath, Huda, Bahrain Quran, Alistiqama, Iraq Quran) with fullscreen & aspect modes, 4 official YouTube Live launches, and .m3u/.m3u8 playlist import."
+      }
+    },
+    {
+      "id": "prayer-qibla-calendar",
+      "icon": "🕌",
+      "tag": { "ar": "العبادات اليومية", "en": "Daily Worship" },
+      "title": {
+        "ar": "مواقيت الصلاة، القبلة، التقويم الهجري والويدجت",
+        "en": "Prayer Times, Qibla, Hijri Calendar & Widgets"
+      },
+      "description": {
+        "ar": "حساب فلكي Offline لمواقيت الصلاة (عدة مذاهب وطرق حساب) مع 21 مدينة جاهزة وGPS اختياري، بوصلة قبلة، تقويم هجري بتعديل يدوي (-2..+2) ومناسبات دينية، وتنبيهات محلية، و4 ويدجت أصلية للشاشة الرئيسية في Android.",
+        "en": "Offline astronomical prayer calculation (multiple methods & Asr schools), 21 preset cities plus optional GPS, Qibla compass, adjustable Hijri calendar (-2..+2) with Islamic occasions, local reminders, and 4 native Android home-screen widgets."
+      }
+    },
+    {
+      "id": "adhkar-plans-library",
+      "icon": "📿",
+      "tag": { "ar": "تنظيم وحفظ", "en": "Plans & Library" },
+      "title": {
+        "ar": "الأذكار الموثّقة، السبحة، الختمات، ومكتبة PDF",
+        "en": "Verified Adhkar, Tasbeeh, Khatma & PDF Library"
+      },
+      "description": {
+        "ar": "352 ذكراً موثّقاً بترخيص MIT مع الأذكار الشخصية، سبحة ذكية تحفظ التقدم، خطط حفظ ومراجعة وختمات متعددة معزولة عن التلاوة اليومية، قارئ PDF بدون إنترنت، ومزامنة اختيارية معطلة افتراضياً ونسخ احتياطي ZIP v6.",
+        "en": "352 MIT-verified Adhkar items plus personal dhikr, persistent Tasbeeh counter, isolated memorization & multi-plan Khatma tracking, offline PDF reader, disabled-by-default optional local-folder sync, and SHA-256 verified ZIP v6 backups."
       }
     }
   ],
   "guideSteps": [
     {
-      "title": {
-        "ar": "حمّل التطبيق على هاتفك",
-        "en": "Download to Your Phone"
-      },
+      "title": { "ar": "اختر نسخة APK المناسبة", "en": "Choose the Right APK" },
       "description": {
-        "ar": "اختار \"للهواتف الحديثة\" لمعظم الموبايلات، أو \"النسخة الشاملة\" للأجهزة الأقدم.",
-        "en": "Pick Modern Phones for most Android devices, or Universal for older hardware."
+        "ar": "حمّل نسخة arm64-v8a (30.12 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (76.29 MB) للأجهزة الأقدم.",
+        "en": "Download arm64-v8a (30.12 MB) for modern phones, or Universal (76.29 MB) for older architectures."
       }
     },
     {
-      "title": {
-        "ar": "ثبّت التطبيق واسمح بالإشعارات",
-        "en": "Install & Allow Alerts"
-      },
+      "title": { "ar": "ثبّت التطبيق وفعّل الاستخدام بدون إنترنت", "en": "Install & Use Offline" },
       "description": {
-        "ar": "افتح الملف للتثبيت واسمح بالتنبيهات عشان يوصلك الأذان ومواقيت الصلاة في وقتها دائماً.",
-        "en": "Open the file to install and enable notifications so every Adhan arrives reliably on time."
+        "ar": "افتح ملف APK لتثبيته على Android 7.0 أو أحدث، ويعمل المصحف ومواقيت الصلاة والأذكار فوراً دون تسجيل حساب.",
+        "en": "Open the APK on Android 7.0+ to install; Mushafs, prayer times, and Adhkar work immediately with zero login."
       }
     },
     {
-      "title": {
-        "ar": "اختَر مدينتك ومؤذنك وابدأ يومك",
-        "en": "Pick Your City & Begin"
-      },
+      "title": { "ar": "تحقق من بصمة SHA-256", "en": "Verify SHA-256 Checksum" },
       "description": {
-        "ar": "حدد موقعك وصوت الأذان المفضل عندك، واستمتع بيوم هادئ ومرتب بدون إنترنت.",
-        "en": "Set your location and favorite Adhan voice, then enjoy calm daily reminders offline."
+        "ar": "قارن بصمة الملف الموضحة أسفل زر التحميل للتأكد من سلامة النسخة وعدم تعديلها.",
+        "en": "Compare the SHA-256 digest below each download button to verify file integrity."
       }
     }
   ],
   "faqs": [
     {
       "question": {
-        "ar": "هل التطبيق مجاني ويعمل بدون إنترنت؟",
-        "en": "Is it free and does it work offline?"
+        "ar": "هل يحتاج التطبيق لإنترنت أو إنشاء حساب؟",
+        "en": "Does the app require internet or an account?"
       },
       "answer": {
-        "ar": "نعم، موصول مجاني بالكامل بدون إعلانات أو اشتراكات أو حساب إجباري، والمواقيت والقرآن والأذكار والقبلة كلها تعمل بدون إنترنت.",
-        "en": "Yes — Mawsool is completely free with zero ads, subscriptions, or sign-in, and prayers, Quran, Adhkar, and Qibla all work offline."
+        "ar": "لا. المصحف السعودي والشمرلي، البحث، مواقيت الصلاة، القبلة، التقويم الهجري، الأذكار، السبحة، خطط الحفظ والختمات، ومكتبة PDF تعمل بالكامل بدون إنترنت وبدون حساب. الإنترنت يُستخدم فقط للبث الحي أو تنزيل التلاوات عند رغبتك.",
+        "en": "No. Both Mushafs, search, prayer times, Qibla, Hijri calendar, Adhkar, Tasbeeh, plans, and PDF library work 100% offline without any account. Internet is used only when streaming or downloading recitations."
       }
     },
     {
       "question": {
-        "ar": "هل يعمل على الكمبيوتر أم الموبايل فقط؟",
-        "en": "Does it run on PC or mobile phones only?"
+        "ar": "ما مصدر نص القرآن وترقيم الشمرلي المصري؟",
+        "en": "What are the Quran text and Shamarly pagination sources?"
       },
       "answer": {
-        "ar": "موصول متاح حالياً لهواتف أندرويد فقط، وتُخطَّط نسخة الكمبيوتر في إصدار قادم.",
-        "en": "Mawsool is currently for Android phones only, with a desktop edition planned for a future release."
+        "ar": "النص القرآني منقول حرفياً دون أي تعديل من مشروع Tanzil.net بترخيص CC BY 3.0 وبخط AmiriQuran (SIL OFL 1.1)، وحدود صفحات الشمرلي (522 صفحة) هي بيانات ترقيم فقط مستخرجة بترخيص Apache-2.0 دون تضمين أي صور مصاحف محمية بحقوق نشر.",
+        "en": "Quran text is verbatim Tanzil.net (CC BY 3.0) rendered in AmiriQuran (SIL OFL 1.1). Shamarly 522-page boundaries are factual pagination data extracted under Apache-2.0 with zero copyrighted publisher scans bundled."
       }
     },
     {
       "question": {
-        "ar": "أختار النسخة الحديثة أم الشاملة لهاتفي؟",
-        "en": "Should I pick Modern or Universal for my phone?"
+        "ar": "هل توجد نسخة لنظام Windows؟",
+        "en": "Is a Windows desktop version available?"
       },
       "answer": {
-        "ar": "النسخة الحديثة هي الأنسب لمعظم الهواتف لأنها أخف حجماً وأسرع. لو هاتفك قديم أو لم يقبل التثبيت، حمّل النسخة الشاملة.",
-        "en": "Modern Phones is smaller and ideal for most devices. Choose Universal if your phone is older or the modern file does not install."
+        "ar": "معمارية التطبيق جاهزة للعمل على Windows 10/11، لكن بناء المثبّت المكتبي مؤجل حالياً لحين استكمال بيئة البناء Visual Studio 2022 C++ Build Tools.",
+        "en": "The codebase is architected for Windows 10/11, and the desktop build is currently pending Visual Studio 2022 C++ Build Tools installation."
       }
     }
   ],
-  "supportLinks": [],
-  "releasesFile": "./products/islamic-life/releases.json",
-  "legacyUpdateManifests": [
-    "./updates/islamic-life.json"
+  "supportLinks": [
+    {
+      "label": { "ar": "صفحة الإصدار على GitHub", "en": "GitHub Release Page" },
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v1.1.0"
+    },
+    {
+      "label": { "ar": "ملف التحقق SHA256SUMS.txt", "en": "SHA256SUMS.txt" },
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v1.1.0/SHA256SUMS.txt"
+    }
   ],
+  "releasesFile": "./products/islamic-life/releases.json",
+  "legacyUpdateManifests": ["./updates/islamic-life.json"],
   "repository": {
     "url": null,
     "name": null,
