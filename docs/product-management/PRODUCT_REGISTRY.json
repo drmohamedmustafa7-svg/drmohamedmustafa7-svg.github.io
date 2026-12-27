@@ -21,7 +21,10 @@
     {
       "id": "pdf-planet",
       "name": "PDF Planet",
-      "navLabel": { "ar": "PDF Planet", "en": "PDF Planet" },
+      "navLabel": {
+        "ar": "PDF Planet",
+        "en": "PDF Planet"
+      },
       "status": "active",
       "route": "./pdf-planet.html",
       "legacyRoutes": [],
@@ -30,7 +33,9 @@
       "releasesFile": "./products/pdf-planet/releases.json",
       "pageModuleDir": "./pages/pdf-planet",
       "order": 1,
-      "legacyUpdateManifests": ["./updates/pdf-planet.json"],
+      "legacyUpdateManifests": [
+        "./updates/pdf-planet.json"
+      ],
       "repository": {
         "url": null,
         "name": null,
@@ -42,7 +47,10 @@
     {
       "id": "space-browser",
       "name": "Space Browser",
-      "navLabel": { "ar": "Space Browser", "en": "Space Browser" },
+      "navLabel": {
+        "ar": "Space Browser",
+        "en": "Space Browser"
+      },
       "status": "active",
       "route": "./space-browser.html",
       "legacyRoutes": [],
@@ -66,10 +74,15 @@
     {
       "id": "star-player",
       "name": "Star Player",
-      "navLabel": { "ar": "Star Player", "en": "Star Player" },
+      "navLabel": {
+        "ar": "Star Player",
+        "en": "Star Player"
+      },
       "status": "active",
       "route": "./star-player.html",
-      "legacyRoutes": ["./star-studio.html"],
+      "legacyRoutes": [
+        "./star-studio.html"
+      ],
       "dataDir": "./products/star-player",
       "productFile": "./products/star-player/product.json",
       "releasesFile": "./products/star-player/releases.json",
@@ -90,16 +103,23 @@
     {
       "id": "magic-download-manager",
       "name": "Magic Download Manager",
-      "navLabel": { "ar": "Magic Download", "en": "Magic Download" },
+      "navLabel": {
+        "ar": "Magic Download",
+        "en": "Magic Download"
+      },
       "status": "active",
       "route": "./magic-download-manager.html",
-      "legacyRoutes": ["./mdm.html"],
+      "legacyRoutes": [
+        "./mdm.html"
+      ],
       "dataDir": "./products/magic-download-manager",
       "productFile": "./products/magic-download-manager/product.json",
       "releasesFile": "./products/magic-download-manager/releases.json",
       "pageModuleDir": "./pages/magic-download-manager",
       "order": 4,
-      "legacyUpdateManifests": ["./updates/mdm.json"],
+      "legacyUpdateManifests": [
+        "./updates/mdm.json"
+      ],
       "repository": {
         "url": "https://github.com/drmohamedmustafa7-svg/adm",
         "name": "drmohamedmustafa7-svg/adm",
@@ -111,7 +131,10 @@
     {
       "id": "rarify",
       "name": "Rarify",
-      "navLabel": { "ar": "Rarify", "en": "Rarify" },
+      "navLabel": {
+        "ar": "Rarify",
+        "en": "Rarify"
+      },
       "status": "active",
       "route": "./rarify.html",
       "legacyRoutes": [],
@@ -131,8 +154,11 @@
     },
     {
       "id": "islamic-life",
-      "name": "Islamic Life",
-      "navLabel": { "ar": "حياة المسلم", "en": "Islamic Life" },
+      "name": "موصول",
+      "navLabel": {
+        "ar": "موصول",
+        "en": "موصول"
+      },
       "status": "active",
       "route": "./islamic-life.html",
       "legacyRoutes": [],
@@ -141,13 +167,15 @@
       "releasesFile": "./products/islamic-life/releases.json",
       "pageModuleDir": "./pages/islamic-life",
       "order": 6,
-      "legacyUpdateManifests": ["./updates/islamic-life.json"],
+      "legacyUpdateManifests": [
+        "./updates/islamic-life.json"
+      ],
       "repository": {
         "url": null,
         "name": null,
         "integrationStatus": "local-only",
         "agentsTemplate": "./templates/repos/islamic-life/AGENTS.md",
-        "notes": "Android v1.1.0+4 built from local workspace d:\\islamic_app; Windows desktop build pending Visual Studio 2022 C++ Build Tools (OD-010)."
+        "notes": "موصول (Android mobile v2.0.0+12 — نسخة الهاتف) built from local workspace d:\\islamic_app; Windows desktop build pending Visual Studio 2022 C++ Build Tools (OD-010)."
       }
     }
   ]
