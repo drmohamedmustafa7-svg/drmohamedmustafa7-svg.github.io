@@ -5,7 +5,7 @@
     "latestByEdition":  {
                             "windows-setup":  "pdf-planet-1.2.6-windows-setup",
                             "windows-portable":  "pdf-planet-1.2.6-windows-portable",
-                            "android-apk":  "pdf-planet-1.2.6-android-apk"
+                            "android-apk":  "pdf-planet-1.2.7-android-apk"
                         },
     "releases":  [
                      {
@@ -51,6 +51,27 @@
                          "isLatestForEdition":  true
                      },
                      {
+                         "releaseId":  "pdf-planet-1.2.7-android-apk",
+                         "productId":  "pdf-planet",
+                         "tag":  "pdf-planet-v1.2.7",
+                         "platform":  "android",
+                         "edition":  "android-apk",
+                         "version":  "1.2.7",
+                         "releaseDate":  "2026-12-27",
+                         "fileName":  "PDF_Planet_v1.2.7_Android.apk",
+                         "fileSizeBytes":  45432284,
+                         "fileSizeLabel":  "43.33 MB",
+                         "downloadUrl":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/pdf-planet-v1.2.7/PDF_Planet_v1.2.7_Android.apk",
+                         "sha256":  "1e6fec42b85c107223f2d93495cb1704cd93c255669d4cfa9fe66bbde218b953",
+                         "changelog":  {
+                                           "ar":  "تحديث PDF Planet v1.2.7 للأندرويد: حفظ قائمة ملفات PDF المكتشفة محلياً في قاعدة بيانات دائمة (كاش SQLite) لفتح فوري بدون إعادة فحص الجهاز كل مرة، مع زر مزامنة يدوي واضح وتاريخ آخر مزامنة وتحديث القائمة مباشرة عند إعادة التسمية أو الحذف.",
+                                           "en":  "PDF Planet v1.2.7 for Android: persistent local SQLite PDF index cache for instant startup without automatic full-device re-scanning on every launch/resume, an explicit manual Sync button with last-sync timestamp, and direct cache updates on rename/delete."
+                                       },
+                         "channel":  "stable",
+                         "status":  "current",
+                         "isLatestForEdition":  true
+                     },
+                     {
                          "releaseId":  "pdf-planet-1.2.6-android-apk",
                          "productId":  "pdf-planet",
                          "tag":  "pdf-planet-v1.2.6",
@@ -68,8 +89,8 @@
                                            "en":  "PDF Planet v1.2.6 (Windows + Android): real startup auto-updater across both platforms (5-minute cooldown, automatic startup popup dialog with changelog and live progress, Windows background auto-download + clean exit installer, Android in-app SHA-256 verified APK downloader + direct package installer), alongside the full offline conversion engine and Layered Glass Suite (#4) icon."
                                        },
                          "channel":  "stable",
-                         "status":  "current",
-                         "isLatestForEdition":  true
+                         "status":  "archived",
+                         "isLatestForEdition":  false
                      },
                      {
                          "releaseId":  "pdf-planet-1.2.5-android-apk",
