@@ -4,19 +4,22 @@ import {
   getTheme,
   onLangChange,
   onThemeChange,
+  optImg,
+  openLightbox,
   platformIcon,
   bindCopyButtons,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js";
+} from "../../shared/shell.js?v=11";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
+  onEcosystemUpdate,
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
   getHeroImageForContext,
-} from "../../shared/data-loader.js";
+} from "../../shared/data-loader.js?v=11";
 
 const PRODUCT_ID = "islamic-life";
 
@@ -24,8 +27,8 @@ async function boot() {
   const root = document.getElementById("islamic-life-root");
   let bundle, eco;
   try {
-    await initShell({ activeProductId: PRODUCT_ID });
-    [bundle, eco] = await Promise.all([
+    [, bundle, eco] = await Promise.all([
+      initShell({ activeProductId: PRODUCT_ID }),
       loadProductBundle(PRODUCT_ID),
       loadActiveEcosystemBundles(),
     ]);
@@ -35,29 +38,31 @@ async function boot() {
     return;
   }
 
-  const { product, releases } = bundle;
+  let { product, releases } = bundle;
 
   function render() {
-    const lang = getLang();
-    const theme = getTheme();
-    const isAr = lang === "ar";
-    const displayName = "موصول";
-    document.title = `${displayName} — ${isAr ? "نسخة الهاتف (أندرويد)" : "Android Mobile Edition"} — ${t(product.tagline, lang)} | DMM`;
+    try {
+      const lang = getLang();
+      const theme = getTheme();
+      const isAr = lang === "ar";
+      const displayName = "موصول";
+      document.title = `${displayName} — ${isAr ? "نسخة الهاتف (أندرويد)" : "Android Mobile Edition"} — ${t(product.tagline, lang)} | DMM`;
 
-    const groups = getLatestReleasesByPlatform(product, releases);
-    const primaryItem = groups
-      .flatMap((g) => g.items)
-      .find((i) => i.edition.recommended && i.release);
-    const latestVer = primaryItem?.release?.version || "2.1.0";
-    const heroImg = getHeroImageForContext(product, theme, lang);
-    const benefits = product.quickBenefits || [];
-    const features = product.features || [];
-    const screenshots = (product.assets && product.assets.screenshots) || [];
-    const steps = product.guideSteps || [];
-    const faqs = product.faqs || [];
-    const supportLinks = product.supportLinks || [];
+      const groups = getLatestReleasesByPlatform(product, releases);
+      const primaryItem = groups
+        .flatMap((g) => g.items)
+        .find((i) => i.edition.recommended && i.release);
+      const latestVer = primaryItem?.release?.version || "2.1.0";
+      const heroImg = getHeroImageForContext(product, theme, lang);
+      const benefits = product.quickBenefits || [];
+      const features = product.features || [];
+      const screenshots = (product.assets && product.assets.screenshots) || [];
+      const steps = product.guideSteps || [];
+      const faqs = product.faqs || [];
+      const supportLinks = product.supportLinks || [];
+      const relatedBundles = Array.isArray(eco) ? eco : (eco?.bundles || []);
 
-    root.innerHTML = `
+      root.innerHTML = `
       <div class="container">
         <nav class="il-breadcrumb" aria-label="Breadcrumb">
           <a href="./index.html">${isAr ? "الرئيسية" : "Home"}</a>
@@ -69,7 +74,7 @@ async function boot() {
           <div class="il-hero-grid">
             <div>
               <div class="il-identity">
-                <img class="il-logo" src="${escapeHtml(product.assets.logo)}" alt="${displayName}" />
+                <img class="il-logo" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${displayName}" width="68" height="68" loading="eager" decoding="async" />
                 <div>
                   <span class="il-kicker">${escapeHtml(t(product.category, lang))}</span>
                   <h1>${displayName}</h1>
@@ -100,13 +105,13 @@ async function boot() {
             <div class="il-emblem-card">
               ${
                 heroImg
-                  ? `<img class="il-hero-showcase" src="${escapeHtml(heroImg)}" alt="${displayName}" />`
-                  : `<img class="il-emblem-icon" src="${escapeHtml(product.assets.logo)}" alt="${displayName}" />`
+                  ? `<img class="il-hero-showcase" src="${escapeHtml(optImg(heroImg, "shot"))}" alt="${displayName}" loading="eager" decoding="async" fetchpriority="high" />`
+                  : `<img class="il-emblem-icon" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${displayName}" loading="eager" decoding="async" />`
               }
               <div class="il-emblem-meta">
                 <span class="il-emblem-ver">${isAr ? `نسخة الهاتف (أندرويد) · v${escapeHtml(latestVer)} · API 24–36` : `Android Mobile · v${escapeHtml(latestVer)} · API 24–36`}</span>
                 <span>${isAr ? "تطبيق هاتف فقط (نسخة الكمبيوتر Windows مؤجلة)" : "Mobile only (Windows build pending)"}</span>
-                <span>${isAr ? "30 ويدجت منزلي (4 بسيطة وشفافة) · 25 أذاناً نقياً · Cairo · قبلة الكعبة" : "30 Widgets (4 Simple) · 25 Clean Adhans · Cairo Font · Kaaba Qibla"}</span>
+                <span>${isAr ? "31 ويدجت (المميزة 5) · 407 محاضرة مفتوحة بلا إعلانات · 28 لوناً و10 خطوط · الأوراد اليومية" : "31 Widgets (Featured 5) · 407 Open Ad-Free Lectures · 28 Colors & 10 Fonts · Daily Wirds"}</span>
               </div>
             </div>
           </div>
@@ -139,14 +144,14 @@ async function boot() {
           <section class="il-section" id="gallery">
             <div class="il-section-head">
               <h2>${isAr ? "جولة مصوّرة داخل تطبيق موصول" : "Inside موصول — Screenshots Showcase"}</h2>
-              <p>${isAr ? "معاينة تصميمات موصول (الإصدار v1.6.0): أيقونة القبة والنبض الجديدة، 25 ويدجت منزلي و10 لوحات ألوان تنفيذية تلقائية التباين، 10 خطوط عربية، بوصلة قبلة برمز الكعبة، الوقت المنقضي بعد الأذان، مواقيت صلاة PDF سنوية RTL، ومفضلة موحّدة (★)." : "Preview of موصول v1.6.0: new Dome & Pulse icon, 25 home widgets & 10 executive auto-contrast palettes, 10 Arabic fonts, Kaaba Qibla compass, elapsed time after Adhan, RTL annual Prayer Times PDF, and unified Star Favorites."}</p>
+              <p>${isAr ? `معاينة واجهات موصول (الإصدار v${escapeHtml(latestVer)}): الشاشة الرئيسية المضغوطة (6 صفوف) ومجلداتها، المصاحف المصوّرة والتجويد، 31 ويدجت بالتاريخ أسفل البطاقة وخط 150%، الأوراد اليومية، السبحة بلا إطار، ومكتبة المحاضرات المفتوحة بلا إعلانات.` : `Preview of موصول (v${escapeHtml(latestVer)}): compact 6-row home screen with folders, Tajweed & scanned Mushafs, 31 widgets with bottom dates & 150% scale, Daily Wirds, frameless Tasbeeh, and open ad-free lectures.`}</p>
             </div>
             <div class="il-gallery-grid">
               ${screenshots
                 .map(
-                  (s) => `
-                <figure class="il-shot-card">
-                  <img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.alt || displayName)}" loading="lazy" />
+                  (s, idx) => `
+                <figure class="il-shot-card" data-shot-idx="${idx}" role="button" tabindex="0" style="cursor:pointer;">
+                  <img src="${escapeHtml(optImg(s.src, "shot"))}" alt="${escapeHtml(s.alt || displayName)}" loading="lazy" decoding="async" fetchpriority="low" />
                   <figcaption class="il-shot-caption">${escapeHtml(t(s.caption, lang))}</figcaption>
                 </figure>
               `
@@ -196,8 +201,8 @@ async function boot() {
             <strong>${isAr ? "ملاحظة حول الأذانات ونسخة Windows:" : "Adhan Sources & Windows Note:"}</strong>
             ${
               isAr
-                ? "مكتبة الـ 23 أذاناً نُقّيت ووُحّد مستواها الصوتي بصيغة OGG Vorbis (وتعكس وسوم Public Domain Mark 1.0 على Archive.org إعلان رافعي الملفات)، مع دعم استيراد ملف صوتي خاص مستقل لكل صلاة. معمارية التطبيق جاهزة لـ Windows 10/11 وبناء النسخة المكتبية مؤجل لحين تثبيت Visual Studio 2022 C++ Build Tools."
-                : "All 23 bundled OGG Vorbis Adhans are loudness-normalized (Archive.org Public Domain Mark 1.0 tags reflect uploader declarations), with per-prayer custom local audio import supported. Windows 10/11 desktop build awaits Visual Studio 2022 C++ Build Tools."
+                ? "تضم المكتبة 25 أذاناً نقياً موحّد الصوت بصيغة OGG Vorbis (تم فحصها تقنياً، واعتماد أذان المدينة — البخاري افتراضياً بتلاشٍ نظيف مع إصلاح WakeLock وAudioFocusRequest لمنع الانقطاع)، وتدعم تعيين أذان أو ملف صوتي خاص مستقل لكل صلاة. معمارية التطبيق جاهزة لـ Windows 10/11 وبناء النسخة المكتبية مؤجل لحين تثبيت Visual Studio 2022 C++ Build Tools."
+                : "All 25 bundled OGG Vorbis Adhans are loudness-normalized (audited technically with Madinah Bukhari as the calm clean-fade default plus WakeLock & AudioFocusRequest fixes), supporting per-prayer custom local audio import. Windows 10/11 desktop build awaits Visual Studio 2022 C++ Build Tools."
             }
           </div>
           ${
@@ -218,7 +223,7 @@ async function boot() {
         <section class="il-section" id="features">
           <div class="il-section-head">
             <h2>${isAr ? "المزايا الأساسية" : "Core Features"}</h2>
-            <p>${isAr ? "منظومة إسلامية شاملة تجمع التلاوة، البث المباشر، العبادات اليومية، وأدوات الحفظ والنسخ الاحتياطي." : "A comprehensive Islamic suite spanning Quran reading, live broadcasts, daily worship, memorization, and backups."}</p>
+            <p>${isAr ? "منظومة إسلامية شاملة تجمع التلاوة، البث المباشر، المحاضرات المفتوحة، العبادات اليومية، وأدوات الحفظ والنسخ الاحتياطي." : "A comprehensive Islamic suite spanning Quran reading, live broadcasts, open lectures, daily worship, memorization, and backups."}</p>
           </div>
           <div class="il-features-grid">
             ${features
@@ -283,14 +288,57 @@ async function boot() {
             : ""
         }
 
-        ${renderRelatedProductsHtml(eco, PRODUCT_ID, lang)}
+        ${
+          relatedBundles.length
+            ? `
+          <section class="il-section">
+            <div class="il-section-head">
+              <h2>${isAr ? "برامج أخرى من منظومة DMM" : "More DMM Ecosystem Apps"}</h2>
+            </div>
+            ${renderRelatedProductsHtml(relatedBundles, PRODUCT_ID, lang)}
+          </section>`
+            : ""
+        }
       </div>
     `;
 
-    bindCopyButtons(root);
+      bindCopyButtons(root);
+
+      const lbItems = screenshots.map((s) => ({
+        src: optImg(s.src, "shot"),
+        alt: s.alt || displayName,
+        caption: t(s.caption, lang),
+      }));
+      root.querySelectorAll("[data-shot-idx]").forEach((card) => {
+        const open = () => openLightbox(lbItems, Number(card.dataset.shotIdx || 0));
+        card.addEventListener("click", open);
+        card.addEventListener("keydown", (e) => {
+          if (e.key === "Enter" || e.key === " ") {
+            e.preventDefault();
+            open();
+          }
+        });
+      });
+    } catch (err) {
+      console.error("Failed to render Mawsool page:", err);
+      root.innerHTML = `<div class="container"><div class="shell-state-box">تعذّر عرض صفحة تطبيق موصول. يرجى تحديث الصفحة.</div></div>`;
+    }
   }
 
   render();
+  onEcosystemUpdate(async () => {
+    try {
+      [bundle, eco] = await Promise.all([
+        loadProductBundle(PRODUCT_ID),
+        loadActiveEcosystemBundles(),
+      ]);
+      product = bundle.product;
+      releases = bundle.releases;
+      render();
+    } catch (err) {
+      console.error("Background update error on Mawsool page:", err);
+    }
+  });
   onLangChange(render);
   onThemeChange(render);
 }

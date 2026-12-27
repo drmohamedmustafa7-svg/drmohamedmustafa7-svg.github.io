@@ -160,8 +160,10 @@
         "en": "موصول"
       },
       "status": "active",
-      "route": "./islamic-life.html",
-      "legacyRoutes": [],
+      "route": "./mawsool.html",
+      "legacyRoutes": [
+        "./islamic-life.html"
+      ],
       "dataDir": "./products/islamic-life",
       "productFile": "./products/islamic-life/product.json",
       "releasesFile": "./products/islamic-life/releases.json",

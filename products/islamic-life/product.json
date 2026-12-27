@@ -3,8 +3,8 @@
   "id": "islamic-life",
   "name": "موصول",
   "status": "active",
-  "route": "./islamic-life.html",
-  "legacyRoutes": [],
+  "route": "./mawsool.html",
+  "legacyRoutes": ["./islamic-life.html"],
   "tagline": {
     "ar": "مواقيت الصلاة، القبلة، قرآن، أذكار، مكتبة إسلامية، سبحة — نسخة الهاتف (أندرويد)",
     "en": "Prayer Times, Qibla, Quran, Adhkar, Islamic Library & Tasbeeh — Android Mobile Edition"
@@ -196,137 +196,137 @@
   ],
   "highlights": [
     {
-      "ar": "أيقونة القبة والنبض الجديدة + إشعار دائم سريع العودة يعرض «الوقت المنقضي بعد الأذان» (0–60 د / افتراضي 40 د) قبل التحوّل للعدّ التنازلي.",
-      "en": "New Dome & Pulse icon + fast auto-reappearing ongoing notification showing elapsed time since Adhan (0–60m / default 40m)."
+      "ar": "مكتبة المحاضرات والدروس المفتوحة (407 درس بلا إعلانات من MP3Quran): 100 فيديو تدبر MP4 + 307 درس تفسير صوتي MP3 مع تشغيل بالخلفية 24/7 وتحميل بدون إنترنت.",
+      "en": "Open Ad-Free Lectures Library (407 MP3Quran lessons): 100 Tadabor MP4 videos + 307 Tafsir MP3 audios with 24/7 background play & offline download."
     },
     {
-      "ar": "25 ويدجت منزلي (15 تصميماً جديداً: 5 شامل + 5 مختصر + 5 صغير بلا مربعات وبخط كبير واضح) مع 10 لوحات ألوان تنفيذية تلقائية التباين.",
-      "en": "25 home widgets (15 new: 5 Full + 5 Compact + 5 Mini incl. boxless large-type designs) with 10 executive auto-contrast palettes."
+      "ar": "شاشة رئيسية مضغوطة (6 صفوف × 3) مع إعادة ترتيب الأيقونات بالسحب والإفلات، مجلدات مسمّاة، و4 ثيمات بصرية منفصلة عن 28 لوناً و10 خطوط حتى 200%.",
+      "en": "Compact 6-row home screen with drag-reorder & named folders, plus 4 visual themes separated from 28 colors & 10 fonts up to 200%."
     },
     {
-      "ar": "10 خطوط عربية معتمدة (SIL OFL 1.1) بنافذة معاينة حية: النظام وCairo وAmiri وTajawal وAlmarai وReadex Pro وRubik وIBM Plex Sans Arabic وNoto Naskh وNoto Kufi.",
-      "en": "10 verified Arabic UI fonts (SIL OFL 1.1) in a live-preview modal picker."
+      "ar": "الأوراد اليومية بإشعارات أندرويد مجدولة بزرَّي «تم الورد / إخفاء»، وسبحة واسعة بلا إطار مع منع التكرار.",
+      "en": "Daily Wirds with scheduled Android notifications (Mark Done / Hide) and a frameless one-handed Tasbeeh with tap debounce."
     },
     {
-      "ar": "بوصلة قبلة برمز الكعبة المشرّفة واهتزاز عند التطابق، وجدول مواقيت صلاة سنوي PDF عربي RTL من اليمين لليسار.",
-      "en": "Kaaba-icon Qibla compass with alignment haptics, and right-to-left Arabic annual Prayer Times PDF."
+      "ar": "31 ويدجت منزلي (وتصفية المميّزة 5) بالتاريخ أسفل البطاقة والمدينة المختصرة وخط افتراضي 150%، وإشعار دائم من سطرين بعدّاد ثوانٍ حي (+/-).",
+      "en": "31 home widgets (Featured 5 filter) with bottom dates, short city & 150% default scale, plus a 2-line live-seconds ongoing notification (+/-)."
     },
     {
-      "ar": "نظام المفضلة الموحّد (★) عبر المؤذنين والقراء والإذاعات والقنوات والأذكار والكتب والمرئيات والويدجت، مع صفحة «عن البرنامج» وإعدادات أنظف.",
-      "en": "Unified Star Favorites (★) hub across all content & widgets, plus a clean Star-Player-style About screen."
+      "ar": "تحديث تلقائي من داخل التطبيق مع تحقق SHA-256، إصلاح انقطاع الأذان واعتماد أذان المدينة — البخاري افتراضياً، وحزم مصحفَي الشمرلي والمدينة 1440 المصوّرين.",
+      "en": "In-app auto-updater with SHA-256 checks, Adhan WakeLock/AudioFocus fix with Madinah Bukhari default, and downloadable HQ Shamarly & Madinah 1440 Mushafs."
     }
   ],
   "quickBenefits": [
     {
+      "icon": "🎓",
+      "title": { "ar": "407 محاضرة بلا إعلانات", "en": "407 Ad-Free Lectures" },
+      "description": {
+        "ar": "100 فيديو تدبر و307 درس تفسير صوتي مع تشغيل بالخلفية وتحميل بدون إنترنت.",
+        "en": "100 Tadabor videos & 307 Tafsir audios with background play & offline download."
+      }
+    },
+    {
       "icon": "🧩",
-      "title": { "ar": "25 ويدجت + 10 لوحات ألوان", "en": "25 Widgets & 10 Palettes" },
+      "title": { "ar": "31 ويدجت + إشعار بالثواني", "en": "31 Widgets & Live Seconds" },
       "description": {
-        "ar": "تصاميم شاملة ومختصرة وصغيرة بلا مربعات بتباين تلقائي مضمون ومؤقّت حي.",
-        "en": "Full, Compact & Mini boxless layouts with guaranteed auto-contrast & live timer."
+        "ar": "التاريخ بالأسفل وخط 150% افتراضياً، وإشعار دائم من سطرين مع عدّاد (+/-) حي.",
+        "en": "Bottom dates & 150% default scale, plus a 2-line ongoing bar with live (+/-) seconds."
       }
     },
     {
-      "icon": "⏱️",
-      "title": { "ar": "الوقت المنقضي بعد الأذان", "en": "Elapsed Time After Adhan" },
+      "icon": "🎨",
+      "title": { "ar": "28 لوناً و10 خطوط حتى 200%", "en": "28 Colors & 10 Fonts (200%)" },
       "description": {
-        "ar": "يعرض منذ متى أذّنت الصلاة (افتراضي 40 د) ثم ينتقل تلقائياً للصلاة القادمة.",
-        "en": "Shows how long since Adhan (default 40m), then flips to next prayer countdown."
+        "ar": "6 صفوف أيقونات ومجلدات بالرئيسية مع 4 ثيمات بصرية وتباين تلقائي ذكي.",
+        "en": "Compact 6-row grid & folders with 4 visual themes and auto-contrast guard."
       }
     },
     {
-      "icon": "🖋️",
-      "title": { "ar": "10 خطوط عربية معتمدة", "en": "10 Verified Arabic Fonts" },
+      "icon": "📿",
+      "title": { "ar": "الأوراد والسبحة والأذان", "en": "Wirds, Tasbeeh & Adhan" },
       "description": {
-        "ar": "نافذة معاينة حية تضم Tajawal وAlmarai وReadex Pro وIBM Plex وNoto وCairo.",
-        "en": "Live-preview font picker with Tajawal, Almarai, Readex Pro, IBM Plex, Noto & Cairo."
-      }
-    },
-    {
-      "icon": "🕋",
-      "title": { "ar": "قبلة الكعبة ومفضلة (★)", "en": "Kaaba Qibla & Favorites" },
-      "description": {
-        "ar": "رمز الكعبة المشرّفة بالبوصلة، مواقيت صلاة PDF RTL، ومفضلة موحّدة لكل المحتوى.",
-        "en": "Kaaba compass icon, RTL annual Prayer Times PDF & unified Star Favorites hub."
+        "ar": "إشعارات أوراد بزرَّي «تم الورد / إخفاء»، سبحة بلا إطار، و25 أذاناً نقياً.",
+        "en": "Daily Wird OS notifications, frameless Tasbeeh & 25 clean normalized Adhans."
       }
     }
   ],
   "features": [
     {
-      "id": "v16-widgets-executive",
+      "id": "v21-open-lectures",
+      "icon": "🎓",
+      "tag": { "ar": "جديد v2.1.0", "en": "New in v2.1.0" },
+      "title": {
+        "ar": "مكتبة المحاضرات والدروس المفتوحة (407 درس بلا إعلانات)",
+        "en": "Open Ad-Free Islamic Lectures Library (407 Lessons)"
+      },
+      "description": {
+        "ar": "تصفح 100 فيديو تدبر MP4 و307 درس تفسير الطبري MP3 من MP3Quran مع بحث وفلترة وترقيم صفحات، وتشغيل داخل التطبيق أو كصوت في الخلفية 24/7، وتحميل مباشر أوفلاين مع الإلغاء والحذف.",
+        "en": "Browse 100 Tadabor MP4 videos and 307 Al-Tabari Tafsir MP3 audio lessons from MP3Quran with search, filters, inline play, 24/7 background audio mode, and direct offline download/cancel/delete."
+      }
+    },
+    {
+      "id": "v21-home-grid-themes",
+      "icon": "🎨",
+      "tag": { "ar": "تخصيص شامل", "en": "Home & Themes" },
+      "title": {
+        "ar": "6 صفوف أيقونات ومجلدات + 28 لوناً و10 خطوط حتى 200%",
+        "en": "6-Row Home Grid, Folders, 28 Colors & 10 Fonts (200%)"
+      },
+      "description": {
+        "ar": "شبكة رئيسية مضغوطة (18 اختصاراً — 6×3) مع إعادة ترتيب البطاقات والأيقونات بالسحب والإفلات وإنشاء مجلدات مسمّاة، و4 ثيمات بصرية مستقلة عن 28 لوناً منسدلاً و10 خطوط رسمية مرخّصة بـ SIL OFL 1.1 بتكبير يصل إلى 200%.",
+        "en": "Compact 6×3 home shortcut grid with drag-and-drop reordering and named folders, 4 visual themes separated from 28 dropdown color swatches, and 10 SIL OFL 1.1 fonts scaling up to 200%."
+      }
+    },
+    {
+      "id": "v21-widgets-notification",
       "icon": "🧩",
-      "tag": { "ar": "جديد v1.6.0", "en": "New in v1.6.0" },
+      "tag": { "ar": "ويدجت وإشعار", "en": "Widgets & Bar" },
       "title": {
-        "ar": "25 ويدجت منزلي و10 لوحات ألوان تنفيذية تلقائية التباين",
-        "en": "25 Home Widgets & 10 Executive Auto-Contrast Palettes"
+        "ar": "31 ويدجت منزلي (المميّزة 5) وإشعار دائم بالثواني (+/-)",
+        "en": "31 Home Widgets (Featured 5) & 2-Line Live-Seconds Bar"
       },
       "description": {
-        "ar": "15 تصميماً جديداً (5 شامل + 5 مختصر + 5 صغير) تشمل الجداول النظيفة بلا مربعات والوقت العملاق وبطاقة التركيز الهجرية وشريط الإشعار النحيف. اختر لوحة لون واحدة فقط (أبيض ثلجي، رملي دافئ، عاجي، زمردي، رمضاني ذهبي، داكن فحمي، OLED، أزرق ملكي، عنابي، بنفسجي) لضمان تباين مريح دائماً دون تعارض لوني.",
-        "en": "15 new prayer layouts (5 Full + 5 Compact + 5 Mini) incl. boxless clean tables, giant time tile, Hijri focus card & ultra-slim bar. Pick one executive palette and all backgrounds, cells, dividers & text adjust automatically for crisp contrast."
+        "ar": "التاريخ الهجري والميلادي في أسفل جميع الويدجتس الشاملة والمدينة المختصرة بالأعلى وخط افتراضي 150%، صيغ تاريخ مستقلة ومحرك المناسبات الإسلامية، وإشعار دائم من سطرين بعدّاد ثوانٍ حي يميّز بين «متبقي» و«منذ».",
+        "en": "Bottom Hijri/Gregorian dates across all full native widgets, short city on top, 150% default scale, independent date formatters & occasions engine, and a 2-line ongoing notification with live (+/-) seconds."
       }
     },
     {
-      "id": "v16-elapsed-notification",
-      "icon": "⏱️",
-      "tag": { "ar": "إشعار ذكي", "en": "Smart Timer" },
+      "id": "v21-wirds-tasbeeh",
+      "icon": "📿",
+      "tag": { "ar": "عبادات يومية", "en": "Daily Worship" },
       "title": {
-        "ar": "الوقت المنقضي بعد الأذان وإشعار دائم سريع العودة",
-        "en": "Elapsed Time After Adhan & Fast Auto-Reappear Bar"
+        "ar": "الأوراد اليومية بإشعارات مجدولة وسبحة واسعة بلا إطار",
+        "en": "Daily Wirds Notifications & Frameless Tasbeeh"
       },
       "description": {
-        "ar": "يعرض منذ متى أذّنت الصلاة الحالية (مثال: أذّنت العشاء منذ 18 د) داخل الرئيسية والويدجت والإشعار الدائم لمدة تختارها (0 / 15 / 30 / 40 / 45 / 60 دقيقة) مع سقف أمان ذكي قبل الصلاة التالية بـ 10 دقائق، ثم ينتقل تلقائياً للعدّ التنازلي. عند سحب الإشعار الدائم يعود فوراً بأيقونة موصول الجديدة.",
-        "en": "Displays elapsed time since Adhan across Dashboard, Widgets & ongoing bar (configurable 0/15/30/40/45/60m with a 10m pre-next-prayer safety cap), then flips automatically to next-prayer countdown. Swiping the bar restores it quickly with the new icon."
+        "ar": "أوراد الصباح (100) والعصر استغفار (100) والليل (300 + 6 بنود اختيارية مطفأة افتراضياً) مع إشعارات أندرويد مجدولة بزرَّي «تم الورد / إخفاء» تُزامَن تلقائياً، وسبحة واسعة لليد الواحدة بلا دائرة مع منع التكرار (120ms).",
+        "en": "Morning (100), Asr Istighfar (100) & Night (300 + 6 optional items OFF by default) Wirds with scheduled OS notifications (Mark Done / Hide), plus a frameless large Tasbeeh pad with 120ms debounce."
       }
     },
     {
-      "id": "v16-fonts-about",
-      "icon": "🖋️",
-      "tag": { "ar": "خطوط ومظهر", "en": "Fonts & UI" },
+      "id": "v21-adhan-update",
+      "icon": "🕌",
+      "tag": { "ar": "أذان وتحديث", "en": "Adhan & Updates" },
       "title": {
-        "ar": "10 خطوط عربية مع معاينة حية وصفحة «عن البرنامج»",
-        "en": "10 Arabic Fonts w/ Live Preview & Clean About Screen"
+        "ar": "إصلاح انقطاع الأذان (25 صوتاً) وتحديث تلقائي بـ SHA-256",
+        "en": "Adhan Playback Fix (25 Voices) & Auto-Updater"
       },
       "description": {
-        "ar": "7 خطوط جديدة مرخّصة بـ SIL OFL 1.1 (Tajawal وAlmarai وReadex Pro وRubik وIBM Plex Sans Arabic وNoto Naskh Arabic وNoto Kufi Arabic) إلى جانب الخط الافتراضي وCairo وAmiri داخل نافذة اختيار بمعاينة حية، مع إعدادات أنظف وصفحة عن البرنامج.",
-        "en": "7 newly added SIL OFL 1.1 fonts alongside System, Cairo & Amiri inside a sleek live-preview modal picker, plus decluttered Settings and a dedicated About screen."
+        "ar": "إصلاح جذري لـ WakeLock وAudioFocusRequest في AdhanPlaybackService لمنع انقطاع الأذان، واعتماد أذان المدينة — البخاري افتراضياً بتلاشٍ نظيف مع دعم ملف خاص لكل صلاة، وفحص وتحديث تلقائي من داخل التطبيق.",
+        "en": "Root-cause WakeLock & AudioFocusRequest fixes in AdhanPlaybackService, clean-fade Madinah Bukhari set as default regular Adhan with per-prayer custom audio, and in-app SHA-256-verified auto-updates."
       }
     },
     {
-      "id": "v16-qibla-pdf",
-      "icon": "🕋",
-      "tag": { "ar": "قبلة ومواقيت", "en": "Qibla & PDF" },
-      "title": {
-        "ar": "بوصلة قبلة برمز الكعبة وجدول «مواقيت صلاة» PDF RTL",
-        "en": "Kaaba Qibla Compass & RTL Annual Prayer Times PDF"
-      },
-      "description": {
-        "ar": "بوصلة قبلة متطورة بمؤشر الكعبة المشرّفة واهتزاز عند التطابق واتجاهات عربية (ش/ق/ج/غ). وتصدير جدول «مواقيت صلاة» السنوي PDF من 12 صفحة A4 بترتيب أعمدة صحيح من اليمين إلى اليسار وتوحيد الأرقام دون إنترنت.",
-        "en": "Upgraded Qibla compass with a Holy Kaaba bearing icon, alignment haptics & Arabic cardinals, plus offline 12-page A4 annual Prayer Times PDF strictly ordered right-to-left in Arabic mode."
-      }
-    },
-    {
-      "id": "v16-favorites-adhan",
-      "icon": "⭐",
-      "tag": { "ar": "مفضلة وأذان", "en": "Favorites & Adhan" },
-      "title": {
-        "ar": "نظام المفضلة الموحّد (★) و23 أذاناً مستقلاً لكل صلاة",
-        "en": "Unified Star Favorites (★) & 23 Per-Prayer Adhans"
-      },
-      "description": {
-        "ar": "ضع نجمة (★) على المؤذنين والقراء والإذاعات والقنوات والأذكار والكتب والمرئيات وتصاميم الويدجت مع صفحة مخصّصة «المفضلة». واختيار أذان ومؤذن أو ملف صوتي مستقل لكل صلاة مفروضة مع معاينة 12 ثانية وتضخيم +7dB.",
-        "en": "Star favorite muezzins, reciters, radios, live TV channels, adhkar, books, videos & widget designs in a single Favorites hub — plus independent Adhan assignment per prayer across 23 normalized voices."
-      }
-    },
-    {
-      "id": "four-mushafs-tajweed",
+      "id": "four-mushafs-content",
       "icon": "📖",
-      "tag": { "ar": "القرآن الكريم", "en": "Quran & Mushaf" },
+      "tag": { "ar": "القرآن والمحتوى", "en": "Quran & Packs" },
       "title": {
-        "ar": "4 مصاحف مرتّبة مع دليل التجويد وملء شاشة للبث والسبحة",
-        "en": "4 Mushafs w/ Tajweed Legend, Live Fullscreen & Tasbeeh"
+        "ar": "مصحفا الشمرلي والمدينة 1440 المصوّران ومدير المحتوى",
+        "en": "Downloadable HQ Mushaf PDFs & Content Manager"
       },
       "description": {
-        "ar": "مصحف 1 (مصري - الشمرلي)، مصحف 2 (سعودي - المدينة المنورة)، مصحف 3 (تجويد - مصري)، ومصحف 4 (تجويد - سعودي) بوضع Fit كامل الصفحة، مع بث مباشر ملء الشاشة وسبحة كبيرة بوضع ختم الصلاة (100).",
-        "en": "4 ordered Mushafs (Egyptian Shamarly, Saudi Madinah, Egyptian Tajweed & Saudi Tajweed) with auto-fit full-page layout, edge-to-edge Live TV fullscreen & large one-handed Tasbeeh pad."
+        "ar": "4 مصاحف مدمجة (ضبط مصري وسعودي مع دليل التجويد) إضافةً إلى تنزيل مصحفَي الشمرلي والمدينة 1440 المصوّرين عند الطلب مع استئناف التنزيل (Range Resume) والتحقق بـ SHA-256، ومدير موحّد للحزم والإذاعات.",
+        "en": "4 built-in Mushafs with Tajweed legend plus on-demand HQ Shamarly & Madinah 1440 PDF packs with Range Resume & SHA-256 verification, managed alongside radios inside Content Manager."
       }
     }
   ],
@@ -376,12 +376,12 @@
     },
     {
       "question": {
-        "ar": "ما مصدر الخطوط السبعة الجديدة وأصوات الأذان الـ 23؟",
-        "en": "What are the sources for the 7 new fonts and 23 Adhan voices?"
+        "ar": "ما مصدر الخطوط وأصوات الأذان الـ 25 ومكتبة المحاضرات؟",
+        "en": "What are the sources for the fonts, 25 Adhan voices, and lectures?"
       },
       "answer": {
-        "ar": "جميع الخطوط السبعة الجديدة (Tajawal, Almarai, Readex Pro, Rubik, IBM Plex Sans Arabic, Noto Naskh Arabic, Noto Kufi Arabic) بالإضافة إلى Cairo وAmiri هي خطوط رسمية مرخّصة بـ SIL OFL 1.1. أما مكتبة الـ 23 أذاناً نقياً موحّد الصوت فمأخوذة من مصادر مفتوحة (CC0 / ملكية عامة؛ وتعكس وسوم Public Domain Mark 1.0 على Archive.org إعلان رافعيها) مع إمكانية استيراد ملف صوتي خاص لكل صلاة.",
-        "en": "All 7 new fonts plus Cairo and Amiri are official Google Fonts licensed under SIL OFL 1.1. The 23 normalized OGG Vorbis Adhans come from CC0/Public Domain sources (Archive.org Public Domain Mark 1.0 tags reflect uploader declarations), with per-prayer custom local import built in."
+        "ar": "جميع الخطوط المضمّنة (Cairo, Amiri, Tajawal, Almarai, Readex Pro, Rubik, IBM Plex Sans Arabic, Noto Naskh Arabic, Noto Kufi Arabic) هي خطوط رسمية مرخّصة بـ SIL OFL 1.1. أما مكتبة الـ 25 أذاناً نقياً فمأخوذة من مصادر مفتوحة (CC0 / ملكية عامة) مع اعتماد أذان المدينة — البخاري افتراضياً وإمكانية استيراد ملف صوتي خاص لكل صلاة. ومكتبة المحاضرات المفتوحة (407 درس بلا إعلانات) مصدرها الرسمي MP3Quran.",
+        "en": "All bundled fonts are official Google Fonts licensed under SIL OFL 1.1. The 25 normalized OGG Vorbis Adhans come from CC0/Public Domain sources (Madinah Bukhari default) with per-prayer custom local import built in. The 407 ad-free open lectures come directly from MP3Quran."
       }
     }
   ],
