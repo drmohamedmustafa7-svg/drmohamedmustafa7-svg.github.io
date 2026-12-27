@@ -3,10 +3,52 @@
   "productId": "islamic-life",
   "updatedAt": "2026-12-27",
   "latestByEdition": {
-    "android-arm64": "islamic-life-2.0.0-android-arm64",
-    "android-universal": "islamic-life-2.0.0-android-universal"
+    "android-arm64": "islamic-life-2.1.0-android-arm64",
+    "android-universal": "islamic-life-2.1.0-android-universal"
   },
   "releases": [
+    {
+      "releaseId": "islamic-life-2.1.0-android-arm64",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v2.1.0",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "2.1.0",
+      "releaseDate": "2026-12-27",
+      "fileName": "mawsool-v2.1.0-android-arm64-v8a.apk",
+      "fileSizeBytes": 60079504,
+      "fileSizeLabel": "57.30 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v2.1.0/mawsool-v2.1.0-android-arm64-v8a.apk",
+      "sha256": "c18897557d7901b45d3d17d4f64b2887f11928b0c1d55b4bb4e6ce8a4e6e1fa8",
+      "changelog": {
+        "ar": "موصول v2.1.0 — نسخة الهاتف (أندرويد arm64-v8a): تحديث تلقائي من داخل التطبيق، مكتبة المحاضرات والدروس المفتوحة (407 درس بلا إعلانات: 100 فيديو تدبر + 307 تفسير صوتي) مع تشغيل بالخلفية 24/7 وتحميل بدون إنترنت، 6 صفوف أيقونات بالرئيسية مع إعادة الترتيب وإنشاء مجلدات و4 ثيمات بصرية، 28 لوناً و10 خطوط حتى 200%، الأوراد اليومية بإشعارات أندرويد بزرَّي «تم الورد / إخفاء»، السبحة بلا إطار، إشعار دائم من سطرين بعدّاد ثوانٍ حي (+/-) والمدينة المختصرة، 31 ويدجت منزلي (والمميزة 5) بالتاريخ بالأسفل وخط 150%، صيغ تاريخ مستقلة ومحرك المناسبات، إصلاح انقطاع الأذان واعتماد أذان المدينة — البخاري افتراضياً، تنزيل مصحفي الشمرلي والمدينة 1440 المصوّرين، ومدير المحتوى والحزم.",
+        "en": "موصول v2.1.0 — Android Mobile Edition (arm64-v8a): in-app auto-update, Open Ad-Free Lectures Library (407 MP3Quran lessons with inline video, 24/7 background audio & offline download), 6-row home shortcut grid with drag-reorder & named folders + 4 visual themes, 28 colors & 10 fonts up to 200%, Daily Wirds scheduled Android notifications (Mark Done / Hide), frameless Tasbeeh, 2-line ongoing notification with short city & live seconds Chronometer (+/-), 31 home widgets (Featured 5) with bottom dates & 150% default scale, independent date formatters & Islamic Occasions engine, Adhan WakeLock/AudioFocus fix with Madinah Bukhari default, downloadable HQ Mushaf PDFs, and Content Manager."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
+    {
+      "releaseId": "islamic-life-2.1.0-android-universal",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v2.1.0",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "2.1.0",
+      "releaseDate": "2026-12-27",
+      "fileName": "mawsool-v2.1.0-android-universal.apk",
+      "fileSizeBytes": 115333156,
+      "fileSizeLabel": "109.99 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v2.1.0/mawsool-v2.1.0-android-universal.apk",
+      "sha256": "b291ef44f684becd9e2fc6d165649be27002260e42cbd6076fbf9e35f67fc591",
+      "changelog": {
+        "ar": "موصول v2.1.0 — نسخة الهاتف الشاملة (أندرويد Universal APK لجميع المعالجات): تتضمن كافة مميزات وإصلاحات v2.1.0.",
+        "en": "موصول v2.1.0 — Universal Android Mobile APK (all CPU architectures): includes all v2.1.0 features and fixes."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
     {
       "releaseId": "islamic-life-2.0.0-android-arm64",
       "productId": "islamic-life",
@@ -25,8 +67,8 @@
         "en": "موصول v2.0.0 — Android Mobile Edition (arm64-v8a): offline Muyassar & Saheeh tafsir, ayah-synced recitation, memorization mask & HD share card, Mosque Auto-DND, Sunnah & night times, Worship Tracker & volume-key Tasbeeh, 82 hadiths, 99 Names, Zakat calculator, Ramadan hub & SRS review, encrypted LAN QR sync, new Dome + موصول notification icon & large-font midpoint +/- red-warning bar with today's date, 25 studio-clean Adhans incl. CC0 Madinah Fajr calm defaults, 5-min background auto-location (manual fixed) & country-aware method, refined colors, default Cairo font & 30 home widgets (incl. 4 Simple & Transparent + Daily Hadith)."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "islamic-life-2.0.0-android-universal",
@@ -46,8 +88,8 @@
         "en": "موصول v2.0.0 — Universal Android Mobile APK (all CPU architectures): includes all v2.0.0 features and fixes."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "islamic-life-1.6.0-android-arm64",

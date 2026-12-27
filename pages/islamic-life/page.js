@@ -4,21 +4,19 @@ import {
   getTheme,
   onLangChange,
   onThemeChange,
-  optImg,
   platformIcon,
   bindCopyButtons,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=11";
+} from "../../shared/shell.js";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
-  onEcosystemUpdate,
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
   getHeroImageForContext,
-} from "../../shared/data-loader.js?v=11";
+} from "../../shared/data-loader.js";
 
 const PRODUCT_ID = "islamic-life";
 
@@ -26,8 +24,8 @@ async function boot() {
   const root = document.getElementById("islamic-life-root");
   let bundle, eco;
   try {
-    [, bundle, eco] = await Promise.all([
-      initShell({ activeProductId: PRODUCT_ID }),
+    await initShell({ activeProductId: PRODUCT_ID });
+    [bundle, eco] = await Promise.all([
       loadProductBundle(PRODUCT_ID),
       loadActiveEcosystemBundles(),
     ]);
@@ -37,7 +35,7 @@ async function boot() {
     return;
   }
 
-  let { product, releases } = bundle;
+  const { product, releases } = bundle;
 
   function render() {
     const lang = getLang();
@@ -50,7 +48,7 @@ async function boot() {
     const primaryItem = groups
       .flatMap((g) => g.items)
       .find((i) => i.edition.recommended && i.release);
-    const latestVer = primaryItem?.release?.version || "2.0.0";
+    const latestVer = primaryItem?.release?.version || "2.1.0";
     const heroImg = getHeroImageForContext(product, theme, lang);
     const benefits = product.quickBenefits || [];
     const features = product.features || [];
@@ -71,7 +69,7 @@ async function boot() {
           <div class="il-hero-grid">
             <div>
               <div class="il-identity">
-                <img class="il-logo" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${displayName}" width="68" height="68" loading="eager" decoding="async" />
+                <img class="il-logo" src="${escapeHtml(product.assets.logo)}" alt="${displayName}" />
                 <div>
                   <span class="il-kicker">${escapeHtml(t(product.category, lang))}</span>
                   <h1>${displayName}</h1>
@@ -102,8 +100,8 @@ async function boot() {
             <div class="il-emblem-card">
               ${
                 heroImg
-                  ? `<img class="il-hero-showcase" src="${escapeHtml(optImg(heroImg, "shot"))}" alt="${displayName}" loading="eager" decoding="async" fetchpriority="high" />`
-                  : `<img class="il-emblem-icon" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${displayName}" loading="eager" decoding="async" />`
+                  ? `<img class="il-hero-showcase" src="${escapeHtml(heroImg)}" alt="${displayName}" />`
+                  : `<img class="il-emblem-icon" src="${escapeHtml(product.assets.logo)}" alt="${displayName}" />`
               }
               <div class="il-emblem-meta">
                 <span class="il-emblem-ver">${isAr ? `نسخة الهاتف (أندرويد) · v${escapeHtml(latestVer)} · API 24–36` : `Android Mobile · v${escapeHtml(latestVer)} · API 24–36`}</span>
@@ -148,7 +146,7 @@ async function boot() {
                 .map(
                   (s) => `
                 <figure class="il-shot-card">
-                  <img src="${escapeHtml(optImg(s.src, "shot"))}" alt="${escapeHtml(s.alt || displayName)}" loading="lazy" decoding="async" fetchpriority="low" />
+                  <img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.alt || displayName)}" loading="lazy" />
                   <figcaption class="il-shot-caption">${escapeHtml(t(s.caption, lang))}</figcaption>
                 </figure>
               `
@@ -285,7 +283,7 @@ async function boot() {
             : ""
         }
 
-        ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
+        ${renderRelatedProductsHtml(eco, PRODUCT_ID, lang)}
       </div>
     `;
 
@@ -293,12 +291,6 @@ async function boot() {
   }
 
   render();
-  onEcosystemUpdate(async () => {
-    [bundle, eco] = await Promise.all([loadProductBundle(PRODUCT_ID), loadActiveEcosystemBundles()]);
-    product = bundle.product;
-    releases = bundle.releases;
-    render();
-  });
   onLangChange(render);
   onThemeChange(render);
 }

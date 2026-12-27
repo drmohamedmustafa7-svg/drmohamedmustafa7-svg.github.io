@@ -10,12 +10,12 @@
     "en": "Prayer Times, Qibla, Quran, Adhkar, Islamic Library & Tasbeeh — Android Mobile Edition"
   },
   "shortDescription": {
-    "ar": "نسخة الهاتف (أندرويد v2.0.0) من تطبيق موصول: تفسير ميسّر وتلاوة متزامنة دون إنترنت، وضع المسجد التلقائي، 82 حديثاً وحاسبة زكاة ورمضان، مزامنة QR مشفّرة، 30 ويدجت (بما فيها 4 بسيطة وشفافة)، 25 أذاناً نقياً وأذان فجر المدينة، أيقونة القبة + موصول ومؤقت منتصف الوقت، تحديث الموقع كل 5 دقائق وطريقة الحساب حسب البلد، وخط Cairo افتراضياً.",
-    "en": "Android mobile edition (v2.0.0) of موصول: offline Tafsir & ayah-synced recitation, Mosque Auto-DND, 82 hadiths, Zakat & Ramadan hubs, encrypted LAN QR sync, 30 widgets (incl. 4 Simple & Transparent), 25 studio-clean Adhans incl. CC0 Madinah Fajr, Dome + موصول notification icon & midpoint +/- red-warning bar, 5-min auto-location & country-aware method, and default Cairo font."
+    "ar": "نسخة الهاتف (أندرويد v2.1.0) من تطبيق موصول: تحديث تلقائي، مكتبة محاضرات مفتوحة (407 درس بلا إعلانات)، 6 صفوف أيقونات بالرئيسية ومجلدات، الأوراد اليومية بإشعارات، 31 ويدجت (خط 150%)، 28 لوناً و10 خطوط حتى 200%، مصحفا الشمرلي والمدينة المصوّران، وإشعار دائم بالثواني.",
+    "en": "Android mobile edition (v2.1.0) of موصول: in-app auto-updater, 407 ad-free open lectures, 6-row home grid with folders, Daily Wirds notifications, 31 widgets (150% default), 28 colors & 10 fonts up to 200%, downloadable HQ Mushaf PDFs, and 2-line live-seconds prayer bar."
   },
   "longDescription": {
-    "ar": "تطبيق موصول — نسخة الهاتف (Android v2.0.0+12) منظومة إسلامية متكاملة تعمل دون إنترنت ودون حساب إجباري. يأتي الإصدار الثاني بأكبر ترقية شاملة: مصحف تفاعلي بالتفسير الميسّر والترجمة الإنجليزية (6,236 آية دون إنترنت) وتلاوة متزامنة آية بآية ووضع اختبار الحفظ وبطاقة مشاركة عالية الدقة، وأوقات النوافل والليل ووضع المسجد التلقائي (Auto-DND) ومتتبع العبادة وتسبيح بأزرار الصوت، وموسوعة إسلامية (82 حديثاً صحيحاً و99 اسماً حسنى وأدعية) وحاسبة زكاة ومركز رمضان والمراجعة الذكية (SRS)، ومزامنة مشفّرة محلياً عبر Wi-Fi / QR دون سحابة. كما يتضمّن أيقونة إشعارات جديدة (القبة وتحتها كلمة «موصول» دون موجات جانبية)، وشريط إشعارات مكبّر بتاريخ اليوم ومؤقت منتصف الوقت (+ أخضر بعد الأذان / - أحمر في آخر 30 دقيقة)، و25 أذاناً نقياً بدرجة استوديو (FLAGGED=0) مع أذان فجر المسجد النبوي (الشيخ فيصل النعمان — CC0 1.0) كافتراضي هادئ، وتحديث الموقع تلقائياً كل 5 دقائق في الخلفية (الوضع التلقائي فقط؛ اليدوي ثابت) وتغيير طريقة الحساب تلقائياً حسب البلد، وألوان عصرية هادئة مع خط Cairo افتراضياً و30 ويدجت منزلي (منها 4 بسيطة وشفافة مباشرة فوق الخلفية).",
-    "en": "موصول — Android Mobile Edition (v2.0.0+12) is a complete offline-first Islamic companion with no mandatory account. This major release brings offline Tafsir Al-Muyassar & Saheeh International (6,236 ayahs), ayah-synced recitation with highlight & repeat, memorization test mode & HD share card, Sunnah & night times, automatic Mosque Mode (Auto-DND), Worship Tracker & volume-key Tasbeeh, 82 Nawawi+Qudsi hadiths, 99 Names, authentic Duas, Zakat calculator, Ramadan hub & SRS review, and zero-cloud encrypted LAN QR sync. It also debuts the new Dome + موصول monochrome notification icon, a large-font ongoing bar with today's date and 50% midpoint +/- timer (emerald elapsed / bold red final 30m), 25 studio-clean Adhans incl. CC0 Madinah Fajr calm defaults, 5-min background auto-location (auto mode only; manual stays fixed) with country-aware calculation method, refined editorial colors with default Cairo font, and 30 home widgets incl. 4 Simple & Transparent designs and Daily Hadith."
+    "ar": "تطبيق موصول — نسخة الهاتف (Android v2.1.0+14) منظومة إسلامية متكاملة تعمل دون إنترنت ودون حساب إجباري. يتضمّن التحديث الجديد: فحصاً وتحديثاً تلقائياً من داخل التطبيق مع تحقق SHA-256، مكتبة المحاضرات والدروس المفتوحة (407 درس بلا إعلانات من MP3Quran: 100 فيديو تدبر MP4 + 307 درس تفسير صوتي MP3) مع تشغيل مباشر وفي الخلفية 24/7 وتحميل للاستخدام بدون إنترنت، شبكة 6 صفوف مدمجة للرئيسية مع إعادة ترتيب الأيقونات وإنشاء مجلدات مسمّاة و4 ثيمات بصرية، تحكماً كاملاً بـ 28 لوناً و10 خطوط حتى 200%، الأوراد اليومية بإشعارات أندرويد مجدولة بزرَّي «تم الورد / إخفاء»، السبحة بلا إطار، إشعاراً دائماً من سطرين بعدّاد ثوانٍ حي (+/-) والمدينة المختصرة، 31 ويدجت منزلي بالتاريخ بالأسفل وخط افتراضي 150%، صيغ تاريخ هجري وميلادي مستقلة ومحرك المناسبات الإسلامية، إصلاح انقطاع الأذان واعتماد أذان المدينة — البخاري افتراضياً، تنزيل مصحفي الشمرلي والمدينة 1440 المصوّرين، ومدير المحتوى والحزم.",
+    "en": "موصول — Android Mobile Edition (v2.1.0+14) is a complete offline-first Islamic companion with no mandatory account. This release adds in-app auto-updates with SHA-256 verification, an Open Ad-Free Lectures Library (407 MP3Quran lessons: 100 Tadabor MP4 videos + 307 Tafsir MP3 audios with inline play, 24/7 background audio & offline download), a compact 6-row home grid with drag-reorder & named folders plus 4 visual themes, 28 colors & 10 fonts up to 200%, Daily Wirds with scheduled Android notifications (Mark Done / Hide), frameless one-handed Tasbeeh, a 2-line ongoing notification with short city & live seconds Chronometer (+/-), 31 home widgets with bottom dates & 150% default scale, independent Hijri/Gregorian date formatters & Islamic Occasions engine, Adhan WakeLock/AudioFocus fix with Madinah Bukhari default, downloadable HQ Shamarly & Madinah 1440 Mushaf PDFs, and unified Content Manager."
   },
   "category": {
     "ar": "التطبيقات الإسلامية",
@@ -334,8 +334,8 @@
     {
       "title": { "ar": "اختر ملف APK الخاص بالهاتف", "en": "Choose Your Phone APK" },
       "description": {
-        "ar": "حمّل نسخة الهاتف arm64-v8a (56.79 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (108.45 MB) للأجهزة الأقدم.",
-        "en": "Download arm64-v8a (56.79 MB) for modern Android phones, or Universal (108.45 MB) for older architectures."
+        "ar": "حمّل نسخة الهاتف arm64-v8a (57.30 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (109.99 MB) للأجهزة الأقدم.",
+        "en": "Download arm64-v8a (57.30 MB) for modern Android phones, or Universal (109.99 MB) for older architectures."
       }
     },
     {
@@ -360,8 +360,8 @@
         "en": "Is this download for Android phones or Windows PC?"
       },
       "answer": {
-        "ar": "هذا الإصدار (v1.6.0) خاص بنسخة الهاتف (أندرويد — Android 7.0+) فقط. نسخة الكمبيوتر (Windows 10/11) مؤجلة حالياً لحين تثبيت Visual Studio 2022 C++ Build Tools.",
-        "en": "This v1.6.0 release is strictly for Android phones (Android 7.0+). The Windows 10/11 desktop build is pending Visual Studio 2022 C++ Build Tools."
+        "ar": "هذا الإصدار (v2.1.0) خاص بنسخة الهاتف (أندرويد — Android 7.0+) فقط. نسخة الكمبيوتر (Windows 10/11) مؤجلة حالياً لحين تثبيت Visual Studio 2022 C++ Build Tools.",
+        "en": "This v2.1.0 release is strictly for Android phones (Android 7.0+). The Windows 10/11 desktop build is pending Visual Studio 2022 C++ Build Tools."
       }
     },
     {
@@ -388,11 +388,11 @@
   "supportLinks": [
     {
       "label": { "ar": "صفحة إصدار الهاتف على GitHub", "en": "GitHub Mobile Release Page" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v2.0.0"
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v2.1.0"
     },
     {
       "label": { "ar": "ملف التحقق SHA256SUMS.txt", "en": "SHA256SUMS.txt" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v2.0.0/SHA256SUMS.txt"
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v2.1.0/SHA256SUMS.txt"
     }
   ],
   "releasesFile": "./products/islamic-life/releases.json",
