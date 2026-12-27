@@ -4,7 +4,6 @@ import {
   onLangChange,
   getTheme,
   onThemeChange,
-  optImg,
   detectUserPlatform,
   isMobileViewport,
   platformIcon,
@@ -15,11 +14,10 @@ import {
   renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=11";
+} from "../../shared/shell.js?v=6";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
-  onEcosystemUpdate,
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
@@ -27,7 +25,7 @@ import {
   getMobilePromoForContext,
   getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js?v=11";
+} from "../../shared/data-loader.js?v=6";
 
 const PRODUCT_ID = "magic-download-manager";
 
@@ -35,8 +33,8 @@ async function boot() {
   const root = document.getElementById("mdm-root");
   let bundle, eco;
   try {
-    [, bundle, eco] = await Promise.all([
-      initShell({ activeProductId: PRODUCT_ID }),
+    await initShell({ activeProductId: PRODUCT_ID });
+    [bundle, eco] = await Promise.all([
       loadProductBundle(PRODUCT_ID),
       loadActiveEcosystemBundles(),
     ]);
@@ -46,7 +44,7 @@ async function boot() {
     return;
   }
 
-  let { product, releases } = bundle;
+  const { product, releases } = bundle;
   const userPlatform = detectUserPlatform();
   let previewDevice = isMobileViewport() ? "mobile" : "desktop";
   let galleryMode = "match";
@@ -89,7 +87,7 @@ async function boot() {
           <div class="mdm-hero-grid">
             <div>
               <div class="mdm-brand-row">
-                <img class="mdm-logo" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${escapeHtml(product.name)} Logo" width="68" height="68" loading="eager" decoding="async" />
+                <img class="mdm-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
                 <div>
                   <span class="mdm-kicker">${escapeHtml(t(product.category, lang))}</span>
                   <div style="display:flex;align-items:center;flex-wrap:wrap;gap:10px;">
@@ -175,12 +173,14 @@ async function boot() {
                 <div class="mdm-editions-grid">
                   ${items.map(({ edition, release }) => {
                     const icon = platformIcon(edition.platform);
-                    const btnPrefix = edition.platform === "android"
-                      ? (isAr ? "تحميل للموبايل" : "Download for Android")
-                      : (isAr ? "تحميل للكمبيوتر" : "Download for Windows");
+                    const btnPrefix = edition.id === "android-arm64"
+                      ? (isAr ? "تحميل للهواتف الحديثة" : "Download (Modern Phones)")
+                      : edition.id === "android-universal"
+                        ? (isAr ? "تحميل لجميع الهواتف" : "Download (All Phones)")
+                        : (isAr ? "تحميل للكمبيوتر" : "Download for Windows");
                     const edHighlights = edition.highlights ? (edition.highlights[lang] || edition.highlights.en || []) : [];
                     return `
-                      <article class="mdm-ed-card ${edition.recommended || isMatch ? "is-rec" : ""}">
+                      <article class="mdm-ed-card ${edition.recommended ? "is-rec" : ""}">
                         <div class="mdm-ed-head">
                           ${edition.badge ? `<span class="mdm-badge ${edition.recommended ? "" : "is-alt"}">${escapeHtml(t(edition.badge, lang))}</span>` : `<span></span>`}
                           <span class="mdm-ver">${release ? `v${escapeHtml(release.version)}` : "—"}</span>
@@ -233,7 +233,7 @@ async function boot() {
                 <button type="button" class="mdm-shot-btn" data-shot-idx="${idx}">
                   ${isPortraitPhone ? `
                     <div class="mdm-mobile-frame">
-                      <img src="${escapeHtml(optImg(s.src, "shot"))}" alt="${escapeHtml(s.alt)}" loading="lazy" decoding="async" fetchpriority="low" />
+                      <img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.alt)}" loading="lazy" />
                     </div>
                   ` : renderDeviceFrame({
                     title: `MDM · ${s.group === "mobile" ? "Android" : "Windows"} · ${s.theme === "light" ? "Light" : "Dark"}${s.lang && s.lang !== "any" ? ` · ${s.lang === "en" ? "EN" : "عربي"}` : ""}`,
@@ -241,8 +241,6 @@ async function boot() {
                     src: s.src,
                     alt: s.alt,
                     aspectClass: "mdm-stage-aspect",
-                    loading: "lazy",
-                    fetchPriority: "low",
                   })}
                   <span class="mdm-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
                 </button>
@@ -338,12 +336,6 @@ async function boot() {
   }
 
   render();
-  onEcosystemUpdate(async () => {
-    [bundle, eco] = await Promise.all([loadProductBundle(PRODUCT_ID), loadActiveEcosystemBundles()]);
-    product = bundle.product;
-    releases = bundle.releases;
-    render();
-  });
   onLangChange(render);
   onThemeChange(render);
 }

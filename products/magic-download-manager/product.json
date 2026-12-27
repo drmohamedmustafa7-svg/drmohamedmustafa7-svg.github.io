@@ -293,27 +293,52 @@
       }
     },
     {
-      "id": "android-universal",
+      "id": "android-arm64",
       "platform": "android",
-      "name": { "ar": "نسخة الموبايل (أندرويد)", "en": "Android Mobile Edition" },
+      "name": { "ar": "للموبايل (أندرويد) — للهواتف الحديثة", "en": "Android Phone — Modern Phones" },
       "subtitle": {
-        "ar": "تطبيق سهل وسريع بهاتفك مع تحديث تلقائي مدمج وثيمات مريحة.",
-        "en": "Simple, fast mobile app with built-in auto-update and rich themes."
+        "ar": "أخف وأسرع وحجمها أصغر — مناسبة لأغلب هواتف أندرويد الحديثة مع تحديث تلقائي.",
+        "en": "Lighter, faster, and smaller — ideal for most modern Android phones with auto-update."
       },
       "recommended": true,
       "packageType": "apk",
-      "architecture": "universal",
-      "badge": { "ar": "تحديث تلقائي", "en": "Auto-Update" },
+      "architecture": "arm64-v8a",
+      "badge": { "ar": "الأفضل للموبايل", "en": "Best for Phone" },
       "highlights": {
         "ar": [
-          "تحميل الفيديو والصوت بضغطة واحدة من أشهر المواقع",
-          "تحديث تلقائي داخل التطبيق بمجرد توفر إصدار جديد",
-          "حفظ حالات واتساب، تحويل الفيديو لصوت، ومجلد خاص برمز سري"
+          "حجم أخف وأسرع في التحميل والتثبيت",
+          "تحديث تلقائي مدمج داخل التطبيق",
+          "حفظ الفيديو والصوت وحالات واتساب بضغطة واحدة"
         ],
         "en": [
-          "One-tap video & audio downloads from popular sites",
-          "Built-in auto-update whenever a new version arrives",
-          "WhatsApp Status Saver, Video-to-MP3 & PIN Private Folder"
+          "Smaller size and faster to download",
+          "Built-in automatic app updates",
+          "One-tap videos, MP3 audio & WhatsApp statuses"
+        ]
+      }
+    },
+    {
+      "id": "android-universal",
+      "platform": "android",
+      "name": { "ar": "للموبايل (أندرويد) — نسخة شاملة لجميع الهواتف", "en": "Android Mobile — All Phones (Universal)" },
+      "subtitle": {
+        "ar": "تعمل على جميع هواتف أندرويد والأجهزة الأقدم بنفس المميزات والتحديث التلقائي.",
+        "en": "Works on all Android phones and older devices with the same features and auto-update."
+      },
+      "recommended": false,
+      "packageType": "apk",
+      "architecture": "universal",
+      "badge": { "ar": "لجميع الهواتف", "en": "All Phones" },
+      "highlights": {
+        "ar": [
+          "تعمل على الهواتف الحديثة والقديمة معاً",
+          "تحديث تلقائي مدمج داخل التطبيق",
+          "جميع الـ 11 ثيماً والأدوات اليومية"
+        ],
+        "en": [
+          "Compatible with both new and older phones",
+          "Built-in automatic app updates",
+          "All 11 themes and everyday tools"
         ]
       }
     }
