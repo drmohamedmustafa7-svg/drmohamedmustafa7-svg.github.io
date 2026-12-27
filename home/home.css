@@ -568,7 +568,7 @@ html[dir="rtl"] .store-dock-meta strong {
 }
 
 .store-card-media.is-mobile-promo {
-  aspect-ratio: 1320 / 820;
+  aspect-ratio: 16 / 9;
 }
 
 .store-card-media.is-mobile-promo img {
@@ -858,7 +858,7 @@ html[dir="ltr"] .store-card-phone-peek {
 /* Connected Ecosystem Story */
 .store-flow-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 18px;
 }
 
@@ -975,6 +975,10 @@ html[dir="ltr"] .store-card-phone-peek {
   object-position: top center;
 }
 
+.store-modal-shot.is-mobile-promo img {
+  object-position: center;
+}
+
 .store-modal-desc {
   margin: 0 0 14px;
   font-size: 14.5px;
@@ -1035,7 +1039,7 @@ html[dir="ltr"] .store-card-phone-peek {
     grid-template-columns: minmax(0, 1fr);
   }
   .store-flow-grid {
-    grid-template-columns: minmax(0, 1fr);
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 }
 
@@ -1044,6 +1048,7 @@ html[dir="ltr"] .store-card-phone-peek {
   .store-spotlight { padding: 16px; border-radius: 18px; }
   .store-dock-list { grid-template-columns: minmax(0, 1fr); }
   .store-trust-grid { grid-template-columns: minmax(0, 1fr); }
+  .store-flow-grid { grid-template-columns: minmax(0, 1fr); }
   .store-editions-grid,
   .store-modal-dl-grid { grid-template-columns: minmax(0, 1fr); }
   .store-spot-actions { width: 100%; }

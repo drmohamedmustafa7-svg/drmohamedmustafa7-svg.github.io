@@ -132,7 +132,7 @@
     {
       "id": "islamic-life",
       "name": "موصول",
-      "navLabel": { "ar": "موصول", "en": "موصول" },
+      "navLabel": { "ar": "موصول", "en": "Mawsool" },
       "status": "active",
       "route": "./islamic-life.html",
       "legacyRoutes": [],
@@ -147,7 +147,7 @@
         "name": null,
         "integrationStatus": "local-only",
         "agentsTemplate": "./templates/repos/islamic-life/AGENTS.md",
-        "notes": "موصول (Android mobile v1.6.0+11 — نسخة الهاتف) built from local workspace d:\\islamic_app; Windows desktop build pending Visual Studio 2022 C++ Build Tools (OD-010)."
+        "notes": "موصول (Android mobile v1.6.0+11 — نسخة الهاتف) built from local workspace d:\\islamic_app; Android mobile only (Windows edition planned for a future release)."
       }
     }
   ]

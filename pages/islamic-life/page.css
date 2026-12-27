@@ -7,7 +7,7 @@
   --il-surface: #12211D;
   --il-surface-2: #172B25;
   --il-ink: #F3F6F4;
-  --il-muted: #9FB3AC;
+  --il-muted: #A7BBB4;
   --il-border: rgba(197, 155, 39, 0.24);
   --shell-accent: #169873;
 }
@@ -17,7 +17,7 @@ html[data-theme="light"] {
   --il-surface: #FFFFFF;
   --il-surface-2: #EEF4F1;
   --il-ink: #12211D;
-  --il-muted: #4A5F58;
+  --il-muted: #455C54;
   --il-border: rgba(14, 110, 82, 0.22);
   --shell-accent: #0E6E52;
 }
@@ -25,6 +25,39 @@ html[data-theme="light"] {
 body[data-product-id="islamic-life"] {
   background: var(--il-bg);
   color: var(--il-ink);
+}
+
+/* Loading Skeleton */
+.il-skeleton {
+  padding: 40px 22px;
+}
+
+.il-skel-hero,
+.il-skel-card {
+  border-radius: 22px;
+  background: linear-gradient(90deg, var(--il-surface) 25%, var(--il-surface-2) 50%, var(--il-surface) 75%);
+  background-size: 200% 100%;
+  animation: ilShimmer 1.4s ease-in-out infinite;
+}
+
+.il-skel-hero {
+  height: 360px;
+  margin-bottom: 24px;
+}
+
+.il-skel-row {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.il-skel-card {
+  height: 180px;
+}
+
+@keyframes ilShimmer {
+  0% { background-position: 200% 0; }
+  100% { background-position: -200% 0; }
 }
 
 .il-breadcrumb {
@@ -39,26 +72,29 @@ body[data-product-id="islamic-life"] {
 .il-breadcrumb a {
   color: var(--il-gold-soft);
   text-decoration: none;
+  font-weight: 700;
 }
 
 html[data-theme="light"] .il-breadcrumb a {
   color: var(--il-emerald);
 }
 
+/* Hero Section */
 .il-hero {
   margin: 12px 0 32px;
-  padding: 36px;
+  padding: 34px;
   border-radius: 24px;
   background:
     radial-gradient(circle at 85% 20%, rgba(197, 155, 39, 0.16), transparent 46%),
     radial-gradient(circle at 15% 85%, rgba(14, 110, 82, 0.28), transparent 52%),
     var(--il-surface);
   border: 1px solid var(--il-border);
+  box-shadow: var(--shell-shadow);
 }
 
 .il-hero-grid {
   display: grid;
-  grid-template-columns: 1.35fr 0.85fr;
+  grid-template-columns: minmax(0, 1.02fr) minmax(0, 1.18fr);
   gap: 32px;
   align-items: center;
 }
@@ -71,18 +107,19 @@ html[data-theme="light"] .il-breadcrumb a {
 }
 
 .il-logo {
-  width: 78px;
-  height: 78px;
+  width: 76px;
+  height: 76px;
   border-radius: 20px;
   border: 2px solid var(--il-gold);
   object-fit: cover;
   flex-shrink: 0;
+  box-shadow: 0 12px 24px -10px rgba(0, 0, 0, 0.45);
 }
 
 .il-kicker {
   display: inline-block;
   font-size: 0.82rem;
-  font-weight: 700;
+  font-weight: 800;
   color: var(--il-gold-soft);
   margin-bottom: 4px;
 }
@@ -91,35 +128,67 @@ html[data-theme="light"] .il-kicker {
   color: var(--il-emerald);
 }
 
+.il-title-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
 .il-identity h1 {
   margin: 0;
-  font-size: clamp(1.9rem, 3.2vw, 2.6rem);
+  font-size: clamp(2rem, 3.4vw, 2.75rem);
   font-weight: 900;
-  line-height: 1.15;
+  line-height: 1.12;
+}
+
+.il-hero-ver {
+  font-family: var(--font-mono);
+  font-size: 0.88rem;
+  font-weight: 700;
+  padding: 4px 11px;
+  border-radius: 999px;
+  background: rgba(22, 152, 115, 0.2);
+  border: 1px solid rgba(22, 152, 115, 0.5);
+  color: #6ee7b7;
+}
+
+html[data-theme="light"] .il-hero-ver {
+  background: #e6f6f0;
+  border-color: rgba(14, 110, 82, 0.4);
+  color: #0b5b43;
 }
 
 .il-lead {
   color: var(--il-muted);
-  font-size: 1.03rem;
-  line-height: 1.8;
+  font-size: 1rem;
+  line-height: 1.78;
   margin: 0 0 20px;
 }
 
 .il-badges {
   display: flex;
   flex-wrap: wrap;
-  gap: 10px;
-  margin-bottom: 24px;
+  gap: 9px;
+  margin-bottom: 22px;
 }
 
 .il-badge {
-  padding: 6px 13px;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 5px 12px;
   border-radius: 999px;
-  font-size: 0.83rem;
-  font-weight: 700;
+  font-size: 0.82rem;
+  font-weight: 800;
   background: rgba(14, 110, 82, 0.22);
   border: 1px solid rgba(22, 152, 115, 0.45);
   color: var(--il-ink);
+}
+
+.il-badge.is-mobile {
+  background: rgba(14, 110, 82, 0.3);
+  border-color: rgba(110, 231, 183, 0.45);
 }
 
 .il-badge.is-gold {
@@ -130,7 +199,7 @@ html[data-theme="light"] .il-kicker {
 .il-cta-row {
   display: flex;
   flex-wrap: wrap;
-  gap: 12px;
+  gap: 11px;
 }
 
 .il-btn {
@@ -138,12 +207,13 @@ html[data-theme="light"] .il-kicker {
   align-items: center;
   justify-content: center;
   gap: 8px;
-  padding: 12px 22px;
+  padding: 12px 21px;
   border-radius: 12px;
   font-weight: 800;
-  font-size: 0.96rem;
+  font-size: 0.95rem;
   text-decoration: none;
-  transition: transform 0.16s ease, opacity 0.16s ease;
+  border: 1px solid transparent;
+  transition: transform 0.16s ease, opacity 0.16s ease, border-color 0.16s ease;
 }
 
 .il-btn:hover {
@@ -157,66 +227,109 @@ html[data-theme="light"] .il-kicker {
 }
 
 .il-btn-gold {
-  background: linear-gradient(135deg, #A9821B, var(--il-gold));
+  background: linear-gradient(135deg, #b58c20, var(--il-gold));
   color: #0B1412;
 }
 
 .il-btn-outline {
-  border: 1px solid var(--il-border);
+  border-color: var(--il-border);
   color: var(--il-ink);
   background: var(--il-surface-2);
 }
 
-.il-emblem-card {
-  background: var(--il-surface-2);
-  border: 1.5px solid var(--il-gold);
-  border-radius: 22px;
-  padding: 16px;
-  text-align: center;
-  overflow: hidden;
-}
-
-.il-hero-showcase {
-  width: 100%;
-  border-radius: 14px;
-  display: block;
-  margin-bottom: 12px;
-  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.32);
-}
-
-.il-gallery-grid {
-  display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
-  gap: 18px;
-}
-
-.il-shot-card {
-  background: var(--il-surface);
-  border: 1px solid var(--il-border);
-  border-radius: 18px;
-  overflow: hidden;
-  display: flex;
-  flex-direction: column;
-  transition: transform 0.18s ease, border-color 0.18s ease;
-}
-
-.il-shot-card:hover {
-  transform: translateY(-2px);
+.il-btn-outline:hover {
   border-color: var(--il-gold);
 }
 
-.il-shot-card img {
-  width: 100%;
-  height: auto;
-  display: block;
-  background: #07231A;
+/* Clickable Hero Promo Stage */
+.il-hero-media-col {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
 }
 
-.il-shot-caption {
-  padding: 12px 14px;
+.il-hero-stage {
+  position: relative;
+  display: block;
+  width: 100%;
+  padding: 0;
+  border-radius: 18px;
+  overflow: hidden;
+  border: 1.5px solid var(--il-gold);
+  background: #071913;
+  aspect-ratio: 1320 / 820;
+  box-shadow: 0 24px 48px -18px rgba(0, 0, 0, 0.62);
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.il-hero-stage:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 30px 56px -18px rgba(0, 0, 0, 0.72);
+}
+
+.il-hero-stage img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+.il-zoom-pill {
+  position: absolute;
+  inset-block-end: 12px;
+  inset-inline-end: 12px;
+  font-size: 12px;
+  font-weight: 800;
+  padding: 5px 12px;
+  border-radius: 999px;
+  background: rgba(7, 20, 16, 0.8);
+  color: #f4f7f5;
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  backdrop-filter: blur(8px);
+  pointer-events: none;
+}
+
+.il-zoom-pill.is-sm {
+  font-size: 11px;
+  padding: 4px 10px;
+  opacity: 0;
+  transition: opacity 0.18s ease;
+}
+
+.il-promo-card:hover .il-zoom-pill.is-sm,
+.il-promo-card:focus-visible .il-zoom-pill.is-sm {
+  opacity: 1;
+}
+
+.il-hero-strip {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  font-size: 0.86rem;
+  font-weight: 700;
   color: var(--il-muted);
-  font-size: 0.88rem;
-  line-height: 1.55;
+}
+
+.il-highlights {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--il-border);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 10px;
+}
+
+.il-highlight-pill {
+  background: var(--il-surface-2);
+  border: 1px solid var(--il-border);
+  border-radius: 12px;
+  padding: 10px 13px;
+  font-size: 0.86rem;
+  line-height: 1.6;
+  color: var(--il-ink);
 }
 
 .il-emblem-icon {
@@ -224,30 +337,12 @@ html[data-theme="light"] .il-kicker {
   height: 148px;
   border-radius: 30px;
   border: 2px solid rgba(197, 155, 39, 0.65);
-  margin-bottom: 16px;
+  margin: 0 auto;
 }
 
-.il-emblem-meta {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-  font-size: 0.9rem;
-  color: var(--il-muted);
-}
-
-.il-emblem-ver {
-  font-family: "JetBrains Mono", monospace;
-  font-weight: 700;
-  color: var(--il-gold-soft);
-  font-size: 1rem;
-}
-
-html[data-theme="light"] .il-emblem-ver {
-  color: var(--il-emerald);
-}
-
+/* Sections */
 .il-section {
-  margin: 44px 0;
+  margin: 48px 0;
 }
 
 .il-section-head {
@@ -256,7 +351,7 @@ html[data-theme="light"] .il-emblem-ver {
 
 .il-section-head h2 {
   margin: 0 0 6px;
-  font-size: clamp(1.4rem, 2.4vw, 1.9rem);
+  font-size: clamp(1.45rem, 2.5vw, 2rem);
   font-weight: 900;
 }
 
@@ -267,7 +362,7 @@ html[data-theme="light"] .il-emblem-ver {
 
 .il-benefits-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -294,7 +389,7 @@ html[data-theme="light"] .il-emblem-ver {
 .il-download-card h3,
 .il-step-card h3 {
   margin: 0 0 8px;
-  font-size: 1.08rem;
+  font-size: 1.06rem;
   font-weight: 800;
 }
 
@@ -304,13 +399,189 @@ html[data-theme="light"] .il-emblem-ver {
 .il-step-card p {
   margin: 0;
   color: var(--il-muted);
-  font-size: 0.94rem;
-  line-height: 1.7;
+  font-size: 0.92rem;
+  line-height: 1.68;
 }
 
+/* Gallery Header & Filter Pills */
+.il-gallery-head {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.il-filter-row {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px;
+  border-radius: 999px;
+  background: var(--il-surface);
+  border: 1px solid var(--il-border);
+}
+
+.il-filter-btn {
+  border: none;
+  background: transparent;
+  color: var(--il-muted);
+  font-size: 0.85rem;
+  font-weight: 800;
+  padding: 7px 14px;
+  border-radius: 999px;
+  white-space: nowrap;
+  transition: background-color 0.16s ease, color 0.16s ease;
+}
+
+.il-filter-btn.is-active {
+  background: var(--il-emerald);
+  color: #FFFFFF;
+}
+
+.il-sub-label {
+  font-size: 0.9rem;
+  font-weight: 800;
+  color: var(--il-gold-soft);
+  margin-bottom: 12px;
+}
+
+html[data-theme="light"] .il-sub-label {
+  color: var(--il-emerald);
+}
+
+/* Widescreen Promo Banner Grid */
+.il-promo-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.il-promo-card {
+  margin: 0;
+  background: var(--il-surface);
+  border: 1px solid var(--il-border);
+  border-radius: 18px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.il-promo-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--il-gold);
+  box-shadow: var(--shell-shadow);
+}
+
+.il-promo-img-wrap {
+  position: relative;
+  aspect-ratio: 1320 / 820;
+  background: #071913;
+  overflow: hidden;
+}
+
+.il-promo-img-wrap img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  transition: transform 0.35s ease;
+}
+
+.il-promo-card:hover .il-promo-img-wrap img {
+  transform: scale(1.02);
+}
+
+/* Realistic Smartphone-Framed Gallery Grid */
+.il-phones-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(215px, 1fr));
+  gap: 18px;
+}
+
+.il-phone-card {
+  margin: 0;
+  background: var(--il-surface);
+  border: 1px solid var(--il-border);
+  border-radius: 18px;
+  overflow: hidden;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.il-phone-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--il-gold);
+  box-shadow: var(--shell-shadow);
+}
+
+.il-phone-stage {
+  padding: 20px 16px;
+  background:
+    radial-gradient(circle at 50% 35%, rgba(22, 152, 115, 0.2), transparent 72%),
+    var(--il-surface-2);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 1px solid var(--il-border);
+}
+
+.il-phone-frame {
+  position: relative;
+  width: 100%;
+  max-width: 196px;
+  aspect-ratio: 540 / 940;
+  padding: 5px;
+  border-radius: 24px;
+  background: linear-gradient(145deg, #525f5a, #19221e 45%, #0c1210 78%, #343f3a);
+  box-shadow: 0 20px 36px -14px rgba(0, 0, 0, 0.58), inset 0 1px 1px rgba(255, 255, 255, 0.25);
+  overflow: hidden;
+  transition: transform 0.25s ease;
+}
+
+.il-phone-card:hover .il-phone-frame {
+  transform: scale(1.03);
+}
+
+.il-phone-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top center;
+  border-radius: 19px;
+  display: block;
+}
+
+.il-phone-cam {
+  position: absolute;
+  top: 9px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #020806;
+  z-index: 2;
+}
+
+.il-shot-caption {
+  padding: 13px 15px;
+  color: var(--il-muted);
+  font-size: 0.87rem;
+  line-height: 1.58;
+  flex: 1 1 auto;
+}
+
+/* Downloads */
 .il-downloads-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 20px;
 }
 
@@ -325,6 +596,7 @@ html[data-theme="light"] .il-emblem-ver {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
   gap: 10px;
   margin-bottom: 10px;
 }
@@ -333,10 +605,95 @@ html[data-theme="light"] .il-emblem-ver {
   display: flex;
   flex-wrap: wrap;
   gap: 12px;
-  font-family: "JetBrains Mono", monospace;
+  font-family: var(--font-mono);
   font-size: 0.85rem;
   color: var(--il-muted);
   margin: 12px 0 16px;
+}
+
+/* Dynamic What's New & Collapsible Archive */
+.il-whats-new {
+  margin-top: 20px;
+  padding: 18px 20px;
+  border-radius: 16px;
+  background: var(--il-surface);
+  border: 1px solid var(--il-border);
+}
+
+.il-whats-new-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 10px;
+}
+
+.il-whats-date {
+  font-size: 0.84rem;
+  color: var(--il-muted);
+}
+
+.il-whats-new p {
+  margin: 0;
+  color: var(--il-ink);
+  font-size: 0.93rem;
+  line-height: 1.75;
+}
+
+.il-archive-details {
+  margin-top: 16px;
+  background: var(--il-surface);
+  border: 1px solid var(--il-border);
+  border-radius: 14px;
+  overflow: hidden;
+}
+
+.il-archive-details summary {
+  cursor: pointer;
+  padding: 14px 18px;
+  font-weight: 800;
+  font-size: 0.94rem;
+  list-style: none;
+}
+
+.il-archive-wrap {
+  overflow-x: auto;
+  border-top: 1px solid var(--il-border);
+}
+
+.il-archive-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.88rem;
+}
+
+.il-archive-table th,
+.il-archive-table td {
+  padding: 11px 16px;
+  text-align: start;
+  border-bottom: 1px solid var(--il-border);
+  white-space: nowrap;
+}
+
+.il-archive-table th {
+  background: var(--il-surface-2);
+  color: var(--il-muted);
+  font-weight: 800;
+}
+
+.il-archive-table tr:last-child td {
+  border-bottom: none;
+}
+
+.il-archive-table a {
+  color: var(--il-gold-soft);
+  font-weight: 800;
+  text-decoration: none;
+}
+
+html[data-theme="light"] .il-archive-table a {
+  color: var(--il-emerald);
 }
 
 .il-notice-box {
@@ -352,14 +709,14 @@ html[data-theme="light"] .il-emblem-ver {
 
 .il-features-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 18px;
 }
 
 .il-feature-tag {
   display: inline-block;
   font-size: 0.76rem;
-  font-weight: 700;
+  font-weight: 800;
   padding: 3px 10px;
   border-radius: 999px;
   background: rgba(197, 155, 39, 0.16);
@@ -373,7 +730,7 @@ html[data-theme="light"] .il-feature-tag {
 
 .il-steps-grid {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 16px;
 }
 
@@ -409,15 +766,52 @@ html[data-theme="light"] .il-feature-tag {
   line-height: 1.75;
 }
 
-@media (max-width: 860px) {
-  .il-hero {
-    padding: 24px 18px;
-  }
+/* Balanced Related Apps Grid */
+.il-related-wrap .shell-related-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 1020px) {
   .il-hero-grid {
     grid-template-columns: 1fr;
   }
-  .il-emblem-icon {
-    width: 112px;
-    height: 112px;
+  .il-benefits-grid,
+  .il-features-grid,
+  .il-steps-grid,
+  .il-related-wrap .shell-related-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 720px) {
+  .il-hero {
+    padding: 22px 16px;
+  }
+  .il-promo-grid,
+  .il-downloads-grid,
+  .il-benefits-grid,
+  .il-features-grid,
+  .il-steps-grid,
+  .il-skel-row,
+  .il-related-wrap .shell-related-grid {
+    grid-template-columns: 1fr;
+  }
+  .il-phones-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+  .il-phone-stage {
+    padding: 12px 10px;
+  }
+  .il-cta-row .il-btn {
+    width: 100%;
+  }
+}
+
+@media (max-width: 440px) {
+  .il-phones-grid {
+    grid-template-columns: 1fr;
   }
 }

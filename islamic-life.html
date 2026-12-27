@@ -3,21 +3,30 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>موصول — نسخة الهاتف (أندرويد) | د. محمد مصطفى (DMM)</title>
-  <meta name="description" content="تطبيق موصول — نسخة الهاتف (أندرويد v1.6.0): أيقونة القبة والنبض الجديدة، 25 ويدجت منزلي و10 لوحات ألوان تنفيذية تلقائية التباين، 10 خطوط عربية، بوصلة قبلة برمز الكعبة المشرّفة، الوقت المنقضي بعد الأذان، جدول مواقيت صلاة سنوي PDF من اليمين لليسار، ونظام المفضلة الموحّد." />
-  <link rel="icon" type="image/png" href="./assets/islamic-life-logo.png" />
+  <title>موصول — مواقيت الصلاة، القبلة، 4 مصاحف بالتجويد | د. محمد مصطفى (DMM)</title>
+  <meta name="description" content="تطبيق موصول لهواتف أندرويد: مواقيت صلاة دقيقة وأذان، 4 مصاحف بالتجويد، بوصلة قبلة برمز الكعبة المشرّفة، 25 ويدجت منزلي و10 لوحات ألوان تنفيذية، يعمل بدون إنترنت وبدون إعلانات." />
+  <link rel="icon" type="image/png" href="./assets/mawsool-icon-v2.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
   <script>(function(){var t=localStorage.getItem('dmm_theme');document.documentElement.dataset.theme=(t==='light'?'light':'dark');var l=localStorage.getItem('dmm_lang');document.documentElement.lang=(l==='en'?'en':'ar');document.documentElement.dir=(l==='en'?'ltr':'rtl');})();</script>
-  <link rel="stylesheet" href="./shared/tokens.css" />
-  <link rel="stylesheet" href="./pages/islamic-life/page.css" />
+  <link rel="stylesheet" href="./shared/tokens.css?v=3" />
+  <link rel="stylesheet" href="./pages/islamic-life/page.css?v=3" />
 </head>
 <body data-product-id="islamic-life">
   <header id="ecosystem-header"></header>
-  <main id="islamic-life-root"></main>
+  <main id="islamic-life-root">
+    <div class="container il-skeleton" aria-busy="true" aria-label="Loading Mawsool">
+      <div class="il-skel-hero"></div>
+      <div class="il-skel-row">
+        <div class="il-skel-card"></div>
+        <div class="il-skel-card"></div>
+        <div class="il-skel-card"></div>
+      </div>
+    </div>
+  </main>
   <footer id="ecosystem-footer"></footer>
   <div id="toast" class="shell-toast" role="status" aria-live="polite"></div>
-  <script type="module" src="./pages/islamic-life/page.js"></script>
+  <script type="module" src="./pages/islamic-life/page.js?v=3"></script>
 </body>
 </html>

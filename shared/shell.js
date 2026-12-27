@@ -2,7 +2,7 @@
  * Shared Ecosystem Shell: unified Light/Dark theme state, dynamic nav from registry,
  * bilingual AR/EN (RTL/LTR) switcher, clipboard copy, toast, and lightbox.
  */
-import { loadRegistry, t, escapeHtml } from "./data-loader.js";
+import { loadRegistry, t, escapeHtml, productDisplayName } from "./data-loader.js?v=3";
 
 const LANG_KEY = "dmm_lang";
 const THEME_KEY = "dmm_theme";
@@ -340,14 +340,17 @@ export function renderRelatedProductsHtml(bundles, excludeProductId, lang) {
     <div class="shell-related-grid">
       ${others
         .map(
-          ({ product }) => `
+          ({ entry, product }) => {
+            const name = productDisplayName(product, lang, entry);
+            return `
         <a class="shell-related-card" href="${escapeHtml(product.route)}">
-          <img src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} logo" />
+          <img src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(name)} logo" />
           <div>
-            <strong>${escapeHtml(product.name)}</strong>
+            <strong>${escapeHtml(name)}</strong>
             <span>${escapeHtml(t(product.shortDescription, lang))}</span>
           </div>
-        </a>`
+        </a>`;
+          }
         )
         .join("")}
     </div>

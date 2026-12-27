@@ -60,6 +60,13 @@ export function t(value, lang = "ar") {
   return value[lang] || value.en || value.ar || "";
 }
 
+export function productDisplayName(product, lang = "ar", entry = null) {
+  if (lang === "en" && entry?.navLabel?.en && /[^\x00-\x7F]/.test(product?.name || "")) {
+    return entry.navLabel.en;
+  }
+  return product?.name || t(entry?.navLabel, lang) || "";
+}
+
 export function escapeHtml(str) {
   return String(str ?? "")
     .replaceAll("&", "&amp;")

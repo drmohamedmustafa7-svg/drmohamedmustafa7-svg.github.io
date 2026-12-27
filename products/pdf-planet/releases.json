@@ -88,6 +88,7 @@
                                            "ar":  "إصدار PDF Planet v1.2.3 (ويندوز + أندرويد): محرك تحويل مستقل 100% بدون أي برامج خارجية (يدعم Form XObjects واستخراج الصور المدمجة، وضعَي Word: Flow وExact بخلفية منزوعة النص ومربعات نص قابلة للتعديل، PowerPoint قابل للتعديل فعلياً بجداول \u003ca:tbl\u003e ومربعات نص \u003cp:sp\u003e، OCR تلقائي للصفحات الممسوحة، وكاشف جداول بدون حدود مع أرقام حقيقية في Excel)، واجهة شريط Nitro PDF Pro الجديدة + تسجيل قارئ PDF افتراضي على ويندوز، الأيقونة الجديدة (Dark Garnet + بطاقة صور نيلية)، وإصلاح أزرار الماسح والقوائم السفلية في نسخة الأندرويد.",
                                            "en":  "PDF Planet v1.2.3 (Windows + Android): 100% standalone conversion engine with zero external apps (recursive Form XObject \u0026 embedded image DOM, Word Flow \u0026 Exact modes with text-removed background + editable text boxes, TRUE editable PPTX with native \u003ca:tbl\u003e tables \u0026 \u003cp:sp\u003e text boxes, automatic Tesseract TSV OCR on scanned PDFs, borderless stream tables, numeric Excel cells), Nitro PDF Pro-style 7-tab ribbon UI + Windows Default PDF App registration, new Dark Garnet + Electric Indigo Image Card icon, and Android scanner/bottom-sheet button visibility fixes."
                                        },
+                         "channel":  "stable",
                          "status":  "archived",
                          "isLatestForEdition":  false
                      },
@@ -108,6 +109,7 @@
                                            "ar":  "إصدار PDF Planet v1.2.3 (ويندوز + أندرويد): محرك تحويل مستقل 100% بدون أي برامج خارجية (يدعم Form XObjects واستخراج الصور المدمجة، وضعَي Word: Flow وExact بخلفية منزوعة النص ومربعات نص قابلة للتعديل، PowerPoint قابل للتعديل فعلياً بجداول \u003ca:tbl\u003e ومربعات نص \u003cp:sp\u003e، OCR تلقائي للصفحات الممسوحة، وكاشف جداول بدون حدود مع أرقام حقيقية في Excel)، واجهة شريط Nitro PDF Pro الجديدة + تسجيل قارئ PDF افتراضي على ويندوز، الأيقونة الجديدة (Dark Garnet + بطاقة صور نيلية)، وإصلاح أزرار الماسح والقوائم السفلية في نسخة الأندرويد.",
                                            "en":  "PDF Planet v1.2.3 (Windows + Android): 100% standalone conversion engine with zero external apps (recursive Form XObject \u0026 embedded image DOM, Word Flow \u0026 Exact modes with text-removed background + editable text boxes, TRUE editable PPTX with native \u003ca:tbl\u003e tables \u0026 \u003cp:sp\u003e text boxes, automatic Tesseract TSV OCR on scanned PDFs, borderless stream tables, numeric Excel cells), Nitro PDF Pro-style 7-tab ribbon UI + Windows Default PDF App registration, new Dark Garnet + Electric Indigo Image Card icon, and Android scanner/bottom-sheet button visibility fixes."
                                        },
+                         "channel":  "stable",
                          "status":  "archived",
                          "isLatestForEdition":  false
                      },
@@ -128,6 +130,7 @@
                                            "ar":  "إصدار PDF Planet v1.2.3 (ويندوز + أندرويد): محرك تحويل مستقل 100% بدون أي برامج خارجية (يدعم Form XObjects واستخراج الصور المدمجة، وضعَي Word: Flow وExact بخلفية منزوعة النص ومربعات نص قابلة للتعديل، PowerPoint قابل للتعديل فعلياً بجداول \u003ca:tbl\u003e ومربعات نص \u003cp:sp\u003e، OCR تلقائي للصفحات الممسوحة، وكاشف جداول بدون حدود مع أرقام حقيقية في Excel)، واجهة شريط Nitro PDF Pro الجديدة + تسجيل قارئ PDF افتراضي على ويندوز، الأيقونة الجديدة (Dark Garnet + بطاقة صور نيلية)، وإصلاح أزرار الماسح والقوائم السفلية في نسخة الأندرويد.",
                                            "en":  "PDF Planet v1.2.3 (Windows + Android): 100% standalone conversion engine with zero external apps (recursive Form XObject \u0026 embedded image DOM, Word Flow \u0026 Exact modes with text-removed background + editable text boxes, TRUE editable PPTX with native \u003ca:tbl\u003e tables \u0026 \u003cp:sp\u003e text boxes, automatic Tesseract TSV OCR on scanned PDFs, borderless stream tables, numeric Excel cells), Nitro PDF Pro-style 7-tab ribbon UI + Windows Default PDF App registration, new Dark Garnet + Electric Indigo Image Card icon, and Android scanner/bottom-sheet button visibility fixes."
                                        },
+                         "channel":  "stable",
                          "status":  "archived",
                          "isLatestForEdition":  false
                      },
