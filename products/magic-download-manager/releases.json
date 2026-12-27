@@ -1,22 +1,44 @@
 {
   "schemaVersion": "1.0.0",
   "productId": "magic-download-manager",
-  "updatedAt": "2026-12-18",
+  "updatedAt": "2026-12-27",
   "latestByEdition": {
     "windows-full-setup": "mdm-10.2.0-windows-full-setup",
     "windows-lite-setup": "mdm-10.2.0-windows-lite-setup",
-    "windows-portable": "mdm-10.2.0-windows-portable"
+    "windows-portable": "mdm-10.2.0-windows-portable",
+    "android-universal": "mdm-1.0.0-android-universal"
   },
   "knownIssues": [
     {
       "id": "mdm-missing-checksums",
       "summary": {
-        "ar": "بصمة SHA-256 منشورة رسمياً للنسخة الكاملة فقط؛ حقول sha256 للنسخة الخفيفة (Lite) والمحمولة (Portable) محفوظة بقيمة null بدون اختلاق.",
-        "en": "Official SHA-256 is published only for Full Setup; Lite and Portable checksums remain null until officially published."
+        "ar": "بصمة SHA-256 منشورة رسمياً للنسخة الكاملة للكمبيوتر ونسخة الأندرويد؛ حقول sha256 للنسخة الخفيفة (Lite) والمحمولة (Portable) محفوظة بقيمة null بدون اختلاق.",
+        "en": "Official SHA-256 is published for Windows Full Setup and Android APK; Lite and Portable checksums remain null until officially published."
       }
     }
   ],
   "releases": [
+    {
+      "releaseId": "mdm-1.0.0-android-universal",
+      "productId": "magic-download-manager",
+      "tag": "mdm-v10.2.0",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "1.0.0",
+      "releaseDate": "2026-12-27",
+      "fileName": "MagicDownloadManager-v1.0.0-Android.apk",
+      "fileSizeBytes": 162928713,
+      "fileSizeLabel": "155.4 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/mdm-v10.2.0/MagicDownloadManager-v1.0.0-Android.apk",
+      "sha256": "e016f44693823c44bcddcd6b265df6b57359305e8b58947320c9b5d8d04192ca",
+      "changelog": {
+        "ar": "الإصدار الأول الرسمي من Magic Download Manager للأندرويد (APK شامل): محرك التحميل السريع 6x Turbo مع yt-dlp و FFmpeg، متصفح ذكي متعدد التبويبات بمانع إعلانات، حفظ حالات واتساب، تحويل الفيديو إلى MP3، خزنة SafeBox برقم سري، وجميع ثيمات Magic Download Manager الـ 11 مع لون تمييز مخصص ودعم كامل للعربية والإنجليزية.",
+        "en": "First official release of Magic Download Manager for Android (Universal APK): 6x Turbo + yt-dlp + FFmpeg engine, multi-tab ad-blocking browser with automatic video sniffing, WhatsApp Status Saver, offline Video-to-MP3 converter, PIN SafeBox vault, and all 11 official Magic Download Manager themes with Arabic RTL & English support."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
     {
       "releaseId": "mdm-10.2.0-windows-full-setup",
       "productId": "magic-download-manager",

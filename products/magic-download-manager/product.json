@@ -6,23 +6,23 @@
   "route": "./magic-download-manager.html",
   "legacyRoutes": ["./mdm.html"],
   "tagline": {
-    "ar": "نزّل ملفاتك وفيديوهاتك في وقت أقل — وما تقلقش لو النت فصل",
-    "en": "Finish downloads faster — and never restart if Wi-Fi drops"
+    "ar": "حمّل ملفاتك وفيديوهاتك بأقصى سرعة — على الكمبيوتر والموبايل",
+    "en": "Download files & videos faster — on both Windows PC and Android"
   },
   "shortDescription": {
-    "ar": "وفّر وقت انتظار الملفات الكبيرة، كمّل من مكان ما وقفت تلقائياً، واحفظ فيديوهات المواقع بضغطة واحدة على كمبيوترك.",
-    "en": "Cut waiting time on large files, resume automatically after drops, and save web videos in one click on Windows."
+    "ar": "تحميل سريع متعدد الخيوط، استكمال تلقائي، متصفح ذكي مانع للإعلانات، حفظ حالات واتساب وتحويل MP3 — بجميع ثيمات Magic Download Manager.",
+    "en": "High-speed multi-thread downloads, auto-resume, ad-block browser, WhatsApp Status Saver & MP3 converter — with all Magic Download Manager themes."
   },
   "longDescription": {
-    "ar": "انتظار طويل وملفات بتفصل في النص وتضطر تعيدها من الأول؟ Magic Download Manager يخلّص تحميلاتك بأقصى سرعة خطك، يكملها تلقائياً لو النت قطع، ويحفظ فيديوهاتك وينظم كل حاجة في مجلداتها بهدوء تام.",
-    "en": "Tired of waiting forever or restarting big downloads after a brief Wi-Fi drop? Magic Download Manager uses your full internet speed, resumes automatically, saves web videos, and sorts everything into neat folders quietly."
+    "ar": "برنامج تحميل سريع وسهل متاح الآن للكمبيوتر (ويندوز) والموبايل (أندرويد). يستفيد من كامل سرعة الإنترنت عندك بدون ما يبطئ جهازك. يحفظ الفيديوهات والبرامج والملفات الكبيرة، يكمل التحميل تلقائياً لو النت قطع، ويقدّم لك على الموبايل متصفحاً ذكياً، محرك 6x Turbo مع yt-dlp و FFmpeg، وحفظ حالات واتساب بجميع ثيمات Magic Download Manager الـ 11.",
+    "en": "A fast, effortless downloader now available for both Windows PC and Android mobile. Save videos, apps, and large files at full speed without slowing your device. On Android, get a multi-tab sniffing browser, 6x Turbo + yt-dlp + FFmpeg engine, WhatsApp Status Saver, Video-to-MP3 converter, and all 11 official Magic Download Manager themes."
   },
   "category": {
     "ar": "تسريع وتنظيم التحميلات",
     "en": "Fast Downloads & Organization"
   },
   "badges": [
-    { "ar": "للكمبيوتر (ويندوز فقط)", "en": "Windows PC Only" },
+    { "ar": "ويندوز + أندرويد", "en": "Windows + Android" },
     { "ar": "تحديث تلقائي", "en": "Auto-Update" }
   ],
   "assets": {
@@ -43,6 +43,26 @@
         "en": "./assets/screens/mdm-light-en.png"
       }
     },
+    "mobileHeroMatrix": {
+      "dark": {
+        "ar": "./assets/screens/mdm-mobile-promo-dark-ar.png",
+        "en": "./assets/screens/mdm-mobile-promo-dark-en.png"
+      },
+      "light": {
+        "ar": "./assets/screens/mdm-mobile-promo-light-ar.png",
+        "en": "./assets/screens/mdm-mobile-promo-light-en.png"
+      }
+    },
+    "mobileScreenMatrix": {
+      "dark": {
+        "ar": "./assets/screens/mdm-mobile-screen-dark-ar.png",
+        "en": "./assets/screens/mdm-mobile-screen-dark-en.png"
+      },
+      "light": {
+        "ar": "./assets/screens/mdm-mobile-screen-light-ar.png",
+        "en": "./assets/screens/mdm-mobile-screen-light-en.png"
+      }
+    },
     "screenshots": [
       {
         "src": "./assets/screens/mdm-dark-ar.png",
@@ -52,8 +72,8 @@
         "lang": "ar",
         "alt": "Magic Download Manager — Arabic Dark Mode",
         "caption": {
-          "ar": "الواجهة العربية (الوضع الداكن): تصميم مريح وأيقونات واضحة لتنظيم كل تحميلاتك",
-          "en": "Arabic main UI (Dark Mode): eye-friendly layout with clear icons to manage every file"
+          "ar": "الكمبيوتر (الوضع الداكن بالعربية): تصميم مريح وأيقونات واضحة لتنظيم كل تحميلاتك",
+          "en": "Windows PC (Arabic Dark Mode): eye-friendly layout with clear icons to manage every file"
         }
       },
       {
@@ -64,8 +84,8 @@
         "lang": "ar",
         "alt": "Magic Download Manager — Arabic Light Mode",
         "caption": {
-          "ar": "الواجهة العربية (الوضع الفاتح): وضوح كامل مع ترتيب تلقائي للملفات في تصنيفات",
-          "en": "Arabic main UI (Light Mode): crisp overview with automatic file categories"
+          "ar": "الكمبيوتر (الوضع الفاتح بالعربية): وضوح كامل مع ترتيب تلقائي للملفات في تصنيفات",
+          "en": "Windows PC (Arabic Light Mode): crisp overview with automatic file categories"
         }
       },
       {
@@ -76,8 +96,8 @@
         "lang": "en",
         "alt": "Magic Download Manager — English Dark Mode",
         "caption": {
-          "ar": "الواجهة الإنجليزية (الوضع الداكن): تابع تقدم كل ملف وحالته بسهولة تامة",
-          "en": "English main UI (Dark Mode): track every download's status and folder at a glance"
+          "ar": "الكمبيوتر (الوضع الداكن بالإنجليزية): تابع تقدم كل ملف وحالته بسهولة تامة",
+          "en": "Windows PC (English Dark Mode): track every download's status and folder at a glance"
         }
       },
       {
@@ -88,8 +108,8 @@
         "lang": "en",
         "alt": "Magic Download Manager — English Light Mode",
         "caption": {
-          "ar": "الواجهة الإنجليزية (الوضع الفاتح): هادئة وخفيفة جداً على الجهاز أثناء الشغل اليومي",
-          "en": "English main UI (Light Mode): clean, bright, and feather-light during everyday work"
+          "ar": "الكمبيوتر (الوضع الفاتح بالإنجليزية): هادئة وخفيفة جداً على الجهاز أثناء الشغل اليومي",
+          "en": "Windows PC (English Light Mode): clean, bright, and feather-light during everyday work"
         }
       },
       {
@@ -100,8 +120,8 @@
         "lang": "en",
         "alt": "Magic Download Manager Progress Window",
         "caption": {
-          "ar": "نافذة متابعة التحميل: اعرف السرعة الفعلية والوقت المتبقي لحظة بلحظة",
-          "en": "Download progress window: see real-time speed and remaining time clearly"
+          "ar": "الكمبيوتر — نافذة متابعة التحميل: اعرف السرعة الفعلية والوقت المتبقي لحظة بلحظة",
+          "en": "Windows PC progress window: see real-time speed and remaining time clearly"
         }
       },
       {
@@ -112,8 +132,80 @@
         "lang": "any",
         "alt": "Magic Download Manager Overview",
         "caption": {
-          "ar": "مظهر متجدد بألوان فاتحة وداكنة متعددة تناسب ذوقك وراحتك",
-          "en": "Multiple light and dark looks to match your personal comfort and style"
+          "ar": "الكمبيوتر — مظهر متجدد بألوان فاتحة وداكنة متعددة تناسب ذوقك وراحتك",
+          "en": "Windows PC — multiple light and dark looks to match your personal comfort and style"
+        }
+      },
+      {
+        "src": "./assets/screens/mdm-mobile-screen-dark-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "Magic Download Manager Android — Arabic Dark Browse",
+        "caption": {
+          "ar": "الموبايل (داكن عربي): متصفح ذكي، روابط سريعة للمواقع، وبطاقة محرك 6x Turbo",
+          "en": "Android (Arabic Dark): smart browser, quick site shortcuts, and 6x Turbo hero card"
+        }
+      },
+      {
+        "src": "./assets/screens/mdm-mobile-screen-light-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "ar",
+        "alt": "Magic Download Manager Android — Arabic Light Teal",
+        "caption": {
+          "ar": "الموبايل (فاتح عربي — ثيم فيروزي): نفس هوية وألوان نسخة الكمبيوتر الرسمية",
+          "en": "Android (Arabic Light Teal): exact visual identity matched to desktop v10.2"
+        }
+      },
+      {
+        "src": "./assets/screens/mdm-mobile-screen-dark-en.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "en",
+        "alt": "Magic Download Manager Android — English Dark Browse",
+        "caption": {
+          "ar": "الموبايل (داكن إنجليزي): رصد تلقائي للروابط المنسوخة وتحميل سريع بضغطة واحدة",
+          "en": "Android (English Dark): instant clipboard link detection and 1-tap downloading"
+        }
+      },
+      {
+        "src": "./assets/screens/mdm-mobile-screen-light-en.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "en",
+        "alt": "Magic Download Manager Android — English Light Teal",
+        "caption": {
+          "ar": "الموبايل (فاتح إنجليزي — ثيم فيروزي): تصميم مريح وسريع لجميع الهواتف",
+          "en": "Android (English Light Teal): clean Fluent Teal layout tuned for mobile phones"
+        }
+      },
+      {
+        "src": "./assets/screens/mdm-mobile-downloads-dark-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "ar",
+        "alt": "Magic Download Manager Android — Downloads Queue",
+        "caption": {
+          "ar": "الموبايل — التحميلات والملفات: سرعة لحظية، وقت متبقي، وتصنيف فيديو وصوت وخزنة آمنة",
+          "en": "Android Downloads: live speed, ETA bars, Video/Audio filters, and PIN SafeBox"
+        }
+      },
+      {
+        "src": "./assets/screens/mdm-mobile-themes-light-ar.png",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "light",
+        "lang": "ar",
+        "alt": "Magic Download Manager Android — 11 Themes Gallery",
+        "caption": {
+          "ar": "الموبايل — معرض الثيمات: جميع ثيمات Magic Download Manager الـ 11 مع لون تمييز مخصص",
+          "en": "Android Themes Gallery: all 11 official Magic Download Manager themes + custom accents"
         }
       }
     ]
@@ -137,9 +229,15 @@
   "platforms": [
     {
       "id": "windows",
-      "label": { "ar": "🖥️ للكمبيوتر (ويندوز فقط)", "en": "🖥️ Windows PC Only" },
-      "shortLabel": { "ar": "كمبيوتر ويندوز فقط", "en": "Windows PC Only" },
-      "requirements": { "ar": "يعمل على أجهزة الكمبيوتر واللابتوب (ويندوز 10 أو 11) — لا توجد نسخة للموبايل حالياً", "en": "For Windows 10 / 11 PCs & laptops — no mobile version currently" }
+      "label": { "ar": "🖥️ للكمبيوتر (ويندوز)", "en": "🖥️ Windows PC" },
+      "shortLabel": { "ar": "كمبيوتر ويندوز", "en": "Windows PC" },
+      "requirements": { "ar": "يعمل على أجهزة الكمبيوتر واللابتوب (ويندوز 10 أو 11 — 64 بت)", "en": "For Windows 10 / 11 PCs & laptops (64-bit)" }
+    },
+    {
+      "id": "android",
+      "label": { "ar": "📱 للموبايل (أندرويد)", "en": "📱 Android Mobile" },
+      "shortLabel": { "ar": "موبايل أندرويد", "en": "Android Mobile" },
+      "requirements": { "ar": "أندرويد 8.0 فأحدث — APK شامل (ARM64 / ARMv7 / x86_64)", "en": "Android 8.0+ — Universal APK (ARM64 / ARMv7 / x86_64)" }
     }
   ],
   "editions": [
@@ -193,18 +291,43 @@
         "ar": ["لا يحتاج خطوات تثبيت", "سهل تنقّله على فلاشة USB", "كل أدواتك جاهزة داخل مجلد واحد"],
         "en": ["Zero installation steps", "Easy to carry on a USB drive", "All tools ready in one folder"]
       }
+    },
+    {
+      "id": "android-universal",
+      "platform": "android",
+      "name": { "ar": "للموبايل (أندرويد) — النسخة الشاملة", "en": "Android Mobile — Universal APK" },
+      "subtitle": {
+        "ar": "نفس تجربة Magic Download Manager على هاتفك مع محرك 6x Turbo و yt-dlp و FFmpeg مدمجين.",
+        "en": "Full Magic Download Manager mobile experience with embedded 6x Turbo, yt-dlp & FFmpeg."
+      },
+      "recommended": true,
+      "packageType": "apk",
+      "architecture": "arm64-v8a / armeabi-v7a / x86_64",
+      "badge": { "ar": "جديد للموبايل", "en": "New for Mobile" },
+      "highlights": {
+        "ar": [
+          "جميع ثيمات Magic Download Manager الـ 11 + لون تمييز مخصص",
+          "متصفح متعدد التبويبات مع مانع إعلانات والتقاط تلقائي للفيديو",
+          "حفظ حالات واتساب، تحويل الفيديو إلى MP3، وخزنة برقم سري"
+        ],
+        "en": [
+          "All 11 official Magic Download Manager themes + custom accent",
+          "Multi-tab ad-blocking browser with automatic video sniffing",
+          "WhatsApp Status Saver, Video-to-MP3 converter & PIN SafeBox"
+        ]
+      }
     }
   ],
   "highlights": [
     { "ar": "خلص تحميل ملفاتك الكبيرة بسرعة عالية وكمّل لو النت فصل", "en": "Finish big downloads faster and resume right after Wi-Fi drops" },
-    { "ar": "احفظ الفيديوهات من مواقعك المفضلة بضغطة واحدة", "en": "Save videos from favorite websites in a single click" },
-    { "ar": "خفيف جداً على جهازك وما يبطئش الشغل أو الألعاب", "en": "So light on your PC you won't even notice it running" }
+    { "ar": "متاح للكمبيوتر والموبايل بجميع ثيمات Magic Download Manager", "en": "Available for Windows PC & Android with all official MDM themes" },
+    { "ar": "خفيف جداً على جهازك وما يبطئش الشغل أو التصفح", "en": "Feather-light on your device without slowing work or browsing" }
   ],
   "features": [
     {
       "id": "speed",
       "icon": "⚡",
-      "title": { "ar": "انتظار أقل بكتير", "en": "Far Less Waiting Around" },
+      "title": { "ar": "انتظار أقل بكتير (6x Turbo)", "en": "Far Less Waiting (6x Turbo)" },
       "description": {
         "ar": "يستغل سرعة خط الإنترنت بالكامل عشان ملفاتك الكبيرة تنزل في وقت أقل وبأعلى استقرار.",
         "en": "Uses your full connection speed so large downloads finish much sooner and more reliably."
@@ -216,89 +339,96 @@
       "title": { "ar": "ما تعيدش التحميل من الأول", "en": "Never Restart From Zero" },
       "description": {
         "ar": "لو الكهرباء قطعت أو النت فصل في نص التحميل، يكمل من مكان ما وقف بمجرد ما ترجع.",
-        "en": "If the power flickers or Wi-Fi drops halfway through, it picks right back up where it left off."
+        "en": "If power flickers or Wi-Fi drops halfway through, it picks right back up where it left off."
       }
     },
     {
       "id": "video",
       "icon": "🎬",
-      "title": { "ar": "احتفظ بفيديوهاتك بدون نت", "en": "Keep Videos for Offline Watching" },
+      "title": { "ar": "فيديوهات و MP3 بدون نت", "en": "Videos & MP3 for Offline Use" },
       "description": {
-        "ar": "حمّل الفيديوهات بالصوت والصورة بأعلى جودة عشان تتفرج عليها لاحقاً في أي وقت من غير إنترنت.",
-        "en": "Save videos with merged audio in crisp quality so you can watch anytime without internet."
+        "ar": "حمّل الفيديوهات بالصوت والصورة بأعلى جودة أو استخرج الصوت MP3 مباشرة عبر FFmpeg.",
+        "en": "Save videos with merged audio in crisp quality or extract MP3 audio directly via FFmpeg."
+      }
+    },
+    {
+      "id": "themes",
+      "icon": "🎨",
+      "title": { "ar": "11 ثيم موحّد للكمبيوتر والموبايل", "en": "11 Unified Desktop & Mobile Themes" },
+      "description": {
+        "ar": "بدّل بين الوضع الفيروزي الرسمي والفاتح والداكن والأزرق المحيطي والبنفسجي و AMOLED بضغطة واحدة.",
+        "en": "Switch between Teal Normal, Light, Dark, Ocean Blue, Midnight Purple, AMOLED Black and more."
       }
     },
     {
       "id": "browsers",
       "icon": "🌐",
-      "title": { "ar": "يلتقط الروابط من متصفحك تلقائياً", "en": "Catches Links Automatically" },
+      "title": { "ar": "متصفح مدمج وربط مع متصفحك", "en": "Built-in & Desktop Browser Capture" },
       "description": {
-        "ar": "يتكامل بسهولة مع Space Browser و Chrome و Edge و Brave و Firefox بدون خطوات معقدة.",
-        "en": "Works seamlessly with Space Browser, Chrome, Edge, Brave, and Firefox right out of the box."
+        "ar": "على الكمبيوتر يتكامل مع Chrome و Edge و Brave و Firefox، وعلى الموبايل متصفح ذكي مانع للإعلانات.",
+        "en": "Integrates with Chrome, Edge, Brave & Firefox on PC, plus an ad-blocking browser on Android."
       }
     },
     {
-      "id": "lightweight",
-      "icon": "🪶",
-      "title": { "ar": "خفيف جداً على الجهاز", "en": "Feather-Light on Your PC" },
+      "id": "tools",
+      "icon": "🛠️",
+      "title": { "ar": "حفظ حالات واتساب وخزنة آمنة", "en": "WhatsApp Status Saver & SafeBox" },
       "description": {
-        "ar": "شغال بهدوء في الخلفية ومش بيسحب من سرعة الكمبيوتر وأنت شغال أو بتلعب.",
-        "en": "Runs quietly in the background without slowing down work, browsing, or games."
-      }
-    },
-    {
-      "id": "scheduler",
-      "icon": "📅",
-      "title": { "ar": "جدول تحميلاتك على وقتك", "en": "Schedule Around Your Day" },
-      "description": {
-        "ar": "سيب الملفات الكبيرة تنزل بالليل، أو حدّد سرعة للتحميل عشان تصفحك يفضل سريع طول اليوم.",
-        "en": "Let huge files finish overnight and cap speed anytime so browsing stays snappy."
+        "ar": "أدوات عملية جاهزة على الموبايل لحفظ الحالات وتحويل الفيديو لصوت وحماية ملفاتك برقم سري.",
+        "en": "Handy mobile tools to save statuses, convert videos to MP3, batch-queue playlists, and lock private files."
       }
     }
   ],
   "guideSteps": [
     {
-      "title": { "ar": "اختار النسخة المناسبة للكمبيوتر", "en": "Pick Your Windows Edition" },
+      "title": { "ar": "اختار نسخة جهازك", "en": "Pick Your Device Edition" },
       "description": {
-        "ar": "معظم المستخدمين يختاروا \"النسخة الكاملة\" لأنها فيها كل المزايا جاهزة — والبرنامج للكمبيوتر ويندوز فقط.",
-        "en": "Most users pick the Full Edition with every feature ready — note this app is for Windows PCs only."
+        "ar": "للابتوب والكمبيوتر اختار نسخة ويندوز الكاملة أو المحمولة، وللموبايل حمّل ملف APK الشامل للأندرويد.",
+        "en": "Choose Full/Portable for Windows PC, or grab the Universal APK for Android 8.0+ phones."
       }
     },
     {
-      "title": { "ar": "اربطه بمتصفحك", "en": "Connect Your Browser" },
+      "title": { "ar": "ثبّت واستمتع بالتصميم الموحّد", "en": "Install & Pick Your Theme" },
       "description": {
-        "ar": "بعد التثبيت فعّل الإضافة ليظهر زرار التحميل فوق الفيديوهات ويلتقط روابط الملفات لوحده.",
-        "en": "Turn on the helper add-on so a handy download button appears on web videos and links."
+        "ar": "افتح التطبيق واختر ثيمك المفضل من بين 11 ثيماً رسمياً متطابقاً بين الكمبيوتر والموبايل.",
+        "en": "Open the app and pick your favorite look from all 11 official desktop & mobile themes."
       }
     },
     {
-      "title": { "ar": "ابدأ التحميل براحتك", "en": "Download Stress-Free" },
+      "title": { "ar": "شارك أو الصق أي رابط", "en": "Share or Paste Any Link" },
       "description": {
-        "ar": "انسخ أي رابط وابدأ التحميل فوراً، وتقدر توقفه وتكمله في أي وقت.",
-        "en": "Copy any link to start right away, and pause or resume whenever you like."
+        "ar": "على الموبايل شارك أي رابط من YouTube أو TikTok أو Instagram أو انسخه ليبدأ التحميل فوراً.",
+        "en": "On Android, share any link from YouTube, TikTok, or Instagram — or copy it for 1-tap saving."
+      }
+    },
+    {
+      "title": { "ar": "تحديثات سريعة وآمنة", "en": "Safe, Direct Updates" },
+      "description": {
+        "ar": "نسخة الكمبيوتر تتحدّث تلقائياً، وعلى الموبايل تقدر تحدّث محرك yt-dlp مباشرة من الإعدادات.",
+        "en": "Windows updates automatically, and Android lets you update yt-dlp right inside Settings."
       }
     }
   ],
   "faqs": [
     {
-      "question": { "ar": "هل فيه نسخة للموبايل؟", "en": "Is there a mobile version?" },
+      "question": { "ar": "هل فيه نسخة للموبايل أندرويد؟", "en": "Is there an Android mobile version?" },
       "answer": {
-        "ar": "لا حالياً — Magic Download Manager متاح لأجهزة الكمبيوتر واللابتوب (ويندوز 10 و 11) فقط.",
-        "en": "Not right now — Magic Download Manager is available for Windows 10 and 11 PCs only."
+        "ar": "نعم! أصبحت نسخة Magic Download Manager للأندرويد (8.0 فأحدث) متاحة الآن بملف APK شامل يضم محرك التحميل السريع 6x Turbo، yt-dlp + FFmpeg، المتصفح المدمج، حفظ حالات واتساب، وجميع ثيمات البرنامج الـ 11.",
+        "en": "Yes! Magic Download Manager for Android (8.0+) is now available as a Universal APK with 6x Turbo downloads, yt-dlp + FFmpeg, built-in ad-blocking browser, WhatsApp Status Saver, and all 11 official themes."
       }
     },
     {
-      "question": { "ar": "إيه الفرق بين النسخة الكاملة والخفيفة؟", "en": "What is the difference between Full and Light editions?" },
+      "question": { "ar": "إيه الفرق بين النسخة الكاملة والخفيفة على الكمبيوتر؟", "en": "What is the difference between Full and Light Windows editions?" },
       "answer": {
         "ar": "الكاملة فيها كل حاجة بما فيها تحميل الفيديوهات من المواقع، والخفيفة حجمها صغير جداً لتحميل الملفات العادية فقط.",
         "en": "Full includes video-saving tools for websites; Light is ultra-small for downloading regular direct files only."
       }
     },
     {
-      "question": { "ar": "ماذا أفعل لو ظهرت رسالة أمان ويندوز عند أول تشغيل؟", "en": "What if Windows asks before opening it the first time?" },
+      "question": { "ar": "أين تُحفظ الملفات المحمّلة على الموبايل؟", "en": "Where are downloaded files saved on Android?" },
       "answer": {
-        "ar": "دي رسالة طبيعية للبرامج المستقلة — اضغط More info وبعدين Run anyway وهيشتغل فوراً.",
-        "en": "That is normal for independent apps — click More info, then Run anyway to open it immediately."
+        "ar": "تُحفظ تلقائياً داخل مجلد Downloads/MagicDownloadManager في مجلدات منظمة (Video و Audio و Statuses).",
+        "en": "Automatically saved under Downloads/MagicDownloadManager in tidy folders (Video, Audio, Statuses)."
       }
     }
   ],
