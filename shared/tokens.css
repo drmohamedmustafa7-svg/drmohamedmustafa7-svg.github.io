@@ -476,7 +476,8 @@ code, .mono {
   .promo-portrait-bezel {
     position: relative;
     display: block;
-    width: min(258px, 82%);
+    width: min(244px, 100%);
+    aspect-ratio: 390 / 820;
     padding: 7px;
     border-radius: 30px;
     background: linear-gradient(150deg, #4b5563 0%, #111827 52%, #334155 100%);
@@ -495,10 +496,11 @@ code, .mono {
   }
   .promo-portrait-img {
     width: 100%;
-    height: auto;
+    height: 100%;
     display: block;
     border-radius: 23px;
-    object-fit: contain;
+    object-fit: cover;
+    object-position: top center;
   }
 }
 

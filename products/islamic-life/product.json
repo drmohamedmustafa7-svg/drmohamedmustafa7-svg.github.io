@@ -65,12 +65,12 @@
     },
     "mobileScreenMatrix": {
       "dark": {
-        "ar": "./assets/screens/mawsool-v2/mawsool-screen-home-dark.png",
-        "en": "./assets/screens/mawsool-v2/mawsool-screen-home-dark.png"
+        "ar": "./assets/screens/promos-hd/mawsool-screen-home-dark.png",
+        "en": "./assets/screens/promos-hd/mawsool-screen-home-dark.png"
       },
       "light": {
-        "ar": "./assets/screens/mawsool-v2/mawsool-screen-home-light.png",
-        "en": "./assets/screens/mawsool-v2/mawsool-screen-home-light.png"
+        "ar": "./assets/screens/promos-hd/mawsool-screen-home-light.png",
+        "en": "./assets/screens/promos-hd/mawsool-screen-home-light.png"
       }
     },
     "screenshots": [
@@ -159,7 +159,7 @@
         }
       },
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-screen-home-dark.png",
+        "src": "./assets/screens/promos-hd/mawsool-screen-home-dark.png",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -171,7 +171,7 @@
         }
       },
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-screen-home-light.png",
+        "src": "./assets/screens/promos-hd/mawsool-screen-home-light.png",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -183,7 +183,7 @@
         }
       },
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-screen-mushaf.png",
+        "src": "./assets/screens/promos-hd/mawsool-screen-mushaf.png",
         "platform": "android",
         "group": "mobile",
         "theme": "any",
@@ -207,7 +207,7 @@
         }
       },
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-screen-tasbeeh-live.png",
+        "src": "./assets/screens/promos-hd/mawsool-screen-tasbeeh-live.png",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",

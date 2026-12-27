@@ -537,7 +537,7 @@ html[data-theme="light"] .il-sub-label {
   position: relative;
   width: 100%;
   max-width: 196px;
-  aspect-ratio: 540 / 940;
+  aspect-ratio: 390 / 820;
   padding: 5px;
   border-radius: 24px;
   background: linear-gradient(145deg, #525f5a, #19221e 45%, #0c1210 78%, #343f3a);
