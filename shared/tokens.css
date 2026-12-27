@@ -873,3 +873,33 @@ html[dir="rtl"] .shell-toast.is-visible {
   .shell-menu-btn { width: 36px; height: 36px; font-size: 16px; }
   .device-badge { font-size: 9.5px; padding: 2px 6px; }
 }
+
+/* Shared First-Paint Skeleton (prevents CLS & shows instant structure before data) */
+.dmm-skel-wrap { padding: 34px 0 64px; min-height: 82vh; }
+.dmm-skel-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 28px;
+  align-items: center;
+  margin-top: 22px;
+}
+.dmm-skel-head { display: flex; align-items: center; gap: 14px; margin-bottom: 16px; }
+.dmm-skel-logo { width: 58px; height: 58px; border-radius: 15px; background: var(--shell-surface-alt); flex-shrink: 0; }
+.dmm-skel-titles { flex: 1; display: flex; flex-direction: column; gap: 8px; }
+.dmm-skel-bar, .dmm-skel-stage {
+  border-radius: 12px;
+  background: linear-gradient(90deg, var(--shell-surface) 25%, var(--shell-surface-alt) 50%, var(--shell-surface) 75%);
+  background-size: 200% 100%;
+  animation: dmmSkelPulse 1.25s ease-in-out infinite;
+}
+.dmm-skel-bar { height: 14px; margin-bottom: 11px; }
+.dmm-skel-bar.is-crumb { width: 120px; height: 12px; }
+.dmm-skel-bar.is-kicker { width: 120px; height: 11px; margin: 0; }
+.dmm-skel-bar.is-title { width: 220px; height: 32px; margin: 0; }
+.dmm-skel-bar.is-mid { width: 84%; }
+.dmm-skel-bar.is-short { width: 58%; }
+.dmm-skel-stage { aspect-ratio: 16 / 10; border-radius: 16px; border: 1px solid var(--shell-border); }
+@keyframes dmmSkelPulse { 0% { background-position: 200% 0; } 100% { background-position: -200% 0; } }
+@media (max-width: 900px) {
+  .dmm-skel-grid { grid-template-columns: minmax(0, 1fr); gap: 20px; }
+}

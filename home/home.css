@@ -482,6 +482,8 @@ html[dir="rtl"] .store-dock-meta strong {
 /* App Store Showcase Shelf */
 .store-section {
   padding: 62px 0 8px;
+  content-visibility: auto;
+  contain-intrinsic-size: auto 720px;
 }
 
 .store-section-head {

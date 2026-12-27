@@ -5,19 +5,43 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Star Player — د. محمد مصطفى (DMM)</title>
   <meta name="description" content="برنامج Star Player: استمتع بفيديوهاتك وصوتياتك وإذاعات الراديو بوضوح تام وراحة لعينيك على الكمبيوتر والموبايل وشاشة التلفاز والسيارة — مجاناً وبدون برامج إضافية." />
-  <link rel="icon" type="image/png" href="./assets/star-logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="./assets/opt/favicon/star-logo.png" />
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+  <link rel="dns-prefetch" href="https://github.com" />
   <script>(function(){var t=localStorage.getItem('dmm_theme');document.documentElement.dataset.theme=(t==='light'?'light':'dark');var l=localStorage.getItem('dmm_lang');document.documentElement.lang=(l==='en'?'en':'ar');document.documentElement.dir=(l==='en'?'ltr':'rtl');})();</script>
-  <link rel="stylesheet" href="./shared/tokens.css?v=7" />
-  <link rel="stylesheet" href="./pages/star-player/page.css?v=6" />
+  <style>html[data-theme="dark"]{background:#0c0b0b;color:#f5f5f4}html[data-theme="light"]{background:#faf8f5;color:#18181b}</style>
+  <link rel="stylesheet" href="./shared/tokens.css?v=11" />
+  <link rel="stylesheet" href="./pages/star-player/page.css?v=11" />
+  <link rel="preload" as="fetch" data-dmm-bundle="star-player" href="./shared/bundles/star-player.json?v=11" crossorigin="anonymous" />
+  <link rel="modulepreload" href="./shared/shell.js?v=11" />
+  <link rel="modulepreload" href="./shared/data-loader.js?v=11" />
+  <link rel="modulepreload" href="./shared/asset-map.js?v=11" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" /></noscript>
 </head>
 <body data-product-id="star-player">
-  <header id="ecosystem-header"></header>
-  <main id="star-root"></main>
+  <header id="ecosystem-header" class="shell-header">
+    <div class="container shell-header-inner">
+      <a class="shell-brand" href="./index.html"><span class="shell-brand-mark">DMM</span><span class="shell-brand-text"><span class="shell-brand-title">Star Player</span></span></a>
+    </div>
+  </header>
+  <main id="star-root">
+    <div class="container dmm-skel-wrap" aria-hidden="true">
+      <div class="dmm-skel-bar is-crumb"></div>
+      <div class="dmm-skel-grid">
+        <div>
+          <div class="dmm-skel-head"><div class="dmm-skel-logo"></div><div class="dmm-skel-titles"><div class="dmm-skel-bar is-kicker"></div><div class="dmm-skel-bar is-title"></div></div></div>
+          <div class="dmm-skel-bar"></div>
+          <div class="dmm-skel-bar is-mid"></div>
+          <div class="dmm-skel-bar is-short"></div>
+        </div>
+        <div class="dmm-skel-stage"></div>
+      </div>
+    </div>
+  </main>
   <footer id="ecosystem-footer"></footer>
   <div id="toast" class="shell-toast" role="status" aria-live="polite"></div>
-  <script type="module" src="./pages/star-player/page.js?v=6"></script>
+  <script type="module" src="./pages/star-player/page.js?v=11"></script>
 </body>
 </html>

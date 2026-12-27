@@ -4,6 +4,7 @@ import {
   onLangChange,
   getTheme,
   onThemeChange,
+  optImg,
   detectUserPlatform,
   isMobileViewport,
   platformIcon,
@@ -14,10 +15,11 @@ import {
   renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=6";
+} from "../../shared/shell.js?v=11";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
+  onEcosystemUpdate,
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
@@ -25,7 +27,7 @@ import {
   getMobilePromoForContext,
   getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js?v=6";
+} from "../../shared/data-loader.js?v=11";
 
 const PRODUCT_ID = "pdf-planet";
 
@@ -33,8 +35,8 @@ async function boot() {
   const root = document.getElementById("pdf-root");
   let bundle, eco;
   try {
-    await initShell({ activeProductId: PRODUCT_ID });
-    [bundle, eco] = await Promise.all([
+    [, bundle, eco] = await Promise.all([
+      initShell({ activeProductId: PRODUCT_ID }),
       loadProductBundle(PRODUCT_ID),
       loadActiveEcosystemBundles(),
     ]);
@@ -44,7 +46,7 @@ async function boot() {
     return;
   }
 
-  const { product, releases } = bundle;
+  let { product, releases } = bundle;
   const userPlatform = detectUserPlatform();
   let previewDevice = isMobileViewport() ? "mobile" : "desktop";
   let galleryMode = "match"; // "match" | "mobile" | "desktop" | "all"
@@ -88,7 +90,7 @@ async function boot() {
           <div class="pp-hero-grid">
             <div>
               <div class="pp-identity">
-                <img class="pp-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
+                <img class="pp-logo" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${escapeHtml(product.name)} Logo" width="68" height="68" loading="eager" decoding="async" />
                 <div>
                   <span class="pp-kicker">${escapeHtml(t(product.category, lang))}</span>
                   <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
@@ -230,6 +232,8 @@ async function boot() {
                       alt: s.alt,
                       badge: `📱 ${s.theme === "light" ? "Light" : "Dark"} · ${s.lang === "en" ? "EN" : "عربي"}`,
                       aspectClass: "pp-stage-aspect",
+                      loading: "lazy",
+                      fetchPriority: "low",
                     })
                   : renderDeviceFrame({
                       title: `PDF Planet · ${s.theme === "light" ? "Light" : "Dark"} · ${s.lang === "en" ? "EN" : "عربي"}`,
@@ -237,6 +241,8 @@ async function boot() {
                       src: s.src,
                       alt: s.alt,
                       aspectClass: "pp-stage-aspect",
+                      loading: "lazy",
+                      fetchPriority: "low",
                     })}
                 <span class="pp-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
               </button>
@@ -348,6 +354,12 @@ async function boot() {
   }
 
   render();
+  onEcosystemUpdate(async () => {
+    [bundle, eco] = await Promise.all([loadProductBundle(PRODUCT_ID), loadActiveEcosystemBundles()]);
+    product = bundle.product;
+    releases = bundle.releases;
+    render();
+  });
   onLangChange(render);
   onThemeChange(render);
 }

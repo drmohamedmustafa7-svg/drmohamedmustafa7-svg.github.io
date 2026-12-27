@@ -4,6 +4,8 @@ import {
   onLangChange,
   getTheme,
   onThemeChange,
+  onThemeIntent,
+  optImg,
   detectUserPlatform,
   isMobileViewport,
   platformIcon,
@@ -11,9 +13,10 @@ import {
   renderMobilePromoFrame,
   renderResponsivePromoMedia,
   renderDeviceFrame,
-} from "../shared/shell.js?v=6";
+} from "../shared/shell.js?v=11";
 import {
   loadActiveEcosystemBundles,
+  onEcosystemUpdate,
   t,
   productDisplayName,
   escapeHtml,
@@ -23,7 +26,7 @@ import {
   hasMobileVisuals,
   getMobilePromoForContext,
   getMobileScreenForContext,
-} from "../shared/data-loader.js?v=6";
+} from "../shared/data-loader.js?v=11";
 
 const AUTOPLAY_MS = 5500;
 
@@ -150,15 +153,17 @@ async function boot() {
   const root = document.getElementById("home-root");
   let state;
   try {
-    await initShell({ activeRoute: "./index.html" });
-    state = await loadActiveEcosystemBundles();
+    [, state] = await Promise.all([
+      initShell({ activeRoute: "./index.html" }),
+      loadActiveEcosystemBundles({ revalidate: true }),
+    ]);
   } catch (err) {
     console.error(err);
     root.innerHTML = `<div class="container"><div class="shell-state-box">${escapeHtml(COPY[getLang()].errorMsg)}</div></div>`;
     return;
   }
 
-  const bundles = state.bundles;
+  let bundles = state.bundles;
   const userPlatform = detectUserPlatform();
   const defaultDevice = isMobileViewport() ? "mobile" : "desktop";
   let previewDevice = defaultDevice;
@@ -252,7 +257,7 @@ async function boot() {
       <div class="store-modal">
         <button type="button" class="store-modal-close" aria-label="${escapeHtml(c.modalClose)}" id="storeModalCloseBtn">×</button>
         <div class="store-modal-head">
-          <img src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(displayName)}" />
+          <img src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${escapeHtml(displayName)}" width="60" height="60" decoding="async" />
           <div>
             <h3>${escapeHtml(displayName)}</h3>
             <span>${escapeHtml(t(product.category, lang))}</span>
@@ -265,7 +270,7 @@ async function boot() {
               <button type="button" class="device-switch-btn ${activeDev === "mobile" ? "is-active" : ""}" data-modal-dev="mobile">📱 ${escapeHtml(c.mobileTab)}</button>
             </div>
           </div>` : ""}
-        ${heroSrc ? `<div class="store-modal-shot ${activeDev === "mobile" ? `is-mobile-promo${modalMobileScreen ? " has-mobile-portrait" : ""}` : ""}">${activeDev === "mobile" ? renderResponsivePromoMedia({ promoSrc: heroSrc, mobileScreenSrc: modalMobileScreen, alt: `${displayName} ${activeDev}` }) : `<img src="${escapeHtml(heroSrc)}" alt="${escapeHtml(displayName)} ${activeDev}" />`}</div>` : ""}
+        ${heroSrc ? `<div class="store-modal-shot ${activeDev === "mobile" ? `is-mobile-promo${modalMobileScreen ? " has-mobile-portrait" : ""}` : ""}">${activeDev === "mobile" ? renderResponsivePromoMedia({ promoSrc: heroSrc, mobileScreenSrc: modalMobileScreen, alt: `${displayName} ${activeDev}`, loading: "eager", fetchPriority: "high" }) : `<img src="${escapeHtml(optImg(heroSrc, "shot"))}" alt="${escapeHtml(displayName)} ${activeDev}" decoding="async" />`}</div>` : ""}
         <p class="store-modal-desc">${escapeHtml(t(product.longDescription, lang))}</p>
         ${(product.highlights || []).length ? `
           <ul class="store-modal-highlights">
@@ -391,7 +396,7 @@ async function boot() {
       <div class="store-spotlight-progress" aria-hidden="true"><span></span></div>
       <div class="store-spot-top">
         <a class="store-spot-identity" href="${escapeHtml(product.route)}">
-          <img class="store-spot-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(displayName)}" />
+          <img class="store-spot-logo" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${escapeHtml(displayName)}" width="56" height="56" loading="eager" decoding="async" />
           <div>
             <span class="store-spot-kicker">${escapeHtml(t(product.category, lang))}</span>
             <h2>${escapeHtml(displayName)}</h2>
@@ -492,7 +497,7 @@ async function boot() {
             data-dock-idx="${i}"
             style="--dock-accent: ${escapeHtml(product.design?.accent || "#3b82f6")};"
           >
-            <img class="store-dock-icon" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(displayName)}" />
+            <img class="store-dock-icon" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${escapeHtml(displayName)}" width="48" height="48" loading="eager" decoding="async" />
             <div class="store-dock-meta">
               <strong>${escapeHtml(displayName)}</strong>
               <span>${escapeHtml(t(product.category, lang))}</span>
@@ -537,18 +542,18 @@ async function boot() {
               <div class="store-card-media-wrap">
                 <a class="store-card-media ${cardDev === "mobile" ? `is-mobile-promo${cardMobileScreen ? " has-mobile-portrait" : ""}` : ""}" href="${escapeHtml(product.route)}">
                   ${cardDev === "mobile"
-                    ? renderResponsivePromoMedia({ promoSrc: cardImg, mobileScreenSrc: cardMobileScreen, alt: `${displayName} ${cardDev} preview` })
-                    : `<img src="${escapeHtml(cardImg)}" alt="${escapeHtml(displayName)} ${cardDev} preview" />`}
+                    ? renderResponsivePromoMedia({ promoSrc: cardImg, mobileScreenSrc: cardMobileScreen, alt: `${displayName} ${cardDev} preview`, loading: "lazy", fetchPriority: "low" })
+                    : `<img src="${escapeHtml(optImg(cardImg, "shot"))}" alt="${escapeHtml(displayName)} ${cardDev} preview" loading="lazy" decoding="async" fetchpriority="low" />`}
                 </a>
                 ${phonePeekSrc ? `
                   <button type="button" class="store-card-phone-peek" data-card-flip="${escapeHtml(product.id)}" title="${escapeHtml(c.flipToMobile)}" aria-label="${escapeHtml(c.flipToMobile)}">
-                    <img src="${escapeHtml(phonePeekSrc)}" alt="${escapeHtml(displayName)} mobile preview" />
+                    <img src="${escapeHtml(optImg(phonePeekSrc, "peek"))}" alt="${escapeHtml(displayName)} mobile preview" loading="lazy" decoding="async" fetchpriority="low" />
                   </button>` : ""}
               </div>` : ""}
             <div class="store-card-body">
               <div class="store-card-head">
                 <a class="store-card-logo-link" href="${escapeHtml(product.route)}">
-                  <img class="store-card-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(displayName)}" />
+                  <img class="store-card-logo" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${escapeHtml(displayName)}" width="56" height="56" loading="lazy" decoding="async" />
                 </a>
                 <div class="store-card-titles">
                   <h3><a href="${escapeHtml(product.route)}">${escapeHtml(displayName)}</a></h3>
@@ -729,14 +734,17 @@ async function boot() {
     restartAutoplay();
   }
 
+  let oppositePreloaded = false;
   function preloadOppositeThemeImages() {
+    if (oppositePreloaded || navigator.connection?.saveData) return;
+    oppositePreloaded = true;
     const oppTheme = getTheme() === "dark" ? "light" : "dark";
     const lang = getLang();
     const seen = new Set();
     for (const { product } of bundles) {
       const urls = [
-        getHeroImageForContext(product, oppTheme, lang),
-        hasMobileVisuals(product) ? getMobilePromoForContext(product, oppTheme, lang) : "",
+        optImg(getHeroImageForContext(product, oppTheme, lang), "shot"),
+        hasMobileVisuals(product) ? optImg(getMobilePromoForContext(product, oppTheme, lang), "shot") : "",
       ];
       for (const u of urls) {
         if (u && !seen.has(u)) {
@@ -750,8 +758,12 @@ async function boot() {
   }
 
   render();
-  const schedulePreload = window.requestIdleCallback || ((cb) => setTimeout(cb, 600));
-  schedulePreload(preloadOppositeThemeImages);
+  onThemeIntent(preloadOppositeThemeImages);
+  onEcosystemUpdate(async () => {
+    const fresh = await loadActiveEcosystemBundles();
+    bundles = fresh.bundles;
+    render();
+  });
   onLangChange(render);
   onThemeChange(render);
 }

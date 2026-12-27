@@ -4,6 +4,7 @@ import {
   onLangChange,
   getTheme,
   onThemeChange,
+  optImg,
   detectUserPlatform,
   isMobileViewport,
   platformIcon,
@@ -12,10 +13,11 @@ import {
   renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=6";
+} from "../../shared/shell.js?v=11";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
+  onEcosystemUpdate,
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
@@ -23,18 +25,18 @@ import {
   getMobilePromoForContext,
   getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js?v=6";
+} from "../../shared/data-loader.js?v=11";
 
 const PRODUCT_ID = "rarify";
-const ASSET_REV = "20261227-hd";
-const bust = (url) => (url ? `${url}${url.includes("?") ? "&" : "?"}v=${ASSET_REV}` : "");
+const bust = (url) => optImg(url, "shot");
 
-function renderWin11Frame({ logoSrc, title, badge = "", src, alt, aspectClass = "" }) {
+function renderWin11Frame({ logoSrc, title, badge = "", src, alt, aspectClass = "", loading = "eager", fetchPriority = "" }) {
+  const fp = fetchPriority ? ` fetchpriority="${fetchPriority}"` : "";
   return `
     <div class="rf-win-frame">
       <div class="rf-win-bar">
         <div class="rf-win-left">
-          <img class="rf-win-ico" src="${escapeHtml(logoSrc)}" alt="" />
+          <img class="rf-win-ico" src="${escapeHtml(logoSrc)}" alt="" width="18" height="18" decoding="async" />
           <span class="rf-win-title">${escapeHtml(title)}</span>
           ${badge ? `<span class="rf-win-badge">${escapeHtml(badge)}</span>` : ""}
         </div>
@@ -45,7 +47,7 @@ function renderWin11Frame({ logoSrc, title, badge = "", src, alt, aspectClass = 
         </div>
       </div>
       <div class="rf-win-body ${escapeHtml(aspectClass)}">
-        <img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" />
+        <img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" loading="${loading}" decoding="async"${fp} />
       </div>
     </div>
   `;
@@ -69,8 +71,8 @@ async function boot() {
   const root = document.getElementById("rarify-root");
   let bundle, eco;
   try {
-    await initShell({ activeProductId: PRODUCT_ID });
-    [bundle, eco] = await Promise.all([
+    [, bundle, eco] = await Promise.all([
+      initShell({ activeProductId: PRODUCT_ID }),
       loadProductBundle(PRODUCT_ID),
       loadActiveEcosystemBundles(),
     ]);
@@ -80,7 +82,7 @@ async function boot() {
     return;
   }
 
-  const { product, releases } = bundle;
+  let { product, releases } = bundle;
   const userPlatform = detectUserPlatform();
   let previewDevice = isMobileViewport() ? "mobile" : "desktop";
   let galleryMode = "match"; // "match" | "mobile" | "desktop" | "all"
@@ -100,7 +102,7 @@ async function boot() {
     const mobilePromoSrc = getMobilePromoForContext(product, theme, lang);
     const mobileScreenSrc = getMobileScreenForContext(product, theme, lang);
     const allShots = product.assets.screenshots || [];
-    const logoUrl = bust(product.assets.logo);
+    const logoUrl = optImg(product.assets.logo, "logo");
 
     let visibleShots = allShots;
     if (galleryMode === "match") {
@@ -127,7 +129,7 @@ async function boot() {
           <div class="rf-hero-grid">
             <div>
               <div class="rf-identity">
-                <img class="rf-logo" src="${escapeHtml(logoUrl)}" alt="${escapeHtml(product.name)} Logo" />
+                <img class="rf-logo" src="${escapeHtml(logoUrl)}" alt="${escapeHtml(product.name)} Logo" width="72" height="72" loading="eager" decoding="async" />
                 <div>
                   <span class="rf-kicker">${escapeHtml(t(product.category, lang))}</span>
                   <div class="rf-title-row">
@@ -156,10 +158,12 @@ async function boot() {
               ${previewDevice === "mobile" && mobilePromoSrc ? `
                 <div class="rf-hero-stage" id="rfHeroStage" role="button" tabindex="0">
                   ${renderMobilePromoFrame({
-                    src: bust(mobilePromoSrc),
-                    mobileScreenSrc: bust(mobileScreenSrc),
+                    src: mobilePromoSrc,
+                    mobileScreenSrc,
                     alt: `Rarify Android interface ${theme}`,
                     aspectClass: "rf-stage-aspect",
+                    loading: "eager",
+                    fetchPriority: "high",
                   })}
                 </div>
               ` : desktopSrc ? `
@@ -171,6 +175,8 @@ async function boot() {
                     src: bust(desktopSrc),
                     alt: `Rarify Windows desktop ${theme} interface`,
                     aspectClass: "rf-stage-aspect",
+                    loading: "eager",
+                    fetchPriority: "high",
                   })}
                 </div>` : ""}
             </div>
@@ -346,7 +352,7 @@ async function boot() {
               return `
               <button type="button" class="rf-shot-btn" data-shot-idx="${idx}">
                 ${isPromo
-                  ? `<div class="rf-shot-media rf-stage-aspect"><img src="${escapeHtml(bust(s.src))}" alt="${escapeHtml(s.alt)}" /></div>`
+                  ? `<div class="rf-shot-media rf-stage-aspect"><img src="${escapeHtml(bust(s.src))}" alt="${escapeHtml(s.alt)}" loading="lazy" decoding="async" fetchpriority="low" /></div>`
                   : renderWin11Frame({
                       logoSrc: logoUrl,
                       title: `Rarify · ${themeLabel}`,
@@ -354,6 +360,8 @@ async function boot() {
                       src: bust(s.src),
                       alt: s.alt,
                       aspectClass: "rf-stage-aspect",
+                      loading: "lazy",
+                      fetchPriority: "low",
                     })}
                 <div class="rf-shot-meta">
                   <div class="rf-shot-chips">
@@ -489,6 +497,12 @@ async function boot() {
   }
 
   render();
+  onEcosystemUpdate(async () => {
+    [bundle, eco] = await Promise.all([loadProductBundle(PRODUCT_ID), loadActiveEcosystemBundles()]);
+    product = bundle.product;
+    releases = bundle.releases;
+    render();
+  });
   onLangChange(render);
   onThemeChange(render);
   window.addEventListener("hashchange", () => {

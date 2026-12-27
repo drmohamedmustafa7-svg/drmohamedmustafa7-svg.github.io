@@ -4,6 +4,7 @@ import {
   onLangChange,
   getTheme,
   onThemeChange,
+  optImg,
   detectUserPlatform,
   isMobileViewport,
   platformIcon,
@@ -14,10 +15,11 @@ import {
   renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=6";
+} from "../../shared/shell.js?v=11";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
+  onEcosystemUpdate,
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
@@ -25,7 +27,7 @@ import {
   getMobilePromoForContext,
   getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js?v=6";
+} from "../../shared/data-loader.js?v=11";
 
 const PRODUCT_ID = "star-player";
 
@@ -33,8 +35,8 @@ async function boot() {
   const root = document.getElementById("star-root");
   let bundle, eco;
   try {
-    await initShell({ activeProductId: PRODUCT_ID });
-    [bundle, eco] = await Promise.all([
+    [, bundle, eco] = await Promise.all([
+      initShell({ activeProductId: PRODUCT_ID }),
       loadProductBundle(PRODUCT_ID),
       loadActiveEcosystemBundles(),
     ]);
@@ -44,7 +46,7 @@ async function boot() {
     return;
   }
 
-  const { product, releases } = bundle;
+  let { product, releases } = bundle;
   const userPlatform = detectUserPlatform();
   let previewDevice = isMobileViewport() ? "mobile" : "desktop";
   let activeGalleryGroup = isMobileViewport() ? "mobile" : "desktop";
@@ -88,7 +90,7 @@ async function boot() {
           <div class="sp-hero-grid">
             <div>
               <div class="sp-identity">
-                <img class="sp-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
+                <img class="sp-logo" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${escapeHtml(product.name)} Logo" width="68" height="68" loading="eager" decoding="async" />
                 <div>
                   <span class="sp-kicker">${escapeHtml(t(product.category, lang))}</span>
                   <h1>${escapeHtml(product.name)}</h1>
@@ -210,6 +212,8 @@ async function boot() {
                       alt: s.alt,
                       badge: `📱 ${s.theme === "light" ? "Light" : "Dark"}${s.lang && s.lang !== "any" ? ` · ${s.lang === "en" ? "EN" : "عربي"}` : ""}`,
                       aspectClass: "sp-shot-thumb-aspect",
+                      loading: "lazy",
+                      fetchPriority: "low",
                     })
                   : renderDeviceFrame({
                       title: `Star Player · ${s.theme === "light" ? "Light" : "Dark"}${s.lang && s.lang !== "any" ? ` · ${s.lang === "en" ? "EN" : "عربي"}` : ""}`,
@@ -217,6 +221,8 @@ async function boot() {
                       src: s.src,
                       alt: s.alt,
                       aspectClass: "sp-shot-thumb-aspect",
+                      loading: "lazy",
+                      fetchPriority: "low",
                     })}
                 <span class="sp-shot-cap">${escapeHtml(t(s.caption, lang))}</span>
               </button>
@@ -344,6 +350,12 @@ async function boot() {
   }
 
   render();
+  onEcosystemUpdate(async () => {
+    [bundle, eco] = await Promise.all([loadProductBundle(PRODUCT_ID), loadActiveEcosystemBundles()]);
+    product = bundle.product;
+    releases = bundle.releases;
+    render();
+  });
   onLangChange(render);
   onThemeChange(render);
 }

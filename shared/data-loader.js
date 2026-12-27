@@ -1,57 +1,274 @@
 /**
- * Shared read-only data loaders, theme-aware asset helpers, and safe DOM helpers.
+ * Shared read-only data loaders with zero-waterfall preloaded bundle,
+ * synchronous localStorage stale-while-revalidate, and background ETag revalidation.
  */
 
 const REGISTRY_PATH = "./docs/product-management/PRODUCT_REGISTRY.json";
+const BUNDLE_PATH = "./shared/ecosystem-bundle.json?v=11";
+const HOME_BUNDLE_PATH = "./shared/home-bundle.json?v=11";
+const pageBundlePath = (id) => `./shared/bundles/${id}.json?v=11`;
+const LS_CACHE_PREFIX = "dmm_bundle_v11_";
+const LS_TTL_MS = 1000 * 60 * 60 * 24 * 7; // 7 days max stale; revalidated silently once per session
+const SESSION_REVAL_PREFIX = "dmm_eco_reval_v11_";
 
-async function fetchJson(url) {
-  const sep = url.includes("?") ? "&" : "?";
-  const res = await fetch(`${url}${sep}v=${Date.now()}`, { cache: "no-store" });
+const updateListeners = new Set();
+const memBundles = new Map();
+const promiseMap = new Map();
+const servedFromStorageScopes = new Set();
+const revalScheduled = new Set();
+
+function resolveActiveScope(explicitProductId = null) {
+  if (explicitProductId) {
+    return {
+      key: explicitProductId,
+      lsKey: `${LS_CACHE_PREFIX}${explicitProductId}`,
+      url: pageBundlePath(explicitProductId),
+    };
+  }
+  const pre = typeof document !== "undefined"
+    ? document.querySelector('link[data-dmm-bundle]')?.getAttribute("data-dmm-bundle")
+    : null;
+  if (pre && pre !== "home") {
+    return {
+      key: pre,
+      lsKey: `${LS_CACHE_PREFIX}${pre}`,
+      url: pageBundlePath(pre),
+    };
+  }
+  return {
+    key: "__home__",
+    lsKey: `${LS_CACHE_PREFIX}home`,
+    url: HOME_BUNDLE_PATH,
+  };
+}
+
+export function onEcosystemUpdate(fn) {
+  updateListeners.add(fn);
+  return () => updateListeners.delete(fn);
+}
+
+function notifyUpdate() {
+  for (const fn of updateListeners) {
+    try {
+      fn();
+    } catch (err) {
+      console.error("onEcosystemUpdate listener error:", err);
+    }
+  }
+}
+
+function readLocalBundle(scope = resolveActiveScope()) {
+  if (memBundles.has(scope.key)) return memBundles.get(scope.key);
+  try {
+    const raw = localStorage.getItem(scope.lsKey);
+    if (!raw) return null;
+    const parsed = JSON.parse(raw);
+    if (!parsed || !parsed.data?.registry?.products || !parsed.data?.products) return null;
+    if (Date.now() - (parsed.savedAt || 0) > LS_TTL_MS) return null;
+    memBundles.set(scope.key, parsed.data);
+    servedFromStorageScopes.add(scope.key);
+    return parsed.data;
+  } catch {
+    return null;
+  }
+}
+
+function writeLocalBundle(data, scope = resolveActiveScope()) {
+  if (!data?.registry?.products || !data?.products) return;
+  memBundles.set(scope.key, data);
+  try {
+    localStorage.setItem(scope.lsKey, JSON.stringify({ savedAt: Date.now(), data }));
+  } catch {
+    // Ignore storage quota errors cleanly
+  }
+}
+
+async function fetchJson(url, mode = "default") {
+  const res = await fetch(url, { cache: mode, credentials: "same-origin" });
   if (!res.ok) {
     throw new Error(`Failed to fetch ${url}: HTTP ${res.status}`);
   }
   return res.json();
 }
 
-let cachedRegistryPromise = null;
-
-export function loadRegistry() {
-  if (!cachedRegistryPromise) {
-    cachedRegistryPromise = fetchJson(REGISTRY_PATH);
-  }
-  return cachedRegistryPromise;
-}
-
-export async function loadProductBundle(productId) {
-  const registry = await loadRegistry();
-  const entry = registry.products.find((p) => p.id === productId);
-  if (!entry) {
-    throw new Error(`Product "${productId}" is not registered in PRODUCT_REGISTRY.json`);
-  }
-  const [product, releases] = await Promise.all([
-    fetchJson(entry.productFile),
-    fetchJson(entry.releasesFile),
-  ]);
-  return { registry, entry, product, releases };
-}
-
-export async function loadActiveEcosystemBundles() {
-  const registry = await loadRegistry();
-  const visible = registry.products
+async function fetchIndividualEcosystem(mode = "no-cache", scope = resolveActiveScope()) {
+  const registry = await fetchJson(REGISTRY_PATH, mode);
+  const visible = (registry.products || [])
     .filter((p) => p.status === "active" || p.status === "beta" || p.status === "maintenance")
     .sort((a, b) => a.order - b.order);
 
-  const bundles = await Promise.all(
+  const entries = await Promise.all(
     visible.map(async (entry) => {
       const [product, releases] = await Promise.all([
-        fetchJson(entry.productFile),
-        fetchJson(entry.releasesFile),
+        fetchJson(entry.productFile, mode),
+        fetchJson(entry.releasesFile, mode),
       ]);
-      return { entry, product, releases };
+      return [entry.id, { product, releases }];
     })
   );
 
-  return { registry, bundles };
+  const data = {
+    schemaVersion: "1.0.0",
+    generatedAt: new Date().toISOString(),
+    registry,
+    products: Object.fromEntries(entries),
+  };
+  writeLocalBundle(data, scope);
+  return data;
+}
+
+function scheduleIdle(fn, delayMs = 1500) {
+  const run = () => {
+    if ("requestIdleCallback" in window) {
+      window.requestIdleCallback(() => fn(), { timeout: 2500 });
+    } else {
+      setTimeout(fn, 200);
+    }
+  };
+  setTimeout(run, delayMs);
+}
+
+async function ensureBundle(explicitProductId = null) {
+  const scope = resolveActiveScope(explicitProductId);
+  const cached = readLocalBundle(scope);
+  if (cached) return cached;
+
+  if (!promiseMap.has(scope.key)) {
+    const p = (async () => {
+      try {
+        // Matches <link rel="preload" as="fetch" href="..." crossorigin>
+        const data = await fetchJson(scope.url, "default");
+        if (data?.registry?.products && data?.products) {
+          writeLocalBundle(data, scope);
+          return data;
+        }
+      } catch (err) {
+        try {
+          const fallback = await fetchJson(BUNDLE_PATH, "default");
+          if (fallback?.registry?.products && fallback?.products) {
+            writeLocalBundle(fallback, scope);
+            return fallback;
+          }
+        } catch {}
+        console.warn("Preload bundle unavailable, falling back to individual JSONs:", err);
+      }
+      return fetchIndividualEcosystem("no-cache", scope);
+    })();
+    promiseMap.set(scope.key, p);
+  }
+  return promiseMap.get(scope.key);
+}
+
+async function revalidateInBackground(productId = null) {
+  const scope = resolveActiveScope(productId);
+  if (!servedFromStorageScopes.has(scope.key)) return;
+  if (revalScheduled.has(scope.key)) return;
+  revalScheduled.add(scope.key);
+
+  let sessionDone = false;
+  try {
+    sessionDone = sessionStorage.getItem(`${SESSION_REVAL_PREFIX}${scope.key}`) === "1";
+  } catch {}
+  if (sessionDone) return;
+
+  scheduleIdle(async () => {
+    try {
+      const current = await ensureBundle(productId);
+      const fresh = await fetchJson(scope.url, "no-cache").catch(() => null);
+      let changed = false;
+      if (fresh?.registry?.products && fresh?.products) {
+        if (JSON.stringify(fresh.products) !== JSON.stringify(current.products) ||
+            JSON.stringify(fresh.registry) !== JSON.stringify(current.registry)) {
+          writeLocalBundle(fresh, scope);
+          changed = true;
+        }
+      } else if (productId) {
+        const entry = current.registry.products.find((p) => p.id === productId);
+        if (entry) {
+          const [freshReg, freshProd, freshRel] = await Promise.all([
+            fetchJson(REGISTRY_PATH, "no-cache"),
+            fetchJson(entry.productFile, "no-cache"),
+            fetchJson(entry.releasesFile, "no-cache"),
+          ]);
+          const prevProd = current.products[productId]?.product;
+          const prevRel = current.products[productId]?.releases;
+          if (
+            JSON.stringify(freshReg) !== JSON.stringify(current.registry) ||
+            JSON.stringify(freshProd) !== JSON.stringify(prevProd) ||
+            JSON.stringify(freshRel) !== JSON.stringify(prevRel)
+          ) {
+            writeLocalBundle(
+              {
+                ...current,
+                registry: freshReg,
+                products: { ...current.products, [productId]: { product: freshProd, releases: freshRel } },
+              },
+              scope
+            );
+            changed = true;
+          }
+        }
+      }
+      try {
+        sessionStorage.setItem(`${SESSION_REVAL_PREFIX}${scope.key}`, "1");
+      } catch {}
+      if (changed) notifyUpdate();
+    } catch {
+      // Offline or transient network error — keep fast cached state silently
+    }
+  }, 1500);
+}
+
+export async function loadRegistry() {
+  const bundle = await ensureBundle(null);
+  return bundle.registry;
+}
+
+export async function loadProductBundle(productId) {
+  const bundle = await ensureBundle(productId);
+  const entry = bundle.registry.products.find((p) => p.id === productId);
+  if (!entry) {
+    throw new Error(`Product "${productId}" is not registered in PRODUCT_REGISTRY.json`);
+  }
+  let pair = bundle.products[productId];
+  if (!pair || (bundle.productId && bundle.productId !== productId)) {
+    const [product, releases] = await Promise.all([
+      fetchJson(entry.productFile, "no-cache"),
+      fetchJson(entry.releasesFile, "no-cache"),
+    ]);
+    pair = { product, releases };
+    writeLocalBundle(
+      {
+        ...bundle,
+        products: { ...bundle.products, [productId]: pair },
+      },
+      resolveActiveScope(productId)
+    );
+  }
+  revalidateInBackground(productId);
+  return { registry: bundle.registry, entry, product: pair.product, releases: pair.releases };
+}
+
+export async function loadActiveEcosystemBundles({ revalidate = false } = {}) {
+  const bundle = await ensureBundle(null);
+  const visible = bundle.registry.products
+    .filter((p) => p.status === "active" || p.status === "beta" || p.status === "maintenance")
+    .sort((a, b) => a.order - b.order);
+
+  const bundles = [];
+  for (const entry of visible) {
+    let pair = bundle.products[entry.id];
+    if (!pair) {
+      const [product, releases] = await Promise.all([
+        fetchJson(entry.productFile, "no-cache"),
+        fetchJson(entry.releasesFile, "no-cache"),
+      ]);
+      pair = { product, releases };
+    }
+    bundles.push({ entry, product: pair.product, releases: pair.releases });
+  }
+  if (revalidate) revalidateInBackground(null);
+  return { registry: bundle.registry, bundles };
 }
 
 export function t(value, lang = "ar") {
@@ -93,10 +310,12 @@ export function getLatestReleasesByPlatform(product, releasesDoc) {
 export function getPrimaryDownload(product, releasesDoc) {
   const groups = getLatestReleasesByPlatform(product, releasesDoc);
   const all = groups.flatMap((g) => g.items).filter((i) => i.release);
-  return all.find((i) => i.edition.recommended && i.edition.platform === "windows")
-    || all.find((i) => i.edition.recommended)
-    || all[0]
-    || null;
+  return (
+    all.find((i) => i.edition.recommended && i.edition.platform === "windows") ||
+    all.find((i) => i.edition.recommended) ||
+    all[0] ||
+    null
+  );
 }
 
 export function summarizePlatformVersions(product, releasesDoc) {

@@ -4,20 +4,44 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Space Browser — د. محمد مصطفى (DMM)</title>
-  <meta name="description" content="متصفح Space Browser للكمبيوتر والموبايل: افتح مواقعك بسرعة وهدوء بدون إعلانات مزعجة، وفّر باقتك وبطاريتك، واحفظ مفضلاتك وكلمات سرك بأمان معك في كل مكان." />
-  <link rel="icon" type="image/png" href="./assets/space-logo.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <meta name="description" content="صفحة التحميل الرسمية لمتصفح Space Browser للكمبيوتر وأندرويد — تصفح بلا إعلانات، مزامنة مشفرة E2EE، وبصمات تحقق SHA-256." />
+  <link rel="icon" type="image/png" href="./assets/opt/favicon/space-logo.png" />
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+  <link rel="dns-prefetch" href="https://github.com" />
   <script>(function(){var t=localStorage.getItem('dmm_theme');document.documentElement.dataset.theme=(t==='light'?'light':'dark');var l=localStorage.getItem('dmm_lang');document.documentElement.lang=(l==='en'?'en':'ar');document.documentElement.dir=(l==='en'?'ltr':'rtl');})();</script>
-  <link rel="stylesheet" href="./shared/tokens.css?v=7" />
-  <link rel="stylesheet" href="./pages/space-browser/page.css?v=6" />
+  <style>html[data-theme="dark"]{background:#060e1a;color:#f0f6fc}html[data-theme="light"]{background:#f4f8fc;color:#0f172a}</style>
+  <link rel="stylesheet" href="./shared/tokens.css?v=11" />
+  <link rel="stylesheet" href="./pages/space-browser/page.css?v=11" />
+  <link rel="preload" as="fetch" data-dmm-bundle="space-browser" href="./shared/bundles/space-browser.json?v=11" crossorigin="anonymous" />
+  <link rel="modulepreload" href="./shared/shell.js?v=11" />
+  <link rel="modulepreload" href="./shared/data-loader.js?v=11" />
+  <link rel="modulepreload" href="./shared/asset-map.js?v=11" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" /></noscript>
 </head>
 <body data-product-id="space-browser">
-  <header id="ecosystem-header"></header>
-  <main id="space-root"></main>
+  <header id="ecosystem-header" class="shell-header">
+    <div class="container shell-header-inner">
+      <a class="shell-brand" href="./index.html"><span class="shell-brand-mark">DMM</span><span class="shell-brand-text"><span class="shell-brand-title">Space Browser</span></span></a>
+    </div>
+  </header>
+  <main id="space-root">
+    <div class="container dmm-skel-wrap" aria-hidden="true">
+      <div class="dmm-skel-bar is-crumb"></div>
+      <div class="dmm-skel-grid">
+        <div>
+          <div class="dmm-skel-head"><div class="dmm-skel-logo"></div><div class="dmm-skel-titles"><div class="dmm-skel-bar is-kicker"></div><div class="dmm-skel-bar is-title"></div></div></div>
+          <div class="dmm-skel-bar"></div>
+          <div class="dmm-skel-bar is-mid"></div>
+          <div class="dmm-skel-bar is-short"></div>
+        </div>
+        <div class="dmm-skel-stage"></div>
+      </div>
+    </div>
+  </main>
   <footer id="ecosystem-footer"></footer>
   <div id="toast" class="shell-toast" role="status" aria-live="polite"></div>
-  <script type="module" src="./pages/space-browser/page.js?v=6"></script>
+  <script type="module" src="./pages/space-browser/page.js?v=11"></script>
 </body>
 </html>

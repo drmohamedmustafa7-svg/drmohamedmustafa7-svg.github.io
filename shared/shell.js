@@ -1,17 +1,30 @@
 /**
  * Shared Ecosystem Shell: unified Light/Dark theme state, dynamic nav from registry,
- * bilingual AR/EN (RTL/LTR) switcher, clipboard copy, toast, and lightbox.
+ * bilingual AR/EN (RTL/LTR) switcher, optimized WebP asset resolution, SW + speculation rules.
  */
-import { loadRegistry, t, escapeHtml, productDisplayName } from "./data-loader.js?v=6";
+import { loadRegistry, t, escapeHtml, productDisplayName } from "./data-loader.js?v=11";
+import { OPT_ASSETS } from "./asset-map.js?v=11";
 
 const LANG_KEY = "dmm_lang";
 const THEME_KEY = "dmm_theme";
 
 const langListeners = new Set();
 const themeListeners = new Set();
+const themeHoverHooks = new Set();
 
 let currentLang = localStorage.getItem(LANG_KEY) === "en" ? "en" : "ar";
 let currentTheme = localStorage.getItem(THEME_KEY) === "light" ? "light" : "dark";
+let perfBootstrapped = false;
+
+export function optImg(src, tier = "shot") {
+  if (!src) return "";
+  return OPT_ASSETS?.[tier]?.[src] || OPT_ASSETS?.shot?.[src] || src;
+}
+
+export function onThemeIntent(fn) {
+  themeHoverHooks.add(fn);
+  return () => themeHoverHooks.delete(fn);
+}
 
 export function getLang() {
   return currentLang;
@@ -90,7 +103,7 @@ function ensureLightbox() {
     <button type="button" class="shell-lightbox-close" aria-label="Close">×</button>
     <button type="button" class="shell-lightbox-prev" aria-label="Previous">‹</button>
     <figure class="shell-lightbox-figure">
-      <img class="shell-lightbox-img" src="" alt="" />
+      <img class="shell-lightbox-img" src="" alt="" decoding="async" />
       <figcaption class="shell-lightbox-cap"></figcaption>
     </figure>
     <button type="button" class="shell-lightbox-next" aria-label="Next">›</button>
@@ -118,7 +131,7 @@ function renderLightboxFrame() {
   if (!item) return;
   const img = el.querySelector(".shell-lightbox-img");
   const cap = el.querySelector(".shell-lightbox-cap");
-  img.src = item.src;
+  img.src = optImg(item.src, "shot");
   img.alt = item.alt || "";
   cap.textContent = item.caption || "";
   const showNav = lightboxState.items.length > 1;
@@ -160,9 +173,7 @@ export function platformIcon(platformId) {
 export function renderVerifyDetails(sha256, lang, { fileName = "", releaseDate = "" } = {}) {
   if (!sha256 && !fileName && !releaseDate) return "";
   const isAr = lang === "ar";
-  const summaryLabel = isAr
-    ? "تفاصيل الملف والتحقق من سلامته"
-    : "File details & safety check";
+  const summaryLabel = isAr ? "تفاصيل الملف والتحقق من سلامته" : "File details & safety check";
   return `
     <details class="shell-verify-details">
       <summary>🔒 ${escapeHtml(summaryLabel)}</summary>
@@ -184,7 +195,12 @@ export function isMobileViewport() {
   return Boolean(small || detectUserPlatform() === "android");
 }
 
-export function renderDeviceFrame({ title, badge, src, alt, aspectClass = "" }) {
+function imgAttrs(loading = "eager", fetchPriority = "") {
+  const fp = fetchPriority ? ` fetchpriority="${fetchPriority}"` : "";
+  return `loading="${loading}" decoding="async"${fp}`;
+}
+
+export function renderDeviceFrame({ title, badge, src, alt, aspectClass = "", loading = "eager", fetchPriority = "" }) {
   return `
     <div class="device-frame">
       <div class="device-frame-bar">
@@ -193,7 +209,7 @@ export function renderDeviceFrame({ title, badge, src, alt, aspectClass = "" }) 
         ${badge ? `<span class="device-badge">${escapeHtml(badge)}</span>` : `<span></span>`}
       </div>
       <div class="device-frame-body ${escapeHtml(aspectClass)}">
-        <img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" />
+        <img src="${escapeHtml(optImg(src, "shot"))}" alt="${escapeHtml(alt)}" ${imgAttrs(loading, fetchPriority)} />
       </div>
     </div>
   `;
@@ -210,8 +226,10 @@ export function renderDualDeviceFrame({
   phoneClickAttr = "",
   phoneHint = "",
   href = "",
+  loading = "eager",
+  fetchPriority = "high",
 }) {
-  const rawFrame = renderDeviceFrame({ title, badge, src: desktopSrc, alt, aspectClass });
+  const rawFrame = renderDeviceFrame({ title, badge, src: desktopSrc, alt, aspectClass, loading, fetchPriority });
   const frame = href
     ? `<a class="store-spot-frame-link" href="${escapeHtml(href)}">${rawFrame}</a>`
     : rawFrame;
@@ -226,26 +244,30 @@ export function renderDualDeviceFrame({
       <${tag} class="dual-phone-peek ${phoneClickAttr ? "is-clickable" : ""}" ${attrs}>
         <span class="dual-phone-screen">
           <span class="dual-phone-cam" aria-hidden="true"></span>
-          <img src="${escapeHtml(mobileScreenSrc)}" alt="${escapeHtml(phoneAlt || alt)}" />
+          <img src="${escapeHtml(optImg(mobileScreenSrc, "peek"))}" alt="${escapeHtml(phoneAlt || alt)}" ${imgAttrs(loading, "")} />
         </span>
       </${tag}>
     </div>
   `;
 }
 
-export function renderResponsivePromoMedia({ promoSrc, mobileScreenSrc = "", alt }) {
+export function renderResponsivePromoMedia({ promoSrc, mobileScreenSrc = "", alt, loading = "eager", fetchPriority = "" }) {
+  const narrow = typeof window !== "undefined" && window.matchMedia && window.matchMedia("(max-width: 640px)").matches;
+  const hasNarrowScreen = Boolean(mobileScreenSrc);
+  const landLoad = hasNarrowScreen && narrow ? "lazy" : loading;
+  const portLoad = hasNarrowScreen && !narrow ? "lazy" : loading;
   const portraitHtml = mobileScreenSrc
     ? `<span class="promo-portrait-stage">
         <span class="promo-portrait-bezel">
           <span class="promo-portrait-cam" aria-hidden="true"></span>
-          <img class="promo-portrait-img" src="${escapeHtml(mobileScreenSrc)}" alt="${escapeHtml(alt)}" decoding="async" />
+          <img class="promo-portrait-img" src="${escapeHtml(optImg(mobileScreenSrc, "shot"))}" alt="${escapeHtml(alt)}" ${imgAttrs(portLoad, narrow ? fetchPriority : "")} />
         </span>
       </span>`
     : "";
-  return `<img class="promo-landscape-img" src="${escapeHtml(promoSrc)}" alt="${escapeHtml(alt)}" decoding="async" />${portraitHtml}`;
+  return `<img class="promo-landscape-img" src="${escapeHtml(optImg(promoSrc, "shot"))}" alt="${escapeHtml(alt)}" ${imgAttrs(landLoad, narrow && hasNarrowScreen ? "" : fetchPriority)} />${portraitHtml}`;
 }
 
-export function renderMobilePromoFrame({ src, mobileScreenSrc = "", alt, badge = "", aspectClass = "" }) {
+export function renderMobilePromoFrame({ src, mobileScreenSrc = "", alt, badge = "", aspectClass = "", loading = "eager", fetchPriority = "high" }) {
   const cls = [
     "promo-mobile-frame",
     mobileScreenSrc ? "has-mobile-portrait" : "",
@@ -255,16 +277,38 @@ export function renderMobilePromoFrame({ src, mobileScreenSrc = "", alt, badge =
     .join(" ");
   return `
     <div class="${escapeHtml(cls)}">
-      ${renderResponsivePromoMedia({ promoSrc: src, mobileScreenSrc, alt })}
+      ${renderResponsivePromoMedia({ promoSrc: src, mobileScreenSrc, alt, loading, fetchPriority })}
       ${badge ? `<span class="promo-mobile-badge">${escapeHtml(badge)}</span>` : ""}
     </div>
   `;
+}
+
+function registerPerfBootstrappers() {
+  if (perfBootstrapped) return;
+  perfBootstrapped = true;
+
+  const schedule = window.requestIdleCallback || ((fn) => setTimeout(fn, 900));
+  schedule(() => {
+    if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+      navigator.serviceWorker.register("./sw.js", { scope: "./" }).catch(() => {});
+    }
+    if (HTMLScriptElement.supports && HTMLScriptElement.supports("speculationrules")) {
+      const spec = document.createElement("script");
+      spec.type = "speculationrules";
+      spec.textContent = JSON.stringify({
+        prerender: [{ where: { href_matches: "./*.html" }, eagerness: "moderate" }],
+      });
+      document.head.appendChild(spec);
+    }
+  });
 }
 
 export async function initShell({ activeRoute = "./index.html", activeProductId = null } = {}) {
   document.documentElement.lang = currentLang;
   document.documentElement.dir = currentLang === "ar" ? "rtl" : "ltr";
   document.documentElement.dataset.theme = currentTheme;
+
+  registerPerfBootstrappers();
 
   const registry = await loadRegistry();
   const headerEl = document.getElementById("ecosystem-header");
@@ -316,9 +360,15 @@ export async function initShell({ activeRoute = "./index.html", activeProductId 
         </div>
       `;
 
-      headerEl.querySelector("#themeToggle").addEventListener("click", () => {
+      const themeBtn = headerEl.querySelector("#themeToggle");
+      themeBtn.addEventListener("click", () => {
         setTheme(currentTheme === "dark" ? "light" : "dark");
       });
+      const triggerThemeHover = () => {
+        for (const fn of themeHoverHooks) fn();
+      };
+      themeBtn.addEventListener("pointerenter", triggerThemeHover, { once: true });
+      themeBtn.addEventListener("focus", triggerThemeHover, { once: true });
 
       headerEl.querySelector("#langToggle").addEventListener("click", () => {
         setLang(currentLang === "ar" ? "en" : "ar");
@@ -360,19 +410,17 @@ export function renderRelatedProductsHtml(bundles, excludeProductId, lang) {
   return `
     <div class="shell-related-grid">
       ${others
-        .map(
-          ({ entry, product }) => {
-            const name = productDisplayName(product, lang, entry);
-            return `
+        .map(({ entry, product }) => {
+          const name = productDisplayName(product, lang, entry);
+          return `
         <a class="shell-related-card" href="${escapeHtml(product.route)}">
-          <img src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(name)} logo" />
+          <img src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${escapeHtml(name)} logo" width="46" height="46" loading="lazy" decoding="async" />
           <div>
             <strong>${escapeHtml(name)}</strong>
             <span>${escapeHtml(t(product.shortDescription, lang))}</span>
           </div>
         </a>`;
-          }
-        )
+        })
         .join("")}
     </div>
   `;

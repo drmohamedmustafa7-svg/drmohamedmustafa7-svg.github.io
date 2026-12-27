@@ -5,16 +5,27 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Rarify — د. محمد مصطفى (DMM)</title>
   <meta name="description" content="برنامج Rarify: افتح أي ملف مضغوط بضغطة واحدة، صغّر حجم ملفاتك لسهولة المشاركة، واحمِ خصوصيتك بكلمة سر على الكمبيوتر والموبايل — بدون إعلانات أو إنترنت." />
-  <link rel="icon" type="image/png" href="./assets/rarify-icon-v2.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="icon" type="image/png" href="./assets/opt/favicon/rarify-icon-v2.png" />
+  <link rel="dns-prefetch" href="https://fonts.googleapis.com" />
+  <link rel="dns-prefetch" href="https://fonts.gstatic.com" />
+  <link rel="dns-prefetch" href="https://github.com" />
   <script>(function(){var t=localStorage.getItem('dmm_theme');document.documentElement.dataset.theme=(t==='light'?'light':'dark');var l=localStorage.getItem('dmm_lang');document.documentElement.lang=(l==='en'?'en':'ar');document.documentElement.dir=(l==='en'?'ltr':'rtl');})();</script>
-  <link rel="stylesheet" href="./shared/tokens.css?v=7" />
-  <link rel="stylesheet" href="./pages/rarify/page.css?v=8" />
+  <style>html[data-theme="dark"]{background:#071316;color:#ecfdf5}html[data-theme="light"]{background:#f4faf9;color:#0f172a}</style>
+  <link rel="stylesheet" href="./shared/tokens.css?v=11" />
+  <link rel="stylesheet" href="./pages/rarify/page.css?v=11" />
+  <link rel="preload" as="fetch" data-dmm-bundle="rarify" href="./shared/bundles/rarify.json?v=11" crossorigin="anonymous" />
+  <link rel="modulepreload" href="./shared/shell.js?v=11" />
+  <link rel="modulepreload" href="./shared/data-loader.js?v=11" />
+  <link rel="modulepreload" href="./shared/asset-map.js?v=11" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" media="print" onload="this.media='all'" />
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@500;700;800&family=Inter:wght@500;700&family=JetBrains+Mono:wght@500&display=swap" /></noscript>
 </head>
 <body data-product-id="rarify">
-  <header id="ecosystem-header"></header>
+  <header id="ecosystem-header" class="shell-header">
+    <div class="container shell-header-inner">
+      <a class="shell-brand" href="./index.html"><span class="shell-brand-mark">DMM</span><span class="shell-brand-text"><span class="shell-brand-title">Rarify</span></span></a>
+    </div>
+  </header>
   <main id="rarify-root">
     <div class="container rf-skeleton-wrap" aria-hidden="true">
       <div class="rf-skel-line is-crumb"></div>
@@ -37,6 +48,6 @@
   </main>
   <footer id="ecosystem-footer"></footer>
   <div id="toast" class="shell-toast" role="status" aria-live="polite"></div>
-  <script type="module" src="./pages/rarify/page.js?v=8"></script>
+  <script type="module" src="./pages/rarify/page.js?v=11"></script>
 </body>
 </html>

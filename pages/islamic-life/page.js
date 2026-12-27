@@ -4,19 +4,21 @@ import {
   getTheme,
   onLangChange,
   onThemeChange,
+  optImg,
   platformIcon,
   bindCopyButtons,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js";
+} from "../../shared/shell.js?v=11";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
+  onEcosystemUpdate,
   t,
   escapeHtml,
   getLatestReleasesByPlatform,
   getHeroImageForContext,
-} from "../../shared/data-loader.js";
+} from "../../shared/data-loader.js?v=11";
 
 const PRODUCT_ID = "islamic-life";
 
@@ -24,8 +26,8 @@ async function boot() {
   const root = document.getElementById("islamic-life-root");
   let bundle, eco;
   try {
-    await initShell({ activeProductId: PRODUCT_ID });
-    [bundle, eco] = await Promise.all([
+    [, bundle, eco] = await Promise.all([
+      initShell({ activeProductId: PRODUCT_ID }),
       loadProductBundle(PRODUCT_ID),
       loadActiveEcosystemBundles(),
     ]);
@@ -35,7 +37,7 @@ async function boot() {
     return;
   }
 
-  const { product, releases } = bundle;
+  let { product, releases } = bundle;
 
   function render() {
     const lang = getLang();
@@ -69,7 +71,7 @@ async function boot() {
           <div class="il-hero-grid">
             <div>
               <div class="il-identity">
-                <img class="il-logo" src="${escapeHtml(product.assets.logo)}" alt="${displayName}" />
+                <img class="il-logo" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${displayName}" width="68" height="68" loading="eager" decoding="async" />
                 <div>
                   <span class="il-kicker">${escapeHtml(t(product.category, lang))}</span>
                   <h1>${displayName}</h1>
@@ -100,8 +102,8 @@ async function boot() {
             <div class="il-emblem-card">
               ${
                 heroImg
-                  ? `<img class="il-hero-showcase" src="${escapeHtml(heroImg)}" alt="${displayName}" />`
-                  : `<img class="il-emblem-icon" src="${escapeHtml(product.assets.logo)}" alt="${displayName}" />`
+                  ? `<img class="il-hero-showcase" src="${escapeHtml(optImg(heroImg, "shot"))}" alt="${displayName}" loading="eager" decoding="async" fetchpriority="high" />`
+                  : `<img class="il-emblem-icon" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${displayName}" loading="eager" decoding="async" />`
               }
               <div class="il-emblem-meta">
                 <span class="il-emblem-ver">${isAr ? `نسخة الهاتف (أندرويد) · v${escapeHtml(latestVer)} · API 24–36` : `Android Mobile · v${escapeHtml(latestVer)} · API 24–36`}</span>
@@ -146,7 +148,7 @@ async function boot() {
                 .map(
                   (s) => `
                 <figure class="il-shot-card">
-                  <img src="${escapeHtml(s.src)}" alt="${escapeHtml(s.alt || displayName)}" loading="lazy" />
+                  <img src="${escapeHtml(optImg(s.src, "shot"))}" alt="${escapeHtml(s.alt || displayName)}" loading="lazy" decoding="async" fetchpriority="low" />
                   <figcaption class="il-shot-caption">${escapeHtml(t(s.caption, lang))}</figcaption>
                 </figure>
               `
@@ -283,7 +285,7 @@ async function boot() {
             : ""
         }
 
-        ${renderRelatedProductsHtml(eco, PRODUCT_ID, lang)}
+        ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
       </div>
     `;
 
@@ -291,6 +293,12 @@ async function boot() {
   }
 
   render();
+  onEcosystemUpdate(async () => {
+    [bundle, eco] = await Promise.all([loadProductBundle(PRODUCT_ID), loadActiveEcosystemBundles()]);
+    product = bundle.product;
+    releases = bundle.releases;
+    render();
+  });
   onLangChange(render);
   onThemeChange(render);
 }
