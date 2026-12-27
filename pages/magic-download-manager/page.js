@@ -14,7 +14,7 @@ import {
   renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js";
+} from "../../shared/shell.js?v=6";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -25,7 +25,7 @@ import {
   getMobilePromoForContext,
   getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js";
+} from "../../shared/data-loader.js?v=6";
 
 const PRODUCT_ID = "magic-download-manager";
 
@@ -47,7 +47,7 @@ async function boot() {
   const { product, releases } = bundle;
   const userPlatform = detectUserPlatform();
   let previewDevice = isMobileViewport() ? "mobile" : "desktop";
-  let galleryMode = "match"; // "match" | "mobile" | "desktop" | "all"
+  let galleryMode = "match";
 
   function render() {
     const lang = getLang();
@@ -90,29 +90,32 @@ async function boot() {
                 <img class="mdm-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
                 <div>
                   <span class="mdm-kicker">${escapeHtml(t(product.category, lang))}</span>
-                  <h1>${escapeHtml(product.name)}</h1>
+                  <div style="display:flex;align-items:center;flex-wrap:wrap;gap:10px;">
+                    <h1>${escapeHtml(product.name)}</h1>
+                    <span class="mdm-ver">v${escapeHtml(previewDevice === "mobile" ? androidVer : winVer)}</span>
+                  </div>
                 </div>
               </div>
               <p class="mdm-lead">${escapeHtml(t(product.longDescription, lang))}</p>
 
               <div class="mdm-spec-strip">
                 <div class="mdm-spec-cell">
-                  <strong>${isAr ? "سرعة عالية" : "6x Turbo"}</strong>
+                  <strong>${isAr ? "سرعة عالية" : "Fast Speed"}</strong>
                   <span>${isAr ? "للكمبيوتر والموبايل" : "PC & Android"}</span>
                 </div>
                 <div class="mdm-spec-cell">
-                  <strong>${isAr ? "ثيمات متعددة" : "MDM Themes"}</strong>
+                  <strong>${isAr ? "ثيمات متعددة" : "Rich Themes"}</strong>
                   <span>${isAr ? "فاتحة وداكنة" : "Light & Dark"}</span>
                 </div>
                 <div class="mdm-spec-cell">
-                  <strong>${isAr ? "فيديو + MP3" : "Video + MP3"}</strong>
-                  <span>${isAr ? "متصفح و yt-dlp" : "Browser + yt-dlp"}</span>
+                  <strong>${isAr ? "تحديث تلقائي" : "Auto-Update"}</strong>
+                  <span>${isAr ? "دائماً على أحدث نسخة" : "Always up to date"}</span>
                 </div>
               </div>
 
               <div class="mdm-cta-row">
-                <a class="mdm-btn mdm-btn-emerald" href="#editions">${isAr ? "اختار نسختك وحمّل" : "Choose Your Edition"}</a>
-                <a class="mdm-btn mdm-btn-outline" href="#gallery">${isAr ? "شاهد صور البرنامج" : "Screenshots"}</a>
+                <a class="mdm-btn mdm-btn-emerald" href="#editions">${isAr ? "اختار نسختك وحمّل" : "Download Now"}</a>
+                <a class="mdm-btn mdm-btn-outline" href="#gallery">${isAr ? "شاهد الصور" : "Screenshots"}</a>
               </div>
             </div>
 
@@ -127,7 +130,8 @@ async function boot() {
                 <div class="mdm-hero-stage" id="mdmHeroShot" role="button" tabindex="0">
                   ${renderMobilePromoFrame({
                     src: mobilePromoSrc,
-                    alt: `Magic Download Manager mobile promo ${theme} ${lang}`,
+                    mobileScreenSrc,
+                    alt: `Magic Download Manager mobile preview ${theme} ${lang}`,
                     badge: `📱 ${isAr ? "أندرويد" : "Android"} · v${androidVer}`,
                     aspectClass: "mdm-stage-aspect",
                   })}
@@ -153,8 +157,8 @@ async function boot() {
         <section id="editions" class="mdm-section">
           <div class="mdm-section-head">
             <div>
-              <h2>${isAr ? "اختر النسخة المناسبة لجهازك" : "Pick the Right Download for Your Device"}</h2>
-              <p>${isAr ? "متاح الآن لأجهزة الكمبيوتر (ويندوز) والموبايل (أندرويد 8.0 فأحدث) مع تحديثات منتظمة." : "Available for both Windows PC and Android 8.0+ mobile devices with verified downloads."}</p>
+              <h2>${isAr ? "اختر النسخة المناسبة لجهازك" : "Pick Your Download"}</h2>
+              <p>${isAr ? "نسخ مباشرة ومحدثة تلقائياً للكمبيوتر (ويندوز) والموبايل (أندرويد)." : "Direct downloads with built-in updates for Windows PC and Android."}</p>
             </div>
           </div>
 
@@ -163,15 +167,15 @@ async function boot() {
             return `
               <div class="mdm-platform-block">
                 <div class="mdm-platform-head">
-                  <h3>${escapeHtml(t(platform.label, lang))} ${isMatch ? `<span class="mdm-badge" style="margin-inline-start:8px;">✨ ${isAr ? "مناسبة لجهازك الحالي" : "For your device"}</span>` : ""}</h3>
+                  <h3>${escapeHtml(t(platform.label, lang))} ${isMatch ? `<span class="mdm-badge" style="margin-inline-start:8px;">✨ ${isAr ? "مناسبة لجهازك" : "For your device"}</span>` : ""}</h3>
                   <span>${escapeHtml(t(platform.requirements, lang))}</span>
                 </div>
                 <div class="mdm-editions-grid">
                   ${items.map(({ edition, release }) => {
                     const icon = platformIcon(edition.platform);
                     const btnPrefix = edition.platform === "android"
-                      ? (isAr ? "تحميل للموبايل أندرويد" : "Download for Android")
-                      : (isAr ? "تحميل للكمبيوتر ويندوز" : "Download for Windows");
+                      ? (isAr ? "تحميل للموبايل" : "Download for Android")
+                      : (isAr ? "تحميل للكمبيوتر" : "Download for Windows");
                     const edHighlights = edition.highlights ? (edition.highlights[lang] || edition.highlights.en || []) : [];
                     return `
                       <article class="mdm-ed-card ${edition.recommended || isMatch ? "is-rec" : ""}">
@@ -195,9 +199,7 @@ async function boot() {
                             <a class="mdm-btn ${edition.recommended ? "mdm-btn-emerald" : "mdm-btn-outline"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
                               ${icon} ${escapeHtml(btnPrefix)} (${escapeHtml(release.fileSizeLabel)})
                             </a>
-                            ${release.sha256 ? renderVerifyDetails(release.sha256, lang, { fileName: release.fileName, releaseDate: release.releaseDate }) : `
-                              <div class="mdm-hash-missing">${isAr ? "ملف مباشر — رمز التحقق غير منشور لهذه النسخة بعد." : "Direct download — safety checksum not yet published for this file."}</div>
-                            `}
+                            ${release.sha256 ? renderVerifyDetails(release.sha256, lang, { fileName: release.fileName, releaseDate: release.releaseDate }) : ""}
                           </div>
                         ` : ""}
                       </article>
@@ -212,8 +214,8 @@ async function boot() {
         <section id="gallery" class="mdm-section">
           <div class="mdm-section-head">
             <div>
-              <h2>${isAr ? "صور الكمبيوتر والموبايل" : "Desktop & Mobile Gallery"}</h2>
-              <p>${isAr ? "الصور تتبدل تلقائياً مع الوضع (فاتح/داكن) واللغة (عربي/إنجليزي)." : "Screenshots automatically swap to match your active theme and language."}</p>
+              <h2>${isAr ? "صور البرنامج" : "Screenshots"}</h2>
+              <p>${isAr ? "تتبدل الصور تلقائياً لتطابق الوضع واللغة." : "Images switch automatically to match your theme and language."}</p>
             </div>
             <div class="mdm-filter-pills" role="tablist">
               <button type="button" class="mdm-filter-btn ${galleryMode === "match" ? "is-active" : ""}" data-gallery-mode="match">${isAr ? "الوضع الحالي" : "Current"}</button>
@@ -224,7 +226,7 @@ async function boot() {
           </div>
           <div class="mdm-gallery-grid">
             ${visibleShots.map((s, idx) => {
-              const isPortraitPhone = s.group === "mobile" && s.src.includes("mobile-screen") || s.src.includes("mobile-downloads") || s.src.includes("mobile-themes");
+              const isPortraitPhone = s.group === "mobile" && (s.src.includes("mobile-screen") || s.src.includes("mobile-downloads") || s.src.includes("mobile-themes"));
               return `
                 <button type="button" class="mdm-shot-btn" data-shot-idx="${idx}">
                   ${isPortraitPhone ? `
@@ -247,7 +249,7 @@ async function boot() {
 
         <section class="mdm-section">
           <div class="mdm-section-head">
-            <div><h2>${isAr ? "هيوفر عليك إيه كل يوم؟" : "What It Saves You Every Day"}</h2></div>
+            <div><h2>${isAr ? "المميزات اليومية" : "Everyday Highlights"}</h2></div>
           </div>
           <div class="mdm-feat-grid">
             ${(product.features || []).map((f) => `
@@ -262,7 +264,7 @@ async function boot() {
 
         <section class="mdm-section">
           <div class="mdm-section-head">
-            <div><h2>${isAr ? "ابدأ في دقيقة واحدة" : "Get Started in a Minute"}</h2></div>
+            <div><h2>${isAr ? "ابدأ في خطوات بسيطة" : "Get Started in Minutes"}</h2></div>
           </div>
           <div class="mdm-guide-grid">
             ${(product.guideSteps || []).map((st, i) => `
@@ -277,7 +279,7 @@ async function boot() {
 
         <section class="mdm-section">
           <div class="mdm-section-head">
-            <div><h2>${isAr ? "أسئلة تهمك قبل التحميل" : "Helpful Questions"}</h2></div>
+            <div><h2>${isAr ? "أسئلة شائعة" : "Helpful Questions"}</h2></div>
           </div>
           <div class="mdm-faq-list">
             ${(product.faqs || []).map((fq, i) => `
@@ -291,7 +293,7 @@ async function boot() {
 
         <section class="mdm-section">
           <div class="mdm-section-head">
-            <div><h2>${isAr ? "تطبيقات تانية هتعجبك" : "More Helpful DMM Apps"}</h2></div>
+            <div><h2>${isAr ? "تطبيقات أخرى قد تعجبك" : "More DMM Apps"}</h2></div>
           </div>
           ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
         </section>

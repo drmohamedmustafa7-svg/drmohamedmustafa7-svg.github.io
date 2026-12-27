@@ -6,7 +6,7 @@
     "windows-full-setup": "mdm-10.2.0-windows-full-setup",
     "windows-lite-setup": "mdm-10.2.0-windows-lite-setup",
     "windows-portable": "mdm-10.2.0-windows-portable",
-    "android-universal": "mdm-1.0.0-android-universal"
+    "android-universal": "mdm-1.1.0-android-universal"
   },
   "knownIssues": [
     {
@@ -18,6 +18,27 @@
     }
   ],
   "releases": [
+    {
+      "releaseId": "mdm-1.1.0-android-universal",
+      "productId": "magic-download-manager",
+      "tag": "mdm-v10.2.0",
+      "platform": "android",
+      "edition": "android-universal",
+      "version": "1.1.0",
+      "releaseDate": "2026-12-27",
+      "fileName": "MagicDownloadManager-v1.1.0-Android.apk",
+      "fileSizeBytes": 162948085,
+      "fileSizeLabel": "155.4 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/mdm-v10.2.0/MagicDownloadManager-v1.1.0-Android.apk",
+      "sha256": "8ae1c5ab42a959f4024feafa9250d349908a3f7640dce4c241eec277caafdd5e",
+      "changelog": {
+        "ar": "إضافة التحديث التلقائي المدمج داخل التطبيق وتبسيط الواجهة والرسائل لتكون أوضح وأسهل للاستخدام اليومي بدون أي تفاصيل تقنية معقدة.",
+        "en": "Added built-in automatic updates and simplified the interface and messages for a cleaner everyday experience."
+      },
+      "channel": "stable",
+      "status": "current",
+      "isLatestForEdition": true
+    },
     {
       "releaseId": "mdm-1.0.0-android-universal",
       "productId": "magic-download-manager",
@@ -36,8 +57,8 @@
         "en": "First official release of Magic Download Manager for Android (Universal APK): 6x Turbo + yt-dlp + FFmpeg engine, multi-tab ad-blocking browser with automatic video sniffing, WhatsApp Status Saver, offline Video-to-MP3 converter, PIN SafeBox vault, and all 11 official Magic Download Manager themes with Arabic RTL & English support."
       },
       "channel": "stable",
-      "status": "current",
-      "isLatestForEdition": true
+      "status": "archived",
+      "isLatestForEdition": false
     },
     {
       "releaseId": "mdm-10.2.0-windows-full-setup",
