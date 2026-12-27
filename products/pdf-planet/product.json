@@ -6,16 +6,16 @@
   "route": "./pdf-planet.html",
   "legacyRoutes": [],
   "tagline": {
-    "ar": "كل أدوات الـ PDF في مكان واحد — بدون إنترنت وبخصوصية كاملة",
-    "en": "Every PDF tool in one simple app — offline and completely private"
+    "ar": "عدّل وحوّل ورتّب ملفات PDF بسهولة — بخصوصية كاملة وبدون اشتراكات",
+    "en": "Edit, convert & organize PDFs effortlessly — private and free forever"
   },
   "shortDescription": {
-    "ar": "حوّل ملفاتك لـ Word و Excel و PowerPoint، عدّل الكلام مباشرة، اقرأ النص من الصور، وادمج واضغط ملفاتك بسهولة وبدون اشتراكات.",
-    "en": "Turn PDFs into Word, Excel & PowerPoint, edit text directly, read text from scans, and merge or compress files free and offline."
+    "ar": "وفّر وقتك واشتراكاتك: عدّل الكلام، حوّل ملفاتك لـ Word وExcel وPowerPoint، اقرأ الصور، وادمج أوراقك بأمان على جهازك فقط.",
+    "en": "Skip subscriptions and sketchy upload sites: edit text, convert to Office, read scans, and organize pages safely on your own device."
   },
   "longDescription": {
-    "ar": "تطبيق عربي وإنجليزي متكامل لكل تعاملاتك اليومية مع ملفات الـ PDF — سواء على الكمبيوتر أو الموبايل. عدّل كلامك، ادمج أوراقك، صغّر حجم الملفات قبل إرسالها، وحوّلها لبرامج الأوفيس أو الصور مباشرة على جهازك بدون رفع أي ملف على الإنترنت وبدون أي اشتراك شهري.",
-    "en": "An everyday bilingual PDF companion for both Windows PC and Android. Edit text directly, combine or split documents, shrink big files before sharing, and convert to Office formats right on your device — never uploaded, never locked behind a subscription."
+    "ar": "توقف عن الدفع الشهري أو رفع عقودك وملفاتك الخاصة على مواقع غريبة. مع PDF Planet تنجز كل شغل ملفات الـ PDF على جهازك — تعديل، تحويل للأوفيس والصور، ترتيب ودمج وتصغير الحجم — بسرعة وخصوصية تامة على الكمبيوتر والموبايل.",
+    "en": "Stop paying monthly fees or uploading private contracts to random websites. PDF Planet handles every everyday PDF task right on your PC or phone — edit, convert, merge, shrink, and protect files fast, offline, and free."
   },
   "category": {
     "ar": "المستندات والعمل اليومي",
@@ -288,35 +288,35 @@
   ],
   "quickBenefits": [
     {
-      "icon": "📄",
-      "title": { "ar": "تحويل فوري لبرامج الأوفيس", "en": "Instant Office Conversion" },
+      "icon": "⏱️",
+      "title": { "ar": "وفّر وقتك كل يوم", "en": "Save Time Every Day" },
       "description": {
-        "ar": "حوّل ملفات الـ PDF إلى Word أو Excel أو PowerPoint أو صور جاهزة للمشاركة في ثوانٍ.",
-        "en": "Turn PDFs into editable Word, Excel, PowerPoint, or crisp image files in seconds."
-      }
-    },
-    {
-      "icon": "✍️",
-      "title": { "ar": "تعديل حقيقي للكلام", "en": "Real Text Editing" },
-      "description": {
-        "ar": "عدّل الكلمات والأخطاء داخل الملف نفسه وأضف ملاحظاتك وتوقيعك بكل سهولة.",
-        "en": "Fix typos right inside the document, highlight key lines, and drop in your signature."
-      }
-    },
-    {
-      "icon": "🔍",
-      "title": { "ar": "قراءة الكلام من الصور", "en": "Read Text From Scans" },
-      "description": {
-        "ar": "حوّل الأوراق المصوّرة والكتب الممسوحة ضوئياً إلى ملفات تقدر تبحث فيها وتنسخ منها.",
-        "en": "Turn photographed pages and scans into clean documents you can search and copy from."
+        "ar": "افتح وعدّل ورتّب أوراقك في ثوانٍ بدون ما تعيد كتابة أي مستند من الصفر.",
+        "en": "Edit and organize paperwork in seconds instead of retyping files from scratch."
       }
     },
     {
       "icon": "🔒",
-      "title": { "ar": "خصوصية وهدوء كامل", "en": "Complete Privacy" },
+      "title": { "ar": "ملفاتك بأمان على جهازك", "en": "Safe on Your Device" },
       "description": {
-        "ar": "احمِ ملفاتك بكلمة سر واخفِ البيانات الحساسة نهائياً — كل شيء يتم على جهازك فقط.",
-        "en": "Lock files with a password and hide private details permanently — strictly on your device."
+        "ar": "كل شيء يتم محلياً بالكامل — مستنداتك الخاصة مش بتترفع لأي موقع.",
+        "en": "Everything runs locally — your private contracts never leave your device."
+      }
+    },
+    {
+      "icon": "🎁",
+      "title": { "ar": "مجاني بدون اشتراكات", "en": "Free With No Catch" },
+      "description": {
+        "ar": "استمتع بكل المزايا بدون حساب، بدون علامات مائية، وبدون رسوم شهرية.",
+        "en": "Use every feature freely with no sign-up, no watermarks, and no monthly fees."
+      }
+    },
+    {
+      "icon": "📱",
+      "title": { "ar": "معك على كل أجهزتك", "en": "With You Everywhere" },
+      "description": {
+        "ar": "نفس السهولة والوضوح على الكمبيوتر في المكتب وعلى الموبايل وأنت برّه.",
+        "en": "The same calm simplicity on your PC at work and on your phone on the go."
       }
     }
   ],

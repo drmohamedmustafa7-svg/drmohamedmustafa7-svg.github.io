@@ -8,16 +8,16 @@
     "./star-studio.html"
   ],
   "tagline": {
-    "ar": "شغّل أي فيديو أو صوت أو راديو أو قناة على كل أجهزتك",
-    "en": "Watch and listen to anything on every screen you own"
+    "ar": "شاهد واسمع كل ما تحب بوضوح — على الكمبيوتر والموبايل والشاشات والسيارة",
+    "en": "Watch and listen effortlessly on every screen you own"
   },
   "shortDescription": {
-    "ar": "صورة صافية، صوت نقي، ووضع ليلي ونهاري مريح للعين — مصمم للكمبيوتر والموبايل والشاشات والسيارة بدون أي برامج إضافية.",
-    "en": "Crisp video, clear sound, and comfortable dark & light modes — made for PC, phones, smart TVs, and cars with zero extra apps."
+    "ar": "استمتع بفيديوهاتك وصوتياتك وإذاعات الراديو بصورة صافية وصوت نقي بدون برامج إضافية، مع مظهر ليلي ونهاري مريح لعينيك.",
+    "en": "Enjoy crisp video, clear sound, and live radio with zero extra apps — built for PC, phones, smart TVs, and cars."
   },
   "longDescription": {
-    "ar": "مشغّل شامل ومريح يجمع لك أفلامك وفيديوهاتك وموسيقاك وإذاعات الراديو والقنوات في تطبيق واحد سهل. يشتغل على الكمبيوتر والموبايل وشاشة التلفاز والسيارة، ويحفظ قوائمك ومفضلاتك عشان تنقلها بين أجهزتك في ثوانٍ.",
-    "en": "One friendly player for movies, videos, music, live radio, and playlists. Enjoy it on your PC, phone, TV, or car — and carry your favorites between every device with a single backup."
+    "ar": "وداعاً لرسالة «الملف غير مدعوم» أو التبديل بين مشغلات كتيرة. Star Player يجمع أفلامك وموسيقاك وإذاعاتك المفضلة في تجربة واحدة سلسة ومريحة على الكمبيوتر والموبايل والتلفاز والسيارة، وتنقل قوائمك بين أجهزتك في ثوانٍ.",
+    "en": "Forget 'unsupported file' errors and juggling multiple players. Star Player brings movies, music, and live radio into one smooth experience across PC, phone, TV, and car — with favorites that travel with you."
   },
   "category": {
     "ar": "الفيديو والصوتيات والترفيه",
@@ -446,15 +446,15 @@
       }
     },
     {
-      "id": "right-fit",
-      "icon": "🖥️",
+      "id": "offline-radio",
+      "icon": "📻",
       "title": {
-        "ar": "نسخة واضحة لكل جهاز عندك",
-        "en": "Clear Edition for Every Device"
+        "ar": "راديو مباشر ومشاهدة بدون إنترنت",
+        "en": "Live Radio & Offline Watching"
       },
       "description": {
-        "ar": "نسختين للكمبيوتر (تثبيت أو محمولة)، ونسخة خفيفة للموبايلات الحديثة، ونسخة شاملة للشاشات والأجهزة الأقدم.",
-        "en": "Setup or Portable for PC, compact for modern phones, and Universal for TVs & older devices."
+        "ar": "افتح إذاعاتك المفضلة في أي وقت، أو احتفظ بفيديوهاتك وتابعها لاحقاً حتى بدون إنترنت.",
+        "en": "Tune into favorite radio stations anytime, or enjoy saved videos whenever you're offline."
       }
     },
     {
@@ -587,22 +587,12 @@
     },
     {
       "title": {
-        "ar": "تصفح بالعربي أو الإنجليزي",
-        "en": "Use in Arabic or English"
+        "ar": "شاهد بالعربي أو الإنجليزي",
+        "en": "Watch in Arabic or English"
       },
       "description": {
-        "ar": "بدّل بين الواجهة العربية والإنجليزية والوضع الليلي والنهاري من الإعدادات في أي وقت.",
-        "en": "Switch between Arabic & English and Dark & Light themes anytime right from Settings."
-      }
-    },
-    {
-      "title": {
-        "ar": "تحديثات توصلك لوحدها",
-        "en": "Stay Up to Date"
-      },
-      "description": {
-        "ar": "لما تنزل نسخة جديدة هيظهر لك تنبيه تلقائي جوه البرنامج عشان تحدّثه بضغطة واحدة.",
-        "en": "When a new version is ready, the app lets you know so you can update in a single tap."
+        "ar": "بدّل بين الواجهة العربية والإنجليزية والوضع الليلي والنهاري في أي وقت واستمتع فوراً.",
+        "en": "Switch between Arabic & English and Dark & Light themes anytime and press play."
       }
     }
   ],

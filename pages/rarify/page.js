@@ -11,7 +11,7 @@ import {
   openLightbox,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js";
+} from "../../shared/shell.js?v=4";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -21,7 +21,7 @@ import {
   getHeroImageForContext,
   getMobilePromoForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js";
+} from "../../shared/data-loader.js?v=4";
 
 const PRODUCT_ID = "rarify";
 const ASSET_REV = "20261226-1";
@@ -52,67 +52,15 @@ function renderWin11Frame({ logoSrc, title, badge = "", src, alt, aspectClass = 
 function formatArchivedPlatform(r, isAr) {
   const ed = r.edition || "";
   if (r.platform === "android") {
-    return isAr ? "أندرويد — APK" : "Android — APK";
+    return isAr ? "أندرويد" : "Android";
   }
   if (ed.includes("portable")) {
     return isAr ? "ويندوز — محمولة" : "Windows — Portable";
   }
   if (ed.includes("setup")) {
-    return isAr ? "ويندوز — مثبّت" : "Windows — Setup";
+    return isAr ? "ويندوز — تثبيت" : "Windows — Setup";
   }
   return r.platform === "windows" ? (isAr ? "ويندوز" : "Windows") : r.platform;
-}
-
-function buildFormatRows(isAr) {
-  return [
-    {
-      fmt: "7z",
-      create: { ok: true, label: isAr ? "مدعوم" : "Supported" },
-      extract: { ok: true, label: isAr ? "مدعوم" : "Supported" },
-      crypto: { ok: true, label: "AES-256" },
-      headers: { ok: true, label: isAr ? "إخفاء الأسماء" : "Hidden Names" },
-      note: isAr
-        ? "أفضل ضغط وخصوصية كاملة لإخفاء أسماء الملفات"
-        : "Best ratio and full filename privacy",
-    },
-    {
-      fmt: "ZIP",
-      create: { ok: true, label: isAr ? "مدعوم" : "Supported" },
-      extract: { ok: true, label: isAr ? "مدعوم" : "Supported" },
-      crypto: { ok: true, label: "AES-256" },
-      headers: { ok: false, warn: true, label: isAr ? "ظاهرة (تحويل لـ 7z)" : "Visible (7z switch)" },
-      note: isAr
-        ? "أوسع توافق مع تنبيه ذكي للتحويل إلى 7z"
-        : "Widest compatibility with 1-click 7z guard",
-    },
-    {
-      fmt: "TAR.ZST / GZ / XZ / BZ2",
-      create: { ok: true, label: isAr ? "مدعوم" : "Supported" },
-      extract: { ok: true, label: isAr ? "مدعوم" : "Supported" },
-      crypto: { neutral: true, label: "—" },
-      headers: { neutral: true, label: isAr ? "تدفق برام ثابت" : "Bounded Streaming" },
-      note: isAr
-        ? "سرعة عالية واستهلاك ذاكرة منخفض للأرشيفات الضخمة"
-        : "High-speed low-RAM streaming for large archives",
-    },
-    {
-      fmt: "RAR / RAR5",
-      create: { ok: false, label: isAr ? "غير متاح" : "Read-only" },
-      extract: { ok: true, label: isAr ? "قراءة وفك واختبار" : "Read, Test & Extract" },
-      crypto: { ok: true, label: isAr ? "محمية ومقسمة" : "Encrypted & Split" },
-      headers: { neutral: true, label: isAr ? "رخصة UnRAR" : "UnRAR License" },
-      note: isAr
-        ? "التزام كامل برخصة UnRAR الرسمية"
-        : "Strict UnRAR license compliance",
-    },
-  ];
-}
-
-function renderStatusCell(cell) {
-  if (cell.warn) return `<span class="rf-mat-pill is-warn">⚠ ${escapeHtml(cell.label)}</span>`;
-  if (cell.neutral) return `<span class="rf-mat-pill is-neutral">${escapeHtml(cell.label)}</span>`;
-  if (cell.ok) return `<span class="rf-mat-pill is-ok">✓ ${escapeHtml(cell.label)}</span>`;
-  return `<span class="rf-mat-pill is-no">✕ ${escapeHtml(cell.label)}</span>`;
 }
 
 async function boot() {
@@ -142,7 +90,6 @@ async function boot() {
     document.title = `${product.name} — ${t(product.tagline, lang)} | DMM`;
 
     const groups = getLatestReleasesByPlatform(product, releases);
-    const currentReleases = (releases.releases || []).filter((r) => r.status === "current");
     const archived = (releases.releases || []).filter((r) => r.status !== "current");
     const benefits = product.quickBenefits || [];
     const highlights = product.highlights || [];
@@ -163,19 +110,7 @@ async function boot() {
 
     const latestRel = groups.flatMap((g) => g.items).find((i) => i.release)?.release;
     const latestVer = latestRel?.version || "—";
-    const latestDate = latestRel?.releaseDate || "";
-    const modeTitle = theme === "light" ? (isAr ? "فاتح" : "Light") : (isAr ? "داكن" : "Dark");
     const activeHeroSrc = previewDevice === "mobile" ? mobilePromoSrc : desktopSrc;
-
-    // Deduplicate current release notes for What's New card
-    const winSetupNote = currentReleases.find((r) => r.edition === "windows-setup") || currentReleases.find((r) => r.platform === "windows");
-    const androidNote = currentReleases.find((r) => r.platform === "android");
-    const whatsNewItems = [
-      winSetupNote ? { icon: "🖥️", label: isAr ? "ويندوز (مثبّت / محمولة)" : "Windows (Setup / Portable)", text: t(winSetupNote.changelog, lang) } : null,
-      androidNote ? { icon: "📱", label: isAr ? "أندرويد (ARM64)" : "Android (ARM64)", text: t(androidNote.changelog, lang) } : null,
-    ].filter((item) => item && item.text);
-
-    const formatRows = buildFormatRows(isAr);
 
     root.innerHTML = `
       <div class="container">
@@ -259,7 +194,6 @@ async function boot() {
             <div>
               <h2>${isAr ? "اختر النسخة المناسبة لجهازك" : "Pick the Right Download for Your Device"}</h2>
               <p>${isAr ? "نسخ الكمبيوتر (ويندوز) 🖥️ للابتوب والكمبيوتر فقط — ولو فاتح من الموبايل اختار قسم أندرويد 📱." : "Windows PC 🖥️ builds are for laptops and desktops only — choose Android 📱 for phones."}</p>
-              <a class="rf-jump-link" href="#win-editions">🧪 ${isAr ? "انتقل لمختبر مقارنة نسخ الويندوز (1 · 2 · 3) ↓" : "Jump to Windows Native Comparison Lab (1 · 2 · 3) ↓"}</a>
             </div>
           </div>
 
@@ -306,33 +240,14 @@ async function boot() {
             `;
           }).join("")}
 
-          ${whatsNewItems.length ? `
-            <article class="rf-whats-new">
-              <div class="rf-wn-head">
-                <div class="rf-wn-title">
-                  <span class="rf-wn-pill">✨ ${isAr ? "جديد الإصدار" : "What's New"}</span>
-                  <h3 dir="ltr">v${escapeHtml(latestVer)}</h3>
-                </div>
-                ${latestDate ? `<span class="rf-wn-date mono" dir="ltr">${escapeHtml(latestDate)}</span>` : ""}
-              </div>
-              <div class="rf-wn-grid">
-                ${whatsNewItems.map((item) => `
-                  <div class="rf-wn-item">
-                    <strong>${item.icon} ${escapeHtml(item.label)}</strong>
-                    <p>${escapeHtml(item.text)}</p>
-                  </div>
-                `).join("")}
-              </div>
-            </article>
-          ` : ""}
-
-          <div id="win-editions" class="rf-compare-lab">
+          <details id="win-editions" class="rf-compare-lab" ${window.location.hash === "#win-editions" ? "open" : ""}>
+            <summary>${isAr ? "🧪 نسخ تجربة ومقارنة إضافية للويندوز (اختياري للمختبرين)" : "🧪 Additional Experimental Windows Builds (Optional for Testers)"}</summary>
             <div class="rf-compare-head">
               <div>
-                <h3>🧪 ${isAr ? "مختبر تجربة ومقارنة نسخ الويندوز (1 · 2 · 3)" : "Windows Native Comparison Lab (Editions 1 · 2 · 3)"}</h3>
-                <p>${isAr ? "جميع هذه النسخ مبنية بنفس محرك Rust (open-archiver-core) لتجربتها جنباً إلى جنب ومقارنة الحجم وسرعة التشغيل وشكل الواجهة على ويندوز 64-بت." : "All builds share the same Rust archive core (open-archiver-core) so you can compare download size, startup speed, and UI side by side on 64-bit Windows."}</p>
+                <h3>${isAr ? "نسخ مقارنة إضافية للويندوز (1 · 2 · 3)" : "Windows Native Comparison Lab (Editions 1 · 2 · 3)"}</h3>
+                <p>${isAr ? "نسخ إضافية اختيارية لمقارنة الحجم وسرعة التشغيل وشكل الواجهة جنباً إلى جنب على ويندوز." : "Optional side-by-side builds to compare download size, startup speed, and UI style on Windows."}</p>
               </div>
-              <span class="rf-compare-pill">${isAr ? "نسخ مقارنة وتجربة · Windows x64" : "Side-by-Side Test · Windows x64"}</span>
+              <span class="rf-compare-pill">${isAr ? "نسخ تجريبية · اختياري" : "Optional Test Builds"}</span>
             </div>
             <div class="rf-compare-grid">
               <article class="rf-compare-card is-official">
@@ -340,11 +255,11 @@ async function boot() {
                   <span class="rf-compare-num">${isAr ? "نسخة 1 · الأساسية" : "Edition 1 · Official"}</span>
                   <span class="rf-ver" dir="ltr">v1.1.5</span>
                 </div>
-                <h4>Flutter + Rust DLL</h4>
-                <p class="rf-compare-desc">${isAr ? "الواجهة الكاملة الحالية (الأيقونة الحمراء، بسيط ومزدوج، كليك يمين، ثيم ولغة النظام، والتحقق من التحديثات)." : "Full current UI (Red-Front icon, Simple & Dual-Pane, Explorer menu, auto theme/language, Check for Updates)."}</p>
+                <h4>${isAr ? "النسخة الأساسية الكاملة" : "Full Official Edition"}</h4>
+                <p class="rf-compare-desc">${isAr ? "الواجهة الكاملة الحالية بوضعَي بسيط ومزدوج، كليك يمين، وتحديث تلقائي." : "Full current UI with Simple & Dual-Pane modes, Explorer menu, and updates."}</p>
                 <div class="rf-compare-stats">
-                  <div class="rf-compare-stat"><span>${isAr ? "حجم الـ ZIP" : "ZIP Size"}</span><strong dir="ltr">14.82 MB</strong></div>
-                  <div class="rf-compare-stat"><span>${isAr ? "بعد الفك" : "Unpacked"}</span><strong dir="ltr">34.40 MB · 18</strong></div>
+                  <div class="rf-compare-stat"><span>${isAr ? "حجم التحميل" : "Download"}</span><strong dir="ltr">14.82 MB</strong></div>
+                  <div class="rf-compare-stat"><span>${isAr ? "بعد الفك" : "Unpacked"}</span><strong dir="ltr">34.40 MB</strong></div>
                 </div>
                 <div class="rf-compare-card-foot">
                   <a class="rf-btn rf-btn-primary" href="https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-v1.1.5/Rarify_v1.1.5_Portable.zip" target="_blank" rel="noopener noreferrer">
@@ -357,14 +272,14 @@ async function boot() {
 
               <article class="rf-compare-card is-test">
                 <div class="rf-compare-card-top">
-                  <span class="rf-compare-num">${isAr ? "نسخة 2 · Rust أصلية" : "Edition 2 · Pure Rust Win32"}</span>
+                  <span class="rf-compare-num">${isAr ? "نسخة 2 · فائقة الخفة" : "Edition 2 · Ultra-Light"}</span>
                   <span class="rf-ver" dir="ltr">v1.1.5</span>
                 </div>
-                <h4>Pure Rust Win32 (.exe)</h4>
-                <p class="rf-compare-desc">${isAr ? "ملف تنفيذي واحد مستقل تماماً بالأيقونة الحمراء بدون أي DLLs خارجية — أخف حجم وأسرع إقلاع." : "Single standalone EXE with Red-Front icon and zero external DLLs — smallest footprint."}</p>
+                <h4>${isAr ? "ملف واحد فائق الخفة" : "Single Ultra-Light App"}</h4>
+                <p class="rf-compare-desc">${isAr ? "ملف واحد مستقل — أصغر حجم وأسرع تشغيل على ويندوز." : "One standalone executable — smallest footprint and fastest launch."}</p>
                 <div class="rf-compare-stats">
-                  <div class="rf-compare-stat"><span>${isAr ? "حجم الـ ZIP" : "ZIP Size"}</span><strong dir="ltr">1.82 MB</strong></div>
-                  <div class="rf-compare-stat"><span>${isAr ? "بعد الفك" : "Unpacked"}</span><strong dir="ltr">4.02 MB · 3</strong></div>
+                  <div class="rf-compare-stat"><span>${isAr ? "حجم التحميل" : "Download"}</span><strong dir="ltr">1.82 MB</strong></div>
+                  <div class="rf-compare-stat"><span>${isAr ? "بعد الفك" : "Unpacked"}</span><strong dir="ltr">4.02 MB</strong></div>
                 </div>
                 <div class="rf-compare-card-foot">
                   <a class="rf-btn rf-btn-outline" href="https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-win-editions-test/Rarify_Edition2_Rust_Win32_x64.zip" target="_blank" rel="noopener noreferrer">
@@ -377,14 +292,14 @@ async function boot() {
 
               <article class="rf-compare-card is-test">
                 <div class="rf-compare-card-top">
-                  <span class="rf-compare-num">${isAr ? "نسخة 3 · C++20 أصلية" : "Edition 3 · C++20 Win32"}</span>
+                  <span class="rf-compare-num">${isAr ? "نسخة 3 · خفيفة وكلاسيكية" : "Edition 3 · Classic Light"}</span>
                   <span class="rf-ver" dir="ltr">v1.1.5</span>
                 </div>
-                <h4>C++20 Win32 + Core DLL</h4>
-                <p class="rf-compare-desc">${isAr ? "واجهة C++20 Win32 أصلية خفيفة جداً بالأيقونة الحمراء (ملف exe نحو 683 KB) متصلة بمحرك open_archiver_core.dll." : "Lightweight native C++20 Win32 GUI with Red-Front icon (~683 KB EXE) linked to open_archiver_core.dll."}</p>
+                <h4>${isAr ? "واجهة ويندوز كلاسيكية خفيفة" : "Lightweight Classic UI"}</h4>
+                <p class="rf-compare-desc">${isAr ? "واجهة كلاسيكية خفيفة جداً وسريعة الاستجابة على كل أجهزة ويندوز." : "Feather-light classic desktop interface built for instant responsiveness."}</p>
                 <div class="rf-compare-stats">
-                  <div class="rf-compare-stat"><span>${isAr ? "حجم الـ ZIP" : "ZIP Size"}</span><strong dir="ltr">2.63 MB</strong></div>
-                  <div class="rf-compare-stat"><span>${isAr ? "بعد الفك" : "Unpacked"}</span><strong dir="ltr">6.05 MB · 4</strong></div>
+                  <div class="rf-compare-stat"><span>${isAr ? "حجم التحميل" : "Download"}</span><strong dir="ltr">2.63 MB</strong></div>
+                  <div class="rf-compare-stat"><span>${isAr ? "بعد الفك" : "Unpacked"}</span><strong dir="ltr">6.05 MB</strong></div>
                 </div>
                 <div class="rf-compare-card-foot">
                   <a class="rf-btn rf-btn-outline" href="https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/rarify-win-editions-test/Rarify_Edition3_Cpp_Win32_x64.zip" target="_blank" rel="noopener noreferrer">
@@ -396,17 +311,17 @@ async function boot() {
               </article>
             </div>
             <div class="rf-compare-note">
-              <span>${isAr ? "صفحة الإصدار التجريبي على GitHub (تشمل ملف SHA256SUMS):" : "GitHub Pre-release page (includes SHA256SUMS file):"}</span>
+              <span>${isAr ? "صفحة النسخ التجريبية على GitHub:" : "GitHub Pre-release page:"}</span>
               <a href="https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/rarify-win-editions-test" target="_blank" rel="noopener noreferrer" dir="ltr">rarify-win-editions-test ↗</a>
             </div>
-          </div>
+          </details>
         </section>
 
         <section id="gallery" class="rf-section">
           <div class="rf-section-head">
             <div>
-              <h2>${isAr ? "صور حقيقية من الكمبيوتر والموبايل" : "Real Desktop & Mobile Screenshots"}</h2>
-              <p>${isAr ? "لقطات مباشرة من محرك Rarify الفعلي — اختر الوضع الحالي أو اعرض كل صور الكمبيوتر والموبايل." : "Captured straight from the real Rarify engine — switch filters or click any shot to zoom in."}</p>
+              <h2>${isAr ? "شاهد Rarify على الكمبيوتر والموبايل" : "See Rarify on PC & Mobile"}</h2>
+              <p>${isAr ? "اختر الوضع الحالي أو اعرض كل صور الكمبيوتر والموبايل — اضغط على أي صورة للتكبير." : "Browse your active view or switch between PC & mobile — click any image to zoom in."}</p>
             </div>
             <div class="rf-filter-pills" role="tablist">
               <button type="button" class="rf-filter-btn ${galleryMode === "match" ? "is-active" : ""}" data-gallery-mode="match">${isAr ? "الوضع الحالي" : "Current"}</button>
@@ -449,7 +364,7 @@ async function boot() {
 
         <section id="capabilities" class="rf-section">
           <div class="rf-section-head">
-            <div><h2>${isAr ? "أهم مميزات Rarify" : "Key Capabilities"}</h2></div>
+            <div><h2>${isAr ? "كيف يسهّل Rarify تعاملك مع الملفات؟" : "How Rarify Makes Files Effortless"}</h2></div>
           </div>
           <div class="rf-cap-grid">
             ${(product.features || []).map((f) => `
@@ -462,58 +377,9 @@ async function boot() {
           </div>
         </section>
 
-        <section id="formats" class="rf-section">
-          <div class="rf-section-head">
-            <div>
-              <h2>${isAr ? "الصيغ المدعومة ومستوى التشفير" : "Supported Formats & Encryption Matrix"}</h2>
-              <p>${isAr ? "مقارنة واضحة لقدرات الإنشاء والفك والتشفير وحماية أسماء الملفات لكل صيغة." : "Clear breakdown of create, extract, encryption, and header privacy support per format."}</p>
-            </div>
-          </div>
-          <div class="rf-matrix-wrap">
-            <table class="rf-matrix-table">
-              <thead>
-                <tr>
-                  <th>${isAr ? "الصيغة" : "Format"}</th>
-                  <th>${isAr ? "إنشاء" : "Create"}</th>
-                  <th>${isAr ? "فك واختبار" : "Extract & Test"}</th>
-                  <th>${isAr ? "التشفير" : "Encryption"}</th>
-                  <th>${isAr ? "الخصوصية / الملاحظات" : "Headers / Notes"}</th>
-                </tr>
-              </thead>
-              <tbody>
-                ${formatRows.map((row) => `
-                  <tr>
-                    <td><strong class="mono" dir="ltr">${escapeHtml(row.fmt)}</strong></td>
-                    <td>${renderStatusCell(row.create)}</td>
-                    <td>${renderStatusCell(row.extract)}</td>
-                    <td>${renderStatusCell(row.crypto)}</td>
-                    <td>${renderStatusCell(row.headers)}</td>
-                  </tr>
-                `).join("")}
-              </tbody>
-            </table>
-          </div>
-          <div class="rf-matrix-cards">
-            ${formatRows.map((row) => `
-              <article class="rf-matrix-card">
-                <div class="rf-matrix-card-head">
-                  <strong class="mono" dir="ltr">${escapeHtml(row.fmt)}</strong>
-                  ${renderStatusCell(row.crypto)}
-                </div>
-                <p>${escapeHtml(row.note)}</p>
-                <div class="rf-matrix-card-grid">
-                  <div><span>${isAr ? "إنشاء:" : "Create:"}</span> ${renderStatusCell(row.create)}</div>
-                  <div><span>${isAr ? "فك واختبار:" : "Extract:"}</span> ${renderStatusCell(row.extract)}</div>
-                  <div class="is-full"><span>${isAr ? "الخصوصية:" : "Headers:"}</span> ${renderStatusCell(row.headers)}</div>
-                </div>
-              </article>
-            `).join("")}
-          </div>
-        </section>
-
         <section class="rf-section">
           <div class="rf-section-head">
-            <div><h2>${isAr ? "أسئلة شائعة قبل التحميل" : "Frequently Asked Questions"}</h2></div>
+            <div><h2>${isAr ? "أسئلة تهمك قبل التحميل" : "Helpful Questions"}</h2></div>
           </div>
           <div class="rf-faq-list">
             ${(product.faqs || []).map((fq, i) => `

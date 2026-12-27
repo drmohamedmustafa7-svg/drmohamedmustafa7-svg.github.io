@@ -2,7 +2,7 @@
  * Shared Ecosystem Shell: unified Light/Dark theme state, dynamic nav from registry,
  * bilingual AR/EN (RTL/LTR) switcher, clipboard copy, toast, and lightbox.
  */
-import { loadRegistry, t, escapeHtml, productDisplayName } from "./data-loader.js?v=3";
+import { loadRegistry, t, escapeHtml, productDisplayName } from "./data-loader.js?v=4";
 
 const LANG_KEY = "dmm_lang";
 const THEME_KEY = "dmm_theme";
@@ -258,7 +258,6 @@ export async function initShell({ activeRoute = "./index.html", activeProductId 
     const subText = lang === "ar" ? "برامج سطح المكتب والموبايل" : "Desktop & Mobile Software";
     const homeLabel = lang === "ar" ? "الرئيسية" : "Home";
     const copyRight = lang === "ar" ? "جميع الحقوق محفوظة" : "All rights reserved";
-    const docsLabel = lang === "ar" ? "وثائق المطوّرين" : "Developer Docs";
     const toggleLangLabel = lang === "ar" ? "EN" : "عربي";
     const toggleThemeIcon = theme === "dark" ? "☀️" : "🌙";
     const toggleThemeText =
@@ -318,7 +317,6 @@ export async function initShell({ activeRoute = "./index.html", activeProductId 
           <div>© 2026 <strong dir="auto">${escapeHtml(ownerText)}</strong> — ${escapeHtml(copyRight)}</div>
           <div class="shell-footer-links">
             <a href="./index.html">${escapeHtml(homeLabel)}</a>
-            <a href="https://github.com/${escapeHtml(registry.ecosystem.repository)}/tree/main/docs/product-management" target="_blank" rel="noopener noreferrer">${escapeHtml(docsLabel)}</a>
             <a href="${escapeHtml(registry.ecosystem.githubProfileUrl)}" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="mailto:${escapeHtml(registry.ecosystem.contactEmail)}">${escapeHtml(registry.ecosystem.contactEmail)}</a>
           </div>

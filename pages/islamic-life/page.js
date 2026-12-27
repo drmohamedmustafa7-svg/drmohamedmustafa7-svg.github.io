@@ -9,7 +9,7 @@ import {
   openLightbox,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=3";
+} from "../../shared/shell.js?v=4";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -17,7 +17,7 @@ import {
   escapeHtml,
   getLatestReleasesByPlatform,
   getHeroImageForContext,
-} from "../../shared/data-loader.js?v=3";
+} from "../../shared/data-loader.js?v=4";
 
 const PRODUCT_ID = "islamic-life";
 
@@ -25,7 +25,7 @@ function formatEditionShort(r, isAr) {
   const ed = r.edition || "";
   if (ed.includes("universal")) return isAr ? "أندرويد — شاملة" : "Android — Universal";
   if (ed.includes("arm64")) return isAr ? "أندرويد — حديثة" : "Android — Modern";
-  return isAr ? "أندرويد — APK" : "Android — APK";
+  return isAr ? "أندرويد — تطبيق" : "Android — App";
 }
 
 async function boot() {
@@ -54,14 +54,11 @@ async function boot() {
     document.title = `${displayName} — ${t(product.tagline, lang)} | DMM`;
 
     const groups = getLatestReleasesByPlatform(product, releases);
-    const currentReleases = (releases.releases || []).filter((r) => r.status === "current");
     const archivedReleases = (releases.releases || []).filter((r) => r.status !== "current");
     const primaryItem = groups
       .flatMap((g) => g.items)
       .find((i) => i.edition.recommended && i.release);
     const latestVer = primaryItem?.release?.version || "1.6.0";
-    const latestNote = primaryItem?.release?.changelog ? t(primaryItem.release.changelog, lang) : "";
-    const latestDate = primaryItem?.release?.releaseDate || "";
 
     const heroImg = getHeroImageForContext(product, theme, lang);
     const benefits = product.quickBenefits || [];
@@ -70,9 +67,7 @@ async function boot() {
     const allShots = (product.assets && product.assets.screenshots) || [];
     const steps = product.guideSteps || [];
     const faqs = product.faqs || [];
-    const supportLinks = product.supportLinks || [];
 
-    // Filter widescreen promo showcases matching active language (keep theme-agnostic showcases always visible)
     const promoShots = allShots.filter((s) => {
       if (s.group !== "promo") return false;
       if (s.lang === "any") return true;
@@ -127,13 +122,13 @@ async function boot() {
               </div>
               <div class="il-cta-row">
                 <a class="il-btn il-btn-primary" href="#downloads">
-                  ${platformIcon("android")} ${isAr ? "تحميل للموبايل (أندرويد)" : "Download Android APK"} (v${escapeHtml(latestVer)})
+                  ${platformIcon("android")} ${isAr ? "حمّل التطبيق مجاناً" : "Download Free App"}
                 </a>
                 <a class="il-btn il-btn-outline" href="#gallery">
                   ${isAr ? "معاينة الصور" : "View Gallery"}
                 </a>
                 <a class="il-btn il-btn-outline" href="#features">
-                  ${isAr ? "المزايا" : "Features"}
+                  ${isAr ? "كيف يفيدك؟" : "Benefits"}
                 </a>
               </div>
             </div>
@@ -193,8 +188,8 @@ async function boot() {
           <section class="il-section" id="gallery">
             <div class="il-gallery-head">
               <div class="il-section-head" style="margin-bottom:0;">
-                <h2>${isAr ? "بطاقات دعائية ولقطات من داخل التطبيق" : `Inside ${displayName} — Promos & Screens`}</h2>
-                <p>${isAr ? "اضغط على أي صورة لعرضها بالحجم الكامل والتنقل بينها." : "Click any promo banner or phone screenshot to inspect it in full screen."}</p>
+                <h2>${isAr ? `اكتشف ${displayName} بالصور` : `See ${displayName} in Action`}</h2>
+                <p>${isAr ? "اضغط على أي صورة لعرضها بالحجم الكامل والتنقل بينها." : "Click any preview to inspect it in full screen."}</p>
               </div>
               <div class="il-filter-row" role="tablist" aria-label="Gallery filter">
                 <button type="button" class="il-filter-btn ${galleryTab === "all" ? "is-active" : ""}" data-gal-tab="all">${isAr ? "الكل" : "All"}</button>
@@ -254,8 +249,8 @@ async function boot() {
 
         <section class="il-section" id="downloads">
           <div class="il-section-head">
-            <h2>${isAr ? "التحميل الرسمي — للموبايل أندرويد فقط" : "Official Downloads — Android Phone Only"}</h2>
-            <p>${isAr ? "ملفات APK رسمية لهواتف Android 7.0 أو أحدث مع بصمة تحقق SHA-256." : "Official APK packages for Android 7.0+ phones with verified SHA-256 checksums."}</p>
+            <h2>${isAr ? "حمّل موصول على هاتفك الأندرويد" : "Download Mawsool for Android"}</h2>
+            <p>${isAr ? "نسخة مجانية بالكامل — اختر النسخة المناسبة لهاتفك وابدأ في ثوانٍ." : "Completely free — pick the best fit for your phone and start in seconds."}</p>
           </div>
           <div class="il-downloads-grid">
             ${groups
@@ -276,7 +271,7 @@ async function boot() {
                       <span>${escapeHtml(release.releaseDate)}</span>
                     </div>
                     <a class="il-btn ${rec ? "il-btn-gold" : "il-btn-primary"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer" style="width:100%;">
-                      ${isAr ? "تحميل ملف APK" : "Download APK"} — ${escapeHtml(release.fileSizeLabel)}
+                      ${isAr ? "تحميل التطبيق" : "Download App"} — ${escapeHtml(release.fileSizeLabel)}
                     </a>
                     ${renderVerifyDetails(release.sha256, lang, {
                       fileName: release.fileName,
@@ -287,19 +282,6 @@ async function boot() {
               })
               .join("")}
           </div>
-
-          ${
-            latestNote
-              ? `
-            <div class="il-whats-new">
-              <div class="il-whats-new-head">
-                <span class="il-badge is-gold">✨ ${isAr ? `جديد الإصدار v${escapeHtml(latestVer)}` : `What's New in v${escapeHtml(latestVer)}`}</span>
-                ${latestDate ? `<span class="il-whats-date mono" dir="ltr">${escapeHtml(latestDate)}</span>` : ""}
-              </div>
-              <p>${escapeHtml(latestNote)}</p>
-            </div>`
-              : ""
-          }
 
           ${
             archivedReleases.length
@@ -337,34 +319,12 @@ async function boot() {
             </details>`
               : ""
           }
-
-          <div class="il-notice-box">
-            <strong>${isAr ? "ملاحظة حول الصوتيات والأنظمة المدعومة:" : "Audio Sources & Platform Note:"}</strong>
-            ${
-              isAr
-                ? "مكتبة الـ 23 أذاناً نُقّيت ووُحّد مستواها الصوتي بصيغة OGG Vorbis من مصادر مفتوحة، مع دعم استيراد ملف صوتي خاص مستقل لكل صلاة. التطبيق مخصص حالياً لهواتف أندرويد (Android 7.0+)، وتُخطَّط نسخة الكمبيوتر لإصدار مستقبلي."
-                : "All 23 bundled OGG Vorbis Adhans are loudness-normalized from open sources, with per-prayer custom local audio import supported. Currently dedicated to Android 7.0+ phones, with a Windows desktop edition planned for a future release."
-            }
-          </div>
-          ${
-            supportLinks.length
-              ? `
-            <div class="il-cta-row" style="margin-top:16px;">
-              ${supportLinks
-                .map(
-                  (lk) =>
-                    `<a class="il-btn il-btn-outline" href="${escapeHtml(lk.url)}" target="_blank" rel="noopener noreferrer">${escapeHtml(t(lk.label, lang))}</a>`
-                )
-                .join("")}
-            </div>`
-              : ""
-          }
         </section>
 
         <section class="il-section" id="features">
           <div class="il-section-head">
-            <h2>${isAr ? "المزايا الأساسية" : "Core Features"}</h2>
-            <p>${isAr ? "منظومة إسلامية شاملة تجمع التلاوة، البث المباشر، العبادات اليومية، وأدوات الحفظ والنسخ الاحتياطي." : "A comprehensive Islamic suite spanning Quran reading, live broadcasts, daily worship, memorization, and backups."}</p>
+            <h2>${isAr ? "كيف يرافقك موصول في يومك؟" : "How Mawsool Supports Your Day"}</h2>
+            <p>${isAr ? "كل تفصيلة صُممت لتجعل عبادتك اليومية أسهل وأكثر هدوءاً وتركيزاً." : "Every detail is designed to make daily worship calmer, simpler, and easier to keep up with."}</p>
           </div>
           <div class="il-features-grid">
             ${features
@@ -387,7 +347,7 @@ async function boot() {
             ? `
           <section class="il-section">
             <div class="il-section-head">
-              <h2>${isAr ? "طريقة التثبيت والتحقق" : "Installation & Verification"}</h2>
+              <h2>${isAr ? "ابدأ في دقيقة واحدة" : "Get Started in a Minute"}</h2>
             </div>
             <div class="il-steps-grid">
               ${steps
@@ -411,7 +371,7 @@ async function boot() {
             ? `
           <section class="il-section">
             <div class="il-section-head">
-              <h2>${isAr ? "أسئلة شائعة" : "Frequently Asked Questions"}</h2>
+              <h2>${isAr ? "أسئلة تهمك قبل التحميل" : "Helpful Questions"}</h2>
             </div>
             <div class="il-faq-list">
               ${faqs

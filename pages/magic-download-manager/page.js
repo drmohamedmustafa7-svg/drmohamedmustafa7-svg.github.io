@@ -11,7 +11,7 @@ import {
   renderDeviceFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js";
+} from "../../shared/shell.js?v=4";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -20,7 +20,7 @@ import {
   getLatestReleasesByPlatform,
   getHeroImageForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js";
+} from "../../shared/data-loader.js?v=4";
 
 const PRODUCT_ID = "magic-download-manager";
 
@@ -115,7 +115,7 @@ async function boot() {
           <div class="mdm-section-head">
             <div>
               <h2>${isAr ? "🖥️ للكمبيوتر (ويندوز فقط) — اختر النسخة المناسبة" : "🖥️ Windows PC Only — Choose Your Edition"}</h2>
-              <p>${isAr ? "تنبيه مهم: هذا البرنامج يعمل على الكمبيوتر واللابتوب (ويندوز) فقط ولا توجد نسخة للموبايل حالياً." : "Heads up: this app runs on Windows PCs and laptops only — there is no mobile version right now."}</p>
+              <p>${isAr ? "هذا البرنامج مخصّص لأجهزة الكمبيوتر واللابتوب (ويندوز) فقط." : "This app is designed for Windows PCs and laptops only."}</p>
             </div>
           </div>
 
@@ -149,9 +149,7 @@ async function boot() {
                       <a class="mdm-btn ${edition.recommended ? "mdm-btn-emerald" : "mdm-btn-outline"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer">
                         🖥️ ${isAr ? "تحميل للكمبيوتر ويندوز" : "Download for Windows"} (${escapeHtml(release.fileSizeLabel)})
                       </a>
-                      ${release.sha256 ? renderVerifyDetails(release.sha256, lang, { fileName: release.fileName, releaseDate: release.releaseDate }) : `
-                        <div class="mdm-hash-missing">${isAr ? "ملف مباشر — رمز التحقق غير منشور لهذه النسخة بعد." : "Direct download — safety checksum not yet published for this file."}</div>
-                      `}
+                      ${release.sha256 ? renderVerifyDetails(release.sha256, lang, { fileName: release.fileName, releaseDate: release.releaseDate }) : ""}
                     </div>
                   ` : ""}
                 </article>
@@ -233,7 +231,7 @@ async function boot() {
 
         <section class="mdm-section">
           <div class="mdm-section-head">
-            <div><h2>${isAr ? "تطبيقات تانية هتعجبك" : "More Helpful DMM Apps"}</h2></div>
+            <div><h2>${isAr ? "تطبيقات أخرى من منظومة DMM" : "More Apps from DMM"}</h2></div>
           </div>
           ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
         </section>

@@ -14,7 +14,7 @@ import {
   renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js";
+} from "../../shared/shell.js?v=4";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -25,7 +25,7 @@ import {
   getMobilePromoForContext,
   getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js";
+} from "../../shared/data-loader.js?v=4";
 
 const PRODUCT_ID = "space-browser";
 
@@ -142,14 +142,9 @@ async function boot() {
           <div class="sb-section-head">
             <div>
               <h2>${isAr ? "اختر النسخة المناسبة لجهازك" : "Pick the Right Download for Your Device"}</h2>
-              <p>${isAr ? "كل جهاز له قسمه الواضح: نسخ الكمبيوتر (ويندوز) 🖥️ للابتوب والكمبيوتر، ونسخ أندرويد 📱 للموبايل والتابلت." : "Every device has its own clear section: Windows PC 🖥️ for computers, Android 📱 for phones & tablets."}</p>
+              <p>${isAr ? "نسخ الكمبيوتر (ويندوز) 🖥️ للابتوب والكمبيوتر، ونسخة أندرويد 📱 للموبايل والتابلت." : "Windows PC 🖥️ for computers, Android 📱 for phones & tablets."}</p>
             </div>
           </div>
-
-          <div class="sb-notice">${isAr
-            ? "ملاحظة: تحديثات الكمبيوتر والموبايل بتصدر بشكل منفصل — دايماً بنعرض لك هنا أحدث نسخة شغّالة ومتجربة فعلياً لكل جهاز."
-            : "Note: PC and phone updates ship separately — we always list the newest verified working version for each device."
-          }</div>
 
           ${groups.map(({ platform, items }) => {
             const pVers = [...new Set(items.map((i) => i.release?.version).filter(Boolean))].map((v) => `v${v}`).join(" / ");
@@ -198,7 +193,7 @@ async function boot() {
         <section id="gallery" class="sb-section">
           <div class="sb-section-head">
             <div>
-              <h2>${isAr ? "صور الكمبيوتر والموبايل بالأيقونة الجديدة" : "Desktop & Mobile Gallery"}</h2>
+              <h2>${isAr ? "صور الكمبيوتر والموبايل" : "Desktop & Mobile Gallery"}</h2>
               <p>${isAr ? "تصفح صور الوضع واللغة الحالية أو شاهد كل لقطات الموبايل والكمبيوتر." : "Browse your active theme & language or explore all mobile & desktop visuals."}</p>
             </div>
             <div class="sb-filter-pills" role="tablist">
@@ -294,7 +289,7 @@ async function boot() {
                     ${archived.map((r) => `
                       <tr>
                         <td class="mono">v${escapeHtml(r.version)}</td>
-                        <td>${platformIcon(r.platform)} ${escapeHtml(r.platform)}</td>
+                        <td>${platformIcon(r.platform)} ${escapeHtml(r.platform === "android" ? (isAr ? "أندرويد" : "Android") : (isAr ? "ويندوز" : "Windows"))}</td>
                         <td class="mono">${escapeHtml(r.releaseDate)}</td>
                         <td class="mono">${escapeHtml(r.fileSizeLabel)}</td>
                         <td><a href="${escapeHtml(r.downloadUrl)}" target="_blank" rel="noopener noreferrer">${isAr ? "تحميل" : "Download"}</a></td>

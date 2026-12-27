@@ -820,7 +820,22 @@ html[dir="ltr"] .rf-ed-meta { justify-content: flex-start; }
   background: var(--shell-surface);
   border: 1px solid var(--rf-accent-border);
   border-radius: 18px;
-  padding: 24px;
+  padding: 20px 22px;
+}
+
+.rf-compare-lab > summary {
+  cursor: pointer;
+  font-size: 14.5px;
+  font-weight: 800;
+  color: var(--shell-muted);
+  list-style: none;
+}
+
+.rf-compare-lab[open] > summary {
+  margin-bottom: 16px;
+  padding-bottom: 12px;
+  border-bottom: 1px solid var(--shell-border);
+  color: var(--shell-ink);
 }
 
 .rf-compare-head {

@@ -14,7 +14,7 @@ import {
   renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js";
+} from "../../shared/shell.js?v=4";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -25,7 +25,7 @@ import {
   getMobilePromoForContext,
   getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js";
+} from "../../shared/data-loader.js?v=4";
 
 const PRODUCT_ID = "pdf-planet";
 
@@ -91,7 +91,10 @@ async function boot() {
                 <img class="pp-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(product.name)} Logo" />
                 <div>
                   <span class="pp-kicker">${escapeHtml(t(product.category, lang))}</span>
-                  <h1>${escapeHtml(product.name)}</h1>
+                  <div style="display:flex;align-items:center;gap:10px;flex-wrap:wrap;">
+                    <h1>${escapeHtml(product.name)}</h1>
+                    ${latestVer !== "—" ? `<span class="pp-ed-badge mono" dir="ltr">v${escapeHtml(latestVer)}</span>` : ""}
+                  </div>
                 </div>
               </div>
               <p class="pp-lead">${escapeHtml(t(product.longDescription, lang))}</p>
@@ -157,7 +160,7 @@ async function boot() {
           <div class="pp-section-head">
             <div>
               <h2>${isAr ? "اختر النسخة المناسبة لجهازك" : "Pick the Right Download for Your Device"}</h2>
-              <p>${isAr ? "انتبه: نسخ الكمبيوتر (ويندوز) 🖥️ للابتوب والكمبيوتر فقط — لو فاتح من الموبايل اختار قسم أندرويد 📱." : "Tip: Windows PC 🖥️ downloads are for laptops and desktops only — choose Android 📱 for phones."}</p>
+              <p>${isAr ? "نسخ الكمبيوتر (ويندوز) 🖥️ للابتوب والكمبيوتر — ونسخة أندرويد 📱 للموبايل والتابلت." : "Windows PC 🖥️ for laptops & desktops — Android 📱 for phones & tablets."}</p>
             </div>
           </div>
 
@@ -288,7 +291,7 @@ async function boot() {
                     ${archived.map((r) => `
                       <tr>
                         <td class="mono">v${escapeHtml(r.version)}</td>
-                        <td>${platformIcon(r.platform)} ${escapeHtml(r.platform)}</td>
+                        <td>${platformIcon(r.platform)} ${escapeHtml(r.platform === "android" ? (isAr ? "أندرويد" : "Android") : (isAr ? "ويندوز" : "Windows"))}</td>
                         <td class="mono">${escapeHtml(r.releaseDate)}</td>
                         <td class="mono">${escapeHtml(r.fileSizeLabel)}</td>
                         <td><a href="${escapeHtml(r.downloadUrl)}" target="_blank" rel="noopener noreferrer">${isAr ? "تحميل" : "Download"}</a></td>
@@ -303,7 +306,7 @@ async function boot() {
 
         <section class="pp-section">
           <div class="pp-section-head">
-            <div><h2>${isAr ? "تطبيقات تانية هتعجبك" : "More Helpful DMM Apps"}</h2></div>
+            <div><h2>${isAr ? "تطبيقات أخرى من منظومة DMM" : "More Apps from DMM"}</h2></div>
           </div>
           ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
         </section>

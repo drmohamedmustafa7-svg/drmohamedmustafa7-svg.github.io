@@ -6,16 +6,16 @@
   "route": "./space-browser.html",
   "legacyRoutes": [],
   "tagline": {
-    "ar": "تصفح سريع وهادئ بدون إعلانات مزعجة — على الكمبيوتر والموبايل",
-    "en": "Fast, calm browsing without annoying ads — on PC and Android"
+    "ar": "تصفح أسرع وأهدأ بدون إعلانات — على الكمبيوتر والموبايل",
+    "en": "Faster, calmer ad-free browsing — on PC and Android"
   },
   "shortDescription": {
-    "ar": "افتح مواقعك بسرعة وبدون نوافذ مزعجة، وفّر باقة الإنترنت والبطارية، واحفظ كلمات سرك ومفضلاتك معك في كل مكان بأمان.",
-    "en": "Open sites fast without popups, save data and battery, and keep your bookmarks and passwords safely synced across devices."
+    "ar": "افتح مواقعك بسرعة وبدون نوافذ مزعجة، وفّر باقة الإنترنت والبطارية، وخلّي مفضلاتك وكلمات سرك معك في كل مكان بأمان.",
+    "en": "Open sites fast without popups, stretch your data and battery further, and keep bookmarks and logins safely synced everywhere."
   },
   "longDescription": {
-    "ar": "متصفح يومي صُمم عشان يريح عينيك ويحافظ على وقتك وتركيزك. يمنع الإعلانات المزعجة قبل ما تظهر، يرتب تبويباتك بهدوء، يحفظ حساباتك وكلمات سرك بأمان، ويخليك تفتح الفيديو في Star Player أو تحمله بسرعة في Magic Download بضغطة واحدة.",
-    "en": "An everyday browser designed to save your time and protect your focus. Blocks distracting ads before they load, keeps tabs tidy, safeguards your logins, and sends videos straight to Star Player or Magic Download in one click."
+    "ar": "وداعاً للإعلانات المزعجة واستهلاك الباقة والبطارية في متصفحات تقليدية تقيلة. Space Browser يريح عينيك ويحافظ على تركيزك، يحفظ كلمات سرك ومفضلاتك معك بأمان بين الكمبيوتر والموبايل، ويفتح لك الفيديوهات أو يحملها بضغطة واحدة.",
+    "en": "Say goodbye to distracting popups and battery-draining bloat. Space Browser keeps pages fast and focused, syncs your passwords and favorites privately between PC and phone, and lets you watch or save videos in one click."
   },
   "category": {
     "ar": "تصفح الإنترنت والخصوصية",
@@ -72,8 +72,8 @@
         "lang": "ar",
         "alt": "Space Browser New Tab — Arabic Dark Mode",
         "caption": {
-          "ar": "الصفحة الرئيسية بالعربية (الوضع الداكن): تصفح سريع ودرع حماية مدمج بالأيقونة الجديدة",
-          "en": "Arabic New Tab (Dark Mode): clean speed with built-in ad protection and the new icon"
+          "ar": "الصفحة الرئيسية بالعربية (الوضع الداكن): تصفح سريع وحماية مدمجة من الإعلانات.",
+          "en": "Arabic New Tab (Dark Mode): crisp speed with built-in ad protection."
         }
       },
       {
@@ -168,8 +168,8 @@
         "lang": "ar",
         "alt": "Space Browser Mobile Promo — Arabic Dark Mode",
         "caption": {
-          "ar": "نسخة الموبايل بالعربية (الوضع الداكن): لقطة حقيقية بالأيقونة الجديدة وتصفح بلا إعلانات",
-          "en": "Android mobile promo (Arabic Dark): real mobile UI with the new icon & ad protection"
+          "ar": "نسخة الموبايل بالعربية (الوضع الداكن): تصفح سريع ونظيف بدون إعلانات.",
+          "en": "Android mobile promo (Arabic Dark): clean, distraction-free mobile browsing."
         }
       },
       {
@@ -180,8 +180,8 @@
         "lang": "ar",
         "alt": "Space Browser Mobile Promo — Arabic Light Mode",
         "caption": {
-          "ar": "نسخة الموبايل بالعربية (الوضع الفاتح): خفيف ومريح للعين في أي وقت",
-          "en": "Android mobile promo (Arabic Light): bright, crisp browsing all day long"
+          "ar": "نسخة الموبايل بالعربية (الوضع الفاتح): خفيف ومريح للعين في أي وقت.",
+          "en": "Android mobile promo (Arabic Light): bright, crisp browsing all day long."
         }
       },
       {
@@ -192,8 +192,8 @@
         "lang": "en",
         "alt": "Space Browser Mobile Promo — English Dark Mode",
         "caption": {
-          "ar": "نسخة الموبايل بالإنجليزية (الوضع الداكن): بدون نوافذ مزعجة ومع إضافات كاملة",
-          "en": "Android mobile promo (English Dark): calm ad-free browsing with live add-ons"
+          "ar": "نسخة الموبايل بالإنجليزية (الوضع الداكن): بدون نوافذ مزعجة ومع إضافات كاملة.",
+          "en": "Android mobile promo (English Dark): calm ad-free browsing with add-ons."
         }
       },
       {
@@ -204,8 +204,8 @@
         "lang": "en",
         "alt": "Space Browser Mobile Promo — English Light Mode",
         "caption": {
-          "ar": "نسخة الموبايل بالإنجليزية (الوضع الفاتح): سريع وخاص بالأيقونة الملونة الجديدة",
-          "en": "Android mobile promo (English Light): crisp frost-light browsing with the new icon"
+          "ar": "نسخة الموبايل بالإنجليزية (الوضع الفاتح): سريع وخاص ومريح طوال النهار.",
+          "en": "Android mobile promo (English Light): crisp, private daylight browsing."
         }
       },
       {
@@ -365,7 +365,7 @@
     {
       "title": { "ar": "انقل مواقعك المفضلة", "en": "Bring Your Bookmarks" },
       "description": {
-        "ar": "انقل مفضلاتك وإضافاتك اللي متعود عليها من متصفحك القديم في ثواني معدودة.",
+        "ar": "انقل مفضلاتك وإضافاتك اللي متعود عليها من متصفحك القديم في ثوانٍ معدودة.",
         "en": "Bring over your favorite sites and add-ons from your old browser in just a few clicks."
       }
     },
@@ -375,21 +375,14 @@
         "ar": "امسح الكود السريع أو دخل عبارتك الخاصة عشان مفضلاتك تبقى معاك بأمان على الجهازين.",
         "en": "Scan the quick code or enter your phrase to keep both devices privately in sync."
       }
-    },
-    {
-      "title": { "ar": "تحديثات سهلة وتلقائية", "en": "Effortless Auto-Updates" },
-      "description": {
-        "ar": "كل ما تنزل نسخة جديدة بيوصلك إشعار مباشر، وبيتحدّث البرنامج من غير ما يضيع أي حاجة من بياناتك.",
-        "en": "Whenever improvements arrive, the browser updates smoothly without losing any of your stuff."
-      }
     }
   ],
   "faqs": [
     {
       "question": { "ar": "أحمّل أنهي نسخة لو أنا على الموبايل؟", "en": "Which download is for my phone?" },
       "answer": {
-        "ar": "اختار من قسم \"للموبايل (أندرويد)\" — نسخة الهواتف الحديثة المصممة لأغلب موبايلات أندرويد الحديثة بأخف حجم وأعلى سرعة.",
-        "en": "Use the Android Phone section — pick Modern Phones (`arm64-v8a`), designed for modern Android phones with a smaller, faster download."
+        "ar": "اختار من قسم \"للموبايل (أندرويد)\" — نسخة الهواتف الحديثة المصممة لأغلب موبايلات أندرويد بأخف حجم وأعلى سرعة.",
+        "en": "Use the Android Phone section — pick Modern Phones for a lighter, faster download tailored to most Android devices."
       }
     },
     {
@@ -400,10 +393,10 @@
       }
     },
     {
-      "question": { "ar": "ليه رقم نسخة الكمبيوتر مختلف عن نسخة الموبايل؟", "en": "Why does Windows show a newer version than Android?" },
+      "question": { "ar": "هل أقدر أنقل مفضلاتي من متصفحي القديم؟", "en": "Can I bring over my bookmarks from my old browser?" },
       "answer": {
-        "ar": "لأن كل جهاز له تحديثاته المستقلة، ودايماً بنعرض لك هنا أحدث نسخة شغّالة ومتجربة فعلياً لكل جهاز عشان ما تحمّلش أي ملف غير جاهز.",
-        "en": "Each device updates on its own schedule. We always show the newest working, verified version for each platform."
+        "ar": "بكل سهولة — تقدر تستورد مواقعك ومفضلاتك في خطوات بسيطة وتكمّل شغلك فوراً من غير ما تبدأ من الصفر.",
+        "en": "Easily — import your bookmarks in just a couple of clicks and pick up right where you left off."
       }
     },
     {

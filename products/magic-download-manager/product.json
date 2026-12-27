@@ -6,16 +6,16 @@
   "route": "./magic-download-manager.html",
   "legacyRoutes": ["./mdm.html"],
   "tagline": {
-    "ar": "حمّل ملفاتك وفيديوهاتك بأقصى سرعة — وما تقلقش لو النت فصل",
-    "en": "Download files & videos faster — and pick right back up if Wi-Fi drops"
+    "ar": "نزّل ملفاتك وفيديوهاتك في وقت أقل — وما تقلقش لو النت فصل",
+    "en": "Finish downloads faster — and never restart if Wi-Fi drops"
   },
   "shortDescription": {
-    "ar": "اختصر وقت انتظار التحميل، كمّل الملفات الكبيرة من مكان ما وقفت، خفيف جداً على جهازك، ويلتقط روابط الفيديو من المتصفح تلقائياً.",
-    "en": "Cut waiting time, resume big files if your connection drops, stay super light on your PC, and catch browser video links automatically."
+    "ar": "وفّر وقت انتظار الملفات الكبيرة، كمّل من مكان ما وقفت تلقائياً، واحفظ فيديوهات المواقع بضغطة واحدة على كمبيوترك.",
+    "en": "Cut waiting time on large files, resume automatically after drops, and save web videos in one click on Windows."
   },
   "longDescription": {
-    "ar": "برنامج تحميل سريع وسهل للكمبيوتر (ويندوز) يستفيد من كامل سرعة الإنترنت عندك بدون ما يبطئ جهازك. يحفظ الفيديوهات والبرامج والملفات الكبيرة، يكمل التحميل تلقائياً لو النت قطع، وينظم كل حاجة في مجلدات مرتبة لوحده.",
-    "en": "A fast, effortless downloader for Windows PC that uses your full internet speed without slowing down your computer. Save videos, apps, and large files, resume automatically after drops, and keep everything sorted into tidy folders."
+    "ar": "انتظار طويل وملفات بتفصل في النص وتضطر تعيدها من الأول؟ Magic Download Manager يخلّص تحميلاتك بأقصى سرعة خطك، يكملها تلقائياً لو النت قطع، ويحفظ فيديوهاتك وينظم كل حاجة في مجلداتها بهدوء تام.",
+    "en": "Tired of waiting forever or restarting big downloads after a brief Wi-Fi drop? Magic Download Manager uses your full internet speed, resumes automatically, saves web videos, and sorts everything into neat folders quietly."
   },
   "category": {
     "ar": "تسريع وتنظيم التحميلات",
@@ -276,13 +276,6 @@
       "description": {
         "ar": "انسخ أي رابط وابدأ التحميل فوراً، وتقدر توقفه وتكمله في أي وقت.",
         "en": "Copy any link to start right away, and pause or resume whenever you like."
-      }
-    },
-    {
-      "title": { "ar": "يتحدّث لوحده بأمان", "en": "Updates Safely" },
-      "description": {
-        "ar": "لما تنزل نسخة جديدة بيوصلك إشعار جوه البرنامج — وافق وبيحدّث نفسه وقائمة تحميلاتك تفضل زي ما هي.",
-        "en": "When an update arrives, confirm inside the app and your download list stays completely safe."
       }
     }
   ],

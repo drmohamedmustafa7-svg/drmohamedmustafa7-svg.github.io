@@ -14,7 +14,7 @@ import {
   renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js";
+} from "../../shared/shell.js?v=4";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -25,7 +25,7 @@ import {
   getMobilePromoForContext,
   getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js";
+} from "../../shared/data-loader.js?v=4";
 
 const PRODUCT_ID = "star-player";
 
@@ -240,20 +240,6 @@ async function boot() {
 
         <section class="sp-section">
           <div class="sp-section-head">
-            <div><h2>${isAr ? "أهم اختصارات لوحة المفاتيح" : "Quick Keyboard Shortcuts"}</h2></div>
-          </div>
-          <div class="sp-shortcuts-grid">
-            ${(product.shortcuts || []).map((sc) => `
-              <div class="sp-shortcut">
-                <kbd class="sp-kbd">${escapeHtml(sc.key)}</kbd>
-                <span>${escapeHtml(t(sc.action, lang))}</span>
-              </div>
-            `).join("")}
-          </div>
-        </section>
-
-        <section class="sp-section">
-          <div class="sp-section-head">
             <div><h2>${isAr ? "ابدأ في دقيقة واحدة" : "Get Started in a Minute"}</h2></div>
           </div>
           <div class="sp-guide-grid">
@@ -300,7 +286,7 @@ async function boot() {
                     ${archived.map((r) => `
                       <tr>
                         <td class="mono">v${escapeHtml(r.version)}</td>
-                        <td>${platformIcon(r.platform)} ${escapeHtml(r.platform)}</td>
+                        <td>${platformIcon(r.platform)} ${escapeHtml(r.platform === "android" ? (isAr ? "أندرويد" : "Android") : (isAr ? "ويندوز" : "Windows"))}</td>
                         <td class="mono">${escapeHtml(r.releaseDate)}</td>
                         <td class="mono">${escapeHtml(r.fileSizeLabel)}</td>
                         <td><a href="${escapeHtml(r.downloadUrl)}" target="_blank" rel="noopener noreferrer">${isAr ? "تحميل" : "Download"}</a></td>
@@ -315,7 +301,7 @@ async function boot() {
 
         <section class="sp-section">
           <div class="sp-section-head">
-            <div><h2>${isAr ? "تطبيقات تانية هتعجبك" : "More Helpful DMM Apps"}</h2></div>
+            <div><h2>${isAr ? "تطبيقات أخرى من منظومة DMM" : "More Apps from DMM"}</h2></div>
           </div>
           ${renderRelatedProductsHtml(eco.bundles, PRODUCT_ID, lang)}
         </section>

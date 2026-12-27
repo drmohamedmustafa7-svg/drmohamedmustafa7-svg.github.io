@@ -6,16 +6,16 @@
   "route": "./rarify.html",
   "legacyRoutes": [],
   "tagline": {
-    "ar": "برنامج ضغط وفك أرشيفات فائق السرعة — خفيف على الرام وبدون إنترنت",
-    "en": "Fast, bounded-memory archive manager — clean, secure, and fully offline"
+    "ar": "افتح واضغط واحمِ ملفاتك بسرعة وهدوء — على الكمبيوتر والموبايل",
+    "en": "Open, shrink & protect your files fast — on PC and Android"
   },
   "shortDescription": {
-    "ar": "اضغط وفك واختبر ملفات 7z، ZIP، TAR.ZST، TAR.GZ، TAR.XZ وافتح أرشيفات RAR / RAR5 بتشفير AES-256 وأداء ثابت على الكمبيوتر والموبايل.",
-    "en": "Compress, extract, and verify 7z, ZIP, TAR.ZST, TAR.GZ & TAR.XZ — plus read and extract RAR/RAR5 — with AES-256 encryption on Windows & Android."
+    "ar": "صغّر حجم ملفاتك لسهولة المشاركة، افتح أشهر الملفات المضغوطة بضغطة واحدة، واحمِ خصوصيتك بكلمة سر بدون إعلانات أو إنترنت.",
+    "en": "Shrink big files for easy sharing, open popular archives in one click, and lock private folders with a password — offline and ad-free."
   },
   "longDescription": {
-    "ar": "مدير أرشيفات احترافي مبني بمحرك Rust فائق السرعة وواجهة عصرية سهلة الاستخدام على ويندوز وأندرويد. يدعم الضغط والفك والاختبار والتحقق من سلامة الملفات (CRC32، SHA-256، BLAKE2b) مع حماية ضد أخطار Zip-Slip وقنابل الضغط واستهلاك منخفض وثابت للذاكرة حتى مع الأرشيفات الضخمة.",
-    "en": "A modern cross-platform archive manager powered by a high-speed Rust engine and a clean dual-mode interface for Windows PC and Android. Compress, extract, test, and checksum archives with Zip-Slip and archive-bomb defenses, cooperative pause/resume/cancel, and strictly bounded memory even on multi-gigabyte archives."
+    "ar": "بديل عصري وسهل لكل تعاملاتك اليومية مع الملفات المضغوطة على الكمبيوتر والموبايل. افتح ملفات RAR وZIP و7z مباشرة من قائمة الكليك اليمين، صغّر حجم ملفاتك الكبيرة قبل الإرسال، واحمِ ملفاتك الخاصة بكلمة سر بدون أي نوافذ مزعجة أو اشتراكات.",
+    "en": "A modern, calm way to handle every compressed file on Windows PC and Android. Open RAR, ZIP, and 7z right from your right-click menu, shrink bulky folders before sharing, and protect private files with a password — zero nag screens, zero ads."
   },
   "category": {
     "ar": "ضغط وإدارة الأرشيفات",
@@ -24,8 +24,7 @@
   "badges": [
     { "ar": "بدون إنترنت", "en": "Works Offline" },
     { "ar": "ويندوز وأندرويد", "en": "Windows & Android" },
-    { "ar": "عربي وإنجليزي", "en": "Arabic & English" },
-    { "ar": "تشفير AES-256", "en": "AES-256 Encryption" }
+    { "ar": "مجاني بدون إعلانات", "en": "Free & Ad-Free" }
   ],
   "assets": {
     "logo": "./assets/rarify-icon-v2.png",
@@ -72,10 +71,10 @@
         "group": "desktop",
         "theme": "dark",
         "lang": "ar",
-        "alt": "Rarify Windows PC Promo — Arabic Dark Mode",
+        "alt": "Rarify للكمبيوتر — الوضع الداكن بالعربية",
         "caption": {
-          "ar": "نسخة الكمبيوتر بالعربية (الداكن): تكامل كامل مع الكليك اليمين ووضع مزدوج سريع بدون إنترنت",
-          "en": "Windows PC edition (Arabic Dark): Explorer right-click integration and fast dual-pane browser offline"
+          "ar": "افتح واضغط ملفاتك بضغطة واحدة من قائمة الكليك اليمين بدون إنترنت.",
+          "en": "Open and compress files in one click right from the Windows context menu."
         }
       },
       {
@@ -84,10 +83,10 @@
         "group": "mobile",
         "theme": "dark",
         "lang": "ar",
-        "alt": "Rarify Android Promo — Arabic Dark Mode",
+        "alt": "Rarify للموبايل — الوضع الداكن بالعربية",
         "caption": {
-          "ar": "نسخة الموبايل بالعربية (الداكن): فحص ذكي للهاتف بكاش محلي وفك وضغط سريع بدون إنترنت",
-          "en": "Android mobile edition (Arabic Dark): smart cached phone scanner and offline archive tools"
+          "ar": "كل ملفاتك المضغوطة على هاتفك في مكان واحد ومنظم، جاهزة للفتح فوراً.",
+          "en": "Every compressed file on your phone organized in one place, ready to open."
         }
       },
       {
@@ -96,10 +95,10 @@
         "group": "desktop",
         "theme": "dark",
         "lang": "ar",
-        "alt": "Rarify Dual-Pane Workspace — Arabic Dark Mode",
+        "alt": "واجهة Rarify المزدوجة — الوضع الداكن بالعربية",
         "caption": {
-          "ar": "واجهة الكمبيوتر المزدوجة بالعربية (الداكن): قوائم وأزرار واضحة وسهلة الاستخدام مع عرض الإصدار والإعدادات",
-          "en": "Arabic dual-pane workspace (Dark): clean WinRAR-style menus, visible version badge, and unified Settings"
+          "ar": "شاشة واضحة وسريعة تتيح لك نقل الملفات وفكها بين مجلدين بسهولة.",
+          "en": "Clean, fast layout that makes moving and extracting files effortless."
         }
       },
       {
@@ -108,10 +107,10 @@
         "group": "desktop",
         "theme": "dark",
         "lang": "ar",
-        "alt": "Rarify Compress Dialog & Privacy Guard — Arabic Dark Mode",
+        "alt": "نافذة الضغط وحماية الخصوصية — الوضع الداكن",
         "caption": {
-          "ar": "نافذة الضغط بالعربية (الداكن): تشفير AES-256 وتنبيه ذكي للتحويل إلى 7Z لإخفاء أسماء الملفات",
-          "en": "Arabic compress dialog (Dark): AES-256 encryption with 1-click switch to header-encrypted 7Z"
+          "ar": "احمِ ملفاتك بكلمة سر واخفِ أسماءها بضغطة واحدة قبل ما تشاركها.",
+          "en": "Lock your files with a password and keep filenames private before sharing."
         }
       },
       {
@@ -120,10 +119,10 @@
         "group": "desktop",
         "theme": "light",
         "lang": "ar",
-        "alt": "Rarify Windows PC Promo — Arabic Light Mode",
+        "alt": "Rarify للكمبيوتر — الوضع الفاتح بالعربية",
         "caption": {
-          "ar": "نسخة الكمبيوتر بالعربية (الفاتح): واجهة هادئة تتبع لغة ومظهر ويندوز تلقائياً",
-          "en": "Windows PC edition (Arabic Light): clean workspace that automatically matches Windows theme and language"
+          "ar": "مظهر فاتح وهادئ يتبع لغة ومظهر جهازك تلقائياً.",
+          "en": "A calm daylight look that follows your system theme and language automatically."
         }
       },
       {
@@ -132,10 +131,10 @@
         "group": "mobile",
         "theme": "light",
         "lang": "ar",
-        "alt": "Rarify Android Promo — Arabic Light Mode",
+        "alt": "Rarify للموبايل — الوضع الفاتح بالعربية",
         "caption": {
-          "ar": "نسخة الموبايل بالعربية (الفاتح): تصميم بسيط وخفيف بدون إعلانات ويتبع مظهر جهازك تلقائياً",
-          "en": "Android mobile edition (Arabic Light): clean, ad-free archive app following your phone theme"
+          "ar": "تطبيق خفيف وهادئ على هاتفك بدون إعلانات أو نوافذ مزعجة.",
+          "en": "Light, calm archive tools on your phone with zero ads or popups."
         }
       },
       {
@@ -144,10 +143,10 @@
         "group": "desktop",
         "theme": "light",
         "lang": "ar",
-        "alt": "Rarify Dual-Pane Workspace — Arabic Light Mode",
+        "alt": "واجهة Rarify — الوضع الفاتح بالعربية",
         "caption": {
-          "ar": "واجهة الكمبيوتر المزدوجة بالعربية (الفاتح): مريحة للعين وسريعة لإدارة ملفاتك المضغوطة",
-          "en": "Arabic dual-pane workspace (Light): crisp, calm everyday archive browser"
+          "ar": "مريحة للعين وسريعة في ترتيب وفتح ملفاتك اليومية.",
+          "en": "Comfortable on the eyes and quick for everyday file organization."
         }
       },
       {
@@ -156,10 +155,10 @@
         "group": "desktop",
         "theme": "light",
         "lang": "ar",
-        "alt": "Rarify Compress Dialog & Privacy Guard — Arabic Light Mode",
+        "alt": "نافذة الضغط — الوضع الفاتح بالعربية",
         "caption": {
-          "ar": "نافذة الضغط بالعربية (الفاتح): خيارات بسيطة مع قسم متقدم للتقسيم ووضع توفير الذاكرة",
-          "en": "Arabic compress dialog (Light): simple presets plus expandable split-volume and low-memory options"
+          "ar": "خيارات واضحة وبسيطة لتصغير حجم الملفات وحمايتها بسرعة.",
+          "en": "Simple presets to shrink and protect files without guesswork."
         }
       },
       {
@@ -170,8 +169,8 @@
         "lang": "en",
         "alt": "Rarify Windows PC Promo — English Dark Mode",
         "caption": {
-          "ar": "نسخة الكمبيوتر بالإنجليزية (الداكن): تكامل كامل مع ويندوز وتشفير AES-256 بدون إنترنت",
-          "en": "Windows PC edition (English Dark): Explorer right-click menu, dual-pane browser, and offline AES-256"
+          "ar": "تجربة كاملة بالإنجليزية مع فتح وفك سريع من الكليك اليمين.",
+          "en": "Fast right-click archive access and clean password protection offline."
         }
       },
       {
@@ -182,8 +181,8 @@
         "lang": "en",
         "alt": "Rarify Android Promo — English Dark Mode",
         "caption": {
-          "ar": "نسخة الموبايل بالإنجليزية (الداكن): كل أرشيفات هاتفك في مكان واحد مع كاش ذكي",
-          "en": "Android mobile edition (English Dark): smart cached phone scanner right in your pocket"
+          "ar": "اعثر على أي ملف مضغوط على هاتفك وافتحه فوراً بدون إنترنت.",
+          "en": "Find and open any compressed file on your phone instantly offline."
         }
       },
       {
@@ -192,10 +191,10 @@
         "group": "desktop",
         "theme": "dark",
         "lang": "en",
-        "alt": "Rarify Dual-Pane Workspace — English Dark Mode",
+        "alt": "Rarify Workspace — English Dark Mode",
         "caption": {
-          "ar": "واجهة الكمبيوتر المزدوجة بالإنجليزية (الداكن): شريط أوامر سريع وتبديل سلس بين الوضع البسيط والمزدوج",
-          "en": "English dual-pane workspace (Dark): fast toolbar, quick mode switcher, and unified Settings"
+          "ar": "واجهة أنيقة وبسيطة تخليك تنجز شغلك في ثوانٍ.",
+          "en": "Clean, calm workspace built so everyday file tasks take seconds."
         }
       },
       {
@@ -204,10 +203,10 @@
         "group": "desktop",
         "theme": "dark",
         "lang": "en",
-        "alt": "Rarify Compress Dialog & Privacy Guard — English Dark Mode",
+        "alt": "Rarify Compress Dialog — English Dark Mode",
         "caption": {
-          "ar": "نافذة الضغط بالإنجليزية (الداكن): تنبيه خصوصية ذكي للتحويل إلى 7Z بضغطة واحدة",
-          "en": "English compress dialog (Dark): smart privacy guard with 1-click switch to header-encrypted 7Z"
+          "ar": "خصوصية أسهل: تنبيه ذكي يساعدك تحمي أسماء ملفاتك قبل الضغط.",
+          "en": "Effortless privacy: smart tip keeps your filenames hidden when locking files."
         }
       },
       {
@@ -218,8 +217,8 @@
         "lang": "en",
         "alt": "Rarify Windows PC Promo — English Light Mode",
         "caption": {
-          "ar": "نسخة الكمبيوتر بالإنجليزية (الفاتح): أداء سريع وواجهة نظيفة تتكيف مع مظهر ولغة النظام",
-          "en": "Windows PC edition (English Light): modern archive power that adapts to your system theme and language"
+          "ar": "مظهر عصري ونظيف يريح عينيك ويناسب نظامك تلقائياً.",
+          "en": "Crisp, modern design that adapts seamlessly to your system theme."
         }
       },
       {
@@ -230,8 +229,8 @@
         "lang": "en",
         "alt": "Rarify Android Promo — English Light Mode",
         "caption": {
-          "ar": "نسخة الموبايل بالإنجليزية (الفاتح): سريعة وبسيطة وبدون إعلانات لجميع ملفاتك المضغوطة",
-          "en": "Android mobile edition (English Light): clean, fast, zero-ads archive control anywhere"
+          "ar": "تحكم سريع ومريح في ملفاتك المضغوطة من الهاتف بدون إعلانات.",
+          "en": "Quick, clean, ad-free archive control wherever you go."
         }
       },
       {
@@ -240,10 +239,10 @@
         "group": "desktop",
         "theme": "light",
         "lang": "en",
-        "alt": "Rarify Dual-Pane Workspace — English Light Mode",
+        "alt": "Rarify Workspace — English Light Mode",
         "caption": {
-          "ar": "واجهة الكمبيوتر المزدوجة بالإنجليزية (الفاتح): تصميم واضح وسهل للعمل اليومي",
-          "en": "English dual-pane workspace (Light): crisp daylight layout built for effortless archive management"
+          "ar": "تصميم نهاري مريح وسهل لكل تعاملاتك اليومية.",
+          "en": "Bright, clutter-free layout made for smooth everyday archiving."
         }
       },
       {
@@ -252,10 +251,10 @@
         "group": "desktop",
         "theme": "light",
         "lang": "en",
-        "alt": "Rarify Compress Dialog & Privacy Guard — English Light Mode",
+        "alt": "Rarify Compress Dialog — English Light Mode",
         "caption": {
-          "ar": "نافذة الضغط بالإنجليزية (الفاتح): إعدادات واضحة للتشفير والتقسيم وتوفير الذاكرة",
-          "en": "English compress dialog (Light): straightforward presets with clean expandable options"
+          "ar": "خيارات واضحة وبسيطة دون تعقيد أو زحمة.",
+          "en": "Straightforward options for shrinking, splitting, and locking files."
         }
       }
     ]
@@ -282,8 +281,8 @@
       "label": { "ar": "🖥️ للكمبيوتر (ويندوز)", "en": "🖥️ Windows PC" },
       "shortLabel": { "ar": "كمبيوتر ويندوز", "en": "Windows PC" },
       "requirements": {
-        "ar": "يعمل على أجهزة الكمبيوتر واللابتوب (ويندوز 10 / 11 بمعمارية 64-بت) — غير مخصّص للموبايل",
-        "en": "For 64-bit desktop & laptop PCs (Windows 10 / 11) — not for phones"
+        "ar": "مخصّص للكمبيوتر واللابتوب (ويندوز 10 أو 11) — لا يصلح للموبايل",
+        "en": "For Windows 10 / 11 PCs & laptops — not for phones"
       }
     },
     {
@@ -291,8 +290,8 @@
       "label": { "ar": "📱 للموبايل (أندرويد)", "en": "📱 Android Phone" },
       "shortLabel": { "ar": "موبايل أندرويد", "en": "Android" },
       "requirements": {
-        "ar": "مخصّص لهواتف أندرويد 8.0 فأحدث (ARM64، متوافق مع صفحات الذاكرة 16 KB) — يعمل بالكامل بدون إنترنت",
-        "en": "Made for Android 8.0+ phones (ARM64, 16 KB page-size aligned) — works fully offline"
+        "ar": "مخصّص لهواتف أندرويد — يعمل بالكامل بدون إنترنت",
+        "en": "Made for Android phones — works completely offline"
       }
     }
   ],
@@ -300,10 +299,10 @@
     {
       "id": "windows-setup",
       "platform": "windows",
-      "name": { "ar": "للكمبيوتر (ويندوز) — مثبت قياسي", "en": "Windows PC — Standard Setup" },
+      "name": { "ar": "للكمبيوتر (ويندوز) — تثبيت عادي", "en": "Windows PC — Standard Setup" },
       "subtitle": {
-        "ar": "الأنسب لمعظم أجهزة الكمبيوتر واللابتوب — تثبيت سهل وبضغطتين مع إنشاء اختصارات قائمة ابدأ وسطح المكتب.",
-        "en": "Best for most PCs and laptops — simple guided installer with Start Menu and optional desktop shortcut."
+        "ar": "الأنسب لمعظم أجهزة الكمبيوتر — تثبيت سريع مع اختصارات الكليك اليمين جاهزة.",
+        "en": "Best for most PCs — quick install with right-click menu options ready right away."
       },
       "recommended": true,
       "packageType": "installer-exe",
@@ -313,10 +312,10 @@
     {
       "id": "windows-portable",
       "platform": "windows",
-      "name": { "ar": "للكمبيوتر (ويندوز) — نسخة محمولة", "en": "Windows PC — Portable (No Install)" },
+      "name": { "ar": "للكمبيوتر (ويندوز) — بدون تثبيت (محمولة)", "en": "Windows PC — Portable (No Install)" },
       "subtitle": {
-        "ar": "فك الضغط وشغّل البرنامج فوراً من أي مجلد أو فلاشة USB بدون تثبيت.",
-        "en": "Unzip and launch straight from any folder or USB drive with zero installation."
+        "ar": "فك الضغط وشغّله فوراً من أي مجلد أو فلاشة بدون تثبيته على الجهاز.",
+        "en": "Unzip and run straight from any folder or USB drive without installing."
       },
       "recommended": false,
       "packageType": "portable-zip",
@@ -326,10 +325,10 @@
     {
       "id": "android-arm64",
       "platform": "android",
-      "name": { "ar": "للموبايل (أندرويد) — تطبيق الهاتف ARM64", "en": "Android Phone — ARM64 App" },
+      "name": { "ar": "للموبايل (أندرويد) — تطبيق الهاتف", "en": "Android Phone — Mobile App" },
       "subtitle": {
-        "ar": "تطبيق أندرويد خفيف مع أيقونة تكيفية وإقلاع سريع، وصلاحية تصفح كاملة ومكتبة أرشيفات بكاش محلي دائم يفحص الهاتف ويضيف الجديد فقط.",
-        "en": "Fast offline ARM64 APK (16 KB page-size aligned) with adaptive icon, smooth startup, and cached full-device archive scanner."
+        "ar": "يجد كل ملفاتك المضغوطة على هاتفك تلقائياً لتفتحها وتضغطها بسرعة وبدون إعلانات.",
+        "en": "Automatically finds compressed files on your phone so you can open and pack them offline, ad-free."
       },
       "recommended": true,
       "packageType": "apk",
@@ -338,127 +337,127 @@
     }
   ],
   "highlights": [
-    { "ar": "محرك Rust سريع جداً مع استهلاك ذاكرة منخفض وثابت حتى للملفات الضخمة", "en": "High-speed Rust core with strictly bounded memory even on multi-gigabyte archives" },
-    { "ar": "دعم إنشاء وفك 7z، ZIP، TAR.ZST، TAR.GZ، TAR.XZ — مع فتح وفك RAR / RAR5", "en": "Create & extract 7z, ZIP, TAR.ZST, TAR.GZ & TAR.XZ — plus read & extract RAR/RAR5" },
-    { "ar": "تشفير AES-256 وحماية ضد Zip-Slip وقنابل الضغط — بالكامل بدون إنترنت", "en": "AES-256 encryption plus Zip-Slip and archive-bomb guards — completely offline" }
+    { "ar": "افتح ملفات RAR وZIP و7z بضغطة واحدة من الكليك اليمين", "en": "Open RAR, ZIP & 7z files in one click from your right-click menu" },
+    { "ar": "صغّر حجم ملفاتك الكبيرة وأرسلها بسهولة بدون ما تبطئ جهازك", "en": "Shrink large folders for easy sharing without slowing down your device" },
+    { "ar": "احمِ ملفاتك الخاصة بكلمة سر — بدون إعلانات أو إنترنت", "en": "Lock private files with a password — offline and completely ad-free" }
   ],
   "quickBenefits": [
     {
       "icon": "⚡",
-      "title": { "ar": "سرعة فائقة ورام قليل", "en": "Fast & Bounded Memory" },
+      "title": { "ar": "خفيف وسريع حتى للملفات الضخمة", "en": "Fast Even on Huge Files" },
       "description": {
-        "ar": "ضغط وفك متدفق (Streaming) يحافظ على ذاكرة جهازك ثابتة ومنخفضة حتى مع عشرات الآلاف من الملفات.",
-        "en": "Streaming I/O keeps RAM usage tiny and predictable even on huge archives and tens of thousands of files."
+        "ar": "يتعامل مع المجلدات الكبيرة بسلاسة ومن غير ما يهنّج جهازك أو يستهلك ذاكرتك.",
+        "en": "Handles big folders smoothly without freezing your device or hogging memory."
       }
     },
     {
       "icon": "📦",
-      "title": { "ar": "أشهر صيغ الأرشيفات", "en": "Popular Archive Formats" },
+      "title": { "ar": "افتح أي ملف مضغوط بضغطة واحدة", "en": "Open Any Archive in One Click" },
       "description": {
-        "ar": "إنشاء وفك 7z، ZIP، TAR.ZST، TAR.GZ، TAR.XZ، TAR.BZ2 — وقراءة واختبار وفك أرشيفات RAR / RAR5.",
-        "en": "Create & extract 7z, ZIP, TAR.ZST, TAR.GZ, TAR.XZ & TAR.BZ2, plus inspect, test, and extract RAR/RAR5."
+        "ar": "افتح ملفات RAR وZIP و7z وغيرها مباشرة من مكانها بدون خطوات مملة.",
+        "en": "Unpack RAR, ZIP, 7z and more straight from where they sit with zero fuss."
       }
     },
     {
       "icon": "🔐",
-      "title": { "ar": "تشفير وخصوصية ذكية", "en": "Smart Privacy Encryption" },
+      "title": { "ar": "احمِ ملفاتك الخاصة بكلمة سر", "en": "Keep Private Files Locked" },
       "description": {
-        "ar": "تشفير AES-256 مع تنبيه واضح عند استخدام ZIP للتحويل بضغطة واحدة إلى 7z لإخفاء أسماء وأحجام الملفات.",
-        "en": "AES-256 encryption with a clear privacy warning and 1-click switch to header-encrypted 7z to hide filenames."
+        "ar": "اقفل ملفاتك بكلمة مرور واخفِ أسماءها بضغطة واحدة عشان محدش يطلع عليها.",
+        "en": "Password-protect your files and hide filenames in one tap before sharing."
       }
     },
     {
-      "icon": "🛡️",
-      "title": { "ar": "حماية أمنية مدمجة", "en": "Built-In Safety Guards" },
+      "icon": "🧹",
+      "title": { "ar": "يحافظ على ترتيب مجلداتك", "en": "No Messy Extracted Folders" },
       "description": {
-        "ar": "حجب مسارات Zip-Slip الخبيثة وقنابل الضغط والتحقق من CRC32، SHA-256، BLAKE2b قبل الاعتماد.",
-        "en": "Blocks Zip-Slip path traversal and compression bombs, with CRC32, SHA-256, and BLAKE2b verification."
+        "ar": "ينظّم الملفات اللي بتتفك تلقائياً عشان سطح المكتب عندك يفضل نضيف ومرتب.",
+        "en": "Wraps loose files cleanly in their own folder so your desktop stays tidy."
       }
     }
   ],
   "features": [
     {
       "id": "dual-workspace",
-      "tag": { "ar": "واجهة مرنة", "en": "Workspace" },
-      "title": { "ar": "وضعان للعمل: بسيط واحترافي مزدوج", "en": "Simple & Dual-Pane Power Modes" },
+      "tag": { "ar": "سهولة الاستخدام", "en": "Simplicity" },
+      "title": { "ar": "بسيط للمبتدئ ومرن للمحترف", "en": "Simple When You Want, Powerful When Needed" },
       "description": {
-        "ar": "بدّل بين وضع Simple الهادئ للاستخدام اليومي، ووضع Power بلوحتين متقابلتين لإدارة وفك الأرشيفات بين مجلدين بسهولة.",
-        "en": "Switch between clean Simple mode and Dual-Pane Power mode with F6 for fast folder-to-folder workflows."
+        "ar": "استخدم الواجهة البسيطة اليومية، أو افتح شاشتين جنب بعض عشان تنقل وتفك ملفاتك أسرع.",
+        "en": "Keep things clean in everyday view, or open two folders side by side for faster work."
       }
     },
     {
       "id": "smart-extract",
-      "tag": { "ar": "استخراج ذكي", "en": "Extraction" },
-      "title": { "ar": "فك ذكي يمنع الفوضى تلقائياً", "en": "Smart Extract Without Folder Clutter" },
+      "tag": { "ar": "تنظيم ذكي", "en": "Organization" },
+      "title": { "ar": "وداعاً لفوضى الملفات بعد الفك", "en": "Say Goodbye to Extraction Clutter" },
       "description": {
-        "ar": "يكتشف الأرشيف تلقائياً: يفك مباشرة إذا كان بداخله مجلد جذر واحد، أو ينشئ مجلداً مرتباً إذا تعددت الملفات.",
-        "en": "Automatically extracts straight out when a single root folder exists, or wraps loose files cleanly inside a folder."
+        "ar": "لو الملف فيه أوراق كتير مبعثرة، البرنامج بيحطها لك لوحده داخل مجلد مرتب تلقائياً.",
+        "en": "Loose files are neatly placed inside a single folder automatically so nothing gets scattered."
       }
     },
     {
       "id": "job-queue",
-      "tag": { "ar": "تحكم كامل", "en": "Job Control" },
-      "title": { "ar": "إيقاف مؤقت واستئناف وإلغاء نظيف", "en": "Pause, Resume & Clean Cancel" },
+      "tag": { "ar": "راحة بال", "en": "Control" },
+      "title": { "ar": "أوقف وكمّل شغلك في أي لحظة", "en": "Pause & Resume Anytime" },
       "description": {
-        "ar": "طابور عمليات حي يدعم الإيقاف المؤقت والاستئناف والإلغاء مع حذف تلقائي لأي ملفات غير مكتملة.",
-        "en": "Live queue supports cooperative pause, resume, and cancel — removing partial output files automatically."
+        "ar": "أوقف الضغط أو الفك مؤقتاً وكمّله بعدين، ولو ألغيت العملية بينظّف الملفات الناقصة لوحده.",
+        "en": "Pause and resume long jobs whenever you like, and cancel cleanly with no leftover junk."
       }
     },
     {
       "id": "split-volumes",
-      "tag": { "ar": "أجزاء متعددة", "en": "Volumes" },
-      "title": { "ar": "تقسيم الأرشيفات الكبيرة وفكها تلقائياً", "en": "Split Volumes & Auto-Discovery" },
+      "tag": { "ar": "مشاركة أسهل", "en": "Sharing" },
+      "title": { "ar": "قسّم الملفات الكبيرة لإرسالها بسهولة", "en": "Split Big Files for Easy Sharing" },
       "description": {
-        "ar": "قسّم الملفات الضخمة إلى أجزاء (.001 / .002) لتسهيل الرفع والمشاركة، مع اكتشاف تلقائي للأجزاء عند الفك.",
-        "en": "Split large archives into .001 / .002 volumes for easier sharing, with automatic multi-part discovery on extract."
+        "ar": "قسّم أي ملف ضخم لأجزاء صغيرة تناسب الإيميل أو الرفع، ويتجمعوا لوحدهم عند الفتح.",
+        "en": "Break oversized folders into smaller pieces for email or cloud uploads, joined back automatically."
       }
     },
     {
-      "id": "rar-readonly",
-      "tag": { "ar": "توافق RAR", "en": "RAR Support" },
-      "title": { "ar": "قراءة واختبار وفك RAR / RAR5", "en": "Read, Test & Extract RAR / RAR5" },
+      "id": "phone-scanner",
+      "tag": { "ar": "على هاتفك", "en": "On Mobile" },
+      "title": { "ar": "يجمع لك ملفات هاتفك المضغوطة فوراً", "en": "Finds All Phone Archives Instantly" },
       "description": {
-        "ar": "افتح أرشيفات RAR / RAR5 العادية والمقسمة والمحمية بكلمة سر واستخرجها ومعاينتها بأمان مع الالتزام الكامل برخصة UnRAR.",
-        "en": "Inspect, test, preview, and extract plain, solid, multi-part, and encrypted RAR/RAR5 archives in strict compliance with the UnRAR license."
+        "ar": "يفحص موبايلك ويجيب لك كل الملفات المضغوطة في قائمة واحدة مرتبة وبيتذكرها عشان يفتح بسرعة.",
+        "en": "Scans your phone once and keeps every archive organized in one fast, ready-to-open list."
       }
     },
     {
-      "id": "integrity-checksums",
-      "tag": { "ar": "سلامة الملفات", "en": "Verification" },
-      "title": { "ar": "فحص سلامة الأرشيف وحساب البصمات", "en": "Integrity Tests & Checksums" },
+      "id": "safe-check",
+      "tag": { "ar": "أمان وخصوصية", "en": "Peace of Mind" },
+      "title": { "ar": "تأكد إن ملفاتك سليمة قبل فتحها", "en": "Know Your Files Are Safe & Intact" },
       "description": {
-        "ar": "اختبر أي أرشيف قبل فكه للتأكد من خلوه من التلف، واحسب بصمات CRC32، SHA-256، BLAKE2b مباشرة داخل التطبيق.",
-        "en": "Test archive integrity without writing files to disk, and compute CRC32, SHA-256, and BLAKE2b checksums built in."
+        "ar": "افحص سلامة أي ملف مضغوط بضغطة واحدة وتأكد إنه مش تالف ومفيش فيه مفاجآت، كله على جهازك.",
+        "en": "Verify any archive is intact and safe before unpacking — 100% locally on your own device."
       }
     }
   ],
   "faqs": [
     {
-      "question": { "ar": "هل يدعم Rarify إنشاء أو تعديل ملفات RAR؟", "en": "Can Rarify create or modify RAR files?" },
+      "question": { "ar": "هل أقدر أفتح ملفات RAR القديمة والجديدة؟", "en": "Can Rarify open RAR files?" },
       "answer": {
-        "ar": "لا — التزاماً برخصة UnRAR الرسمية، Rarify يقرأ ويختبر ويعاين ويفك أرشيفات RAR / RAR5 فقط. لإنشاء أرشيف جديد استخدم 7z، ZIP، TAR.ZST لأنها أسرع وأقوى وأكثر أماناً.",
-        "en": "No — in strict compliance with the UnRAR license, Rarify only reads, lists, tests, previews, and extracts RAR/RAR5 archives. For creating new archives, use 7z, ZIP, or TAR.ZST."
+        "ar": "نعم! Rarify يفتح ويعاين ويفك ملفات RAR العادية والمحمية بكلمة سر والمقسمة بسهولة. ولضغط ملفات جديدة يمكنك إنشاء ZIP أو 7z بسرعة وحماية أفضل.",
+        "en": "Yes! Rarify opens, previews, and extracts plain, encrypted, and split RAR archives smoothly. To pack new files, create fast, private ZIP or 7z archives."
       }
     },
     {
-      "question": { "ar": "هل يعمل البرنامج بدون إنترنت؟ وهل تُرفع أي ملفات؟", "en": "Does it work offline and keep my files private?" },
+      "question": { "ar": "هل البرنامج مجاني وبدون إعلانات أو رسائل مزعجة؟", "en": "Is it really free with no ads or nag popups?" },
       "answer": {
-        "ar": "نعم، كل عمليات الضغط والفك والتشفير والفحص تتم محلياً بالكامل على جهازك بدون رفع أي ملف وبدون إعلانات أو اشتراكات.",
-        "en": "Yes. All compression, extraction, encryption, and checksum verification run 100% locally on your device with zero uploads, ads, or subscriptions."
+        "ar": "مجاني بالكامل بدون إعلانات أو نوافذ تطلب منك الشراء، وكل شغلك بيتم على جهازك بدون رفع أي ملف على الإنترنت.",
+        "en": "Completely free with zero ads or purchase popups — and every action stays strictly on your own device."
       }
     },
     {
-      "question": { "ar": "ما الفرق بين نسخة Setup ونسخة Portable للويندوز؟", "en": "What is the difference between Windows Setup and Portable?" },
+      "question": { "ar": "إيه الفرق بين نسخة التثبيت والنسخة المحمولة للكمبيوتر؟", "en": "What is the difference between Setup and Portable on Windows?" },
       "answer": {
-        "ar": "نسخة Setup تثبّت البرنامج بشكل رسمي مع اختصارات قائمة ابدأ وأداة إلغاء التثبيت. نسخة Portable تعمل مباشرة بعد فك الضغط من أي مجلد أو فلاشة USB.",
-        "en": "Setup installs Rarify normally with Start Menu shortcuts and an uninstaller. Portable runs directly after unzipping from any folder or USB drive."
+        "ar": "التثبيت العادي يضيف البرنامج لقائمة ابدأ وقائمة الكليك اليمين بسهولة. النسخة المحمولة تشتغل فوراً من أي مجلد أو فلاشة بدون تثبيت.",
+        "en": "Setup adds Rarify cleanly to the Start Menu and right-click menu. Portable runs straight from any folder or USB drive without installing."
       }
     },
     {
-      "question": { "ar": "أيهما أختار لو كنت أتصفح الموقع من موبايل أندرويد؟", "en": "Which download should I pick on an Android phone?" },
+      "question": { "ar": "أختار أنهي نسخة لو فاتح من الموبايل؟", "en": "Which download should I pick on my phone?" },
       "answer": {
-        "ar": "اختر قسم \"للموبايل (أندرويد)\" لتحميل ملف APK الخاص بالهواتف. نسخ الويندوز مخصّصة لأجهزة الكمبيوتر واللابتوب فقط. ملاحظة: ملف APK الحالي موقَّع بمفتاح تجريبي للتثبيت المباشر.",
-        "en": "Choose the Android Phone section to download the ARM64 APK. Windows builds are for PCs and laptops only. Note: the current APK is debug-signed for direct sideloading."
+        "ar": "اختر قسم \"للموبايل (أندرويد)\" لتحميل تطبيق الهاتف. نسخ الويندوز مخصّصة للكمبيوتر واللابتوب فقط.",
+        "en": "Pick the Android Phone section for mobile devices. Windows downloads are for laptops and desktops only."
       }
     }
   ],
