@@ -10,7 +10,7 @@ import {
   renderDualDeviceFrame,
   renderMobilePromoFrame,
   renderDeviceFrame,
-} from "../shared/shell.js?v=4";
+} from "../shared/shell.js?v=5";
 import {
   loadActiveEcosystemBundles,
   t,
@@ -33,7 +33,7 @@ const COPY = {
     heroTitle: "برامج ذكية تريّحك وتنجز يومك أسرع",
     heroLead: "كل اللي تحتاجه لمستنداتك، تصفحك، فيديوهاتك، تحميلاتك، وعبادتك اليومية — برامج سريعة ومجانية بالكامل، بدون إعلانات وبدون اشتراكات.",
     dockTitle: "تطبيقاتنا",
-    dockHint: "اضغط للمعاينة",
+    dockHint: "اضغط لفتح البرنامج",
     desktopTab: "كمبيوتر",
     mobileTab: "موبايل",
     flipToMobile: "📱 عرض الموبايل",
@@ -76,7 +76,7 @@ const COPY = {
     heroTitle: "Smart, Calm Apps Built for Everyday Life",
     heroLead: "Everything you need for documents, browsing, media, downloads, and daily worship — fast, private, completely free, and ad-free.",
     dockTitle: "Our Apps",
-    dockHint: "Tap to preview",
+    dockHint: "Click to open app",
     desktopTab: "Desktop",
     mobileTab: "Mobile",
     flipToMobile: "📱 Mobile view",
@@ -378,19 +378,20 @@ async function boot() {
         aspectClass: "store-spot-aspect",
         phoneClickAttr: canSwitch ? `data-spot-dev="mobile"` : "",
         phoneHint: c.flipToMobile,
+        href: product.route,
       })}</div>`;
     }
 
     return `
       <div class="store-spotlight-progress" aria-hidden="true"><span></span></div>
       <div class="store-spot-top">
-        <div class="store-spot-identity">
+        <a class="store-spot-identity" href="${escapeHtml(product.route)}">
           <img class="store-spot-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(displayName)}" />
           <div>
             <span class="store-spot-kicker">${escapeHtml(t(product.category, lang))}</span>
             <h2>${escapeHtml(displayName)}</h2>
           </div>
-        </div>
+        </a>
         <div class="store-spot-nav">
           ${canSwitch ? `
             <div class="device-switcher" role="tablist">
@@ -428,9 +429,8 @@ async function boot() {
       spotEl.innerHTML = spotlightHtml(lang, theme);
       bindSpotlightControls();
     }
-    root.querySelectorAll(".store-dock-item").forEach((btn, i) => {
-      btn.classList.toggle("is-active", i === activeIdx);
-      btn.setAttribute("aria-selected", String(i === activeIdx));
+    root.querySelectorAll(".store-dock-item").forEach((el, i) => {
+      el.classList.toggle("is-active", i === activeIdx);
     });
     syncProgressBar();
   }
@@ -481,11 +481,9 @@ async function boot() {
         const summaries = summarizePlatformVersions(product, releases);
         const topVer = summaries[0]?.versionLabel || "";
         return `
-          <button
-            type="button"
-            role="tab"
-            aria-selected="${i === activeIdx}"
+          <a
             class="store-dock-item ${i === activeIdx ? "is-active" : ""}"
+            href="${escapeHtml(product.route)}"
             data-dock-idx="${i}"
             style="--dock-accent: ${escapeHtml(product.design?.accent || "#3b82f6")};"
           >
@@ -495,7 +493,7 @@ async function boot() {
               <span>${escapeHtml(t(product.category, lang))}</span>
             </div>
             ${topVer ? `<span class="store-dock-ver">${escapeHtml(topVer)}</span>` : ""}
-          </button>
+          </a>
         `;
       })
       .join("");
@@ -539,7 +537,9 @@ async function boot() {
               </div>` : ""}
             <div class="store-card-body">
               <div class="store-card-head">
-                <img class="store-card-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(displayName)}" />
+                <a class="store-card-logo-link" href="${escapeHtml(product.route)}">
+                  <img class="store-card-logo" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(displayName)}" />
+                </a>
                 <div class="store-card-titles">
                   <h3><a href="${escapeHtml(product.route)}">${escapeHtml(displayName)}</a></h3>
                   <span class="store-card-cat">${escapeHtml(t(product.category, lang))}</span>
@@ -601,7 +601,7 @@ async function boot() {
                 <span>${escapeHtml(c.dockTitle)}</span>
                 <span>${escapeHtml(c.dockHint)}</span>
               </div>
-              <div class="store-dock-list" role="tablist">${dockHtml}</div>
+              <nav class="store-dock-list" aria-label="${escapeHtml(c.dockTitle)}">${dockHtml}</nav>
             </aside>
           </div>
         </div>
@@ -663,12 +663,42 @@ async function boot() {
       spotEl.addEventListener("focusout", () => { if (!modalProductId) { paused = false; spotEl.classList.remove("is-paused"); } });
     }
 
-    root.querySelectorAll("[data-dock-idx]").forEach((btn) => {
-      btn.addEventListener("click", () => {
-        activeIdx = Number(btn.getAttribute("data-dock-idx") || 0);
-        updateSpotlightOnly();
-        restartAutoplay();
+    const dockEl = root.querySelector(".store-dock");
+    if (dockEl) {
+      dockEl.addEventListener("mouseenter", () => {
+        paused = true;
+        if (spotEl) spotEl.classList.add("is-paused");
       });
+      dockEl.addEventListener("mouseleave", () => {
+        if (!modalProductId) {
+          paused = false;
+          if (spotEl) spotEl.classList.remove("is-paused");
+          restartAutoplay();
+        }
+      });
+      dockEl.addEventListener("focusin", () => {
+        paused = true;
+        if (spotEl) spotEl.classList.add("is-paused");
+      });
+      dockEl.addEventListener("focusout", () => {
+        if (!modalProductId) {
+          paused = false;
+          if (spotEl) spotEl.classList.remove("is-paused");
+          restartAutoplay();
+        }
+      });
+    }
+
+    root.querySelectorAll("[data-dock-idx]").forEach((el) => {
+      const preview = () => {
+        const idx = Number(el.getAttribute("data-dock-idx") || 0);
+        if (idx !== activeIdx) {
+          activeIdx = idx;
+          updateSpotlightOnly();
+        }
+      };
+      el.addEventListener("mouseenter", preview);
+      el.addEventListener("focus", preview);
     });
 
     root.querySelectorAll("[data-card-flip]").forEach((btn) => {

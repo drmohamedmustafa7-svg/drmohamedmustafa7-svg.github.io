@@ -154,6 +154,12 @@ html[dir="rtl"] .store-spotlight-progress > span {
   align-items: center;
   gap: 14px;
   min-width: 0;
+  text-decoration: none;
+  color: inherit;
+}
+
+.store-spot-identity:hover h2 {
+  color: var(--spot-accent, var(--shell-accent));
 }
 
 .store-spot-logo {
@@ -215,6 +221,7 @@ html[data-theme="dark"] .store-spot-kicker {
 .store-spot-frame-link {
   display: block;
   text-decoration: none;
+  color: inherit;
 }
 
 .store-spot-aspect {
@@ -360,12 +367,14 @@ html[data-theme="dark"] .store-spot-kicker {
   background: var(--shell-surface-alt);
   border: 1.5px solid transparent;
   color: var(--shell-ink);
+  text-decoration: none;
+  cursor: pointer;
   transition: transform 0.15s ease, border-color 0.18s ease, background-color 0.18s ease;
 }
 
 .store-dock-item:hover {
   background: var(--shell-surface);
-  border-color: var(--shell-border);
+  border-color: var(--dock-accent, var(--shell-accent));
   transform: translateY(-1px);
 }
 
@@ -665,6 +674,13 @@ html[dir="ltr"] .store-card-phone-peek {
   display: flex;
   align-items: center;
   gap: 14px;
+}
+
+.store-card-logo-link {
+  flex-shrink: 0;
+  display: block;
+  line-height: 0;
+  text-decoration: none;
 }
 
 .store-card-logo {

@@ -209,8 +209,12 @@ export function renderDualDeviceFrame({
   phoneAlt = "",
   phoneClickAttr = "",
   phoneHint = "",
+  href = "",
 }) {
-  const frame = renderDeviceFrame({ title, badge, src: desktopSrc, alt, aspectClass });
+  const rawFrame = renderDeviceFrame({ title, badge, src: desktopSrc, alt, aspectClass });
+  const frame = href
+    ? `<a class="store-spot-frame-link" href="${escapeHtml(href)}">${rawFrame}</a>`
+    : rawFrame;
   if (!mobileScreenSrc) return frame;
   const tag = phoneClickAttr ? "button" : "div";
   const attrs = phoneClickAttr
