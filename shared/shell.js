@@ -2,7 +2,7 @@
  * Shared Ecosystem Shell: unified Light/Dark theme state, dynamic nav from registry,
  * bilingual AR/EN (RTL/LTR) switcher, clipboard copy, toast, and lightbox.
  */
-import { loadRegistry, t, escapeHtml, productDisplayName } from "./data-loader.js?v=4";
+import { loadRegistry, t, escapeHtml, productDisplayName } from "./data-loader.js?v=6";
 
 const LANG_KEY = "dmm_lang";
 const THEME_KEY = "dmm_theme";
@@ -233,10 +233,29 @@ export function renderDualDeviceFrame({
   `;
 }
 
-export function renderMobilePromoFrame({ src, alt, badge = "", aspectClass = "" }) {
+export function renderResponsivePromoMedia({ promoSrc, mobileScreenSrc = "", alt }) {
+  const portraitHtml = mobileScreenSrc
+    ? `<span class="promo-portrait-stage">
+        <span class="promo-portrait-bezel">
+          <span class="promo-portrait-cam" aria-hidden="true"></span>
+          <img class="promo-portrait-img" src="${escapeHtml(mobileScreenSrc)}" alt="${escapeHtml(alt)}" decoding="async" />
+        </span>
+      </span>`
+    : "";
+  return `<img class="promo-landscape-img" src="${escapeHtml(promoSrc)}" alt="${escapeHtml(alt)}" decoding="async" />${portraitHtml}`;
+}
+
+export function renderMobilePromoFrame({ src, mobileScreenSrc = "", alt, badge = "", aspectClass = "" }) {
+  const cls = [
+    "promo-mobile-frame",
+    mobileScreenSrc ? "has-mobile-portrait" : "",
+    aspectClass,
+  ]
+    .filter(Boolean)
+    .join(" ");
   return `
-    <div class="promo-mobile-frame ${escapeHtml(aspectClass)}">
-      <img src="${escapeHtml(src)}" alt="${escapeHtml(alt)}" />
+    <div class="${escapeHtml(cls)}">
+      ${renderResponsivePromoMedia({ promoSrc: src, mobileScreenSrc, alt })}
       ${badge ? `<span class="promo-mobile-badge">${escapeHtml(badge)}</span>` : ""}
     </div>
   `;

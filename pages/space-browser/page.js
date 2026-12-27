@@ -14,7 +14,7 @@ import {
   renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=4";
+} from "../../shared/shell.js?v=6";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -25,7 +25,7 @@ import {
   getMobilePromoForContext,
   getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js?v=4";
+} from "../../shared/data-loader.js?v=6";
 
 const PRODUCT_ID = "space-browser";
 
@@ -115,6 +115,7 @@ async function boot() {
                 <div class="sb-hero-stage" id="sbHeroPreview" role="button" tabindex="0">
                   ${renderMobilePromoFrame({
                     src: mobilePromoSrc,
+                    mobileScreenSrc,
                     alt: `Space Browser mobile promo ${theme} ${lang}`,
                     badge: `📱 ${isAr ? "أندرويد" : "Android"} · v${topAndVer}`,
                     aspectClass: "sb-stage-aspect",

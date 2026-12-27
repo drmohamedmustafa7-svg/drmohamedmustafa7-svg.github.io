@@ -14,7 +14,7 @@ import {
   renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=4";
+} from "../../shared/shell.js?v=6";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -25,7 +25,7 @@ import {
   getMobilePromoForContext,
   getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js?v=4";
+} from "../../shared/data-loader.js?v=6";
 
 const PRODUCT_ID = "star-player";
 
@@ -115,6 +115,7 @@ async function boot() {
                 <div class="sp-hero-stage" id="spHeroStage" role="button" tabindex="0">
                   ${renderMobilePromoFrame({
                     src: mobilePromoSrc,
+                    mobileScreenSrc,
                     alt: `Star Player mobile promo ${theme} ${lang}`,
                     badge: `📱 ${isAr ? "أندرويد" : "Android"} · v${latestVer}`,
                   })}

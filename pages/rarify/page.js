@@ -9,9 +9,10 @@ import {
   platformIcon,
   bindCopyButtons,
   openLightbox,
+  renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=4";
+} from "../../shared/shell.js?v=6";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -20,11 +21,12 @@ import {
   getLatestReleasesByPlatform,
   getHeroImageForContext,
   getMobilePromoForContext,
+  getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js?v=4";
+} from "../../shared/data-loader.js?v=6";
 
 const PRODUCT_ID = "rarify";
-const ASSET_REV = "20261226-1";
+const ASSET_REV = "20261227-hd";
 const bust = (url) => (url ? `${url}${url.includes("?") ? "&" : "?"}v=${ASSET_REV}` : "");
 
 function renderWin11Frame({ logoSrc, title, badge = "", src, alt, aspectClass = "" }) {
@@ -96,6 +98,7 @@ async function boot() {
     const badges = product.badges || [];
     const desktopSrc = getHeroImageForContext(product, theme, lang);
     const mobilePromoSrc = getMobilePromoForContext(product, theme, lang);
+    const mobileScreenSrc = getMobileScreenForContext(product, theme, lang);
     const allShots = product.assets.screenshots || [];
     const logoUrl = bust(product.assets.logo);
 
@@ -152,9 +155,12 @@ async function boot() {
               </div>
               ${previewDevice === "mobile" && mobilePromoSrc ? `
                 <div class="rf-hero-stage" id="rfHeroStage" role="button" tabindex="0">
-                  <div class="rf-promo-card rf-stage-aspect">
-                    <img src="${escapeHtml(bust(mobilePromoSrc))}" alt="Rarify Android interface ${escapeHtml(theme)}" />
-                  </div>
+                  ${renderMobilePromoFrame({
+                    src: bust(mobilePromoSrc),
+                    mobileScreenSrc: bust(mobileScreenSrc),
+                    alt: `Rarify Android interface ${theme}`,
+                    aspectClass: "rf-stage-aspect",
+                  })}
                 </div>
               ` : desktopSrc ? `
                 <div class="rf-hero-stage" id="rfHeroStage" role="button" tabindex="0">
@@ -485,6 +491,12 @@ async function boot() {
   render();
   onLangChange(render);
   onThemeChange(render);
+  window.addEventListener("hashchange", () => {
+    if (window.location.hash === "#win-editions") {
+      const el = document.getElementById("win-editions");
+      if (el) el.open = true;
+    }
+  });
 }
 
 boot();

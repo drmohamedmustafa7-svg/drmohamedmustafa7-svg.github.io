@@ -22,8 +22,14 @@
     "en": "Web Browsing & Privacy"
   },
   "badges": [
-    { "ar": "بدون إعلانات مزعجة", "en": "Ad-Free Browsing" },
-    { "ar": "مزامنة آمنة لأجهزتك", "en": "Private Device Sync" }
+    {
+      "ar": "بدون إعلانات مزعجة",
+      "en": "Ad-Free Browsing"
+    },
+    {
+      "ar": "مزامنة آمنة لأجهزتك",
+      "en": "Private Device Sync"
+    }
   ],
   "assets": {
     "logo": "./assets/space-logo.png",
@@ -45,17 +51,17 @@
     },
     "mobileHeroMatrix": {
       "dark": {
-        "ar": "./assets/screens/space-mobile-promo-dark-ar.png",
-        "en": "./assets/screens/space-mobile-promo-dark-en.png"
+        "ar": "./assets/screens/promos-hd/space-mobile-promo-dark-ar.webp",
+        "en": "./assets/screens/promos-hd/space-mobile-promo-dark-en.webp"
       },
       "light": {
-        "ar": "./assets/screens/space-mobile-promo-light-ar.png",
-        "en": "./assets/screens/space-mobile-promo-light-en.png"
+        "ar": "./assets/screens/promos-hd/space-mobile-promo-light-ar.webp",
+        "en": "./assets/screens/promos-hd/space-mobile-promo-light-en.webp"
       }
     },
     "mobileScreenMatrix": {
       "dark": {
-        "ar": "./assets/screens/space-mobile-1.jpg",
+        "ar": "./assets/screens/promos-hd/space-mobile-screen-dark-ar.png",
         "en": "./assets/screens/space-mobile-screen-dark-en.png"
       },
       "light": {
@@ -161,7 +167,7 @@
         }
       },
       {
-        "src": "./assets/screens/space-mobile-promo-dark-ar.png",
+        "src": "./assets/screens/promos-hd/space-mobile-promo-dark-ar.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -173,7 +179,7 @@
         }
       },
       {
-        "src": "./assets/screens/space-mobile-promo-light-ar.png",
+        "src": "./assets/screens/promos-hd/space-mobile-promo-light-ar.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -185,7 +191,7 @@
         }
       },
       {
-        "src": "./assets/screens/space-mobile-promo-dark-en.png",
+        "src": "./assets/screens/promos-hd/space-mobile-promo-dark-en.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -197,7 +203,7 @@
         }
       },
       {
-        "src": "./assets/screens/space-mobile-promo-light-en.png",
+        "src": "./assets/screens/promos-hd/space-mobile-promo-light-en.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -209,12 +215,12 @@
         }
       },
       {
-        "src": "./assets/screens/space-mobile-1.jpg",
+        "src": "./assets/screens/promos-hd/space-mobile-screen-dark-ar.png",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
         "lang": "ar",
-        "alt": "Space Browser Android App — Arabic Dark Mode",
+        "alt": "Space Browser Android dark Arabic interface",
         "caption": {
           "ar": "لقطة مباشرة من شاشة الموبايل (أندرويد): تصفح نظيف بدون إعلانات",
           "en": "Direct Android app capture: clean ad-free mobile browsing"
@@ -241,22 +247,43 @@
   "platforms": [
     {
       "id": "windows",
-      "label": { "ar": "🖥️ للكمبيوتر (ويندوز)", "en": "🖥️ Windows PC" },
-      "shortLabel": { "ar": "كمبيوتر ويندوز", "en": "Windows PC" },
-      "requirements": { "ar": "مخصّص لأجهزة الكمبيوتر واللابتوب (ويندوز 10 أو 11) — لا يصلح للموبايل", "en": "For Windows 10 / 11 desktops & laptops — not for phones" }
+      "label": {
+        "ar": "🖥️ للكمبيوتر (ويندوز)",
+        "en": "🖥️ Windows PC"
+      },
+      "shortLabel": {
+        "ar": "كمبيوتر ويندوز",
+        "en": "Windows PC"
+      },
+      "requirements": {
+        "ar": "مخصّص لأجهزة الكمبيوتر واللابتوب (ويندوز 10 أو 11) — لا يصلح للموبايل",
+        "en": "For Windows 10 / 11 desktops & laptops — not for phones"
+      }
     },
     {
       "id": "android",
-      "label": { "ar": "📱 للموبايل (أندرويد)", "en": "📱 Android Phone" },
-      "shortLabel": { "ar": "موبايل أندرويد", "en": "Android" },
-      "requirements": { "ar": "مخصّص لهواتف وتابلت أندرويد — يدعم الإضافات وحجب الإعلانات", "en": "For Android phones & tablets — supports add-ons and ad-blocking" }
+      "label": {
+        "ar": "📱 للموبايل (أندرويد)",
+        "en": "📱 Android Phone"
+      },
+      "shortLabel": {
+        "ar": "موبايل أندرويد",
+        "en": "Android"
+      },
+      "requirements": {
+        "ar": "مخصّص لهواتف وتابلت أندرويد — يدعم الإضافات وحجب الإعلانات",
+        "en": "For Android phones & tablets — supports add-ons and ad-blocking"
+      }
     }
   ],
   "editions": [
     {
       "id": "windows-setup",
       "platform": "windows",
-      "name": { "ar": "للكمبيوتر (ويندوز) — تثبيت عادي", "en": "Windows PC — Standard Setup" },
+      "name": {
+        "ar": "للكمبيوتر (ويندوز) — تثبيت عادي",
+        "en": "Windows PC — Standard Setup"
+      },
       "subtitle": {
         "ar": "الأنسب لمعظم أجهزة الكمبيوتر — يتثبّت بسهولة ويتحدث تلقائياً.",
         "en": "Best for most PCs — easy install with automatic updates."
@@ -264,12 +291,18 @@
       "recommended": true,
       "packageType": "installer-exe",
       "architecture": "x64",
-      "badge": { "ar": "الأفضل للكمبيوتر", "en": "Best for PC" }
+      "badge": {
+        "ar": "الأفضل للكمبيوتر",
+        "en": "Best for PC"
+      }
     },
     {
       "id": "windows-portable",
       "platform": "windows",
-      "name": { "ar": "للكمبيوتر (ويندوز) — بدون تثبيت (محمولة)", "en": "Windows PC — Portable (No Install)" },
+      "name": {
+        "ar": "للكمبيوتر (ويندوز) — بدون تثبيت (محمولة)",
+        "en": "Windows PC — Portable (No Install)"
+      },
       "subtitle": {
         "ar": "خذه معاك على فلاشة وشغّله على أي كمبيوتر ويندوز فوراً بدون تثبيت.",
         "en": "Carry it on a USB drive and launch on any Windows PC without installing."
@@ -277,12 +310,18 @@
       "recommended": false,
       "packageType": "portable-zip",
       "architecture": "x64",
-      "badge": { "ar": "بدون تثبيت", "en": "No Install" }
+      "badge": {
+        "ar": "بدون تثبيت",
+        "en": "No Install"
+      }
     },
     {
       "id": "android-arm64",
       "platform": "android",
-      "name": { "ar": "للموبايل (أندرويد) — للهواتف الحديثة", "en": "Android Phone — Modern Phones" },
+      "name": {
+        "ar": "للموبايل (أندرويد) — للهواتف الحديثة",
+        "en": "Android Phone — Modern Phones"
+      },
       "subtitle": {
         "ar": "الأخف والأسرع لمعظم موبايلات أندرويد الحديثة وبحجم أصغر.",
         "en": "Smaller, faster download ideal for most modern Android phones."
@@ -290,19 +329,34 @@
       "recommended": true,
       "packageType": "apk",
       "architecture": "arm64-v8a",
-      "badge": { "ar": "الأفضل للموبايل", "en": "Best for Phone" }
+      "badge": {
+        "ar": "الأفضل للموبايل",
+        "en": "Best for Phone"
+      }
     }
   ],
   "highlights": [
-    { "ar": "مواقع أسرع وأنضف بدون إعلانات أو نوافذ منبثقة مزعجة", "en": "Faster, cleaner pages free of ads and popups" },
-    { "ar": "خفيف على جهازك وبطاريتك ويوفر باقة الإنترنت", "en": "Light on battery and helps save your internet data" },
-    { "ar": "حافظ على كلمات سرك ومفضلاتك متزامنة بين الكمبيوتر والموبايل", "en": "Keep passwords & bookmarks safely synced across devices" }
+    {
+      "ar": "مواقع أسرع وأنضف بدون إعلانات أو نوافذ منبثقة مزعجة",
+      "en": "Faster, cleaner pages free of ads and popups"
+    },
+    {
+      "ar": "خفيف على جهازك وبطاريتك ويوفر باقة الإنترنت",
+      "en": "Light on battery and helps save your internet data"
+    },
+    {
+      "ar": "حافظ على كلمات سرك ومفضلاتك متزامنة بين الكمبيوتر والموبايل",
+      "en": "Keep passwords & bookmarks safely synced across devices"
+    }
   ],
   "features": [
     {
       "id": "adblock",
       "icon": "🛡️",
-      "title": { "ar": "تصفح هادئ ووفّر باقتك", "en": "Calm Browsing That Saves Data" },
+      "title": {
+        "ar": "تصفح هادئ ووفّر باقتك",
+        "en": "Calm Browsing That Saves Data"
+      },
       "description": {
         "ar": "يمنع الإعلانات المزعجة والنوافذ المنبثقة قبل ما تظهر، فتفتح المواقع بسرعة ويطول عمر البطارية.",
         "en": "Stops distracting ads and popups before they appear so pages load quicker and battery lasts longer."
@@ -311,7 +365,10 @@
     {
       "id": "vertical-tabs",
       "icon": "📑",
-      "title": { "ar": "رتّب شغلك بدون لخبطة", "en": "Stay Organized With Less Clutter" },
+      "title": {
+        "ar": "رتّب شغلك بدون لخبطة",
+        "en": "Stay Organized With Less Clutter"
+      },
       "description": {
         "ar": "افتح حساب الشغل والحساب الشخصي في نفس الوقت بدون تسجيل خروج، واعرض صفحتين جنب بعض لإنجاز أسرع.",
         "en": "Keep work and personal accounts open side by side without constantly logging in and out."
@@ -320,7 +377,10 @@
     {
       "id": "space-vault",
       "icon": "🔐",
-      "title": { "ar": "خزنة آمنة لكلمات سرك", "en": "Safe Place for Your Passwords" },
+      "title": {
+        "ar": "خزنة آمنة لكلمات سرك",
+        "en": "Safe Place for Your Passwords"
+      },
       "description": {
         "ar": "احفظ كلمات مرورك مقفولة على جهازك فقط، وولّد كلمات قوية بسهولة عشان حساباتك تفضل في أمان.",
         "en": "Keep every login safely locked on your own device and generate strong passwords in a single tap."
@@ -329,7 +389,10 @@
     {
       "id": "private-ai",
       "icon": "✨",
-      "title": { "ar": "ترجمة وتلخيص فوري", "en": "Quick Summaries & Translations" },
+      "title": {
+        "ar": "ترجمة وتلخيص فوري",
+        "en": "Quick Summaries & Translations"
+      },
       "description": {
         "ar": "لخّص المقالات الطويلة وترجم أي فقرة بسهولة وأنت تتصفح بدون ما تنسخ الكلام لمواقع تانية.",
         "en": "Summarize long reads and translate any paragraph right on the page without switching apps."
@@ -338,7 +401,10 @@
     {
       "id": "ecosystem-handoff",
       "icon": "⚡",
-      "title": { "ar": "مشاهدة وتحميل بضغطة واحدة", "en": "One-Tap Watch & Save" },
+      "title": {
+        "ar": "مشاهدة وتحميل بضغطة واحدة",
+        "en": "One-Tap Watch & Save"
+      },
       "description": {
         "ar": "لو بتتفرج على فيديو، ابعته فوراً لبرنامج Star Player عشان تشوفه براحتك أو لـ Magic Download لحفظه على جهازك.",
         "en": "Send any web video straight to Star Player for relaxed viewing or Magic Download to keep it offline."
@@ -347,7 +413,10 @@
     {
       "id": "e2ee-sync",
       "icon": "🔄",
-      "title": { "ar": "مفضلاتك معاك في كل مكان", "en": "Your Favorites on Every Device" },
+      "title": {
+        "ar": "مفضلاتك معاك في كل مكان",
+        "en": "Your Favorites on Every Device"
+      },
       "description": {
         "ar": "اربط موبايلك بالكمبيوتر بعبارة سرية خاصة بيك وحدك، فتلاقي مواقعك وحساباتك جاهزة في أي جهاز.",
         "en": "Link your phone and PC with your own private phrase so bookmarks and logins follow you safely."
@@ -356,21 +425,30 @@
   ],
   "guideSteps": [
     {
-      "title": { "ar": "اختار نسخة جهازك", "en": "Pick Your Device" },
+      "title": {
+        "ar": "اختار نسخة جهازك",
+        "en": "Pick Your Device"
+      },
       "description": {
         "ar": "لو فاتح من كمبيوتر ويندوز اختار قسم الكمبيوتر، ولو من موبايل أندرويد اختار قسم الموبايل.",
         "en": "Pick a Windows edition for your laptop or PC, or an Android edition for your phone or tablet."
       }
     },
     {
-      "title": { "ar": "انقل مواقعك المفضلة", "en": "Bring Your Bookmarks" },
+      "title": {
+        "ar": "انقل مواقعك المفضلة",
+        "en": "Bring Your Bookmarks"
+      },
       "description": {
         "ar": "انقل مفضلاتك وإضافاتك اللي متعود عليها من متصفحك القديم في ثوانٍ معدودة.",
         "en": "Bring over your favorite sites and add-ons from your old browser in just a few clicks."
       }
     },
     {
-      "title": { "ar": "اربط الكمبيوتر بالموبايل", "en": "Connect Your Phone" },
+      "title": {
+        "ar": "اربط الكمبيوتر بالموبايل",
+        "en": "Connect Your Phone"
+      },
       "description": {
         "ar": "امسح الكود السريع أو دخل عبارتك الخاصة عشان مفضلاتك تبقى معاك بأمان على الجهازين.",
         "en": "Scan the quick code or enter your phrase to keep both devices privately in sync."
@@ -379,28 +457,40 @@
   ],
   "faqs": [
     {
-      "question": { "ar": "أحمّل أنهي نسخة لو أنا على الموبايل؟", "en": "Which download is for my phone?" },
+      "question": {
+        "ar": "أحمّل أنهي نسخة لو أنا على الموبايل؟",
+        "en": "Which download is for my phone?"
+      },
       "answer": {
         "ar": "اختار من قسم \"للموبايل (أندرويد)\" — نسخة الهواتف الحديثة المصممة لأغلب موبايلات أندرويد بأخف حجم وأعلى سرعة.",
         "en": "Use the Android Phone section — pick Modern Phones for a lighter, faster download tailored to most Android devices."
       }
     },
     {
-      "question": { "ar": "هل الإضافات اللي بحبها بتشتغل عليه؟", "en": "Will my favorite browser add-ons work?" },
+      "question": {
+        "ar": "هل الإضافات اللي بحبها بتشتغل عليه؟",
+        "en": "Will my favorite browser add-ons work?"
+      },
       "answer": {
         "ar": "أيوة! تقدر تضيف أشهر الإضافات بسهولة سواء على الكمبيوتر أو الموبايل.",
         "en": "Yes! Popular browser add-ons install smoothly on both Windows PC and Android."
       }
     },
     {
-      "question": { "ar": "هل أقدر أنقل مفضلاتي من متصفحي القديم؟", "en": "Can I bring over my bookmarks from my old browser?" },
+      "question": {
+        "ar": "هل أقدر أنقل مفضلاتي من متصفحي القديم؟",
+        "en": "Can I bring over my bookmarks from my old browser?"
+      },
       "answer": {
         "ar": "بكل سهولة — تقدر تستورد مواقعك ومفضلاتك في خطوات بسيطة وتكمّل شغلك فوراً من غير ما تبدأ من الصفر.",
         "en": "Easily — import your bookmarks in just a couple of clicks and pick up right where you left off."
       }
     },
     {
-      "question": { "ar": "هل بياناتي وكلمات سري آمنة؟", "en": "Are my passwords and data safe?" },
+      "question": {
+        "ar": "هل بياناتي وكلمات سري آمنة؟",
+        "en": "Are my passwords and data safe?"
+      },
       "answer": {
         "ar": "أيوة تماماً — بياناتك بتتحفظ مقفولة على جهازك أنت فقط، ومحدش غيرك يقدر يطلع عليها حتى لو فعلت المزامنة.",
         "en": "Yes — everything stays locked on your own device and remains private even when you sync between PC and phone."
@@ -408,7 +498,13 @@
     }
   ],
   "supportLinks": [
-    { "label": { "ar": "جميع الإصدارات الرسمية", "en": "All Official Releases" }, "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases" }
+    {
+      "label": {
+        "ar": "جميع الإصدارات الرسمية",
+        "en": "All Official Releases"
+      },
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases"
+    }
   ],
   "releasesFile": "./products/space-browser/releases.json",
   "legacyUpdateManifests": [

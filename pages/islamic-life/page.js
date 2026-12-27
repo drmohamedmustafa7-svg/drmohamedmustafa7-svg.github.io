@@ -7,9 +7,10 @@ import {
   platformIcon,
   bindCopyButtons,
   openLightbox,
+  renderResponsivePromoMedia,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=4";
+} from "../../shared/shell.js?v=6";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -17,7 +18,8 @@ import {
   escapeHtml,
   getLatestReleasesByPlatform,
   getHeroImageForContext,
-} from "../../shared/data-loader.js?v=4";
+  getMobileScreenForContext,
+} from "../../shared/data-loader.js?v=6";
 
 const PRODUCT_ID = "islamic-life";
 
@@ -61,6 +63,7 @@ async function boot() {
     const latestVer = primaryItem?.release?.version || "1.6.0";
 
     const heroImg = getHeroImageForContext(product, theme, lang);
+    const heroMobileScreen = getMobileScreenForContext(product, theme, lang);
     const benefits = product.quickBenefits || [];
     const highlights = product.highlights || [];
     const features = product.features || [];
@@ -137,8 +140,8 @@ async function boot() {
               ${
                 heroImg
                   ? `
-                <button type="button" class="il-hero-stage" id="ilHeroStage" aria-label="${isAr ? "تكبير الصورة الدعائية" : "Zoom promo preview"}">
-                  <img src="${escapeHtml(heroImg)}" alt="${escapeHtml(displayName)}" />
+                <button type="button" class="il-hero-stage${heroMobileScreen ? " has-mobile-portrait" : ""}" id="ilHeroStage" aria-label="${isAr ? "تكبير الصورة الدعائية" : "Zoom promo preview"}">
+                  ${renderResponsivePromoMedia({ promoSrc: heroImg, mobileScreenSrc: heroMobileScreen, alt: displayName })}
                   <span class="il-zoom-pill">🔍 ${isAr ? "تكبير" : "Zoom"}</span>
                 </button>`
                   : `<img class="il-emblem-icon" src="${escapeHtml(product.assets.logo)}" alt="${escapeHtml(displayName)}" />`

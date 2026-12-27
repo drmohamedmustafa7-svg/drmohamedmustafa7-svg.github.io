@@ -22,36 +22,45 @@
     "en": "Islamic Companion"
   },
   "badges": [
-    { "ar": "للموبايل أندرويد فقط", "en": "Android Phone Only" },
-    { "ar": "يعمل بدون إنترنت", "en": "Works Offline" },
-    { "ar": "مجاني بدون إعلانات", "en": "Free & Ad-Free" }
+    {
+      "ar": "للموبايل أندرويد فقط",
+      "en": "Android Phone Only"
+    },
+    {
+      "ar": "يعمل بدون إنترنت",
+      "en": "Works Offline"
+    },
+    {
+      "ar": "مجاني بدون إعلانات",
+      "en": "Free & Ad-Free"
+    }
   ],
   "assets": {
     "logo": "./assets/mawsool-icon-v2.png",
     "favicon": "./assets/mawsool-icon-v2.png",
-    "heroImage": "./assets/screens/mawsool-v2/mawsool-promo-dark-ar.png",
+    "heroImage": "./assets/screens/promos-hd/mawsool-promo-dark-ar.webp",
     "heroImageByTheme": {
-      "dark": "./assets/screens/mawsool-v2/mawsool-promo-dark-ar.png",
-      "light": "./assets/screens/mawsool-v2/mawsool-promo-light-ar.png"
+      "dark": "./assets/screens/promos-hd/mawsool-promo-dark-ar.webp",
+      "light": "./assets/screens/promos-hd/mawsool-promo-light-ar.webp"
     },
     "heroImageMatrix": {
       "dark": {
-        "ar": "./assets/screens/mawsool-v2/mawsool-promo-dark-ar.png",
-        "en": "./assets/screens/mawsool-v2/mawsool-promo-dark-en.png"
+        "ar": "./assets/screens/promos-hd/mawsool-promo-dark-ar.webp",
+        "en": "./assets/screens/promos-hd/mawsool-promo-dark-en.webp"
       },
       "light": {
-        "ar": "./assets/screens/mawsool-v2/mawsool-promo-light-ar.png",
-        "en": "./assets/screens/mawsool-v2/mawsool-promo-light-en.png"
+        "ar": "./assets/screens/promos-hd/mawsool-promo-light-ar.webp",
+        "en": "./assets/screens/promos-hd/mawsool-promo-light-en.webp"
       }
     },
     "mobileHeroMatrix": {
       "dark": {
-        "ar": "./assets/screens/mawsool-v2/mawsool-promo-dark-ar.png",
-        "en": "./assets/screens/mawsool-v2/mawsool-promo-dark-en.png"
+        "ar": "./assets/screens/promos-hd/mawsool-promo-dark-ar.webp",
+        "en": "./assets/screens/promos-hd/mawsool-promo-dark-en.webp"
       },
       "light": {
-        "ar": "./assets/screens/mawsool-v2/mawsool-promo-light-ar.png",
-        "en": "./assets/screens/mawsool-v2/mawsool-promo-light-en.png"
+        "ar": "./assets/screens/promos-hd/mawsool-promo-light-ar.webp",
+        "en": "./assets/screens/promos-hd/mawsool-promo-light-en.webp"
       }
     },
     "mobileScreenMatrix": {
@@ -66,7 +75,7 @@
     },
     "screenshots": [
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-promo-dark-ar.png",
+        "src": "./assets/screens/promos-hd/mawsool-promo-dark-ar.webp",
         "platform": "android",
         "group": "promo",
         "theme": "dark",
@@ -78,7 +87,7 @@
         }
       },
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-promo-light-ar.png",
+        "src": "./assets/screens/promos-hd/mawsool-promo-light-ar.webp",
         "platform": "android",
         "group": "promo",
         "theme": "light",
@@ -90,7 +99,7 @@
         }
       },
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-promo-dark-en.png",
+        "src": "./assets/screens/promos-hd/mawsool-promo-dark-en.webp",
         "platform": "android",
         "group": "promo",
         "theme": "dark",
@@ -102,7 +111,7 @@
         }
       },
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-promo-light-en.png",
+        "src": "./assets/screens/promos-hd/mawsool-promo-light-en.webp",
         "platform": "android",
         "group": "promo",
         "theme": "light",
@@ -114,7 +123,7 @@
         }
       },
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-showcase-mushaf.png",
+        "src": "./assets/screens/promos-hd/mawsool-showcase-mushaf.webp",
         "platform": "android",
         "group": "promo",
         "theme": "dark",
@@ -126,7 +135,7 @@
         }
       },
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-showcase-widgets.png",
+        "src": "./assets/screens/promos-hd/mawsool-showcase-widgets.webp",
         "platform": "android",
         "group": "promo",
         "theme": "dark",
@@ -138,7 +147,7 @@
         }
       },
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-showcase-tasbeeh.png",
+        "src": "./assets/screens/promos-hd/mawsool-showcase-tasbeeh.webp",
         "platform": "android",
         "group": "promo",
         "theme": "light",
@@ -186,7 +195,7 @@
         }
       },
       {
-        "src": "./assets/screens/mawsool-v2/mawsool-screen-prayer-widgets.png",
+        "src": "./assets/screens/promos-hd/mawsool-screen-prayer-widgets.png",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -230,8 +239,14 @@
   "platforms": [
     {
       "id": "android",
-      "label": { "ar": "للموبايل أندرويد فقط", "en": "Android Mobile Only" },
-      "shortLabel": { "ar": "Android", "en": "Android" },
+      "label": {
+        "ar": "للموبايل أندرويد فقط",
+        "en": "Android Mobile Only"
+      },
+      "shortLabel": {
+        "ar": "Android",
+        "en": "Android"
+      },
       "requirements": {
         "ar": "يعمل على هواتف أندرويد — تطبيق هاتف فقط",
         "en": "Made for Android phones — mobile app only"
@@ -295,7 +310,10 @@
   "quickBenefits": [
     {
       "icon": "🕌",
-      "title": { "ar": "لن تفوتك صلاة في يومك", "en": "Never Miss a Prayer" },
+      "title": {
+        "ar": "لن تفوتك صلاة في يومك",
+        "en": "Never Miss a Prayer"
+      },
       "description": {
         "ar": "أذان مسموع بوضوح وتذكير لطيف قبل الصلاة وبعدها بصوت المؤذن اللي تفضله.",
         "en": "Clear Adhan alerts and gentle reminders before and after every prayer with your chosen voice."
@@ -303,7 +321,10 @@
     },
     {
       "icon": "📖",
-      "title": { "ar": "قراءة هادئة للقرآن الكريم", "en": "Peaceful Quran Reading" },
+      "title": {
+        "ar": "قراءة هادئة للقرآن الكريم",
+        "en": "Peaceful Quran Reading"
+      },
       "description": {
         "ar": "تصفح مريح للعين بملء الشاشة مع نسخ متعددة وألوان تجويد واضحة بدون تشويش.",
         "en": "Eye-friendly full-screen pages with Tajweed highlights and zero distractions."
@@ -311,7 +332,10 @@
     },
     {
       "icon": "⏱️",
-      "title": { "ar": "مواقيتك أمام عينيك دائماً", "en": "Times Always at a Glance" },
+      "title": {
+        "ar": "مواقيتك أمام عينيك دائماً",
+        "en": "Times Always at a Glance"
+      },
       "description": {
         "ar": "اعرف الوقت المتبقي للصلاة القادمة من شاشتك الرئيسية وشريط الإشعار بدون ما تفتح التطبيق.",
         "en": "Check the next prayer right from your home screen or notification shade without opening the app."
@@ -319,7 +343,10 @@
     },
     {
       "icon": "🤲",
-      "title": { "ar": "أذكارك وقبلتك في مكان واحد", "en": "Qibla & Adhkar Together" },
+      "title": {
+        "ar": "أذكارك وقبلتك في مكان واحد",
+        "en": "Qibla & Adhkar Together"
+      },
       "description": {
         "ar": "بوصلة قبلة دقيقة، سبحة مريحة، وإذاعات قرآن مباشرة كلها في جيبك وقت ما تحتاجها.",
         "en": "Accurate Qibla compass, easy Tasbeeh, and live Quran radio always within reach."
@@ -330,7 +357,10 @@
     {
       "id": "widgets-executive",
       "icon": "🧩",
-      "tag": { "ar": "شاشتك الرئيسية", "en": "Home Screen" },
+      "tag": {
+        "ar": "شاشتك الرئيسية",
+        "en": "Home Screen"
+      },
       "title": {
         "ar": "أشكال أنيقة للمواقيت على شاشتك",
         "en": "Beautiful Prayer Widgets Your Way"
@@ -343,7 +373,10 @@
     {
       "id": "elapsed-notification",
       "icon": "⏱️",
-      "tag": { "ar": "تذكير ذكي", "en": "Smart Reminder" },
+      "tag": {
+        "ar": "تذكير ذكي",
+        "en": "Smart Reminder"
+      },
       "title": {
         "ar": "تعرف وقتك قبل الصلاة وبعد الأذان",
         "en": "Track Before & After Every Adhan"
@@ -356,7 +389,10 @@
     {
       "id": "fonts-look",
       "icon": "🖋️",
-      "tag": { "ar": "راحة العين", "en": "Comfort" },
+      "tag": {
+        "ar": "راحة العين",
+        "en": "Comfort"
+      },
       "title": {
         "ar": "خطوط عربية مريحة ومظهر داكن وفاتح",
         "en": "Comfortable Fonts & Day/Night Looks"
@@ -369,7 +405,10 @@
     {
       "id": "qibla-schedule",
       "icon": "🕋",
-      "tag": { "ar": "القبلة والمواقيت", "en": "Qibla & Schedule" },
+      "tag": {
+        "ar": "القبلة والمواقيت",
+        "en": "Qibla & Schedule"
+      },
       "title": {
         "ar": "اتجاه القبلة فوراً وجدولك السنوي",
         "en": "Instant Qibla & Yearly Prayer Table"
@@ -382,7 +421,10 @@
     {
       "id": "favorites-adhan",
       "icon": "⭐",
-      "tag": { "ar": "ذوقك الخاص", "en": "Personal" },
+      "tag": {
+        "ar": "ذوقك الخاص",
+        "en": "Personal"
+      },
       "title": {
         "ar": "مفضلة واحدة ومؤذن مختلف لكل صلاة",
         "en": "Your Favorites & Per-Prayer Muezzin"
@@ -395,7 +437,10 @@
     {
       "id": "mushafs-live",
       "icon": "📖",
-      "tag": { "ar": "القرآن والذكر", "en": "Quran & Dhikr" },
+      "tag": {
+        "ar": "القرآن والذكر",
+        "en": "Quran & Dhikr"
+      },
       "title": {
         "ar": "مصاحف واضحة وسبحة وبث مباشر",
         "en": "Clear Mushafs, Tasbeeh & Live Radio"
@@ -408,21 +453,30 @@
   ],
   "guideSteps": [
     {
-      "title": { "ar": "حمّل التطبيق على هاتفك", "en": "Download to Your Phone" },
+      "title": {
+        "ar": "حمّل التطبيق على هاتفك",
+        "en": "Download to Your Phone"
+      },
       "description": {
         "ar": "اختار \"للهواتف الحديثة\" لمعظم الموبايلات، أو \"النسخة الشاملة\" للأجهزة الأقدم.",
         "en": "Pick Modern Phones for most Android devices, or Universal for older hardware."
       }
     },
     {
-      "title": { "ar": "ثبّت التطبيق واسمح بالإشعارات", "en": "Install & Allow Alerts" },
+      "title": {
+        "ar": "ثبّت التطبيق واسمح بالإشعارات",
+        "en": "Install & Allow Alerts"
+      },
       "description": {
         "ar": "افتح الملف للتثبيت واسمح بالتنبيهات عشان يوصلك الأذان ومواقيت الصلاة في وقتها دائماً.",
         "en": "Open the file to install and enable notifications so every Adhan arrives reliably on time."
       }
     },
     {
-      "title": { "ar": "اختَر مدينتك ومؤذنك وابدأ يومك", "en": "Pick Your City & Begin" },
+      "title": {
+        "ar": "اختَر مدينتك ومؤذنك وابدأ يومك",
+        "en": "Pick Your City & Begin"
+      },
       "description": {
         "ar": "حدد موقعك وصوت الأذان المفضل عندك، واستمتع بيوم هادئ ومرتب بدون إنترنت.",
         "en": "Set your location and favorite Adhan voice, then enjoy calm daily reminders offline."
@@ -463,7 +517,9 @@
   ],
   "supportLinks": [],
   "releasesFile": "./products/islamic-life/releases.json",
-  "legacyUpdateManifests": ["./updates/islamic-life.json"],
+  "legacyUpdateManifests": [
+    "./updates/islamic-life.json"
+  ],
   "repository": {
     "url": null,
     "name": null,

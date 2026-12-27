@@ -9,8 +9,9 @@ import {
   platformIcon,
   renderDualDeviceFrame,
   renderMobilePromoFrame,
+  renderResponsivePromoMedia,
   renderDeviceFrame,
-} from "../shared/shell.js?v=5";
+} from "../shared/shell.js?v=6";
 import {
   loadActiveEcosystemBundles,
   t,
@@ -22,7 +23,7 @@ import {
   hasMobileVisuals,
   getMobilePromoForContext,
   getMobileScreenForContext,
-} from "../shared/data-loader.js?v=4";
+} from "../shared/data-loader.js?v=6";
 
 const AUTOPLAY_MS = 5500;
 
@@ -242,6 +243,9 @@ async function boot() {
     const heroSrc = activeDev === "mobile"
       ? (getMobilePromoForContext(product, theme, lang) || getHeroImageForContext(product, theme, lang))
       : getHeroImageForContext(product, theme, lang);
+    const modalMobileScreen = activeDev === "mobile"
+      ? getMobileScreenForContext(product, theme, lang)
+      : "";
     const groups = getLatestReleasesByPlatform(product, releases);
 
     el.innerHTML = `
@@ -261,7 +265,7 @@ async function boot() {
               <button type="button" class="device-switch-btn ${activeDev === "mobile" ? "is-active" : ""}" data-modal-dev="mobile">📱 ${escapeHtml(c.mobileTab)}</button>
             </div>
           </div>` : ""}
-        ${heroSrc ? `<div class="store-modal-shot ${activeDev === "mobile" ? "is-mobile-promo" : ""}"><img src="${escapeHtml(heroSrc)}" alt="${escapeHtml(displayName)} ${activeDev}" /></div>` : ""}
+        ${heroSrc ? `<div class="store-modal-shot ${activeDev === "mobile" ? `is-mobile-promo${modalMobileScreen ? " has-mobile-portrait" : ""}` : ""}">${activeDev === "mobile" ? renderResponsivePromoMedia({ promoSrc: heroSrc, mobileScreenSrc: modalMobileScreen, alt: `${displayName} ${activeDev}` }) : `<img src="${escapeHtml(heroSrc)}" alt="${escapeHtml(displayName)} ${activeDev}" />`}</div>` : ""}
         <p class="store-modal-desc">${escapeHtml(t(product.longDescription, lang))}</p>
         ${(product.highlights || []).length ? `
           <ul class="store-modal-highlights">
@@ -352,7 +356,7 @@ async function boot() {
     const mobilePromoSrc = (supportsMobile || isMobOnly)
       ? (getMobilePromoForContext(product, theme, lang) || desktopSrc)
       : null;
-    const mobileScreenSrc = canSwitch ? getMobileScreenForContext(product, theme, lang) : null;
+    const mobileScreenSrc = (supportsMobile || isMobOnly) ? getMobileScreenForContext(product, theme, lang) : null;
 
     const summaries = summarizePlatformVersions(product, releases);
     const topVer = summaries[0]?.versionLabel || "";
@@ -363,6 +367,7 @@ async function boot() {
     if (activeDev === "mobile" && mobilePromoSrc) {
       stageHtml = `<a class="store-spot-frame-link" href="${escapeHtml(product.route)}">${renderMobilePromoFrame({
         src: mobilePromoSrc,
+        mobileScreenSrc: mobileScreenSrc || "",
         alt: `${displayName} mobile promotional preview`,
         badge: topVer ? `${c.mobileBadge} · ${topVer}` : c.mobileBadge,
         aspectClass: "store-spot-aspect",
@@ -508,6 +513,9 @@ async function boot() {
         const cardImg = cardDev === "mobile"
           ? (getMobilePromoForContext(product, theme, lang) || getHeroImageForContext(product, theme, lang))
           : getHeroImageForContext(product, theme, lang);
+        const cardMobileScreen = cardDev === "mobile"
+          ? getMobileScreenForContext(product, theme, lang)
+          : "";
         const phonePeekSrc = canSwitch && cardDev === "desktop"
           ? getMobileScreenForContext(product, theme, lang)
           : null;
@@ -527,8 +535,10 @@ async function boot() {
                 <span class="store-media-badge">${escapeHtml(devLabel)}</span>
               </div>
               <div class="store-card-media-wrap">
-                <a class="store-card-media ${cardDev === "mobile" ? "is-mobile-promo" : ""}" href="${escapeHtml(product.route)}">
-                  <img src="${escapeHtml(cardImg)}" alt="${escapeHtml(displayName)} ${cardDev} preview" />
+                <a class="store-card-media ${cardDev === "mobile" ? `is-mobile-promo${cardMobileScreen ? " has-mobile-portrait" : ""}` : ""}" href="${escapeHtml(product.route)}">
+                  ${cardDev === "mobile"
+                    ? renderResponsivePromoMedia({ promoSrc: cardImg, mobileScreenSrc: cardMobileScreen, alt: `${displayName} ${cardDev} preview` })
+                    : `<img src="${escapeHtml(cardImg)}" alt="${escapeHtml(displayName)} ${cardDev} preview" />`}
                 </a>
                 ${phonePeekSrc ? `
                   <button type="button" class="store-card-phone-peek" data-card-flip="${escapeHtml(product.id)}" title="${escapeHtml(c.flipToMobile)}" aria-label="${escapeHtml(c.flipToMobile)}">

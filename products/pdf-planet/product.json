@@ -22,8 +22,14 @@
     "en": "Documents & Daily Work"
   },
   "badges": [
-    { "ar": "بدون إنترنت", "en": "Works Offline" },
-    { "ar": "عربي وإنجليزي", "en": "Arabic & English" }
+    {
+      "ar": "بدون إنترنت",
+      "en": "Works Offline"
+    },
+    {
+      "ar": "عربي وإنجليزي",
+      "en": "Arabic & English"
+    }
   ],
   "assets": {
     "logo": "./assets/pdf-planet-logo.png",
@@ -45,21 +51,21 @@
     },
     "mobileHeroMatrix": {
       "dark": {
-        "ar": "./assets/screens/pdf-planet-mobile-promo-dark-ar.png",
-        "en": "./assets/screens/pdf-planet-mobile-promo-dark-en.png"
+        "ar": "./assets/screens/promos-hd/pdf-planet-mobile-promo-dark-ar.webp",
+        "en": "./assets/screens/promos-hd/pdf-planet-mobile-promo-dark-en.webp"
       },
       "light": {
-        "ar": "./assets/screens/pdf-planet-mobile-promo-light-ar.png",
-        "en": "./assets/screens/pdf-planet-mobile-promo-light-en.png"
+        "ar": "./assets/screens/promos-hd/pdf-planet-mobile-promo-light-ar.webp",
+        "en": "./assets/screens/promos-hd/pdf-planet-mobile-promo-light-en.webp"
       }
     },
     "mobileScreenMatrix": {
       "dark": {
-        "ar": "./assets/screens/pdf-planet-mobile-screen-dark-ar.png",
+        "ar": "./assets/screens/promos-hd/pdf-planet-mobile-screen-dark-ar.png",
         "en": "./assets/screens/pdf-planet-mobile-screen-dark-en.png"
       },
       "light": {
-        "ar": "./assets/screens/pdf-planet-mobile-screen-light-ar.png",
+        "ar": "./assets/screens/promos-hd/pdf-planet-mobile-screen-light-ar.png",
         "en": "./assets/screens/pdf-planet-mobile-screen-light-en.png"
       }
     },
@@ -161,7 +167,7 @@
         }
       },
       {
-        "src": "./assets/screens/pdf-planet-mobile-promo-dark-ar.png",
+        "src": "./assets/screens/promos-hd/pdf-planet-mobile-promo-dark-ar.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -173,7 +179,7 @@
         }
       },
       {
-        "src": "./assets/screens/pdf-planet-mobile-promo-light-ar.png",
+        "src": "./assets/screens/promos-hd/pdf-planet-mobile-promo-light-ar.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -185,7 +191,7 @@
         }
       },
       {
-        "src": "./assets/screens/pdf-planet-mobile-promo-dark-en.png",
+        "src": "./assets/screens/promos-hd/pdf-planet-mobile-promo-dark-en.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -197,7 +203,7 @@
         }
       },
       {
-        "src": "./assets/screens/pdf-planet-mobile-promo-light-en.png",
+        "src": "./assets/screens/promos-hd/pdf-planet-mobile-promo-light-en.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -229,22 +235,43 @@
   "platforms": [
     {
       "id": "windows",
-      "label": { "ar": "🖥️ للكمبيوتر (ويندوز)", "en": "🖥️ Windows PC" },
-      "shortLabel": { "ar": "كمبيوتر ويندوز", "en": "Windows PC" },
-      "requirements": { "ar": "يعمل على أجهزة الكمبيوتر واللابتوب (ويندوز 10 أو 11) — لا يصلح للموبايل", "en": "For desktop & laptop PCs (Windows 10 / 11) — not for phones" }
+      "label": {
+        "ar": "🖥️ للكمبيوتر (ويندوز)",
+        "en": "🖥️ Windows PC"
+      },
+      "shortLabel": {
+        "ar": "كمبيوتر ويندوز",
+        "en": "Windows PC"
+      },
+      "requirements": {
+        "ar": "يعمل على أجهزة الكمبيوتر واللابتوب (ويندوز 10 أو 11) — لا يصلح للموبايل",
+        "en": "For desktop & laptop PCs (Windows 10 / 11) — not for phones"
+      }
     },
     {
       "id": "android",
-      "label": { "ar": "📱 للموبايل (أندرويد)", "en": "📱 Android Phone" },
-      "shortLabel": { "ar": "موبايل أندرويد", "en": "Android" },
-      "requirements": { "ar": "مخصّص لهواتف وتابلت أندرويد — يعمل بالكامل بدون إنترنت", "en": "Made for Android phones & tablets — works fully offline" }
+      "label": {
+        "ar": "📱 للموبايل (أندرويد)",
+        "en": "📱 Android Phone"
+      },
+      "shortLabel": {
+        "ar": "موبايل أندرويد",
+        "en": "Android"
+      },
+      "requirements": {
+        "ar": "مخصّص لهواتف وتابلت أندرويد — يعمل بالكامل بدون إنترنت",
+        "en": "Made for Android phones & tablets — works fully offline"
+      }
     }
   ],
   "editions": [
     {
       "id": "windows-setup",
       "platform": "windows",
-      "name": { "ar": "للكمبيوتر (ويندوز) — تثبيت عادي", "en": "Windows PC — Standard Setup" },
+      "name": {
+        "ar": "للكمبيوتر (ويندوز) — تثبيت عادي",
+        "en": "Windows PC — Standard Setup"
+      },
       "subtitle": {
         "ar": "الأنسب لمعظم أجهزة الكمبيوتر واللابتوب — تثبيت سهل وبضغطتين فقط مع كل الأدوات جاهزة.",
         "en": "Best for most PCs and laptops — easy two-click setup with every tool ready to use."
@@ -252,12 +279,18 @@
       "recommended": true,
       "packageType": "installer-exe",
       "architecture": "x64",
-      "badge": { "ar": "الأفضل للكمبيوتر", "en": "Best for PC" }
+      "badge": {
+        "ar": "الأفضل للكمبيوتر",
+        "en": "Best for PC"
+      }
     },
     {
       "id": "windows-portable",
       "platform": "windows",
-      "name": { "ar": "للكمبيوتر (ويندوز) — بدون تثبيت (محمولة)", "en": "Windows PC — Portable (No Install)" },
+      "name": {
+        "ar": "للكمبيوتر (ويندوز) — بدون تثبيت (محمولة)",
+        "en": "Windows PC — Portable (No Install)"
+      },
       "subtitle": {
         "ar": "فك الضغط وشغّله فوراً من أي مجلد أو فلاشة بدون تثبيته على الجهاز.",
         "en": "Unzip and launch straight from any folder or USB drive without installing."
@@ -265,12 +298,18 @@
       "recommended": false,
       "packageType": "portable-zip",
       "architecture": "x64",
-      "badge": { "ar": "بدون تثبيت", "en": "No Install" }
+      "badge": {
+        "ar": "بدون تثبيت",
+        "en": "No Install"
+      }
     },
     {
       "id": "android-apk",
       "platform": "android",
-      "name": { "ar": "للموبايل (أندرويد) — تطبيق الهاتف", "en": "Android Phone — Mobile App" },
+      "name": {
+        "ar": "للموبايل (أندرويد) — تطبيق الهاتف",
+        "en": "Android Phone — Mobile App"
+      },
       "subtitle": {
         "ar": "اقرأ مستنداتك ونظّمها ووقّع عليها وشاركها من موبايلك بسهولة وبدون إنترنت نهائياً.",
         "en": "Read, organize, sign, and share PDFs from your phone easily — completely offline."
@@ -278,18 +317,33 @@
       "recommended": true,
       "packageType": "apk",
       "architecture": "android",
-      "badge": { "ar": "للموبايل", "en": "For Phone" }
+      "badge": {
+        "ar": "للموبايل",
+        "en": "For Phone"
+      }
     }
   ],
   "highlights": [
-    { "ar": "حوّل ملفاتك لـ Word و Excel و PowerPoint وصور بضغطة واحدة", "en": "Convert PDFs to Word, Excel, PowerPoint & images in one click" },
-    { "ar": "عدّل الكلام المكتوب، ادمج وقسّم أوراقك، وصغّر حجم الملف فوراً", "en": "Edit existing text, merge or split pages, and shrink big files" },
-    { "ar": "ملفاتك تبقى على جهازك وحدك — بدون إنترنت أو اشتراك شهري", "en": "Your documents stay on your device — no internet, no subscription" }
+    {
+      "ar": "حوّل ملفاتك لـ Word و Excel و PowerPoint وصور بضغطة واحدة",
+      "en": "Convert PDFs to Word, Excel, PowerPoint & images in one click"
+    },
+    {
+      "ar": "عدّل الكلام المكتوب، ادمج وقسّم أوراقك، وصغّر حجم الملف فوراً",
+      "en": "Edit existing text, merge or split pages, and shrink big files"
+    },
+    {
+      "ar": "ملفاتك تبقى على جهازك وحدك — بدون إنترنت أو اشتراك شهري",
+      "en": "Your documents stay on your device — no internet, no subscription"
+    }
   ],
   "quickBenefits": [
     {
       "icon": "⏱️",
-      "title": { "ar": "وفّر وقتك كل يوم", "en": "Save Time Every Day" },
+      "title": {
+        "ar": "وفّر وقتك كل يوم",
+        "en": "Save Time Every Day"
+      },
       "description": {
         "ar": "افتح وعدّل ورتّب أوراقك في ثوانٍ بدون ما تعيد كتابة أي مستند من الصفر.",
         "en": "Edit and organize paperwork in seconds instead of retyping files from scratch."
@@ -297,7 +351,10 @@
     },
     {
       "icon": "🔒",
-      "title": { "ar": "ملفاتك بأمان على جهازك", "en": "Safe on Your Device" },
+      "title": {
+        "ar": "ملفاتك بأمان على جهازك",
+        "en": "Safe on Your Device"
+      },
       "description": {
         "ar": "كل شيء يتم محلياً بالكامل — مستنداتك الخاصة مش بتترفع لأي موقع.",
         "en": "Everything runs locally — your private contracts never leave your device."
@@ -305,7 +362,10 @@
     },
     {
       "icon": "🎁",
-      "title": { "ar": "مجاني بدون اشتراكات", "en": "Free With No Catch" },
+      "title": {
+        "ar": "مجاني بدون اشتراكات",
+        "en": "Free With No Catch"
+      },
       "description": {
         "ar": "استمتع بكل المزايا بدون حساب، بدون علامات مائية، وبدون رسوم شهرية.",
         "en": "Use every feature freely with no sign-up, no watermarks, and no monthly fees."
@@ -313,7 +373,10 @@
     },
     {
       "icon": "📱",
-      "title": { "ar": "معك على كل أجهزتك", "en": "With You Everywhere" },
+      "title": {
+        "ar": "معك على كل أجهزتك",
+        "en": "With You Everywhere"
+      },
       "description": {
         "ar": "نفس السهولة والوضوح على الكمبيوتر في المكتب وعلى الموبايل وأنت برّه.",
         "en": "The same calm simplicity on your PC at work and on your phone on the go."
@@ -323,8 +386,14 @@
   "features": [
     {
       "id": "arabic-reader",
-      "tag": { "ar": "قراءة مريحة", "en": "Reading" },
-      "title": { "ar": "قراءة وبحث عربي سليم ومريح", "en": "Comfortable Arabic & English Reading" },
+      "tag": {
+        "ar": "قراءة مريحة",
+        "en": "Reading"
+      },
+      "title": {
+        "ar": "قراءة وبحث عربي سليم ومريح",
+        "en": "Comfortable Arabic & English Reading"
+      },
       "description": {
         "ar": "تصفح صفحة واحدة أو صفحتين أو قراءة متواصلة، وابحث عن أي كلمة عربية بسهولة حتى لو اختلفت الهمزات أو التشكيل.",
         "en": "Read single pages, two-page spreads, or scroll continuously, with forgiving Arabic & English text search."
@@ -332,8 +401,14 @@
     },
     {
       "id": "iso-annotations",
-      "tag": { "ar": "تعديل وملاحظات", "en": "Editing" },
-      "title": { "ar": "عدّل النصوص وأضف ملاحظاتك وتوقيعك", "en": "Edit Text, Highlight & Sign" },
+      "tag": {
+        "ar": "تعديل وملاحظات",
+        "en": "Editing"
+      },
+      "title": {
+        "ar": "عدّل النصوص وأضف ملاحظاتك وتوقيعك",
+        "en": "Edit Text, Highlight & Sign"
+      },
       "description": {
         "ar": "ظلّل الجمل المهمة، اكتب تعليقاتك، ارسم بالقلم الحر، عدّل الكلمات الأصلية، وحط توقيعك على العقود بضغطة.",
         "en": "Highlight important lines, add notes, sketch freely, fix existing wording, and sign forms effortlessly."
@@ -341,8 +416,14 @@
     },
     {
       "id": "page-organizer",
-      "tag": { "ar": "ترتيب الصفحات", "en": "Organizing" },
-      "title": { "ar": "ادمج وقسّم ورتّب أوراقك بسرعة", "en": "Merge, Split & Reorder Pages" },
+      "tag": {
+        "ar": "ترتيب الصفحات",
+        "en": "Organizing"
+      },
+      "title": {
+        "ar": "ادمج وقسّم ورتّب أوراقك بسرعة",
+        "en": "Merge, Split & Reorder Pages"
+      },
       "description": {
         "ar": "اجمع عدة ملفات في ملف واحد، اسحب الصفحات لتغيير ترتيبها، احذف الصفحات الزيادة، وطبّق أوامرك على عدة ملفات مرة واحدة.",
         "en": "Combine several PDFs into one, drag pages into order, remove extras, or process a whole batch at once."
@@ -350,8 +431,14 @@
     },
     {
       "id": "conversions",
-      "tag": { "ar": "تحويل الملفات", "en": "Conversion" },
-      "title": { "ar": "حوّل بين الـ PDF والأوفيس والصور", "en": "Convert Between PDF, Office & Images" },
+      "tag": {
+        "ar": "تحويل الملفات",
+        "en": "Conversion"
+      },
+      "title": {
+        "ar": "حوّل بين الـ PDF والأوفيس والصور",
+        "en": "Convert Between PDF, Office & Images"
+      },
       "description": {
         "ar": "صدّر ملفاتك لـ Word و Excel و PowerPoint و صور واضحة، أو اجمع صورك وملفاتك النصية في ملف PDF مرتّب.",
         "en": "Export to Word, Excel, PowerPoint, and crisp images, or bundle photos and notes into one neat PDF."
@@ -359,8 +446,14 @@
     },
     {
       "id": "offline-ocr",
-      "tag": { "ar": "الصور الممسوحة", "en": "Scans" },
-      "title": { "ar": "حوّل الأوراق المصوّرة لنص قابل للبحث", "en": "Make Scanned Pages Searchable" },
+      "tag": {
+        "ar": "الصور الممسوحة",
+        "en": "Scans"
+      },
+      "title": {
+        "ar": "حوّل الأوراق المصوّرة لنص قابل للبحث",
+        "en": "Make Scanned Pages Searchable"
+      },
       "description": {
         "ar": "عندك مستند مصوّر بكاميرا أو سكانر؟ البرنامج يقرأ الكلام العربي والإنجليزي تلقائياً ويخليه جاهز للبحث والنسخ.",
         "en": "Have a photographed document? The app reads Arabic and English text automatically so you can search and copy it."
@@ -368,8 +461,14 @@
     },
     {
       "id": "security-redaction",
-      "tag": { "ar": "حماية وأمان", "en": "Privacy" },
-      "title": { "ar": "اقفل ملفاتك واخفِ بياناتك الخاصة", "en": "Lock Files & Hide Sensitive Info" },
+      "tag": {
+        "ar": "حماية وأمان",
+        "en": "Privacy"
+      },
+      "title": {
+        "ar": "اقفل ملفاتك واخفِ بياناتك الخاصة",
+        "en": "Lock Files & Hide Sensitive Info"
+      },
       "description": {
         "ar": "أضف كلمة مرور لحماية مستنداتك المهمة، أو اطمس أي أرقام أو أسماء حساسة نهائياً قبل ما تشارك الملف مع أي حد.",
         "en": "Protect important files with a password and permanently blackout private details before sharing."
@@ -378,28 +477,40 @@
   ],
   "faqs": [
     {
-      "question": { "ar": "هل ملفاتي بتترفع على الإنترنت؟", "en": "Are my files ever uploaded online?" },
+      "question": {
+        "ar": "هل ملفاتي بتترفع على الإنترنت؟",
+        "en": "Are my files ever uploaded online?"
+      },
       "answer": {
         "ar": "أبداً — كل عمليات القراءة والتعديل والتحويل بتحصل على جهازك فقط. حتى نسخة الموبايل بتشتغل بدون إنترنت نهائياً.",
         "en": "Never. Everything happens strictly on your device, and the mobile app works completely offline."
       }
     },
     {
-      "question": { "ar": "أحمّل أنهي نسخة لو أنا فاتح من الموبايل؟", "en": "Which version should I download for my phone?" },
+      "question": {
+        "ar": "أحمّل أنهي نسخة لو أنا فاتح من الموبايل؟",
+        "en": "Which version should I download for my phone?"
+      },
       "answer": {
         "ar": "لو معاك موبايل أندرويد اختار قسم \"للموبايل (أندرويد)\". أما نسخ الكمبيوتر (ويندوز) فهي مخصّصة للابتوب أو الكمبيوتر فقط.",
         "en": "Choose the Android Phone download for mobile devices. Windows PC downloads are only for laptops and desktops."
       }
     },
     {
-      "question": { "ar": "البرنامج مجاني فعلاً ولا فيه اشتراك؟", "en": "Is it really free with no subscription?" },
+      "question": {
+        "ar": "البرنامج مجاني فعلاً ولا فيه اشتراك؟",
+        "en": "Is it really free with no subscription?"
+      },
       "answer": {
         "ar": "مجاني بالكامل وبدون أي حسابات أو رسوم مخفية أو علامات مائية على ملفاتك.",
         "en": "Completely free — no account needed, no hidden fees, and no watermarks on your documents."
       }
     },
     {
-      "question": { "ar": "هل فعلاً بيحوّل PDF لـ Word و Excel و PowerPoint بدون نت؟", "en": "Can it really convert to Word, Excel, and PowerPoint offline?" },
+      "question": {
+        "ar": "هل فعلاً بيحوّل PDF لـ Word و Excel و PowerPoint بدون نت؟",
+        "en": "Can it really convert to Word, Excel, and PowerPoint offline?"
+      },
       "answer": {
         "ar": "أيوة! تقدر تحوّل ملفاتك لـ Word و Excel و PowerPoint وصور ونصوص وملفات جاهزة للأرشفة مباشرة على الكمبيوتر وبدون نت.",
         "en": "Yes! Convert to Word, Excel, PowerPoint, images, and text directly on your PC with no internet required."
@@ -407,10 +518,18 @@
     }
   ],
   "supportLinks": [
-    { "label": { "ar": "جميع الإصدارات الرسمية", "en": "All Official Releases" }, "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases" }
+    {
+      "label": {
+        "ar": "جميع الإصدارات الرسمية",
+        "en": "All Official Releases"
+      },
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases"
+    }
   ],
   "releasesFile": "./products/pdf-planet/releases.json",
-  "legacyUpdateManifests": ["./updates/pdf-planet.json"],
+  "legacyUpdateManifests": [
+    "./updates/pdf-planet.json"
+  ],
   "repository": {
     "url": null,
     "name": null,

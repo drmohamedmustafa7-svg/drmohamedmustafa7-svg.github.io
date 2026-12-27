@@ -53,12 +53,12 @@
     },
     "mobileHeroMatrix": {
       "dark": {
-        "ar": "./assets/screens/star-mobile-promo-dark-ar.png",
-        "en": "./assets/screens/star-mobile-1.jpg"
+        "ar": "./assets/screens/promos-hd/star-mobile-promo-dark-ar.webp",
+        "en": "./assets/screens/promos-hd/star-mobile-promo-dark-en.webp"
       },
       "light": {
-        "ar": "./assets/screens/star-mobile-promo-light-ar.png",
-        "en": "./assets/screens/star-mobile-promo-light-en.png"
+        "ar": "./assets/screens/promos-hd/star-mobile-promo-light-ar.webp",
+        "en": "./assets/screens/promos-hd/star-mobile-promo-light-en.webp"
       }
     },
     "mobileScreenMatrix": {
@@ -145,7 +145,7 @@
         }
       },
       {
-        "src": "./assets/screens/star-mobile-promo-dark-ar.png",
+        "src": "./assets/screens/promos-hd/star-mobile-promo-dark-ar.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -157,7 +157,7 @@
         }
       },
       {
-        "src": "./assets/screens/star-mobile-promo-light-ar.png",
+        "src": "./assets/screens/promos-hd/star-mobile-promo-light-ar.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -169,7 +169,7 @@
         }
       },
       {
-        "src": "./assets/screens/star-mobile-promo-light-en.png",
+        "src": "./assets/screens/promos-hd/star-mobile-promo-light-en.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -178,6 +178,18 @@
         "caption": {
           "ar": "نسخة الموبايل بالإنجليزية (الوضع النهاري): تصميم واضح وسهل للاستخدام اليومي",
           "en": "Android mobile promo (English Light): music, video & radio clear in daylight"
+        }
+      },
+      {
+        "src": "./assets/screens/promos-hd/star-mobile-promo-dark-en.webp",
+        "platform": "android",
+        "group": "mobile",
+        "theme": "dark",
+        "lang": "en",
+        "alt": "Star Player Android dark English studio promo",
+        "caption": {
+          "ar": "معاينة Star Player للموبايل — وضع ليلي إنجليزي",
+          "en": "Star Player mobile preview — Dark English studio promo"
         }
       },
       {

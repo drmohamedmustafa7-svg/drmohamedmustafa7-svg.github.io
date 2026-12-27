@@ -22,9 +22,18 @@
     "en": "Archive & Compression"
   },
   "badges": [
-    { "ar": "بدون إنترنت", "en": "Works Offline" },
-    { "ar": "ويندوز وأندرويد", "en": "Windows & Android" },
-    { "ar": "مجاني بدون إعلانات", "en": "Free & Ad-Free" }
+    {
+      "ar": "بدون إنترنت",
+      "en": "Works Offline"
+    },
+    {
+      "ar": "ويندوز وأندرويد",
+      "en": "Windows & Android"
+    },
+    {
+      "ar": "مجاني بدون إعلانات",
+      "en": "Free & Ad-Free"
+    }
   ],
   "assets": {
     "logo": "./assets/rarify-icon-v2.png",
@@ -46,12 +55,12 @@
     },
     "mobileHeroMatrix": {
       "dark": {
-        "ar": "./assets/screens/rarify-v3/mobile-promo-dark-ar.png",
-        "en": "./assets/screens/rarify-v3/mobile-promo-dark-en.png"
+        "ar": "./assets/screens/promos-hd/rarify-mobile-promo-dark-ar.webp",
+        "en": "./assets/screens/promos-hd/rarify-mobile-promo-dark-en.webp"
       },
       "light": {
-        "ar": "./assets/screens/rarify-v3/mobile-promo-light-ar.png",
-        "en": "./assets/screens/rarify-v3/mobile-promo-light-en.png"
+        "ar": "./assets/screens/promos-hd/rarify-mobile-promo-light-ar.webp",
+        "en": "./assets/screens/promos-hd/rarify-mobile-promo-light-en.webp"
       }
     },
     "mobileScreenMatrix": {
@@ -66,7 +75,7 @@
     },
     "screenshots": [
       {
-        "src": "./assets/screens/rarify-v3/desktop-promo-dark-ar.png",
+        "src": "./assets/screens/promos-hd/rarify-desktop-promo-dark-ar.webp",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -78,7 +87,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v3/mobile-promo-dark-ar.png",
+        "src": "./assets/screens/promos-hd/rarify-mobile-promo-dark-ar.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -114,7 +123,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v3/desktop-promo-light-ar.png",
+        "src": "./assets/screens/promos-hd/rarify-desktop-promo-light-ar.webp",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -126,7 +135,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v3/mobile-promo-light-ar.png",
+        "src": "./assets/screens/promos-hd/rarify-mobile-promo-light-ar.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -162,7 +171,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v3/desktop-promo-dark-en.png",
+        "src": "./assets/screens/promos-hd/rarify-desktop-promo-dark-en.webp",
         "platform": "windows",
         "group": "desktop",
         "theme": "dark",
@@ -174,7 +183,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v3/mobile-promo-dark-en.png",
+        "src": "./assets/screens/promos-hd/rarify-mobile-promo-dark-en.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "dark",
@@ -210,7 +219,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v3/desktop-promo-light-en.png",
+        "src": "./assets/screens/promos-hd/rarify-desktop-promo-light-en.webp",
         "platform": "windows",
         "group": "desktop",
         "theme": "light",
@@ -222,7 +231,7 @@
         }
       },
       {
-        "src": "./assets/screens/rarify-v3/mobile-promo-light-en.png",
+        "src": "./assets/screens/promos-hd/rarify-mobile-promo-light-en.webp",
         "platform": "android",
         "group": "mobile",
         "theme": "light",
@@ -278,8 +287,14 @@
   "platforms": [
     {
       "id": "windows",
-      "label": { "ar": "🖥️ للكمبيوتر (ويندوز)", "en": "🖥️ Windows PC" },
-      "shortLabel": { "ar": "كمبيوتر ويندوز", "en": "Windows PC" },
+      "label": {
+        "ar": "🖥️ للكمبيوتر (ويندوز)",
+        "en": "🖥️ Windows PC"
+      },
+      "shortLabel": {
+        "ar": "كمبيوتر ويندوز",
+        "en": "Windows PC"
+      },
       "requirements": {
         "ar": "مخصّص للكمبيوتر واللابتوب (ويندوز 10 أو 11) — لا يصلح للموبايل",
         "en": "For Windows 10 / 11 PCs & laptops — not for phones"
@@ -287,8 +302,14 @@
     },
     {
       "id": "android",
-      "label": { "ar": "📱 للموبايل (أندرويد)", "en": "📱 Android Phone" },
-      "shortLabel": { "ar": "موبايل أندرويد", "en": "Android" },
+      "label": {
+        "ar": "📱 للموبايل (أندرويد)",
+        "en": "📱 Android Phone"
+      },
+      "shortLabel": {
+        "ar": "موبايل أندرويد",
+        "en": "Android"
+      },
       "requirements": {
         "ar": "مخصّص لهواتف أندرويد — يعمل بالكامل بدون إنترنت",
         "en": "Made for Android phones — works completely offline"
@@ -299,7 +320,10 @@
     {
       "id": "windows-setup",
       "platform": "windows",
-      "name": { "ar": "للكمبيوتر (ويندوز) — تثبيت عادي", "en": "Windows PC — Standard Setup" },
+      "name": {
+        "ar": "للكمبيوتر (ويندوز) — تثبيت عادي",
+        "en": "Windows PC — Standard Setup"
+      },
       "subtitle": {
         "ar": "الأنسب لمعظم أجهزة الكمبيوتر — تثبيت سريع مع اختصارات الكليك اليمين جاهزة.",
         "en": "Best for most PCs — quick install with right-click menu options ready right away."
@@ -307,12 +331,18 @@
       "recommended": true,
       "packageType": "installer-exe",
       "architecture": "x64",
-      "badge": { "ar": "الأفضل للكمبيوتر", "en": "Best for PC" }
+      "badge": {
+        "ar": "الأفضل للكمبيوتر",
+        "en": "Best for PC"
+      }
     },
     {
       "id": "windows-portable",
       "platform": "windows",
-      "name": { "ar": "للكمبيوتر (ويندوز) — بدون تثبيت (محمولة)", "en": "Windows PC — Portable (No Install)" },
+      "name": {
+        "ar": "للكمبيوتر (ويندوز) — بدون تثبيت (محمولة)",
+        "en": "Windows PC — Portable (No Install)"
+      },
       "subtitle": {
         "ar": "فك الضغط وشغّله فوراً من أي مجلد أو فلاشة بدون تثبيته على الجهاز.",
         "en": "Unzip and run straight from any folder or USB drive without installing."
@@ -320,12 +350,18 @@
       "recommended": false,
       "packageType": "portable-zip",
       "architecture": "x64",
-      "badge": { "ar": "بدون تثبيت", "en": "No Install" }
+      "badge": {
+        "ar": "بدون تثبيت",
+        "en": "No Install"
+      }
     },
     {
       "id": "android-arm64",
       "platform": "android",
-      "name": { "ar": "للموبايل (أندرويد) — تطبيق الهاتف", "en": "Android Phone — Mobile App" },
+      "name": {
+        "ar": "للموبايل (أندرويد) — تطبيق الهاتف",
+        "en": "Android Phone — Mobile App"
+      },
       "subtitle": {
         "ar": "يجد كل ملفاتك المضغوطة على هاتفك تلقائياً لتفتحها وتضغطها بسرعة وبدون إعلانات.",
         "en": "Automatically finds compressed files on your phone so you can open and pack them offline, ad-free."
@@ -333,18 +369,33 @@
       "recommended": true,
       "packageType": "apk",
       "architecture": "arm64-v8a",
-      "badge": { "ar": "للموبايل", "en": "For Phone" }
+      "badge": {
+        "ar": "للموبايل",
+        "en": "For Phone"
+      }
     }
   ],
   "highlights": [
-    { "ar": "افتح ملفات RAR وZIP و7z بضغطة واحدة من الكليك اليمين", "en": "Open RAR, ZIP & 7z files in one click from your right-click menu" },
-    { "ar": "صغّر حجم ملفاتك الكبيرة وأرسلها بسهولة بدون ما تبطئ جهازك", "en": "Shrink large folders for easy sharing without slowing down your device" },
-    { "ar": "احمِ ملفاتك الخاصة بكلمة سر — بدون إعلانات أو إنترنت", "en": "Lock private files with a password — offline and completely ad-free" }
+    {
+      "ar": "افتح ملفات RAR وZIP و7z بضغطة واحدة من الكليك اليمين",
+      "en": "Open RAR, ZIP & 7z files in one click from your right-click menu"
+    },
+    {
+      "ar": "صغّر حجم ملفاتك الكبيرة وأرسلها بسهولة بدون ما تبطئ جهازك",
+      "en": "Shrink large folders for easy sharing without slowing down your device"
+    },
+    {
+      "ar": "احمِ ملفاتك الخاصة بكلمة سر — بدون إعلانات أو إنترنت",
+      "en": "Lock private files with a password — offline and completely ad-free"
+    }
   ],
   "quickBenefits": [
     {
       "icon": "⚡",
-      "title": { "ar": "خفيف وسريع حتى للملفات الضخمة", "en": "Fast Even on Huge Files" },
+      "title": {
+        "ar": "خفيف وسريع حتى للملفات الضخمة",
+        "en": "Fast Even on Huge Files"
+      },
       "description": {
         "ar": "يتعامل مع المجلدات الكبيرة بسلاسة ومن غير ما يهنّج جهازك أو يستهلك ذاكرتك.",
         "en": "Handles big folders smoothly without freezing your device or hogging memory."
@@ -352,7 +403,10 @@
     },
     {
       "icon": "📦",
-      "title": { "ar": "افتح أي ملف مضغوط بضغطة واحدة", "en": "Open Any Archive in One Click" },
+      "title": {
+        "ar": "افتح أي ملف مضغوط بضغطة واحدة",
+        "en": "Open Any Archive in One Click"
+      },
       "description": {
         "ar": "افتح ملفات RAR وZIP و7z وغيرها مباشرة من مكانها بدون خطوات مملة.",
         "en": "Unpack RAR, ZIP, 7z and more straight from where they sit with zero fuss."
@@ -360,7 +414,10 @@
     },
     {
       "icon": "🔐",
-      "title": { "ar": "احمِ ملفاتك الخاصة بكلمة سر", "en": "Keep Private Files Locked" },
+      "title": {
+        "ar": "احمِ ملفاتك الخاصة بكلمة سر",
+        "en": "Keep Private Files Locked"
+      },
       "description": {
         "ar": "اقفل ملفاتك بكلمة مرور واخفِ أسماءها بضغطة واحدة عشان محدش يطلع عليها.",
         "en": "Password-protect your files and hide filenames in one tap before sharing."
@@ -368,7 +425,10 @@
     },
     {
       "icon": "🧹",
-      "title": { "ar": "يحافظ على ترتيب مجلداتك", "en": "No Messy Extracted Folders" },
+      "title": {
+        "ar": "يحافظ على ترتيب مجلداتك",
+        "en": "No Messy Extracted Folders"
+      },
       "description": {
         "ar": "ينظّم الملفات اللي بتتفك تلقائياً عشان سطح المكتب عندك يفضل نضيف ومرتب.",
         "en": "Wraps loose files cleanly in their own folder so your desktop stays tidy."
@@ -378,8 +438,14 @@
   "features": [
     {
       "id": "dual-workspace",
-      "tag": { "ar": "سهولة الاستخدام", "en": "Simplicity" },
-      "title": { "ar": "بسيط للمبتدئ ومرن للمحترف", "en": "Simple When You Want, Powerful When Needed" },
+      "tag": {
+        "ar": "سهولة الاستخدام",
+        "en": "Simplicity"
+      },
+      "title": {
+        "ar": "بسيط للمبتدئ ومرن للمحترف",
+        "en": "Simple When You Want, Powerful When Needed"
+      },
       "description": {
         "ar": "استخدم الواجهة البسيطة اليومية، أو افتح شاشتين جنب بعض عشان تنقل وتفك ملفاتك أسرع.",
         "en": "Keep things clean in everyday view, or open two folders side by side for faster work."
@@ -387,8 +453,14 @@
     },
     {
       "id": "smart-extract",
-      "tag": { "ar": "تنظيم ذكي", "en": "Organization" },
-      "title": { "ar": "وداعاً لفوضى الملفات بعد الفك", "en": "Say Goodbye to Extraction Clutter" },
+      "tag": {
+        "ar": "تنظيم ذكي",
+        "en": "Organization"
+      },
+      "title": {
+        "ar": "وداعاً لفوضى الملفات بعد الفك",
+        "en": "Say Goodbye to Extraction Clutter"
+      },
       "description": {
         "ar": "لو الملف فيه أوراق كتير مبعثرة، البرنامج بيحطها لك لوحده داخل مجلد مرتب تلقائياً.",
         "en": "Loose files are neatly placed inside a single folder automatically so nothing gets scattered."
@@ -396,8 +468,14 @@
     },
     {
       "id": "job-queue",
-      "tag": { "ar": "راحة بال", "en": "Control" },
-      "title": { "ar": "أوقف وكمّل شغلك في أي لحظة", "en": "Pause & Resume Anytime" },
+      "tag": {
+        "ar": "راحة بال",
+        "en": "Control"
+      },
+      "title": {
+        "ar": "أوقف وكمّل شغلك في أي لحظة",
+        "en": "Pause & Resume Anytime"
+      },
       "description": {
         "ar": "أوقف الضغط أو الفك مؤقتاً وكمّله بعدين، ولو ألغيت العملية بينظّف الملفات الناقصة لوحده.",
         "en": "Pause and resume long jobs whenever you like, and cancel cleanly with no leftover junk."
@@ -405,8 +483,14 @@
     },
     {
       "id": "split-volumes",
-      "tag": { "ar": "مشاركة أسهل", "en": "Sharing" },
-      "title": { "ar": "قسّم الملفات الكبيرة لإرسالها بسهولة", "en": "Split Big Files for Easy Sharing" },
+      "tag": {
+        "ar": "مشاركة أسهل",
+        "en": "Sharing"
+      },
+      "title": {
+        "ar": "قسّم الملفات الكبيرة لإرسالها بسهولة",
+        "en": "Split Big Files for Easy Sharing"
+      },
       "description": {
         "ar": "قسّم أي ملف ضخم لأجزاء صغيرة تناسب الإيميل أو الرفع، ويتجمعوا لوحدهم عند الفتح.",
         "en": "Break oversized folders into smaller pieces for email or cloud uploads, joined back automatically."
@@ -414,8 +498,14 @@
     },
     {
       "id": "phone-scanner",
-      "tag": { "ar": "على هاتفك", "en": "On Mobile" },
-      "title": { "ar": "يجمع لك ملفات هاتفك المضغوطة فوراً", "en": "Finds All Phone Archives Instantly" },
+      "tag": {
+        "ar": "على هاتفك",
+        "en": "On Mobile"
+      },
+      "title": {
+        "ar": "يجمع لك ملفات هاتفك المضغوطة فوراً",
+        "en": "Finds All Phone Archives Instantly"
+      },
       "description": {
         "ar": "يفحص موبايلك ويجيب لك كل الملفات المضغوطة في قائمة واحدة مرتبة وبيتذكرها عشان يفتح بسرعة.",
         "en": "Scans your phone once and keeps every archive organized in one fast, ready-to-open list."
@@ -423,8 +513,14 @@
     },
     {
       "id": "safe-check",
-      "tag": { "ar": "أمان وخصوصية", "en": "Peace of Mind" },
-      "title": { "ar": "تأكد إن ملفاتك سليمة قبل فتحها", "en": "Know Your Files Are Safe & Intact" },
+      "tag": {
+        "ar": "أمان وخصوصية",
+        "en": "Peace of Mind"
+      },
+      "title": {
+        "ar": "تأكد إن ملفاتك سليمة قبل فتحها",
+        "en": "Know Your Files Are Safe & Intact"
+      },
       "description": {
         "ar": "افحص سلامة أي ملف مضغوط بضغطة واحدة وتأكد إنه مش تالف ومفيش فيه مفاجآت، كله على جهازك.",
         "en": "Verify any archive is intact and safe before unpacking — 100% locally on your own device."
@@ -433,28 +529,40 @@
   ],
   "faqs": [
     {
-      "question": { "ar": "هل أقدر أفتح ملفات RAR القديمة والجديدة؟", "en": "Can Rarify open RAR files?" },
+      "question": {
+        "ar": "هل أقدر أفتح ملفات RAR القديمة والجديدة؟",
+        "en": "Can Rarify open RAR files?"
+      },
       "answer": {
         "ar": "نعم! Rarify يفتح ويعاين ويفك ملفات RAR العادية والمحمية بكلمة سر والمقسمة بسهولة. ولضغط ملفات جديدة يمكنك إنشاء ZIP أو 7z بسرعة وحماية أفضل.",
         "en": "Yes! Rarify opens, previews, and extracts plain, encrypted, and split RAR archives smoothly. To pack new files, create fast, private ZIP or 7z archives."
       }
     },
     {
-      "question": { "ar": "هل البرنامج مجاني وبدون إعلانات أو رسائل مزعجة؟", "en": "Is it really free with no ads or nag popups?" },
+      "question": {
+        "ar": "هل البرنامج مجاني وبدون إعلانات أو رسائل مزعجة؟",
+        "en": "Is it really free with no ads or nag popups?"
+      },
       "answer": {
         "ar": "مجاني بالكامل بدون إعلانات أو نوافذ تطلب منك الشراء، وكل شغلك بيتم على جهازك بدون رفع أي ملف على الإنترنت.",
         "en": "Completely free with zero ads or purchase popups — and every action stays strictly on your own device."
       }
     },
     {
-      "question": { "ar": "إيه الفرق بين نسخة التثبيت والنسخة المحمولة للكمبيوتر؟", "en": "What is the difference between Setup and Portable on Windows?" },
+      "question": {
+        "ar": "إيه الفرق بين نسخة التثبيت والنسخة المحمولة للكمبيوتر؟",
+        "en": "What is the difference between Setup and Portable on Windows?"
+      },
       "answer": {
         "ar": "التثبيت العادي يضيف البرنامج لقائمة ابدأ وقائمة الكليك اليمين بسهولة. النسخة المحمولة تشتغل فوراً من أي مجلد أو فلاشة بدون تثبيت.",
         "en": "Setup adds Rarify cleanly to the Start Menu and right-click menu. Portable runs straight from any folder or USB drive without installing."
       }
     },
     {
-      "question": { "ar": "أختار أنهي نسخة لو فاتح من الموبايل؟", "en": "Which download should I pick on my phone?" },
+      "question": {
+        "ar": "أختار أنهي نسخة لو فاتح من الموبايل؟",
+        "en": "Which download should I pick on my phone?"
+      },
       "answer": {
         "ar": "اختر قسم \"للموبايل (أندرويد)\" لتحميل تطبيق الهاتف. نسخ الويندوز مخصّصة للكمبيوتر واللابتوب فقط.",
         "en": "Pick the Android Phone section for mobile devices. Windows downloads are for laptops and desktops only."
@@ -463,7 +571,10 @@
   ],
   "supportLinks": [
     {
-      "label": { "ar": "جميع الإصدارات الرسمية", "en": "All Official Releases" },
+      "label": {
+        "ar": "جميع الإصدارات الرسمية",
+        "en": "All Official Releases"
+      },
       "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases"
     }
   ],

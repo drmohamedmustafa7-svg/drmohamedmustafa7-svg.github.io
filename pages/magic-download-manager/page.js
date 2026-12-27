@@ -11,7 +11,7 @@ import {
   renderDeviceFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=4";
+} from "../../shared/shell.js?v=6";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -20,7 +20,7 @@ import {
   getLatestReleasesByPlatform,
   getHeroImageForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js?v=4";
+} from "../../shared/data-loader.js?v=6";
 
 const PRODUCT_ID = "magic-download-manager";
 

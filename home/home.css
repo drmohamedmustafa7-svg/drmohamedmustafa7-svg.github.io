@@ -568,7 +568,7 @@ html[dir="rtl"] .store-dock-meta strong {
   overflow: hidden;
 }
 
-.store-card-media img {
+.store-card-media > img {
   width: 100%;
   height: 100%;
   object-fit: cover;
@@ -577,14 +577,14 @@ html[dir="rtl"] .store-dock-meta strong {
 }
 
 .store-card-media.is-mobile-promo {
-  aspect-ratio: 16 / 9;
+  aspect-ratio: 1320 / 820;
 }
 
-.store-card-media.is-mobile-promo img {
+.store-card-media.is-mobile-promo > .promo-landscape-img {
   object-position: center;
 }
 
-.store-app-card:hover .store-card-media > img {
+.store-app-card:hover .store-card-media > img.promo-landscape-img {
   transform: scale(1.025);
 }
 
@@ -592,7 +592,7 @@ html[dir="rtl"] .store-dock-meta strong {
   position: absolute;
   inset-block-end: 10px;
   inset-inline-end: 12px;
-  width: 72px;
+  width: 78px;
   aspect-ratio: 390 / 820;
   padding: 3px;
   border-radius: 13px;
@@ -602,15 +602,11 @@ html[dir="rtl"] .store-dock-meta strong {
   cursor: pointer;
   z-index: 4;
   transition: transform 0.2s ease;
-  transform: rotate(-3deg);
-}
-
-html[dir="ltr"] .store-card-phone-peek {
-  transform: rotate(3deg);
+  transform: none;
 }
 
 .store-card-phone-peek:hover {
-  transform: translateY(-4px) scale(1.06) rotate(0deg);
+  transform: translateY(-4px);
 }
 
 .store-card-phone-peek img {
@@ -984,14 +980,18 @@ html[dir="ltr"] .store-card-phone-peek {
   background: var(--shell-bg);
 }
 
-.store-modal-shot img {
+.store-modal-shot > img {
   width: 100%;
   height: 100%;
   object-fit: cover;
   object-position: top center;
 }
 
-.store-modal-shot.is-mobile-promo img {
+.store-modal-shot.is-mobile-promo {
+  aspect-ratio: 1320 / 820;
+}
+
+.store-modal-shot.is-mobile-promo > .promo-landscape-img {
   object-position: center;
 }
 

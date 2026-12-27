@@ -14,7 +14,7 @@ import {
   renderMobilePromoFrame,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=4";
+} from "../../shared/shell.js?v=6";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -25,7 +25,7 @@ import {
   getMobilePromoForContext,
   getMobileScreenForContext,
   getScreenshotsForContext,
-} from "../../shared/data-loader.js?v=4";
+} from "../../shared/data-loader.js?v=6";
 
 const PRODUCT_ID = "pdf-planet";
 
@@ -120,6 +120,7 @@ async function boot() {
                 <div class="pp-hero-stage" id="ppHeroStage" role="button" tabindex="0">
                   ${renderMobilePromoFrame({
                     src: mobilePromoSrc,
+                    mobileScreenSrc,
                     alt: `PDF Planet mobile promo ${theme} ${lang}`,
                     badge: `📱 ${isAr ? "أندرويد" : "Android"} · v${latestVer}`,
                     aspectClass: "pp-stage-aspect",
