@@ -52,7 +52,7 @@ async function boot() {
       const primaryItem = groups
         .flatMap((g) => g.items)
         .find((i) => i.edition.recommended && i.release);
-      const latestVer = primaryItem?.release?.version || "2.1.0";
+      const latestVer = primaryItem?.release?.version || "2.2.0";
       const heroImg = getHeroImageForContext(product, theme, lang);
       const benefits = product.quickBenefits || [];
       const features = product.features || [];

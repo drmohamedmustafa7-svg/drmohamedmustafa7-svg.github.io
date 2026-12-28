@@ -10,12 +10,12 @@
     "en": "Prayer Times, Qibla, Quran, Adhkar, Islamic Library & Tasbeeh — Android Mobile Edition"
   },
   "shortDescription": {
-    "ar": "نسخة الهاتف (أندرويد v2.1.0) من تطبيق موصول: تحديث تلقائي، مكتبة محاضرات مفتوحة (407 درس بلا إعلانات)، 6 صفوف أيقونات بالرئيسية ومجلدات، الأوراد اليومية بإشعارات، 31 ويدجت (خط 150%)، 28 لوناً و10 خطوط حتى 200%، مصحفا الشمرلي والمدينة المصوّران، وإشعار دائم بالثواني.",
-    "en": "Android mobile edition (v2.1.0) of موصول: in-app auto-updater, 407 ad-free open lectures, 6-row home grid with folders, Daily Wirds notifications, 31 widgets (150% default), 28 colors & 10 fonts up to 200%, downloadable HQ Mushaf PDFs, and 2-line live-seconds prayer bar."
+    "ar": "نسخة الهاتف (أندرويد v2.2.0) من تطبيق موصول: محرّك ويدجت WYSIWYG موحّد (19 تصميماً) بنظام ألوان ثلاثي الطبقات وصفر ألوان ثابتة، تقويم هجري ديناميكي حسب البلد، تجربة أذان كاملة، 24 قناة دعاة يوتيوب رسمية عبر RSS وتبويب التحميلات والملفات.",
+    "en": "Android mobile edition (v2.2.0) of موصول: unified WYSIWYG widget engine (19 approved designs) with 3-layer color system, country-based offline Hijri calendar, full-length Adhan preview, 24 verified official scholar YouTube RSS channels, and direct/local Downloads tab."
   },
   "longDescription": {
-    "ar": "تطبيق موصول — نسخة الهاتف (Android v2.1.0+14) منظومة إسلامية متكاملة تعمل دون إنترنت ودون حساب إجباري. يتضمّن التحديث الجديد: فحصاً وتحديثاً تلقائياً من داخل التطبيق مع تحقق SHA-256، مكتبة المحاضرات والدروس المفتوحة (407 درس بلا إعلانات من MP3Quran: 100 فيديو تدبر MP4 + 307 درس تفسير صوتي MP3) مع تشغيل مباشر وفي الخلفية 24/7 وتحميل للاستخدام بدون إنترنت، شبكة 6 صفوف مدمجة للرئيسية مع إعادة ترتيب الأيقونات وإنشاء مجلدات مسمّاة و4 ثيمات بصرية، تحكماً كاملاً بـ 28 لوناً و10 خطوط حتى 200%، الأوراد اليومية بإشعارات أندرويد مجدولة بزرَّي «تم الورد / إخفاء»، السبحة بلا إطار، إشعاراً دائماً من سطرين بعدّاد ثوانٍ حي (+/-) والمدينة المختصرة، 31 ويدجت منزلي بالتاريخ بالأسفل وخط افتراضي 150%، صيغ تاريخ هجري وميلادي مستقلة ومحرك المناسبات الإسلامية، إصلاح انقطاع الأذان واعتماد أذان المدينة — البخاري افتراضياً، تنزيل مصحفي الشمرلي والمدينة 1440 المصوّرين، ومدير المحتوى والحزم.",
-    "en": "موصول — Android Mobile Edition (v2.1.0+14) is a complete offline-first Islamic companion with no mandatory account. This release adds in-app auto-updates with SHA-256 verification, an Open Ad-Free Lectures Library (407 MP3Quran lessons: 100 Tadabor MP4 videos + 307 Tafsir MP3 audios with inline play, 24/7 background audio & offline download), a compact 6-row home grid with drag-reorder & named folders plus 4 visual themes, 28 colors & 10 fonts up to 200%, Daily Wirds with scheduled Android notifications (Mark Done / Hide), frameless one-handed Tasbeeh, a 2-line ongoing notification with short city & live seconds Chronometer (+/-), 31 home widgets with bottom dates & 150% default scale, independent Hijri/Gregorian date formatters & Islamic Occasions engine, Adhan WakeLock/AudioFocus fix with Madinah Bukhari default, downloadable HQ Shamarly & Madinah 1440 Mushaf PDFs, and unified Content Manager."
+    "ar": "تطبيق موصول — نسخة الهاتف (Android v2.2.0+15) منظومة إسلامية متكاملة تعمل دون إنترنت ودون حساب إجباري. يتضمّن هذا الإصدار: محرّك رسم ويدجت موحّداً (100% WYSIWYG) عبر Canvas + Typeface بتطابق كامل بين المعاينة والشاشة الرئيسية، نظام ألوان ثلاثي الطبقات وصفر ألوان ثابتة (الخلفية من 8 عائلات × 7 درجات + الشفافية، لون المربع والتمييز والخط تلقائي ذكي بـ WCAG أو يدوي)، 19 ويدجت منزلياً معتمداً مرقّماً (1–19) بتحجيم ذكي مانع للتداخل حتى 150% والتاريخ الهجري يميناً والميلادي يساراً وإشارة المؤقّت يساراً، تقويماً هجرياً ديناميكياً حسب البلد (المصري/هيئة المساحة، أم القرى، الرؤية المحلية Odeh، Diyanet) مع تعديل يدوي (-2..+2)، تجربة الأذان الكاملة بلا حد 12 ثانية بنفس مسار AdhanPlaybackService، حذف مصحفَي 5 و6 وتبسيط شاشة الإعدادات، واستبدال المكتبة المرئية القديمة بـ 24 قناة يوتيوب رسمية وموثّقة لأشهر الدعاة عبر خلاصات RSS الرسمية مع تبويب التحميلات والملفات للروابط المباشرة المفتوحة والملفات المحلية.",
+    "en": "موصول — Android Mobile Edition (v2.2.0+15) is a complete offline-first Islamic companion with no mandatory account. This release delivers a unified 100% WYSIWYG widget engine (Canvas + Typeface) matching gallery previews pixel-for-pixel with home launcher widgets, a 3-layer zero-hardcoded color system (8×7 background shades + opacity, auto WCAG/manual accent and font), exactly 19 approved numbered widgets (1–19) with overlap-free 150% scaling, right-side Hijri / left-side Gregorian dates and left-side timer signs, a country-based offline Hijri astronomical engine (Egyptian Survey, Umm Al-Qura, Odeh sighting, Diyanet) with -2..+2 manual offset, full-length Adhan preview via the real AdhanPlaybackService, streamlined Settings & Mushaf hub (keeping the 4 core Mushafs), and a new Video Hub featuring 24 verified official scholar YouTube RSS channels plus a Downloads & Files tab for open direct media and local files."
   },
   "category": {
     "ar": "التطبيقات الإسلامية",
@@ -196,137 +196,137 @@
   ],
   "highlights": [
     {
-      "ar": "مكتبة المحاضرات والدروس المفتوحة (407 درس بلا إعلانات من MP3Quran): 100 فيديو تدبر MP4 + 307 درس تفسير صوتي MP3 مع تشغيل بالخلفية 24/7 وتحميل بدون إنترنت.",
-      "en": "Open Ad-Free Lectures Library (407 MP3Quran lessons): 100 Tadabor MP4 videos + 307 Tafsir MP3 audios with 24/7 background play & offline download."
+      "ar": "محرّك ويدجت موحّد (100% WYSIWYG) عبر Canvas + Typeface بالخطوط العربية الحقيقية المضمّنة وبلا قوالب احتياطية.",
+      "en": "Unified 100% WYSIWYG widget engine (Canvas + Typeface) using real bundled Arabic fonts with zero fallback layouts."
     },
     {
-      "ar": "شاشة رئيسية مضغوطة (6 صفوف × 3) مع إعادة ترتيب الأيقونات بالسحب والإفلات، مجلدات مسمّاة، و4 ثيمات بصرية منفصلة عن 28 لوناً و10 خطوط حتى 200%.",
-      "en": "Compact 6-row home screen with drag-reorder & named folders, plus 4 visual themes separated from 28 colors & 10 fonts up to 200%."
+      "ar": "نظام ألوان ثلاثي الطبقات وصفر ألوان ثابتة: الخلفية (8 عائلات × 7 درجات + الشفافية)، لون المربع والتمييز، ولون الخط العام (تلقائي ذكي بـ WCAG أو يدوي).",
+      "en": "3-layer zero-hardcoded color system: Background (8×7 shades + opacity), Accent/card fill, and global Font (auto WCAG or manual)."
     },
     {
-      "ar": "الأوراد اليومية بإشعارات أندرويد مجدولة بزرَّي «تم الورد / إخفاء»، وسبحة واسعة بلا إطار مع منع التكرار.",
-      "en": "Daily Wirds with scheduled Android notifications (Mark Done / Hide) and a frameless one-handed Tasbeeh with tap debounce."
+      "ar": "19 ويدجت منزلياً معتمداً مرقّماً (1–19) بتحجيم مانع للتداخل حتى 150%، التاريخ الهجري يميناً والميلادي يساراً، وإشارة المؤقّت (-/+) يساراً.",
+      "en": "19 approved numbered widgets (1–19) with overlap-free 150% scaling, Hijri right / Gregorian left, and left-side timer signs."
     },
     {
-      "ar": "31 ويدجت منزلي (وتصفية المميّزة 5) بالتاريخ أسفل البطاقة والمدينة المختصرة وخط افتراضي 150%، وإشعار دائم من سطرين بعدّاد ثوانٍ حي (+/-).",
-      "en": "31 home widgets (Featured 5 filter) with bottom dates, short city & 150% default scale, plus a 2-line live-seconds ongoing notification (+/-)."
+      "ar": "تقويم هجري ديناميكي حسب البلد (المصري/هيئة المساحة، أم القرى، الرؤية المحلية Odeh، Diyanet) مع تعديل يدوي (-2..+2) ومزامنة كاملة.",
+      "en": "Country-based offline Hijri engine (Egyptian Survey, Umm Al-Qura, Odeh local sighting, Diyanet) with -2..+2 manual offset."
     },
     {
-      "ar": "تحديث تلقائي من داخل التطبيق مع تحقق SHA-256، إصلاح انقطاع الأذان واعتماد أذان المدينة — البخاري افتراضياً، وحزم مصحفَي الشمرلي والمدينة 1440 المصوّرين.",
-      "en": "In-app auto-updater with SHA-256 checks, Adhan WakeLock/AudioFocus fix with Madinah Bukhari default, and downloadable HQ Shamarly & Madinah 1440 Mushafs."
+      "ar": "24 قناة يوتيوب رسمية وموثّقة لأشهر الدعاة عبر خلاصات RSS الرسمية (مع مشغّل يوتيوب الرسمي) + تبويب التحميلات والملفات المباشرة والمحلية، وتجربة أذان كاملة.",
+      "en": "24 verified official scholar YouTube RSS channels (played via official YouTube) + open direct/local Downloads tab, and full-length Adhan preview."
     }
   ],
   "quickBenefits": [
     {
-      "icon": "🎓",
-      "title": { "ar": "407 محاضرة بلا إعلانات", "en": "407 Ad-Free Lectures" },
-      "description": {
-        "ar": "100 فيديو تدبر و307 درس تفسير صوتي مع تشغيل بالخلفية وتحميل بدون إنترنت.",
-        "en": "100 Tadabor videos & 307 Tafsir audios with background play & offline download."
-      }
-    },
-    {
       "icon": "🧩",
-      "title": { "ar": "31 ويدجت + إشعار بالثواني", "en": "31 Widgets & Live Seconds" },
+      "title": { "ar": "19 ويدجت WYSIWYG", "en": "19 WYSIWYG Widgets" },
       "description": {
-        "ar": "التاريخ بالأسفل وخط 150% افتراضياً، وإشعار دائم من سطرين مع عدّاد (+/-) حي.",
-        "en": "Bottom dates & 150% default scale, plus a 2-line ongoing bar with live (+/-) seconds."
+        "ar": "تطابق تام بين المعاينة والشاشة الرئيسية، خطوط عربية حقيقية، ومنع تداخل عند 150%.",
+        "en": "Pixel-exact gallery previews, real Arabic fonts & overlap-free 150% scaling."
       }
     },
     {
       "icon": "🎨",
-      "title": { "ar": "28 لوناً و10 خطوط حتى 200%", "en": "28 Colors & 10 Fonts (200%)" },
+      "title": { "ar": "3 طبقات ألوان ذكية", "en": "3-Layer Smart Colors" },
       "description": {
-        "ar": "6 صفوف أيقونات ومجلدات بالرئيسية مع 4 ثيمات بصرية وتباين تلقائي ذكي.",
-        "en": "Compact 6-row grid & folders with 4 visual themes and auto-contrast guard."
+        "ar": "8×7 درجات خلفية + شفافية، وتمييز وخط تلقائي بتباين WCAG أو يدوي بالكامل.",
+        "en": "8×7 background shades + opacity, with auto-WCAG or manual accent & font colors."
       }
     },
     {
-      "icon": "📿",
-      "title": { "ar": "الأوراد والسبحة والأذان", "en": "Wirds, Tasbeeh & Adhan" },
+      "icon": "📺",
+      "title": { "ar": "24 قناة دعاة رسمية", "en": "24 Official Channels" },
       "description": {
-        "ar": "إشعارات أوراد بزرَّي «تم الورد / إخفاء»، سبحة بلا إطار، و25 أذاناً نقياً.",
-        "en": "Daily Wird OS notifications, frameless Tasbeeh & 25 clean normalized Adhans."
+        "ar": "خلاصات يوتيوب RSS موثّقة مع بحث وتثبيت وتبويب تحميلات للروابط المباشرة والملفات.",
+        "en": "Verified YouTube RSS feeds with search/pinning plus direct/local Downloads tab."
+      }
+    },
+    {
+      "icon": "🌙",
+      "title": { "ar": "هجري حسب البلد + أذان كامل", "en": "Country Hijri & Full Adhan" },
+      "description": {
+        "ar": "محرك فلكي أوفلاين (4 معايير) وتجربة الأذان كاملة بلا حد 12 ثانية.",
+        "en": "Offline astronomical Hijri (4 standards) & full-length Adhan preview without 12s cap."
       }
     }
   ],
   "features": [
     {
-      "id": "v21-open-lectures",
-      "icon": "🎓",
-      "tag": { "ar": "جديد v2.1.0", "en": "New in v2.1.0" },
-      "title": {
-        "ar": "مكتبة المحاضرات والدروس المفتوحة (407 درس بلا إعلانات)",
-        "en": "Open Ad-Free Islamic Lectures Library (407 Lessons)"
-      },
-      "description": {
-        "ar": "تصفح 100 فيديو تدبر MP4 و307 درس تفسير الطبري MP3 من MP3Quran مع بحث وفلترة وترقيم صفحات، وتشغيل داخل التطبيق أو كصوت في الخلفية 24/7، وتحميل مباشر أوفلاين مع الإلغاء والحذف.",
-        "en": "Browse 100 Tadabor MP4 videos and 307 Al-Tabari Tafsir MP3 audio lessons from MP3Quran with search, filters, inline play, 24/7 background audio mode, and direct offline download/cancel/delete."
-      }
-    },
-    {
-      "id": "v21-home-grid-themes",
-      "icon": "🎨",
-      "tag": { "ar": "تخصيص شامل", "en": "Home & Themes" },
-      "title": {
-        "ar": "6 صفوف أيقونات ومجلدات + 28 لوناً و10 خطوط حتى 200%",
-        "en": "6-Row Home Grid, Folders, 28 Colors & 10 Fonts (200%)"
-      },
-      "description": {
-        "ar": "شبكة رئيسية مضغوطة (18 اختصاراً — 6×3) مع إعادة ترتيب البطاقات والأيقونات بالسحب والإفلات وإنشاء مجلدات مسمّاة، و4 ثيمات بصرية مستقلة عن 28 لوناً منسدلاً و10 خطوط رسمية مرخّصة بـ SIL OFL 1.1 بتكبير يصل إلى 200%.",
-        "en": "Compact 6×3 home shortcut grid with drag-and-drop reordering and named folders, 4 visual themes separated from 28 dropdown color swatches, and 10 SIL OFL 1.1 fonts scaling up to 200%."
-      }
-    },
-    {
-      "id": "v21-widgets-notification",
+      "id": "v22-wysiwyg-widgets",
       "icon": "🧩",
-      "tag": { "ar": "ويدجت وإشعار", "en": "Widgets & Bar" },
+      "tag": { "ar": "جديد v2.2.0", "en": "New in v2.2.0" },
       "title": {
-        "ar": "31 ويدجت منزلي (المميّزة 5) وإشعار دائم بالثواني (+/-)",
-        "en": "31 Home Widgets (Featured 5) & 2-Line Live-Seconds Bar"
+        "ar": "محرّك ويدجت موحّد (WYSIWYG) و19 تصميماً معتمداً",
+        "en": "Unified WYSIWYG Widget Engine & 19 Approved Designs"
       },
       "description": {
-        "ar": "التاريخ الهجري والميلادي في أسفل جميع الويدجتس الشاملة والمدينة المختصرة بالأعلى وخط افتراضي 150%، صيغ تاريخ مستقلة ومحرك المناسبات الإسلامية، وإشعار دائم من سطرين بعدّاد ثوانٍ حي يميّز بين «متبقي» و«منذ».",
-        "en": "Bottom Hijri/Gregorian dates across all full native widgets, short city on top, 150% default scale, independent date formatters & occasions engine, and a 2-line ongoing notification with live (+/-) seconds."
+        "ar": "رسم الويدجت عبر Canvas + Typeface بالخطوط العربية الحقيقية المضمّنة وسقف أمان لذاكرة Binder، مع تحجيم ذكي مانع للتداخل حتى 150%، التاريخ الهجري يميناً والميلادي يساراً، إشارة المؤقّت يساراً، وتحسينات التصميم 1 و5.",
+        "en": "Canvas + Typeface Bitmap rendering with bundled Arabic TTF fonts, Binder-safe memory cap, overlap-free 150% text fitting, right-side Hijri / left-side Gregorian dates, left-side timer signs, and refined designs #1 and #5."
       }
     },
     {
-      "id": "v21-wirds-tasbeeh",
-      "icon": "📿",
-      "tag": { "ar": "عبادات يومية", "en": "Daily Worship" },
+      "id": "v22-color-system",
+      "icon": "🎨",
+      "tag": { "ar": "نظام ألوان جديد", "en": "3-Layer Colors" },
       "title": {
-        "ar": "الأوراد اليومية بإشعارات مجدولة وسبحة واسعة بلا إطار",
-        "en": "Daily Wirds Notifications & Frameless Tasbeeh"
+        "ar": "3 بطاقات ألوان بصرية وصفر ألوان ثابتة",
+        "en": "3 Visual Color Cards & Zero Hardcoded Colors"
       },
       "description": {
-        "ar": "أوراد الصباح (100) والعصر استغفار (100) والليل (300 + 6 بنود اختيارية مطفأة افتراضياً) مع إشعارات أندرويد مجدولة بزرَّي «تم الورد / إخفاء» تُزامَن تلقائياً، وسبحة واسعة لليد الواحدة بلا دائرة مع منع التكرار (120ms).",
-        "en": "Morning (100), Asr Istighfar (100) & Night (300 + 6 optional items OFF by default) Wirds with scheduled OS notifications (Mark Done / Hide), plus a frameless large Tasbeeh pad with 120ms debounce."
+        "ar": "تحكم واضح في لون الخلفية (8 عائلات × 7 درجات + شريط الشفافية)، لون المربع والتمييز (تلقائي ذكي أو يدوي)، ولون الخط العام (تلقائي بتباين WCAG أو يدوي) مع قائمة 10 خطوط عربية ومعاينة حية.",
+        "en": "Clean 3-card picker for Background (8 families × 7 shades + opacity), Card/Accent (Auto WCAG or Manual), and global Font color (Auto WCAG or Manual), paired with 10 bundled Arabic fonts and live WYSIWYG preview."
       }
     },
     {
-      "id": "v21-adhan-update",
+      "id": "v22-official-channels",
+      "icon": "📺",
+      "tag": { "ar": "جديد v2.2.0", "en": "New in v2.2.0" },
+      "title": {
+        "ar": "24 قناة دعاة يوتيوب رسمية + تبويب التحميلات والملفات",
+        "en": "24 Verified Scholar YouTube Channels & Downloads Tab"
+      },
+      "description": {
+        "ar": "استبدال المكتبة المرئية القديمة بـ 24 قناة رسمية وموثّقة لأشهر الدعاة والعلماء عبر خلاصات YouTube Atom RSS الرسمية (تثبيت، إخفاء، إضافة قناة، وبحث)، وتشغيل فيديوهات يوتيوب عبر مشغّل يوتيوب الرسمي، مع تبويب تحميلات للروابط المباشرة المفتوحة والملفات المحلية.",
+        "en": "Replaces the legacy video list with 24 verified official scholar channels via YouTube Atom RSS (pin, hide, custom add & search), playback via official YouTube, plus a Downloads & Files tab for open direct HTTPS/HTTP media and local files."
+      }
+    },
+    {
+      "id": "v22-hijri-engine",
+      "icon": "🌙",
+      "tag": { "ar": "التقويم الفلكي", "en": "Hijri Engine" },
+      "title": {
+        "ar": "تقويم هجري ديناميكي أوفلاين حسب البلد",
+        "en": "Country-Based Offline Hijri Astronomical Engine"
+      },
+      "description": {
+        "ar": "يدعم المعيار المصري (هيئة المساحة / دار الإفتاء)، تقويم أم القرى، الرؤية المحلية (Odeh)، وتقويم Diyanet دون إنترنت مع جدول تصحيح مرن وإبقاء التعديل اليدوي (-2 إلى +2) وتعميم التاريخ على الرئيسية والصلاة والويدجت.",
+        "en": "Supports Egyptian Survey/Dar al-Ifta, Umm Al-Qura, Odeh local sighting, and Diyanet offline with override table support and -2..+2 manual offset synced across Home, Prayer, Ramadan, and Widgets."
+      }
+    },
+    {
+      "id": "v22-adhan-preview",
       "icon": "🕌",
-      "tag": { "ar": "أذان وتحديث", "en": "Adhan & Updates" },
+      "tag": { "ar": "الأذان والإشعار", "en": "Adhan & Bar" },
       "title": {
-        "ar": "إصلاح انقطاع الأذان (25 صوتاً) وتحديث تلقائي بـ SHA-256",
-        "en": "Adhan Playback Fix (25 Voices) & Auto-Updater"
+        "ar": "تجربة الأذان الكاملة (25 صوتاً) وإشعار دائم بالثواني",
+        "en": "Full-Length Adhan Test (25 Voices) & Live-Seconds Bar"
       },
       "description": {
-        "ar": "إصلاح جذري لـ WakeLock وAudioFocusRequest في AdhanPlaybackService لمنع انقطاع الأذان، واعتماد أذان المدينة — البخاري افتراضياً بتلاشٍ نظيف مع دعم ملف خاص لكل صلاة، وفحص وتحديث تلقائي من داخل التطبيق.",
-        "en": "Root-cause WakeLock & AudioFocusRequest fixes in AdhanPlaybackService, clean-fade Madinah Bukhari set as default regular Adhan with per-prayer custom audio, and in-app SHA-256-verified auto-updates."
+        "ar": "إلغاء حد 12 ثانية لتشغيل الأذان كاملاً بنفس مسار AdhanPlaybackService مع زر «إيقاف التجربة» ومنع التداخل وإظهار أي خطأ فوراً، إضافةً إلى إشعار دائم من سطرين بعدّاد ثوانٍ حي (+/-) والمدينة المختصرة.",
+        "en": "Removes the 12s cutoff to play full Adhans via the real AdhanPlaybackService with Stop toggle, overlap guard, and visible error feedback, plus the 2-line ongoing notification with live (+/-) seconds."
       }
     },
     {
-      "id": "four-mushafs-content",
+      "id": "four-mushafs-clean",
       "icon": "📖",
-      "tag": { "ar": "القرآن والمحتوى", "en": "Quran & Packs" },
+      "tag": { "ar": "واجهة أنظف", "en": "Cleaner UI" },
       "title": {
-        "ar": "مصحفا الشمرلي والمدينة 1440 المصوّران ومدير المحتوى",
-        "en": "Downloadable HQ Mushaf PDFs & Content Manager"
+        "ar": "المصاحف الأربعة الأساسية وإعدادات مبسّطة",
+        "en": "4 Core Mushafs & Streamlined Settings"
       },
       "description": {
-        "ar": "4 مصاحف مدمجة (ضبط مصري وسعودي مع دليل التجويد) إضافةً إلى تنزيل مصحفَي الشمرلي والمدينة 1440 المصوّرين عند الطلب مع استئناف التنزيل (Range Resume) والتحقق بـ SHA-256، ومدير موحّد للحزم والإذاعات.",
-        "en": "4 built-in Mushafs with Tajweed legend plus on-demand HQ Shamarly & Madinah 1440 PDF packs with Range Resume & SHA-256 verification, managed alongside radios inside Content Manager."
+        "ar": "إزالة مصحفَي 5 و6 الإضافيين مع الإبقاء على المصاحف الأربعة الأساسية (ضبط مصري وسعودي مع دليل التجويد)، وإزالة إعدادات الويدجت المكررة من نافذة الأذان وتنظيف شاشة الإعدادات.",
+        "en": "Removes extra Mushaf 5 & 6 packs while keeping the 4 core Mushafs (Egyptian & Saudi editions with Tajweed legend), deduplicates widget controls from the Adhan sheet, and simplifies Settings."
       }
     }
   ],
@@ -334,8 +334,8 @@
     {
       "title": { "ar": "اختر ملف APK الخاص بالهاتف", "en": "Choose Your Phone APK" },
       "description": {
-        "ar": "حمّل نسخة الهاتف arm64-v8a (57.30 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (109.99 MB) للأجهزة الأقدم.",
-        "en": "Download arm64-v8a (57.30 MB) for modern Android phones, or Universal (109.99 MB) for older architectures."
+        "ar": "حمّل نسخة الهاتف arm64-v8a (56.67 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (108.21 MB) للأجهزة الأقدم.",
+        "en": "Download arm64-v8a (56.67 MB) for modern Android phones, or Universal (108.21 MB) for older architectures."
       }
     },
     {
@@ -360,39 +360,39 @@
         "en": "Is this download for Android phones or Windows PC?"
       },
       "answer": {
-        "ar": "هذا الإصدار (v2.1.0) خاص بنسخة الهاتف (أندرويد — Android 7.0+) فقط. نسخة الكمبيوتر (Windows 10/11) مؤجلة حالياً لحين تثبيت Visual Studio 2022 C++ Build Tools.",
-        "en": "This v2.1.0 release is strictly for Android phones (Android 7.0+). The Windows 10/11 desktop build is pending Visual Studio 2022 C++ Build Tools."
+        "ar": "هذا الإصدار (v2.2.0) خاص بنسخة الهاتف (أندرويد — Android 7.0+) فقط. نسخة الكمبيوتر (Windows 10/11) مؤجلة حالياً لحين تثبيت Visual Studio 2022 C++ Build Tools.",
+        "en": "This v2.2.0 release is strictly for Android phones (Android 7.0+). The Windows 10/11 desktop build is pending Visual Studio 2022 C++ Build Tools."
       }
     },
     {
       "question": {
-        "ar": "كيف تعمل ميزة «الوقت المنقضي بعد الأذان»؟",
-        "en": "How does Elapsed Time After Adhan work?"
+        "ar": "كيف تعمل قنوات الدعاة الرسمية وتبويب التحميلات في v2.2.0؟",
+        "en": "How do the official scholar channels and Downloads tab work in v2.2.0?"
       },
       "answer": {
-        "ar": "بعد دخول وقت الصلاة يعرض التطبيق والويدجت والإشعار الدائم منذ متى أذّنت الصلاة (افتراضياً لمدة 40 دقيقة، ويمكن تغييرها إلى 0 / 15 / 30 / 45 / 60 دقيقة من شاشة الصلاة)، مع سقف أمان ذكي يقلب تلقائياً للعدّ التنازلي قبل الصلاة التالية بـ 10 دقائق على الأقل.",
-        "en": "After Adhan starts, the Dashboard, Widgets, and ongoing bar display elapsed time (default 40m; configurable 0/15/30/45/60m in Prayer Settings), capped cleanly at 10m before the next prayer so it always flips back to countdown in time."
+        "ar": "يجلب التطبيق أحدث الدروس من 24 قناة يوتيوب رسمية وموثّقة عبر خلاصات YouTube Atom RSS الرسمية (مع التثبيت والإخفاء والإضافة المخصّصة والبحث)، وتُفتح فيديوهات يوتيوب في مشغّل يوتيوب الرسمي. أما تبويب «التحميلات والملفات» فمخصّص لتحميل وإدارة الروابط المباشرة المفتوحة (HTTP/HTTPS) والملفات المحلية على الجهاز ولا يدعم تنزيل روابط يوتيوب.",
+        "en": "The app fetches latest videos from 24 verified official YouTube channels via public Atom RSS feeds (pin, hide, custom add & search) and plays YouTube videos via the official YouTube player. The Downloads & Files tab manages open direct HTTP/HTTPS media links and local device files only (YouTube URLs are intentionally not downloaded)."
       }
     },
     {
       "question": {
-        "ar": "ما مصدر الخطوط وأصوات الأذان الـ 25 ومكتبة المحاضرات؟",
-        "en": "What are the sources for the fonts, 25 Adhan voices, and lectures?"
+        "ar": "ما مصدر الخطوط وأصوات الأذان الـ 25 وتصاميم الويدجت الـ 19؟",
+        "en": "What are the sources for the fonts, 25 Adhan voices, and 19 WYSIWYG widgets?"
       },
       "answer": {
-        "ar": "جميع الخطوط المضمّنة (Cairo, Amiri, Tajawal, Almarai, Readex Pro, Rubik, IBM Plex Sans Arabic, Noto Naskh Arabic, Noto Kufi Arabic) هي خطوط رسمية مرخّصة بـ SIL OFL 1.1. أما مكتبة الـ 25 أذاناً نقياً فمأخوذة من مصادر مفتوحة (CC0 / ملكية عامة) مع اعتماد أذان المدينة — البخاري افتراضياً وإمكانية استيراد ملف صوتي خاص لكل صلاة. ومكتبة المحاضرات المفتوحة (407 درس بلا إعلانات) مصدرها الرسمي MP3Quran.",
-        "en": "All bundled fonts are official Google Fonts licensed under SIL OFL 1.1. The 25 normalized OGG Vorbis Adhans come from CC0/Public Domain sources (Madinah Bukhari default) with per-prayer custom local import built in. The 407 ad-free open lectures come directly from MP3Quran."
+        "ar": "جميع الخطوط المضمّنة (Cairo, Amiri, Tajawal, Almarai, Readex Pro, Rubik, IBM Plex Sans Arabic, Noto Naskh Arabic, Noto Kufi Arabic) مرخّصة رسمياً بـ SIL OFL 1.1 وتُستخدم مباشرةً داخل التطبيق وداخل محرّك رسم الويدجت الـ 19 الموحّد (WYSIWYG). أما مكتبة الـ 25 أذاناً نقياً فمأخوذة من مصادر مفتوحة (CC0 / ملكية عامة) مع تجربة الأذان كاملة بلا حد زمني وإمكانية استيراد ملف صوتي خاص لكل صلاة.",
+        "en": "All bundled fonts are official Google Fonts licensed under SIL OFL 1.1 and rendered directly inside both the app and the unified 19-design WYSIWYG widget engine. The 25 normalized OGG Vorbis Adhans come from CC0/Public Domain sources with full-length preview and per-prayer custom local import."
       }
     }
   ],
   "supportLinks": [
     {
       "label": { "ar": "صفحة إصدار الهاتف على GitHub", "en": "GitHub Mobile Release Page" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v2.1.0"
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v2.2.0"
     },
     {
       "label": { "ar": "ملف التحقق SHA256SUMS.txt", "en": "SHA256SUMS.txt" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v2.1.0/SHA256SUMS.txt"
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v2.2.0/SHA256SUMS.txt"
     }
   ],
   "releasesFile": "./products/islamic-life/releases.json",
