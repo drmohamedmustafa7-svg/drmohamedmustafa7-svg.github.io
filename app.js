@@ -491,25 +491,25 @@
       notes_en: "Latest official Magic Download Manager release with built-in automatic updates and browser integration."
     },
     starPc: {
-      version: "7.5",
-      release_date: "2026-12-25",
-      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.5/STAR_Player_v7.5_Setup.exe",
-      sha256: "9f4764099c6ce8293d769acfd1dd899b7bf93979a43b728317583634fb3901eb",
+      version: "7.6",
+      release_date: "2026-12-28",
+      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.6/STAR_Player_v7.6_Setup.exe",
+      sha256: "a59ea1010190245c5be341e31b9c44bf35fa31a99d7f3774573d035adcae5849",
       size_mb: 63.3,
-      notes_ar: "إصدار Star Player 7.5 للكمبيوتر: تشفير كلمات مرور Xtream بـ Windows DPAPI مع ترحيل تلقائي آمن، تفعيل TLS الصارم افتراضياً مع خيار اختياري في الإعدادات، سجل أخطاء دوّار وملفات Crash Minidump، إزالة جميع الخيوط المنفصلة (.detach)، دعم build_code وتعريب نافذتي About وUpdates، وتفكيك قاعدة البيانات وواجهة IPTV لثبات أعلى.",
-      notes_en: "Star Player 7.5 for Windows PC: Windows DPAPI encryption for Xtream passwords with automatic legacy migration, strict TLS by default with Settings opt-in, rotating diagnostics log & crash minidumps, zero detached threads (ManagedTaskRunner), build_code updater + Arabic About/Updates dialogs, and modularized DB & IPTV UI."
+      notes_ar: "إصدار Star Player 7.6 للكمبيوتر (بناء 8500 — 64-بت و32-بت): واجهة IPTV موحدة ومضغوطة في سطرين فقط (Radio | Live TV | Movies | Series | Downloads)، تبديل وضع العرض بضغطة واحدة مع نقل خيارات الترتيب لقوائم البلاي ليست والكاتيجوري وقائمة ☰، ترتيب القنوات يدوياً مع الحفظ الدائم بعد المزامنة، وخيارات تحديد الجديد كمقروء.",
+      notes_en: "Star Player 7.6 for Windows PC (build 8500 — 64-bit & 32-bit x86): unified compact 2-row IPTV header, 1-click view cycling with Sort integrated into Playlists/Categories and the ☰ menu, sync-safe Manual Channel Reordering (⤒/↑/↓, context menu & Alt+Up/Down/Home), and Mark Section/All New as Viewed (including series episode updates)."
     },
     starAndroid: {
-      version: "7.5",
-      release_date: "2026-12-25",
-      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.5/STAR_Player_v7.5_arm64.apk",
-      sha256_arm64: "00dd9cc80e6aa5e8de143001c58b2ea0622382e11c812e216eb458cf3bfae4c2",
+      version: "7.6",
+      release_date: "2026-12-28",
+      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.6/STAR_Player_v7.6_arm64.apk",
+      sha256_arm64: "12a6296cbc916b7a977b6cec104a74b252aa837e52c368abf73db3b254e33135",
       size_arm64_mb: 67.2,
-      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.5/STAR_Player_v7.5_Universal.apk",
-      sha256_universal: "77922048589a32b848af7fa11e7ad6548dae1edc9e5331f2c916ce18a6d5f1f5",
+      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.6/STAR_Player_v7.6_Universal.apk",
+      sha256_universal: "e6b8ea62bf9967bd718c26826f9719fcbeee2f61420f2857dd30631f91ed927f",
       size_universal_mb: 116.7,
-      notes_ar: "إصدار Star Player 7.5 للأندرويد والشاشات: تقليص حجم النسخة الشاملة بنحو 60 MB، دعم رقم البناء الداخلي build_code في محرك التحديث، ربط أخطاء قاعدة البيانات والمزامنة والتحديث بسجل StarDiagnosticsLog، تفكيك StarPlayerDatabase وLiveTvStudioScreen لتحسين الاستقرار وسرعة البناء، مع جميع إصلاحات المزامنة وتبويب New.",
-      notes_en: "Star Player 7.5 for Android & TV: Universal APK shrunk by ~60 MB, build_code support in the in-app updater, structured StarDiagnosticsLog error recording across DB/sync/update paths, modularized StarPlayerDatabase & LiveTvStudioScreen, faster cached Gradle builds, and all v7.4.1 sync & New tab fixes."
+      notes_ar: "إصدار Star Player 7.6 للأندرويد والشاشات (بناء 8500): إعادة تصميم واجهة IPTV في سطرين بأزرار مستقلة بدون فواصل رأسية و3 أزرار فقط أعلى اليمين (+ و≡ و⚙)، زر New بثلاث حالات واضحة، دمج خيارات Sort داخل لوحة القوائم والتصنيفات، قائمة ⋮ موحدة في كل الأقسام مع خيار تحديد الجديد كمقروء، وزر ⋮ ظاهر وخيار Rename في الفيديو والصوت.",
+      notes_en: "Star Player 7.6 for Android & TV (build 8500): redesigned 2-row IPTV navigation with standalone pill buttons and 3 top-right controls (+, ≡, ⚙), 3-state New filter pill, integrated Sort chips in Playlists/Categories, unified ⋮ context menu with Mark as viewed & Mark all new as viewed across all 4 IPTV sections, and visible ⋮ + Rename in Video & Music."
     }
   };
 
