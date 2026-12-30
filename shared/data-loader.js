@@ -7,9 +7,16 @@ const REGISTRY_PATH = "./docs/product-management/PRODUCT_REGISTRY.json";
 const BUNDLE_PATH = "./shared/ecosystem-bundle.json?v=11";
 const HOME_BUNDLE_PATH = "./shared/home-bundle.json?v=11";
 const pageBundlePath = (id) => `./shared/bundles/${id}.json?v=11`;
-const LS_CACHE_PREFIX = "dmm_bundle_v11_";
+const LS_CACHE_PREFIX = "dmm_bundle_v12_";
 const LS_TTL_MS = 1000 * 60 * 60 * 24 * 7; // 7 days max stale; revalidated silently once per session
-const SESSION_REVAL_PREFIX = "dmm_eco_reval_v11_";
+const SESSION_REVAL_PREFIX = "dmm_eco_reval_v12_";
+
+try {
+  for (let i = localStorage.length - 1; i >= 0; i--) {
+    const k = localStorage.key(i);
+    if (k && k.startsWith("dmm_bundle_v11_")) localStorage.removeItem(k);
+  }
+} catch {}
 
 const updateListeners = new Set();
 const memBundles = new Map();
@@ -304,7 +311,7 @@ export function getLatestReleasesByPlatform(product, releasesDoc) {
         release: byId.get(latestMap[edition.id]) || null,
       }));
     return { platform, items };
-  });
+  }, 300);
 }
 
 export function getPrimaryDownload(product, releasesDoc) {
