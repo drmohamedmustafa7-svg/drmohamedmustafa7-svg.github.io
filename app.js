@@ -491,25 +491,25 @@
       notes_en: "Latest official Magic Download Manager release with built-in automatic updates and browser integration."
     },
     starPc: {
-      version: "7.6",
-      release_date: "2026-12-28",
-      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.6/STAR_Player_v7.6_Setup.exe",
-      sha256: "a59ea1010190245c5be341e31b9c44bf35fa31a99d7f3774573d035adcae5849",
-      size_mb: 63.3,
-      notes_ar: "إصدار Star Player 7.6 للكمبيوتر (بناء 8500 — 64-بت و32-بت): واجهة IPTV موحدة ومضغوطة في سطرين فقط (Radio | Live TV | Movies | Series | Downloads)، تبديل وضع العرض بضغطة واحدة مع نقل خيارات الترتيب لقوائم البلاي ليست والكاتيجوري وقائمة ☰، ترتيب القنوات يدوياً مع الحفظ الدائم بعد المزامنة، وخيارات تحديد الجديد كمقروء.",
-      notes_en: "Star Player 7.6 for Windows PC (build 8500 — 64-bit & 32-bit x86): unified compact 2-row IPTV header, 1-click view cycling with Sort integrated into Playlists/Categories and the ☰ menu, sync-safe Manual Channel Reordering (⤒/↑/↓, context menu & Alt+Up/Down/Home), and Mark Section/All New as Viewed (including series episode updates)."
+      version: "7.7",
+      release_date: "2026-12-30",
+      download_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.7/STAR_Player_v7.7_Setup.exe",
+      sha256: "709e4e51e24b72d808e95fd7d7decd74f8593b29e28a354993524c04fd32bd79",
+      size_mb: 63.4,
+      notes_ar: "إصدار Star Player 7.7 للكمبيوتر (بناء 8600 — 64-بت و32-بت): مزامنة Xtream خلفية سريعة بدون توقف عبر اتصال قراءة مخصص للمزامنة، فتح فوري لتفاصيل وحلقات المسلسلات من الكاش، تطابق كامل 100% لعدادات وفلاتر New لليوم مع إصلاح تلقائي عند الفتح، والحفاظ على النقاط الخضراء للعناصر الجديدة أثناء المزامنة.",
+      notes_en: "Star Player 7.7 for Windows PC (build 8600 — 64-bit & 32-bit x86): fast non-stalling background Xtream sync with a dedicated non-interruptible sync reader, instant cached series/episode detail loading, 100% today-NEW badge & filter parity with automatic startup repair, and preserved green NEW indicators during sync."
     },
     starAndroid: {
-      version: "7.6",
-      release_date: "2026-12-28",
-      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.6/STAR_Player_v7.6_arm64.apk",
-      sha256_arm64: "12a6296cbc916b7a977b6cec104a74b252aa837e52c368abf73db3b254e33135",
+      version: "7.7",
+      release_date: "2026-12-30",
+      apk_arm64_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.7/STAR_Player_v7.7_arm64.apk",
+      sha256_arm64: "e365c18a2408bbdcfaeea2b891cbe1cec6856c95652e37eb6b8e7372f71a5f50",
       size_arm64_mb: 67.2,
-      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.6/STAR_Player_v7.6_Universal.apk",
-      sha256_universal: "e6b8ea62bf9967bd718c26826f9719fcbeee2f61420f2857dd30631f91ed927f",
+      apk_universal_url: "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.7/STAR_Player_v7.7_Universal.apk",
+      sha256_universal: "49ba1659faa66a31cc134177139ca401059e135c5b8c8762dcec7671bac95352",
       size_universal_mb: 116.7,
-      notes_ar: "إصدار Star Player 7.6 للأندرويد والشاشات (بناء 8500): إعادة تصميم واجهة IPTV في سطرين بأزرار مستقلة بدون فواصل رأسية و3 أزرار فقط أعلى اليمين (+ و≡ و⚙)، زر New بثلاث حالات واضحة، دمج خيارات Sort داخل لوحة القوائم والتصنيفات، قائمة ⋮ موحدة في كل الأقسام مع خيار تحديد الجديد كمقروء، وزر ⋮ ظاهر وخيار Rename في الفيديو والصوت.",
-      notes_en: "Star Player 7.6 for Android & TV (build 8500): redesigned 2-row IPTV navigation with standalone pill buttons and 3 top-right controls (+, ≡, ⚙), 3-state New filter pill, integrated Sort chips in Playlists/Categories, unified ⋮ context menu with Mark as viewed & Mark all new as viewed across all 4 IPTV sections, and visible ⋮ + Rename in Video & Music."
+      notes_ar: "إصدار Star Player 7.7 للأندرويد والشاشات (بناء 8600): ثبات تام أثناء المزامنة والتشغيل (مقبض قراءة WAL مشترك، معاملات غير حصرية، حفظ موضع التشغيل في الخلفية، وخفض أولوية فهرس البحث)، إصلاح المزامنة التلقائية لتطابق Sync Now، وتطابق كامل 100% لعناصر New لليوم مع إصلاح تلقائي عند الفتح وتحديثات مجمّعة لحلقات المسلسلات.",
+      notes_en: "Star Player 7.7 for Android & TV (build 8600): rock-solid Sync + Playback stability (shared WAL reader, non-exclusive transactions, offloaded position saving, low-priority FTS indexing), fixed Startup Sync cooldown/refresh parity with manual Sync Now, and 100% today-NEW badge & filter accuracy with automatic startup repair and batched series episode updates."
     }
   };
 
