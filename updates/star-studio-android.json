@@ -1,15 +1,15 @@
 {
     "app_id":  "star-studio-android",
     "name":  "Star Player",
-    "version":  "7.6",
-    "build_code":  8500,
-    "release_date":  "2026-12-28",
-    "apk_arm64_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.6/STAR_Player_v7.6_arm64.apk",
-    "sha256_arm64":  "12a6296cbc916b7a977b6cec104a74b252aa837e52c368abf73db3b254e33135",
+    "version":  "7.7",
+    "build_code":  8600,
+    "release_date":  "2026-12-30",
+    "apk_arm64_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.7/STAR_Player_v7.7_arm64.apk",
+    "sha256_arm64":  "e365c18a2408bbdcfaeea2b891cbe1cec6856c95652e37eb6b8e7372f71a5f50",
     "size_arm64_mb":  67.2,
-    "apk_universal_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.6/STAR_Player_v7.6_Universal.apk",
-    "sha256_universal":  "e6b8ea62bf9967bd718c26826f9719fcbeee2f61420f2857dd30631f91ed927f",
+    "apk_universal_url":  "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/star-player-v7.7/STAR_Player_v7.7_Universal.apk",
+    "sha256_universal":  "49ba1659faa66a31cc134177139ca401059e135c5b8c8762dcec7671bac95352",
     "size_universal_mb":  116.7,
-    "notes_ar":  "إصدار Star Player 7.6 للأندرويد والشاشات (بناء 8500): إعادة تصميم واجهة IPTV في سطرين بأزرار مستقلة بدون فواصل رأسية و3 أزرار فقط أعلى اليمين (+ و≡ و⚙)، زر New بثلاث حالات واضحة، دمج خيارات Sort داخل لوحة القوائم والتصنيفات، قائمة ⋮ موحدة في كل الأقسام مع خيار Mark as viewed وMark all new as viewed، وزر ⋮ ظاهر وخيار Rename في الفيديو والصوت بدعم صلاحيات MediaStore على أندرويد 10–15.",
-    "notes_en":  "Star Player 7.6 for Android \u0026 TV (build 8500): redesigned 2-row IPTV navigation with standalone pill buttons and 3 top-right controls (+, ≡, ⚙), 3-state New filter pill, integrated Sort chips in Playlists/Categories, unified ⋮ context menu with Mark as viewed \u0026 Mark all new as viewed across all 4 IPTV sections, and visible ⋮ + Rename with Android 10–15 MediaStore write-consent support in Video \u0026 Music."
+    "notes_ar":  "إصدار Star Player 7.7 للأندرويد والشاشات (بناء 8600): ثبات تام أثناء المزامنة والتشغيل (مقبض قراءة WAL مشترك، معاملات غير حصرية، حفظ موضع التشغيل في الخلفية، وخفض أولوية فهرس البحث)، إصلاح المزامنة التلقائية لتطابق Sync Now، وتطابق كامل 100% لعناصر New لليوم مع إصلاح تلقائي عند الفتح وتحديثات مجمّعة لحلقات المسلسلات.",
+    "notes_en":  "Star Player 7.7 for Android & TV (build 8600): rock-solid Sync + Playback stability (shared WAL reader, non-exclusive transactions, offloaded position saving, low-priority FTS indexing), fixed Startup Sync cooldown/refresh parity with manual Sync Now, and 100% today-NEW badge & filter accuracy with automatic startup repair and batched series episode updates."
 }
