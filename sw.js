@@ -1,5 +1,5 @@
 /* DMM Software Ecosystem — Extreme-Speed Stale-While-Revalidate Service Worker */
-const SW_VERSION = "dmm-sw-v11";
+const SW_VERSION = "dmm-sw-v12";
 const PRECACHE_URLS = [
   "./shared/tokens.css?v=11",
   "./shared/shell.js?v=11",
@@ -82,7 +82,23 @@ self.addEventListener("fetch", (event) => {
     return;
   }
 
-  // 3. Ecosystem JSON & unversioned CSS/JS: Stale-While-Revalidate
+  // 3. Ecosystem JSON & explicit no-cache requests: Network-First (offline fallback to cache)
+  if (url.pathname.endsWith(".json") || req.cache === "no-cache") {
+    event.respondWith(
+      caches.open(SW_VERSION).then(async (cache) => {
+        try {
+          const netRes = await fetch(new Request(req.url, { cache: "no-cache" }));
+          if (netRes && netRes.ok) cache.put(req, netRes.clone());
+          return netRes;
+        } catch {
+          return (await cache.match(req)) || Response.error();
+        }
+      })
+    );
+    return;
+  }
+
+  // 4. Unversioned CSS/JS: Stale-While-Revalidate
   event.respondWith(
     caches.open(SW_VERSION).then(async (cache) => {
       const cached = await cache.match(req);
