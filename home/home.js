@@ -13,7 +13,7 @@ import {
   renderMobilePromoFrame,
   renderResponsivePromoMedia,
   renderDeviceFrame,
-} from "../shared/shell.js?v=11";
+} from "../shared/shell.js?v=13";
 import {
   loadActiveEcosystemBundles,
   onEcosystemUpdate,
@@ -26,7 +26,7 @@ import {
   hasMobileVisuals,
   getMobilePromoForContext,
   getMobileScreenForContext,
-} from "../shared/data-loader.js?v=11";
+} from "../shared/data-loader.js?v=13";
 
 const AUTOPLAY_MS = 5500;
 
@@ -364,7 +364,7 @@ async function boot() {
     const mobileScreenSrc = (supportsMobile || isMobOnly) ? getMobileScreenForContext(product, theme, lang) : null;
 
     const summaries = summarizePlatformVersions(product, releases);
-    const topVer = summaries[0]?.versionLabel || "";
+    const topVer = summaries[0]?.primaryVersionLabel || summaries[0]?.versionLabel || "";
     const devText = deviceBadgeLabel(product, c);
     const modeLabel = `${theme === "light" ? "Light" : "Dark"} · ${lang === "ar" ? "عربي" : "EN"}`;
 
@@ -489,7 +489,7 @@ async function boot() {
       .map(({ entry, product, releases }, i) => {
         const displayName = productDisplayName(product, lang, entry);
         const summaries = summarizePlatformVersions(product, releases);
-        const topVer = summaries[0]?.versionLabel || "";
+        const topVer = summaries[0]?.primaryVersionLabel || summaries[0]?.versionLabel || "";
         return `
           <a
             class="store-dock-item ${i === activeIdx ? "is-active" : ""}"

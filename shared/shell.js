@@ -2,8 +2,8 @@
  * Shared Ecosystem Shell: unified Light/Dark theme state, dynamic nav from registry,
  * bilingual AR/EN (RTL/LTR) switcher, optimized WebP asset resolution, SW + speculation rules.
  */
-import { loadRegistry, t, escapeHtml, productDisplayName } from "./data-loader.js?v=11";
-import { OPT_ASSETS } from "./asset-map.js?v=11";
+import { loadRegistry, t, escapeHtml, productDisplayName } from "./data-loader.js?v=13";
+import { OPT_ASSETS } from "./asset-map.js?v=13";
 
 const LANG_KEY = "dmm_lang";
 const THEME_KEY = "dmm_theme";

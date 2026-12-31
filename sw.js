@@ -1,11 +1,11 @@
 /* DMM Software Ecosystem — Extreme-Speed Stale-While-Revalidate Service Worker */
-const SW_VERSION = "dmm-sw-v12";
+const SW_VERSION = "dmm-sw-v13";
 const PRECACHE_URLS = [
-  "./shared/tokens.css?v=11",
-  "./shared/shell.js?v=11",
-  "./shared/data-loader.js?v=11",
-  "./shared/asset-map.js?v=11",
-  "./shared/home-bundle.json?v=11",
+  "./shared/tokens.css?v=13",
+  "./shared/shell.js?v=13",
+  "./shared/data-loader.js?v=13",
+  "./shared/asset-map.js?v=13",
+  "./shared/home-bundle.json?v=13",
 ];
 
 self.addEventListener("install", (event) => {
@@ -29,7 +29,7 @@ self.addEventListener("activate", (event) => {
 function isCacheFirstAsset(url) {
   const p = url.pathname;
   if (p.includes("/assets/opt/")) return true;
-  if (url.searchParams.get("v") === "11" && !p.endsWith(".json")) return true;
+  if (url.searchParams.get("v") === "13" && !p.endsWith(".json")) return true;
   return /\.(png|webp|jpg|jpeg|ico|woff2)$/i.test(p);
 }
 

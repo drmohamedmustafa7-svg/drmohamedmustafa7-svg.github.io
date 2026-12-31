@@ -276,6 +276,7 @@
             }
           },
           "recommended": { "type": "boolean" },
+          "hidden": { "type": "boolean" },
           "packageType": {
             "type": "string",
             "enum": ["installer-exe", "portable-zip", "apk", "msi", "dmg", "appimage", "deb", "other"]

@@ -4,17 +4,18 @@
  */
 
 const REGISTRY_PATH = "./docs/product-management/PRODUCT_REGISTRY.json";
-const BUNDLE_PATH = "./shared/ecosystem-bundle.json?v=11";
-const HOME_BUNDLE_PATH = "./shared/home-bundle.json?v=11";
-const pageBundlePath = (id) => `./shared/bundles/${id}.json?v=11`;
-const LS_CACHE_PREFIX = "dmm_bundle_v12_";
-const LS_TTL_MS = 1000 * 60 * 60 * 24 * 7; // 7 days max stale; revalidated silently once per session
-const SESSION_REVAL_PREFIX = "dmm_eco_reval_v12_";
+const BUNDLE_PATH = "./shared/ecosystem-bundle.json?v=13";
+const HOME_BUNDLE_PATH = "./shared/home-bundle.json?v=13";
+const pageBundlePath = (id) => `./shared/bundles/${id}.json?v=13`;
+const LS_CACHE_PREFIX = "dmm_bundle_v13_";
+const LS_TTL_MS = 1000 * 60 * 60 * 24 * 7; // 7 days max stale; revalidated silently on load
 
 try {
   for (let i = localStorage.length - 1; i >= 0; i--) {
     const k = localStorage.key(i);
-    if (k && k.startsWith("dmm_bundle_v11_")) localStorage.removeItem(k);
+    if (k && (k.startsWith("dmm_bundle_v11_") || k.startsWith("dmm_bundle_v12_"))) {
+      localStorage.removeItem(k);
+    }
   }
 } catch {}
 
@@ -172,20 +173,17 @@ async function revalidateInBackground(productId = null) {
   if (revalScheduled.has(scope.key)) return;
   revalScheduled.add(scope.key);
 
-  let sessionDone = false;
-  try {
-    sessionDone = sessionStorage.getItem(`${SESSION_REVAL_PREFIX}${scope.key}`) === "1";
-  } catch {}
-  if (sessionDone) return;
-
   scheduleIdle(async () => {
     try {
       const current = await ensureBundle(productId);
       const fresh = await fetchJson(scope.url, "no-cache").catch(() => null);
       let changed = false;
       if (fresh?.registry?.products && fresh?.products) {
-        if (JSON.stringify(fresh.products) !== JSON.stringify(current.products) ||
-            JSON.stringify(fresh.registry) !== JSON.stringify(current.registry)) {
+        if (
+          fresh.generatedAt !== current.generatedAt ||
+          JSON.stringify(fresh.products) !== JSON.stringify(current.products) ||
+          JSON.stringify(fresh.registry) !== JSON.stringify(current.registry)
+        ) {
           writeLocalBundle(fresh, scope);
           changed = true;
         }
@@ -216,14 +214,11 @@ async function revalidateInBackground(productId = null) {
           }
         }
       }
-      try {
-        sessionStorage.setItem(`${SESSION_REVAL_PREFIX}${scope.key}`, "1");
-      } catch {}
       if (changed) notifyUpdate();
     } catch {
       // Offline or transient network error — keep fast cached state silently
     }
-  }, 1500);
+  }, 150);
 }
 
 export async function loadRegistry() {
@@ -305,7 +300,7 @@ export function getLatestReleasesByPlatform(product, releasesDoc) {
   const latestMap = releasesDoc.latestByEdition || {};
   return (product.platforms || []).map((platform) => {
     const items = (product.editions || [])
-      .filter((ed) => ed.platform === platform.id)
+      .filter((ed) => ed.platform === platform.id && !ed.hidden)
       .map((edition) => ({
         edition,
         release: byId.get(latestMap[edition.id]) || null,
@@ -325,13 +320,29 @@ export function getPrimaryDownload(product, releasesDoc) {
   );
 }
 
+function compareSemverDesc(a, b) {
+  const pa = String(a || "").split(".").map((n) => parseInt(n, 10) || 0);
+  const pb = String(b || "").split(".").map((n) => parseInt(n, 10) || 0);
+  const len = Math.max(pa.length, pb.length);
+  for (let i = 0; i < len; i++) {
+    const diff = (pb[i] || 0) - (pa[i] || 0);
+    if (diff !== 0) return diff;
+  }
+  return 0;
+}
+
 export function summarizePlatformVersions(product, releasesDoc) {
   const groups = getLatestReleasesByPlatform(product, releasesDoc);
   return groups.map(({ platform, items }) => {
     const versions = [...new Set(items.map((i) => i.release?.version).filter(Boolean))];
+    const recVer = items.find((i) => i.edition?.recommended && i.release?.version)?.release?.version || null;
+    const highestVer = versions.length > 0 ? [...versions].sort(compareSemverDesc)[0] : null;
+    const primaryVersion = recVer || highestVer || null;
     return {
       platform,
       versions,
+      primaryVersion,
+      primaryVersionLabel: primaryVersion ? `v${primaryVersion}` : "—",
       versionLabel: versions.length > 0 ? versions.map((v) => `v${v}`).join(" / ") : "—",
     };
   });
