@@ -10,7 +10,7 @@ import {
   bindCopyButtons,
   renderVerifyDetails,
   renderRelatedProductsHtml,
-} from "../../shared/shell.js?v=13";
+} from "../../shared/shell.js?v=14";
 import {
   loadProductBundle,
   loadActiveEcosystemBundles,
@@ -19,7 +19,7 @@ import {
   escapeHtml,
   getLatestReleasesByPlatform,
   getHeroImageForContext,
-} from "../../shared/data-loader.js?v=13";
+} from "../../shared/data-loader.js?v=14";
 
 const PRODUCT_ID = "islamic-life";
 
@@ -63,9 +63,6 @@ async function boot() {
       const widgetBanner = screenshots.find(
         (s) => s.group === "widgets" && s.src.includes("showcase-widgets")
       );
-      const widgetShots = screenshots.filter(
-        (s) => s.group === "widgets" && !s.src.includes("showcase-widgets")
-      );
       const steps = product.guideSteps || [];
       const faqs = product.faqs || [];
       const supportLinks = product.supportLinks || [];
@@ -73,56 +70,54 @@ async function boot() {
 
       const stats = isAr
         ? [
-            { num: "38", label: "ويدجت حية", sub: "على شاشتك الرئيسية" },
-            { num: "101", label: "كتاب PDF محقق", sub: "تحميل وقراءة أوفلاين" },
-            { num: "39", label: "داعية وعالم", sub: "بكاش محلي ذكي" },
-            { num: "25", label: "أذان نقي", sub: "موحّد الصوت وواضح" },
+            { num: "38", label: "ويدجت أنيقة", sub: "تزيّن شاشة موبايلك" },
+            { num: "+100", label: "كتاب للقراءة", sub: "معاك في أي وقت بدون نت" },
+            { num: "39", label: "عالم وداعية", sub: "دروس هادية بلا إعلانات" },
+            { num: "25", label: "صوت أذان نقي", sub: "اختار صوتك المفضل" },
             { num: "0", label: "إعلانات أو اشتراكات", sub: "مجاني لراحة بالك" },
           ]
         : [
-            { num: "38", label: "Live Widgets", sub: "Right on your home screen" },
-            { num: "101", label: "Verified PDF Books", sub: "Offline download & read" },
-            { num: "39", label: "Scholars & Teachers", sub: "Smart local cache" },
-            { num: "25", label: "Pure Adhan Voices", sub: "Normalized & clear" },
-            { num: "0", label: "Ads or Subscriptions", sub: "Built for peace of mind" },
+            { num: "38", label: "Elegant Widgets", sub: "Right on your home screen" },
+            { num: "100+", label: "Books to Read", sub: "Available anytime offline" },
+            { num: "39", label: "Trusted Scholars", sub: "Calm ad-free lessons" },
+            { num: "25", label: "Adhan Voices", sub: "Pick your favorite voice" },
+            { num: "0", label: "Ads or Fees", sub: "Free for peace of mind" },
           ];
 
       const widgetHighlights = isAr
         ? [
-            "✨ ويدجت مطابق 100% لبطاقة الرئيسية",
-            "🕌 بطاقة القبة الذهبية (أخضر × ذهبي)",
-            "● مسار الصلوات بالنقاط",
-            "⊞ شبكة البطاقات الست",
-            "🔠 تكبير خط خطي 80%–160%",
-            "📏 صف واحد حقيقي (40dp)",
-            "🌅 الشروق في جميع المواقيت",
-            "🎉 محدد المناسبة الإسلامية",
+            "🕌 بطاقة القبة الذهبية الفاخرة",
+            "⏱️ عدّاد الصلاة القادمة على شاشتك",
+            "● مسار صلوات اليوم بالكامل",
+            "🔠 خط واضح تكبّره براحتك",
+            "🎨 ألوان وشفافية تناسب خلفيتك",
+            "🌅 مواعيد الشروق والصلوات الخمس",
+            "🌙 التاريخ الهجري والمناسبة القادمة",
           ]
         : [
-            "✨ 100% Home-Card Replica",
-            "🕌 Royal Golden Dome Card",
-            "● Prayer Timeline Dots",
-            "⊞ Six-Cards Grid",
-            "🔠 Linear 80%–160% Font Scale",
-            "📏 True 1-Row Bars (40dp)",
-            "🌅 Sunrise in Every Widget",
-            "🎉 Islamic Occasion Selector",
+            "🕌 Golden Dome Card",
+            "⏱️ Next-Prayer Countdown",
+            "● Daily Prayer Timeline",
+            "🔠 Adjustable Clear Text",
+            "🎨 Colors & Wallpaper Transparency",
+            "🌅 Sunrise & All Five Prayers",
+            "🌙 Hijri Date & Next Occasion",
           ];
 
       const filterTabs = [
         { id: "all", label: isAr ? "الكل" : "All" },
         { id: "home", label: isAr ? "الواجهة الرئيسية" : "Home Screen" },
-        { id: "widgets", label: isAr ? "الويدجت" : "Live Widgets" },
-        { id: "mobile", label: isAr ? "المصحف والمكتبة والمرئيات" : "Mushaf, Library & More" },
+        { id: "mobile", label: isAr ? "المصحف والأذكار" : "Quran & Adhkar" },
       ];
 
+      const galleryShots = screenshots.filter((s) => s !== widgetBanner);
       const filteredShots =
         galleryFilter === "all"
-          ? screenshots
-          : screenshots.filter((s) => (s.group || "mobile") === galleryFilter);
+          ? galleryShots
+          : galleryShots.filter((s) => (s.group || "mobile") === galleryFilter);
 
       const heroIdxInAll = heroImg
-        ? [{ src: optImg(heroImg, "shot"), alt: displayName, caption: `${displayName} — v${latestVer}` }]
+        ? [{ src: optImg(heroImg, "shot"), alt: displayName, caption: displayName }]
         : [];
       const lbItems = screenshots.map((s) => ({
         src: optImg(s.src, "shot"),
@@ -153,8 +148,8 @@ async function boot() {
               </div>
               <p class="il-hero-headline">${
                 isAr
-                  ? "سكينة يومك وعبادتك.. بين يديك وبلا إعلانات أو تشتيت"
-                  : "Calm daily worship — accurate, private, and completely ad-free"
+                  ? "كل عبادتك اليومية في مكان واحد هادئ.. بدون إعلانات وبدون نت"
+                  : "Your entire daily worship in one calm app — ad-free and offline"
               }</p>
               <p class="il-lead">${escapeHtml(t(product.longDescription, lang))}</p>
               <div class="il-badges">
@@ -167,13 +162,13 @@ async function boot() {
               </div>
               <div class="il-cta-row">
                 <a class="il-btn il-btn-gold" href="#downloads">
-                  ${platformIcon("android")} ${isAr ? "حمّل موصول للأندرويد" : "Download Mawsool"} (v${escapeHtml(latestVer)})
+                  ${platformIcon("android")} ${isAr ? "حمّل موصول مجاناً" : "Download Mawsool Free"}
                 </a>
                 <a class="il-btn il-btn-primary" href="#widgets">
-                  ${isAr ? "استعراض الويدجت (38)" : "See 38 Live Widgets"}
+                  ${isAr ? "شاهد الويدجت الأنيقة" : "See Elegant Widgets"}
                 </a>
-                <a class="il-btn il-btn-outline" href="#gallery">
-                  ${isAr ? "استعراض الواجهات" : "Preview Screens"}
+                <a class="il-btn il-btn-outline" href="#features">
+                  ${isAr ? "هتستفيد إيه؟" : "See Benefits"}
                 </a>
               </div>
             </div>
@@ -181,18 +176,18 @@ async function boot() {
             <div class="il-emblem-card">
               ${
                 heroImg
-                  ? `<img class="il-hero-showcase" id="ilHeroPreview" src="${escapeHtml(optImg(heroImg, "shot"))}" alt="${displayName} v${escapeHtml(latestVer)}" loading="eager" decoding="async" fetchpriority="high" />`
+                  ? `<img class="il-hero-showcase" id="ilHeroPreview" src="${escapeHtml(optImg(heroImg, "shot"))}" alt="${displayName}" loading="eager" decoding="async" fetchpriority="high" />`
                   : `<img class="il-emblem-icon" src="${escapeHtml(optImg(product.assets.logo, "logo"))}" alt="${displayName}" loading="eager" decoding="async" />`
               }
               <div class="il-emblem-meta">
-                <span class="il-emblem-ver" dir="ltr">Android · v${escapeHtml(latestVer)}</span>
-                <span>${isAr ? "هواتف أندرويد الحديثة (Android 7.0+)" : "Modern Android phones (Android 7.0+)"}</span>
+                <span class="il-emblem-ver">${isAr ? "لهواتف أندرويد الحديثة" : "For Modern Android Phones"}</span>
+                <span>${isAr ? "مجاني تماماً · بدون إعلانات · بدون تسجيل" : "Free forever · Zero ads · No sign-up"}</span>
               </div>
             </div>
           </div>
         </section>
 
-        <section class="il-stats-bar" aria-label="${isAr ? "أرقام موصول" : "Mawsool Highlights"}">
+        <section class="il-stats-bar" aria-label="${isAr ? "فوائد موصول بالأرقام" : "Mawsool at a Glance"}">
           ${stats
             .map(
               (st) => `
@@ -210,9 +205,9 @@ async function boot() {
             ? `
           <section class="il-section">
             <div class="il-section-head">
-              <span class="il-section-kicker">${isAr ? "القيمة الحقيقية في يومك" : "Daily Peace of Mind"}</span>
-              <h2>${isAr ? "لماذا يرافقك موصول كل يوم؟" : "Why Mawsool Fits Effortlessly Into Your Day"}</h2>
-              <p>${isAr ? "كل تفصيلة صُمّمت لتسهّل عليك المحافظة على صلاتك ووردك وذكرك بهدوء وثقة — حتى لو كنت بدون إنترنت." : "Every screen is crafted to help you stay consistent with prayer, Quran, and remembrance — calmly and reliably, even offline."}</p>
+              <span class="il-section-kicker">${isAr ? "فائدتك اليومية" : "Everyday Value"}</span>
+              <h2>${isAr ? "هتستفيد إيه كل يوم مع موصول؟" : "How Mawsool Makes Your Day Easier"}</h2>
+              <p>${isAr ? "بدل ما تتشتت بين تطبيقات كتير مليانة إعلانات، موصول بيجمع لك اللي تحتاجه فعلاً ببساطة وهدوء." : "Skip juggling dozens of noisy apps — Mawsool keeps what matters calm, simple, and ready whenever you need it."}</p>
             </div>
             <div class="il-benefits-grid">
               ${benefits
@@ -232,60 +227,36 @@ async function boot() {
         }
 
         ${
-          widgetBanner || widgetShots.length
+          widgetBanner
             ? `
           <section class="il-section" id="widgets">
             <div class="il-widgets-panel">
               <div class="il-section-head">
-                <span class="il-section-kicker">${isAr ? "استوديو الويدجت · 38 تصميماً حياً" : "Live Widget Studio · 38 Designs"}</span>
-                <h2>${isAr ? "مواقيتك وأذكارك على شاشتك الرئيسية بلمحة عين" : "Your Prayer Times & Adhkar at a Single Glance"}</h2>
-                <p>${isAr ? "اختر من 38 ويدجت حية تضع مواقيتك وأذكارك أمام عينيك على الشاشة الرئيسية: بطاقة الرئيسية المطابقة، بطاقة القبة الذهبية، مسار الصلوات بالنقاط، شبكة البطاقات الست، والشريط الصف الواحد — مع تكبير خط خطي حتى 160%." : "Choose from 38 live native widgets that bring prayer times & Adhkar to your home screen: the 100% Home-Card Replica, Royal Golden Dome, Timeline Dots, Six-Cards Grid, and sleek 1-row bars with linear font scaling up to 160%."}</p>
+                <span class="il-section-kicker">${isAr ? "على شاشة هاتفك · 38 تصميماً" : "On Your Home Screen · 38 Designs"}</span>
+                <h2>${isAr ? "مواقيتك قدام عينيك.. من غير ما تفتح التطبيق" : "Your Prayer Times Right Where You Look First"}</h2>
+                <p>${isAr ? "اختار الشكل واللون وحجم الخط اللي يريح عينك، وخلّي مواقيت صلاتك والعدّاد التنازلي والتاريخ الهجري ظاهرين بجمال وهدوء على شاشة موبايلك." : "Pick the style, colors, and text size that suit your eye so prayer times, the countdown, and the Hijri date stay peacefully in sight."}</p>
               </div>
-              ${
-                widgetBanner
-                  ? `
-                <div class="il-widgets-banner" data-all-shot-idx="${screenshots.indexOf(widgetBanner)}" role="button" tabindex="0">
-                  <img src="${escapeHtml(optImg(widgetBanner.src, "shot"))}" alt="${escapeHtml(widgetBanner.alt || displayName)}" loading="eager" decoding="async" />
-                </div>`
-                  : ""
-              }
+              <div class="il-widgets-banner" data-all-shot-idx="${screenshots.indexOf(widgetBanner)}" role="button" tabindex="0">
+                <img src="${escapeHtml(optImg(widgetBanner.src, "shot"))}" alt="${escapeHtml(widgetBanner.alt || displayName)}" loading="eager" decoding="async" />
+              </div>
               <div class="il-widgets-chips">
                 ${widgetHighlights.map((w) => `<span class="il-w-chip">${escapeHtml(w)}</span>`).join("")}
               </div>
-              ${
-                !widgetBanner && widgetShots.length
-                  ? `
-                <div class="il-widgets-shots">
-                  ${widgetShots
-                    .map((s) => {
-                      const idx = screenshots.indexOf(s);
-                      return `
-                      <figure class="il-shot-card" data-all-shot-idx="${idx}" role="button" tabindex="0">
-                        <div class="il-shot-media">
-                          <img src="${escapeHtml(optImg(s.src, "shot"))}" alt="${escapeHtml(s.alt || displayName)}" loading="eager" decoding="async" />
-                        </div>
-                        <figcaption class="il-shot-caption">${escapeHtml(t(s.caption, lang))}</figcaption>
-                      </figure>`;
-                    })
-                    .join("")}
-                </div>`
-                  : ""
-              }
             </div>
           </section>`
             : ""
         }
 
         ${
-          screenshots.length
+          galleryShots.length
             ? `
           <section class="il-section" id="gallery">
             <div class="il-section-head">
-              <span class="il-section-kicker">${isAr ? "استعراض الواجهات · v" + escapeHtml(latestVer) : "UI Preview · v" + escapeHtml(latestVer)}</span>
-              <h2>${isAr ? "جولة داخل تجربة موصول" : "Inside the Mawsool Experience"}</h2>
-              <p>${isAr ? "استعرض أبرز واجهات موصول ومزايا الإصدار v3.0.0 — اضغط على أي صورة لتكبيرها." : "Explore Mawsool's key screens and v3.0.0 highlights — click any image to zoom in."}</p>
+              <span class="il-section-kicker">${isAr ? "نظرة من الداخل" : "Inside Mawsool"}</span>
+              <h2>${isAr ? "شوف هدوء وبساطة التطبيق بنفسك" : "See How Calm & Simple It Feels"}</h2>
+              <p>${isAr ? "اضغط على أي صورة لتكبيرها واستعراض الواجهة عن قرب." : "Tap any preview to zoom in and explore up close."}</p>
             </div>
-            <div class="il-filter-row" role="tablist" aria-label="${isAr ? "تصفية اللقطات" : "Filter screenshots"}">
+            <div class="il-filter-row" role="tablist" aria-label="${isAr ? "تصفية الصور" : "Filter previews"}">
               ${filterTabs
                 .map(
                   (tab) =>
@@ -294,15 +265,11 @@ async function boot() {
                 .join("")}
             </div>
             <div class="il-gallery-grid">
-              ${(galleryFilter === "all" && widgetBanner
-                ? filteredShots.filter((s) => s !== widgetBanner)
-                : filteredShots
-              )
+              ${filteredShots
                 .map((s) => {
                   const idx = screenshots.indexOf(s);
-                  const isWide = s.src.includes("showcase-widgets");
                   return `
-                  <figure class="il-shot-card ${isWide ? "is-wide" : ""}" data-all-shot-idx="${idx}" role="button" tabindex="0">
+                  <figure class="il-shot-card" data-all-shot-idx="${idx}" role="button" tabindex="0">
                     <div class="il-shot-media">
                       <img src="${escapeHtml(optImg(s.src, "shot"))}" alt="${escapeHtml(s.alt || displayName)}" loading="eager" decoding="async" />
                     </div>
@@ -317,9 +284,9 @@ async function boot() {
 
         <section class="il-section" id="features">
           <div class="il-section-head">
-            <span class="il-section-kicker">${isAr ? "جديد الإصدار v" + escapeHtml(latestVer) : "What's New in v" + escapeHtml(latestVer)}</span>
-            <h2>${isAr ? "كل ما تحتاجه لتستغني عن التطبيقات المزدحمة" : "Everything You Need in One Calm App"}</h2>
-            <p>${isAr ? "تطويرات عملية تركّز على دقة المواقيت، سرعة الوصول، وحفظ وقتك وخصوصيتك." : "Practical upgrades focused on accurate prayer times, instant access, and protecting your focus and privacy."}</p>
+            <span class="il-section-kicker">${isAr ? "مصمّم لراحتك" : "Built Around Your Day"}</span>
+            <h2>${isAr ? "إزاي موصول هيساعدك في يومك؟" : "Practical Ways Mawsool Helps You Every Day"}</h2>
+            <p>${isAr ? "كل ميزة في موصول اتعملت عشان توفر وقتك، تحمي تركيزك، وتخلي المحافظة على صلاتك ووردك أسهل." : "Every detail is here to save your time, protect your focus, and make daily worship effortless."}</p>
           </div>
           <div class="il-features-grid">
             ${features
@@ -339,9 +306,9 @@ async function boot() {
 
         <section class="il-section" id="downloads">
           <div class="il-section-head">
-            <span class="il-section-kicker">${isAr ? "تحميل مباشر وموثّق" : "Direct Verified Download"}</span>
-            <h2>${isAr ? "التحميل الرسمي — موصول لهواتف أندرويد" : "Official Download — Mawsool for Android"}</h2>
-            <p>${isAr ? "ملف APK الرسمي لأغلب هواتف أندرويد الحديثة مع بصمة تحقق SHA-256، مجاني تماماً وبدون أي إعلانات." : "Official APK for modern Android phones with verified SHA-256 checksum — free forever with zero ads."}</p>
+            <span class="il-section-kicker">${isAr ? "مجاني ومباشر" : "Free & Direct"}</span>
+            <h2>${isAr ? "حمّل موصول مجاناً على هاتفك" : "Download Mawsool Free on Your Phone"}</h2>
+            <p>${isAr ? "ابدأ خلال دقيقة واحدة — بدون حساب، بدون اشتراكات، وبدون أي إعلانات." : "Start in under a minute — no account, no subscription, and zero ads."}</p>
           </div>
           <div class="il-downloads-grid">
             ${allReleases
@@ -357,10 +324,9 @@ async function boot() {
                     <div class="il-dl-meta" dir="ltr">
                       <span>v${escapeHtml(release.version)}</span>
                       <span>${escapeHtml(release.fileSizeLabel)}</span>
-                      <span>${escapeHtml(release.releaseDate)}</span>
                     </div>
                     <a class="il-btn ${rec ? "il-btn-gold" : "il-btn-primary"}" href="${escapeHtml(release.downloadUrl)}" target="_blank" rel="noopener noreferrer" style="width:100%;">
-                      ${isAr ? "تحميل موصول الآن" : "Download Mawsool Now"} — ${escapeHtml(release.fileSizeLabel)}
+                      ${isAr ? "تحميل موصول مجاناً" : "Download Mawsool Free"} — ${escapeHtml(release.fileSizeLabel)}
                     </a>
                     ${renderVerifyDetails(release.sha256, lang, {
                       fileName: release.fileName,
@@ -372,11 +338,11 @@ async function boot() {
               .join("")}
           </div>
           <div class="il-notice-box">
-            <strong>${isAr ? "ملاحظة حول الأذان والتقويم:" : "Adhan & Calendar Note:"}</strong>
+            <strong>${isAr ? "ضمان راحة البال:" : "Peace of Mind Guarantee:"}</strong>
             ${
               isAr
-                ? "تضم المكتبة 25 أذاناً نقياً موحّد الصوت بصيغة OGG Vorbis (مع اعتماد أذان المدينة — البخاري افتراضياً بتلاشٍ نظيف وإصلاح WakeLock وAudioFocusRequest لمنع الانقطاع)، وإمكانية تخصيص أذان مستقل لكل صلاة. كما يتزامن التاريخ الهجري تلقائياً مع دار الإفتاء المصرية في مصر وتقويم أم القرى في السعودية."
-                : "Includes 25 loudness-normalized OGG Vorbis Adhans (Madinah Bukhari clean-fade default with WakeLock & AudioFocusRequest fixes) plus per-prayer custom audio selection. Hijri dates sync automatically with Dar Al-Ifta Egypt in EG and Umm Al-Qura in SA."
+                ? "موصول مجاني مدى الحياة ومصمّم ليحترم خصوصيتك ووقتك — لا إعلانات مزعجة، لا تسجيل حساب إجباري، ويعمل معك في كل مكان حتى عند انقطاع الإنترنت."
+                : "Mawsool is free for life and built to respect your time and privacy — zero ads, no forced account sign-up, and reliable offline access anywhere."
             }
           </div>
           ${

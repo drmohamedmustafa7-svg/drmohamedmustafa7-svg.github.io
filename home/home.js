@@ -13,7 +13,7 @@ import {
   renderMobilePromoFrame,
   renderResponsivePromoMedia,
   renderDeviceFrame,
-} from "../shared/shell.js?v=13";
+} from "../shared/shell.js?v=14";
 import {
   loadActiveEcosystemBundles,
   onEcosystemUpdate,
@@ -26,7 +26,7 @@ import {
   hasMobileVisuals,
   getMobilePromoForContext,
   getMobileScreenForContext,
-} from "../shared/data-loader.js?v=13";
+} from "../shared/data-loader.js?v=14";
 
 const AUTOPLAY_MS = 5500;
 

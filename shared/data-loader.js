@@ -4,16 +4,21 @@
  */
 
 const REGISTRY_PATH = "./docs/product-management/PRODUCT_REGISTRY.json";
-const BUNDLE_PATH = "./shared/ecosystem-bundle.json?v=13";
-const HOME_BUNDLE_PATH = "./shared/home-bundle.json?v=13";
-const pageBundlePath = (id) => `./shared/bundles/${id}.json?v=13`;
-const LS_CACHE_PREFIX = "dmm_bundle_v13_";
+const BUNDLE_PATH = "./shared/ecosystem-bundle.json?v=14";
+const HOME_BUNDLE_PATH = "./shared/home-bundle.json?v=14";
+const pageBundlePath = (id) => `./shared/bundles/${id}.json?v=14`;
+const LS_CACHE_PREFIX = "dmm_bundle_v14_";
 const LS_TTL_MS = 1000 * 60 * 60 * 24 * 7; // 7 days max stale; revalidated silently on load
 
 try {
   for (let i = localStorage.length - 1; i >= 0; i--) {
     const k = localStorage.key(i);
-    if (k && (k.startsWith("dmm_bundle_v11_") || k.startsWith("dmm_bundle_v12_"))) {
+    if (
+      k &&
+      (k.startsWith("dmm_bundle_v11_") ||
+        k.startsWith("dmm_bundle_v12_") ||
+        k.startsWith("dmm_bundle_v13_"))
+    ) {
       localStorage.removeItem(k);
     }
   }

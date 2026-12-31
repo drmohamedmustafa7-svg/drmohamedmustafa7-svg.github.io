@@ -8,16 +8,16 @@
     "./islamic-life.html"
   ],
   "tagline": {
-    "ar": "رفيقك اليومي للعبادة والقرآن والمواقيت — بدون إنترنت وبدون إعلانات",
-    "en": "Your Calm Daily Companion for Prayer, Quran & Adhkar — Offline & Ad-Free"
+    "ar": "رفيقك اليومي للعبادة والقرآن والمواقيت — مجاني، بدون نت، وبدون إعلانات",
+    "en": "Your Calm Daily Companion for Prayer, Quran & Adhkar — Free, Offline & Ad-Free"
   },
   "shortDescription": {
-    "ar": "مواقيت دقيقة بتقويم دار الإفتاء المصرية وأم القرى، 38 ويدجت حية على شاشتك، 101 كتاب PDF محقق، المصحف المصري والسعودي، و39 داعية بكاش محلي — مجاني وبدون إعلانات.",
-    "en": "Accurate Dar Al-Ifta Egypt & Umm Al-Qura Hijri sync, 38 live home-screen widgets, 101 verified offline PDF books, Egyptian & Saudi Mushafs, and 39 cached scholars — free & ad-free."
+    "ar": "صلاتك وأذانك في وقتهما، مصحفك وأذكارك، 38 ويدجت أنيقة على شاشتك، وأكثر من 100 كتاب ومكتبة علماء بلا إعلانات — كل عبادتك اليومية في مكان واحد هادئ.",
+    "en": "Accurate prayer times & clear Adhan, comfortable Quran & Adhkar, 38 elegant home-screen widgets, 100+ books, and ad-free scholar lessons — all in one calm app."
   },
   "longDescription": {
-    "ar": "تطبيق موصول (الإصدار v3.0.0) يجمع لك كل ما تحتاجه ليومك الإيماني في مكان واحد هادئ، سريع، ومجاني بالكامل دون إعلانات أو حساب إجباري. اطمئن لدقة مواقيت الصلاة والتاريخ الهجري الرسمي حسب دولتك، وتابع يومك بلمحة عين عبر 38 ويدجت حية على شاشة هاتفك، واقرأ القرآن والمكتبة الرقمية واستمع للعلماء والأذان النقي حتى بدون إنترنت.",
-    "en": "Mawsool (v3.0.0) brings your daily worship together in one calm, fast, completely free app with zero ads and no mandatory account. Rely on official country-based Hijri dates and accurate prayer times, glance at your schedule with 38 live home-screen widgets, and enjoy the Quran, 101 verified books, ad-free scholars, and crystal-clear Adhan — even offline."
+    "ar": "موصول يريحك من التنقل بين عشرات التطبيقات المزدحمة بالإعلانات. هتلاقي فيه مواقيت الصلاة والتاريخ الهجري المظبوطين حسب بلدك، وأذان واضح في معاده حتى لو الموبايل مقفول، وويدجت أنيقة تخلّي الصلاة القادمة قدام عينك، مع مصحفك وأذكارك وأكثر من 100 كتاب للقراءة — كله مجاناً وبلا إنترنت وبلا تسجيل حساب.",
+    "en": "Mawsool replaces cluttered, ad-filled apps with one calm place for your day. Enjoy reliable prayer times and Hijri dates matched to your country, clear Adhan alerts even with your screen locked, elegant home-screen widgets, comfortable Quran reading, and 100+ books — completely free, offline, and with no account needed."
   },
   "category": {
     "ar": "التطبيقات الإسلامية",
@@ -25,44 +25,44 @@
   },
   "badges": [
     {
-      "ar": "لهواتف أندرويد الحديثة",
-      "en": "Modern Android Phones"
+      "ar": "مجاني مدى الحياة",
+      "en": "Free Forever"
     },
     {
       "ar": "يعمل بدون إنترنت",
-      "en": "Offline-First"
+      "en": "Works Offline"
     },
     {
-      "ar": "مجاني وبدون إعلانات",
-      "en": "Free & Ad-Free"
+      "ar": "بدون إعلانات أو حساب",
+      "en": "No Ads · No Sign-Up"
     }
   ],
   "assets": {
     "logo": "./assets/islamic-life-logo.png",
     "favicon": "./assets/islamic-life-logo.png",
-    "heroImage": "./assets/screens/promos-hd/mawsool-v3-promo-dark-ar.webp",
+    "heroImage": "./assets/screens/promos-hd/mawsool-v4-promo-dark-ar.webp",
     "heroImageByTheme": {
-      "dark": "./assets/screens/promos-hd/mawsool-v3-promo-dark-ar.webp",
-      "light": "./assets/screens/promos-hd/mawsool-v3-promo-light-ar.webp"
+      "dark": "./assets/screens/promos-hd/mawsool-v4-promo-dark-ar.webp",
+      "light": "./assets/screens/promos-hd/mawsool-v4-promo-light-ar.webp"
     },
     "heroImageMatrix": {
       "dark": {
-        "ar": "./assets/screens/promos-hd/mawsool-v3-promo-dark-ar.webp",
-        "en": "./assets/screens/promos-hd/mawsool-v3-promo-dark-en.webp"
+        "ar": "./assets/screens/promos-hd/mawsool-v4-promo-dark-ar.webp",
+        "en": "./assets/screens/promos-hd/mawsool-v4-promo-dark-en.webp"
       },
       "light": {
-        "ar": "./assets/screens/promos-hd/mawsool-v3-promo-light-ar.webp",
-        "en": "./assets/screens/promos-hd/mawsool-v3-promo-light-en.webp"
+        "ar": "./assets/screens/promos-hd/mawsool-v4-promo-light-ar.webp",
+        "en": "./assets/screens/promos-hd/mawsool-v4-promo-light-en.webp"
       }
     },
     "mobileHeroMatrix": {
       "dark": {
-        "ar": "./assets/screens/promos-hd/mawsool-v3-promo-dark-ar.webp",
-        "en": "./assets/screens/promos-hd/mawsool-v3-promo-dark-en.webp"
+        "ar": "./assets/screens/promos-hd/mawsool-v4-promo-dark-ar.webp",
+        "en": "./assets/screens/promos-hd/mawsool-v4-promo-dark-en.webp"
       },
       "light": {
-        "ar": "./assets/screens/promos-hd/mawsool-v3-promo-light-ar.webp",
-        "en": "./assets/screens/promos-hd/mawsool-v3-promo-light-en.webp"
+        "ar": "./assets/screens/promos-hd/mawsool-v4-promo-light-ar.webp",
+        "en": "./assets/screens/promos-hd/mawsool-v4-promo-light-en.webp"
       }
     },
     "mobileScreenMatrix": {
@@ -77,27 +77,15 @@
     },
     "screenshots": [
       {
-        "src": "./assets/screens/promos-hd/mawsool-v3-showcase-widgets-ar.webp",
+        "src": "./assets/screens/promos-hd/mawsool-v4-showcase-widgets-ar.webp",
         "platform": "android",
         "group": "widgets",
         "theme": "dark",
         "lang": "ar",
-        "alt": "معرض الويدجت الحية في موصول — 38 تصميماً حياً",
+        "alt": "فوائد الويدجت الأنيقة على شاشة هاتفك في موصول",
         "caption": {
-          "ar": "معرض الويدجت الحية (38 تصميماً): بطاقة الرئيسية المطابقة 100%، بطاقة القبة الذهبية، مسار الصلوات بالنقاط، شبكة البطاقات الست، وتكبير خط خطي حتى 160% مع الشروق بكل المواقيت.",
-          "en": "Live Widgets Showcase (38 designs): exact 100% Home-Card Replica, Royal Golden Dome, Timeline Dots, Six-Cards Grid, and linear font scaling up to 160% with Sunrise everywhere."
-        }
-      },
-      {
-        "src": "./assets/screens/promos-hd/mawsool-screen-prayer-widgets.png",
-        "platform": "android",
-        "group": "widgets",
-        "theme": "dark",
-        "lang": "ar",
-        "alt": "استوديو الأذان المرتفع ومعاينة الويدجت الشفاف في موصول",
-        "caption": {
-          "ar": "تحكم كامل في صوت الأذان (25 أذاناً نقياً موحّد الصوت) مع معاينة حية للويدجت الشفاف وتبديل تلقائي للتاريخ الهجري عند منتصف الليل.",
-          "en": "Full Adhan audio control (25 loudness-normalized voices) paired with transparent widget previews and automatic midnight Hijri rollover."
+          "ar": "خلّي مواقيت صلاتك والتاريخ الهجري والعدّاد التنازلي قدام عينك على الشاشة الرئيسية — 38 شكلاً أنيقاً تختار منهم اللي يريح عينك.",
+          "en": "Keep prayer times, the Hijri date, and the next-prayer countdown right on your home screen — choose from 38 calm designs."
         }
       },
       {
@@ -106,10 +94,10 @@
         "group": "home",
         "theme": "dark",
         "lang": "ar",
-        "alt": "واجهة موصول الرئيسية — الوضع الداكن الأخضر والذهبي",
+        "alt": "واجهة موصول الهادئة بالوضع الداكن الأخضر والذهبي",
         "caption": {
-          "ar": "الواجهة الرئيسية (رمضاني أخضر × ذهبي): إشعار دائم 24 ساعة بأيقونة موصول، بطاقة صلاة موحّدة بعدّاد واضح، ووصول سريع للأذكار والسبحة والقرآن والمكتبة.",
-          "en": "Dark Emerald × Gold Home Dashboard: 24/7 prayer status bar, unified hero prayer card with countdown, and fast access to Adhkar, Tasbeeh, Quran & Library."
+          "ar": "كل عبادتك قدامك في ثانية: معاد الصلاة الجاية، أذكارك، مصحفك، سبحتك، ومكتبتك في شاشة هادية ومريحة للعين.",
+          "en": "Everything in one glance: next prayer countdown, Adhkar, Quran, Tasbeeh, and your library in a calm dark theme."
         }
       },
       {
@@ -118,10 +106,10 @@
         "group": "home",
         "theme": "light",
         "lang": "ar",
-        "alt": "واجهة موصول الرئيسية — الوضع الفاتح العاجي والزمردي",
+        "alt": "واجهة موصول المريحة للعين بالوضع الفاتح",
         "caption": {
-          "ar": "الوضع الفاتح العاجي والزمردي لقراءة مريحة نهاراً، مع تبديل فوري بين الأرقام الإنجليزية (0123) والعربية (٠١٢٣).",
-          "en": "Ivory & Emerald Light theme crafted for comfortable daytime viewing, with instant switching between Western and Arabic-Indic numerals."
+          "ar": "مظهر فاتح ناعم وواضح لاستخدام مريح بالنهار، مع حرية اختيار الأرقام العربية أو الإنجليزية حسب تعوّدك.",
+          "en": "A gentle ivory & emerald daytime look with instant switching between Arabic-Indic and Western numerals."
         }
       },
       {
@@ -130,10 +118,10 @@
         "group": "mobile",
         "theme": "any",
         "lang": "ar",
-        "alt": "المصحف المصري المطبوع بهوامش وتباين مريح للعين",
+        "alt": "قراءة القرآن الكريم براحة عين في موصول",
         "caption": {
-          "ar": "قراءة خاشعة ومريحة للعين: المصحف المصري الحقيقي (الشمرلي 522 ص) والمصحف السعودي (المدينة المنورة ١٤٤٠هـ 604 ص) بهوامش متوازنة وتباين واضح في الوضعين الفاتح والداكن.",
-          "en": "Serene full-page reading with the real Egyptian Shamarly Mushaf (522p) and Saudi Madinah 1440H Mushaf (604p) — balanced margins and crisp light/dark contrast."
+          "ar": "اقرأ وردك اليومي براحة وخشوع سواء كنت متعود على المصحف المصري (الشمرلي) أو مصحف المدينة المنورة.",
+          "en": "Read your daily Quran comfortably whether you prefer the Egyptian Shamarly or Madinah edition."
         }
       },
       {
@@ -142,10 +130,10 @@
         "group": "mobile",
         "theme": "dark",
         "lang": "ar",
-        "alt": "ختم الصلاة 100 والبث المباشر لإذاعات القرآن في موصول",
+        "alt": "ختم الصلاة والاستماع لإذاعات القرآن الكريم في موصول",
         "caption": {
-          "ar": "حافظ على ذكرك بسهولة مع «ختم الصلاة (100)» المتدرج بالاهتزاز، واستمع لبث إذاعات وقنوات القرآن الكريم المباشر من أول ضغطة بدون إعلانات.",
-          "en": "Stay consistent after every prayer with guided sequential Tasbeeh (100) and instant 1-tap Quran radio & live TV playback with zero ads."
+          "ar": "خلّص أذكار بعد الصلاة بتركيز مع السبحة المتدرجة، واسمع إذاعة وقنوات القرآن الكريم بضغطة واحدة بدون أي إعلانات.",
+          "en": "Finish post-prayer remembrance easily with guided Tasbeeh, and listen to live Quran radio with zero ads."
         }
       }
     ]
@@ -178,8 +166,8 @@
         "en": "Android"
       },
       "requirements": {
-        "ar": "هواتف Android 7.0 (API 24) أو أحدث — نسخة الهواتف الحديثة",
-        "en": "Android 7.0 (API 24)+ modern phones"
+        "ar": "لهواتف أندرويد الحديثة",
+        "en": "For modern Android phones"
       }
     }
   ],
@@ -188,31 +176,31 @@
       "id": "android-arm64",
       "platform": "android",
       "name": {
-        "ar": "نسخة الهواتف الحديثة — أندرويد (arm64-v8a)",
-        "en": "Modern Android Phones Edition (arm64-v8a)"
+        "ar": "تحميل موصول لهواتف أندرويد",
+        "en": "Download Mawsool for Android"
       },
       "subtitle": {
-        "ar": "مخصّصة لأغلب هواتف أندرويد الحديثة — سريعة وموفّرة للبطارية وتعمل بكامل المزايا بدون إنترنت.",
-        "en": "Built for modern Android phones — fast, battery-friendly, and works offline with every feature unlocked."
+        "ar": "تثبيت مباشر وسريع على هواتف أندرويد الحديثة — يعمل فوراً بدون إنشاء حساب وبدون إعلانات.",
+        "en": "Fast direct install for modern Android phones — ready right away with zero ads and no account."
       },
       "recommended": true,
       "packageType": "apk",
       "architecture": "arm64-v8a",
       "badge": {
-        "ar": "الأحدث · v3.0.0 (موصى بها)",
-        "en": "Latest · v3.0.0 (Recommended)"
+        "ar": "تحميل مباشر ومجاني",
+        "en": "Free Direct Download"
       }
     },
     {
       "id": "android-universal",
       "platform": "android",
       "name": {
-        "ar": "نسخة أندرويد القديمة",
-        "en": "Legacy Android APK"
+        "ar": "نسخة أندرويد قديمة",
+        "en": "Legacy Android"
       },
       "subtitle": {
         "ar": "مخفية مؤقتاً لحين إصدار التحديث الجديد.",
-        "en": "Temporarily hidden pending the next update."
+        "en": "Temporarily hidden pending next update."
       },
       "recommended": false,
       "hidden": true,
@@ -222,258 +210,251 @@
   ],
   "highlights": [
     {
-      "ar": "اطمئن لدقة التاريخ الهجري حسب بلدك: مزامنة حية مع دار الإفتاء المصرية لمصر مع بديل فلكي أوفلاين، واعتماد تقويم أم القرى للسعودية.",
-      "en": "Trust your Hijri date by country: verified live HTTPS sync with Dar Al-Ifta Egypt for EG (offline fallback), and built-in Umm Al-Qura for SA."
+      "ar": "مواعيد صلاة وتاريخ هجري مظبوطين حسب بلدك تلقائياً — مفيش قلق من فرق يوم أو تغيير توقيت.",
+      "en": "Prayer times and Hijri date automatically matched to your country — no guesswork or manual adjusting."
     },
     {
-      "ar": "مكتبة ضخمة من 101 كتاب PDF محقق الروابط للتحميل المباشر والقراءة أوفلاين، مع باحث مرايا احتياطي تلقائي عبر Archive.org.",
-      "en": "A rich library of 101 live-verified downloadable PDF books for offline reading, backed by automatic Archive.org mirror resolution."
+      "ar": "مواقيتك قدام عينك على الشاشة الرئيسية بـ 38 ويدجت أنيقة تكبّر خطها وتختار ألوانها على ذوقك.",
+      "en": "Your schedule right on your home screen with 38 elegant widgets — pick the colors and text size you love."
     },
     {
-      "ar": "تابع صلواتك وأذكارك من شاشتك الرئيسية عبر 38 ويدجت حية تشمل بطاقة الرئيسية المطابقة 100%، القبة الذهبية، وتكبير خط خطي حتى 160%.",
-      "en": "Track prayers right from your home screen with 38 live native widgets incl. 100% Home-Card Replica, Royal Golden Dome & linear 160% font scaling."
+      "ar": "أكثر من 100 كتاب جاهزة للتحميل والقراءة في أي وقت حتى في السفر وبدون إنترنت.",
+      "en": "Over 100 classic books ready to download and read anytime — even while traveling offline."
     },
     {
-      "ar": "اقرأ بخشوع من المصحف المصري الحقيقي (الشمرلي 522 ص) والمصحف السعودي (المدينة ١٤٤٠هـ 604 ص) بهوامش متوازنة وتباين مريح.",
-      "en": "Read comfortably in the real Egyptian Shamarly (522p) and Saudi Madinah 1440H (604p) Mushafs with balanced margins and crisp contrast."
+      "ar": "اقرأ من المصحف اللي عينك متعودة عليه: المصحف المصري (الشمرلي) أو مصحف المدينة المنورة.",
+      "en": "Read from the Mushaf you already know: Egyptian Shamarly or Madinah 1440H."
     },
     {
-      "ar": "شاهد وحمّل دروس 39 داعية وعالماً بدون إعلانات مع كاش محلي سريع، مشغّل مدمج بلا متصفح، ووضع صورة داخل صورة (PiP).",
-      "en": "Watch and save lessons from 39 scholars ad-free with smart local caching, a browser-free built-in player, and fixed pure-video PiP."
+      "ar": "اسمع وشاهد دروس 39 عالم وداعية في هدوء تام — بدون إعلانات تقاطعك أو مشتتات.",
+      "en": "Watch and listen to 39 scholars peacefully with zero interrupting ads or clutter."
     }
   ],
   "quickBenefits": [
     {
-      "icon": "🌙",
+      "icon": "⏰",
       "title": {
-        "ar": "تقويم هجري موثوق تماماً",
-        "en": "Official Hijri Accuracy"
+        "ar": "صلاتك دايماً في وقتها",
+        "en": "Never Miss a Prayer"
       },
       "description": {
-        "ar": "مزامنة مباشرة مع دار الإفتاء المصرية في مصر وتقويم أم القرى في السعودية — دون تخمين أو تعديل يدوي.",
-        "en": "Automatic Dar Al-Ifta Egypt sync for EG and Umm Al-Qura for SA — accurate with offline fallback."
+        "ar": "أذان واضح في معاده حتى لو الموبايل مقفول، وتاريخ هجري مظبوط تلقائياً حسب بلدك عشان تطمّن كل يوم.",
+        "en": "Clear Adhan alerts right on time even when your phone is locked, plus accurate Hijri dates matched to your country."
       }
     },
     {
-      "icon": "🧩",
+      "icon": "📱",
       "title": {
-        "ar": "مواقيتك بلمحة واحدة",
-        "en": "Glanceable Home Widgets"
+        "ar": "مواقيتك بلمحة عين",
+        "en": "Prayer Times at a Glance"
       },
       "description": {
-        "ar": "38 ويدجت حية تناسب كل ذوق وشاشة: من البطاقة المطابقة للرئيسية والقبة الذهبية إلى الشريط الصف الواحد.",
-        "en": "38 live customizable widgets from the exact Home-Card Replica and Golden Dome to sleek 1-row bars."
+        "ar": "38 ويدجت أنيقة تخلّي الصلاة الجاية والعدّاد قدامك على شاشة موبايلك من غير ما تفتح التطبيق.",
+        "en": "38 customizable widgets show your next prayer and countdown right on your home screen without opening the app."
       }
     },
     {
-      "icon": "📚",
+      "icon": "📖",
       "title": {
-        "ar": "علم ومكتبة في جيبك",
-        "en": "101 Books Offline"
+        "ar": "قرآنك وكتبك معاك أوفلاين",
+        "en": "Quran & Books Offline"
       },
       "description": {
-        "ar": "حمّل 101 كتاب PDF محقق واقرأها بدون إنترنت، مع باحث مرايا احتياطي يضمن وصول الكتاب لك دائماً.",
-        "en": "Download 101 live-verified PDF books for offline study, backed by automatic Archive.org mirror fallback."
+        "ar": "اقرأ من المصحف المصري أو السعودي براحة عينك، وحمّل أكثر من 100 كتاب تقرأها في أي وقت حتى بدون نت.",
+        "en": "Read comfortably in Egyptian or Saudi Mushafs, and save 100+ books to enjoy anywhere — even offline."
       }
     },
     {
-      "icon": "🎬",
+      "icon": "🧘",
       "title": {
-        "ar": "تعلّم بهدوء بلا إعلانات",
-        "en": "Distraction-Free Learning"
+        "ar": "هدوء وتركيز بلا إعلانات",
+        "en": "Peaceful & Ad-Free"
       },
       "description": {
-        "ar": "39 داعية بكاش محلي يفتح فوراً، تشغيل وتحميل سريع MP4/MP3، ومشغّل مدمج بوضع PiP بلا متصفح خارجي.",
-        "en": "39 scholars cached locally for instant browsing, quick MP4/MP3 downloads & pure-video PiP playback."
+        "ar": "مفيش نوافذ مزعجة ولا اشتراكات ولا تسجيل دخول — اسمع دروس 39 عالم وداعية وأذكارك في سكينة تامة.",
+        "en": "Zero annoying popups, subscriptions, or sign-ups — enjoy 39 scholars, live Quran radio, and Adhkar calmly."
       }
     }
   ],
   "features": [
     {
-      "id": "v30-official-hijri",
+      "id": "benefit-accurate-time",
       "icon": "🌙",
       "tag": {
-        "ar": "دقة رسمية",
-        "en": "Official Sync"
+        "ar": "راحة واطمئنان",
+        "en": "Peace of Mind"
       },
       "title": {
-        "ar": "وداعاً لفرق اليوم الهجري (دار الإفتاء وأم القرى)",
-        "en": "No More Hijri Day Mismatches (Dar Al-Ifta & Umm Al-Qura)"
+        "ar": "مش هتحتار تاني في التاريخ الهجري أو معاد الصلاة",
+        "en": "Always Know the Exact Prayer Time & Hijri Date"
       },
       "description": {
-        "ar": "يتزامن موصول تلقائياً عبر HTTPS مع موقع دار الإفتاء المصرية في مصر مع بديل فلكي أوفلاين، ويعتمد تقويم أم القرى في السعودية — مع تحديث تلقائي عند منتصف الليل في التطبيق والويدجت والإشعار الدائم.",
-        "en": "Syncs over verified HTTPS with Dar Al-Ifta Egypt in EG (offline astronomical fallback) and uses built-in Umm Al-Qura in SA, rolling over cleanly at midnight across the app, widgets & prayer bar."
+        "ar": "التاريخ الهجري بيتظبط تلقائياً حسب بلدك — وفق دار الإفتاء في مصر وأم القرى في السعودية — ويتجدد لوحده كل يوم عشان صيامك ومناسباتك تبقى دايماً مظبوطة.",
+        "en": "Your Hijri date adjusts automatically to your country — Dar Al-Ifta in Egypt and Umm Al-Qura in Saudi Arabia — so fasting days and occasions stay right."
       }
     },
     {
-      "id": "v30-home-card-widgets",
+      "id": "benefit-home-widgets",
       "icon": "🧩",
       "tag": {
-        "ar": "38 ويدجت حية",
-        "en": "38 Live Widgets"
+        "ar": "38 شكلاً أنيقاً",
+        "en": "38 Designs"
       },
       "title": {
-        "ar": "شاشتك الرئيسية تذكّرك بالصلاة بلمحة أنيقة",
-        "en": "Elegant Prayer Reminders Right on Your Home Screen"
+        "ar": "تعرف معاد الصلاة الجاية من نظرة واحدة لموبايلك",
+        "en": "Check the Next Prayer Without Unlocking Anything"
       },
       "description": {
-        "ar": "بطاقة الرئيسية المطابقة 100% بعدّاد ذهبي واضح، بطاقة القبة الذهبية، مسار الصلوات بالنقاط، شبكة البطاقات الست، تكبير خط خطي حتى 160%، مقاس صف واحد حقيقي (40dp)، والشروق في جميع المواقيت مع محدد المناسبة الإسلامية.",
-        "en": "100% Home-Card Replica with golden countdown, Royal Golden Dome, Timeline Dots, Six-Cards Grid, linear 160% font scaling, true 1-row 40dp bars, Sunrise everywhere & Islamic occasion selector."
+        "ar": "اختار من 38 ويدجت جميلة تناسب ذوقك وخلفية شاشة موبايلك: بطاقة القبة الذهبية، مسار صلوات اليوم، أو شريط رقيق أنيق — وكبّر الخط براحتك عشان يكون واضح دايماً.",
+        "en": "Pick from 38 calm designs that match your wallpaper — from the Golden Dome card to a sleek timeline bar — and adjust text size for effortless reading."
       }
     },
     {
-      "id": "v30-arabic-sufi-library",
+      "id": "benefit-offline-library",
       "icon": "📚",
       "tag": {
-        "ar": "101 كتاب محقق",
-        "en": "101 Verified PDFs"
+        "ar": "+100 كتاب",
+        "en": "100+ Books"
       },
       "title": {
-        "ar": "مكتبة تزكية وأخلاق جاهزة للقراءة بدون إنترنت",
-        "en": "101 Classic Islamic Books Ready for Offline Reading"
+        "ar": "مكتبة كاملة في جيبك تقرأ منها بدون إنترنت",
+        "en": "A Complete Islamic Library Ready Anytime"
       },
       "description": {
-        "ar": "جميع الـ 101 كتاب من أمهات كتب التزكية والرقائق والأخلاق والتصوف الوسطي محققة الروابط بصيغة PDF حقيقية، مع باحث مرايا احتياطي تلقائي عبر Archive.org ومحتوى عربي منقّى بالكامل.",
-        "en": "Every single one of the 101 classic Tazkiyah & ethics books is live-verified as a real %PDF- download, with automatic Archive.org mirror fallback and a clean Arabic-only catalog."
+        "ar": "أكثر من 100 كتاب من روائع التزكية والرقائق والأخلاق تقدر تحمّلها وتقرأها في المواصلات أو السفر حتى لو مفيش شبكة، وكل المحتوى منسّق بالعربي بوضوح.",
+        "en": "Download 100+ classic books on spirituality and character so you can read during commutes or travel with no internet connection required."
       }
     },
     {
-      "id": "v30-core-mushafs",
+      "id": "benefit-mushaf-comfort",
       "icon": "📖",
       "tag": {
-        "ar": "مصحفان معتمدان",
-        "en": "Core Mushafs"
+        "ar": "مريح للعين",
+        "en": "Eye-Friendly"
       },
       "title": {
-        "ar": "المصحف المصري والسعودي براحة عين كاملة",
-        "en": "Egyptian & Saudi Mushafs Built for Comfort"
+        "ar": "اقرأ وردك اليومي بالمصحف اللي قلبك متعود عليه",
+        "en": "Read the Mushaf You Already Know & Love"
       },
       "description": {
-        "ar": "استمتع بالمصحف المصري الحقيقي (الشمرلي 522 صفحة) والمصحف السعودي (المدينة المنورة ١٤٤٠هـ 604 صفحة) بهوامش متوازنة وتباين واضح في الوضعين الفاتح والداكن واحترام كامل لحدود الشاشة.",
-        "en": "Read effortlessly in the real Egyptian Shamarly (522p) and Saudi Madinah 1440H (604p) editions with balanced margins, crisp light/dark toolbar contrast & SafeArea polish."
+        "ar": "سواء كنت حافظ أماكن الآيات في المصحف المصري (الشمرلي) أو مصحف المدينة المنورة، هتلاقي صفحات واضحة ومريحة بالنهار وبالليل وتكمل وردك بدون إجهاد لعينك.",
+        "en": "Whether you memorize page layouts in the Egyptian Shamarly or Madinah Mushaf, enjoy crisp, comfortable pages day and night without eye strain."
       }
     },
     {
-      "id": "v30-scholars-cache",
-      "icon": "📺",
+      "id": "benefit-scholars",
+      "icon": "🎧",
       "tag": {
-        "ar": "39 داعية بكاش محلي",
-        "en": "39 Cached Scholars"
+        "ar": "39 عالم وداعية",
+        "en": "39 Scholars"
       },
       "title": {
-        "ar": "دروس علمائك المفضلين تفتح فوراً بدون انتظار",
-        "en": "Your Favorite Scholars Open Instantly Without Waiting"
+        "ar": "دروس علمائك المفضلين جاهزة قدامك في لحظة",
+        "en": "Learn From Trusted Scholars Without Distractions"
       },
       "description": {
-        "ar": "39 داعية وعالماً بقوائم تشغيل مخزنة محلياً وتحديث تلقائي يومي، مع بحث داخلي وصفحة لكل داعية وعارض حلقات مدمج يتيح لك التشغيل أو التحميل السريع (فيديو MP4 أو صوت MP3).",
-        "en": "39 scholars with smart local playlist caching and daily auto-refresh, searchable scholar pages, and an internal episode viewer with one-tap MP4 video or MP3 audio downloads."
+        "ar": "دور بسهولة بين 39 عالم وداعية، افتح دروسهم فوراً أو احفظها على موبايلك تسمعها أو تشوفها في أي وقت — من غير ما تقاطعك إعلانات أو مقاطع مالهاش علاقة.",
+        "en": "Browse 39 respected scholars effortlessly, play lessons right away, or save them for later — zero distracting feeds or interrupting ads."
       }
     },
     {
-      "id": "v30-media-pip",
-      "icon": "🎬",
+      "id": "benefit-adhan-focus",
+      "icon": "🔔",
       "tag": {
-        "ar": "مشغّل مدمج + PiP",
-        "en": "Built-in Player + PiP"
+        "ar": "25 صوت أذان",
+        "en": "25 Adhan Voices"
       },
       "title": {
-        "ar": "استمع وشاهد بدون متصفح خارجي أو تشتيت",
-        "en": "Watch & Listen Without External Browsers or Ads"
+        "ar": "أذان هادئ ومسموع وتنظيم سهل ليومك",
+        "en": "Clear Adhan & Simple Everyday Worship"
       },
       "description": {
-        "ar": "مشغّل فيديو داخلي مع إخفاء تلقائي للأزرار وتدوير تلقائي للشاشة الكاملة ووضع صورة داخل صورة (PiP) نظيف، إلى جانب إعادة تنظيم الرئيسية وتحديث تلقائي للموقع كل 5 دقائق.",
-        "en": "Smooth inline player with auto-hide controls, auto-rotate fullscreen, clean pure-video PiP, reorganized Home shortcuts, and automatic 5-minute location refresh."
+        "ar": "اختار صوت المؤذن اللي يريح قلبك لكل صلاة من بين 25 صوت نقي، وكمّل أذكارك والسبحة وختمتك ومواقيتك من شاشة مرتبة وبسيطة تفتح نفسك للعبادة.",
+        "en": "Choose your favorite Adhan voice for every prayer from 25 clear recordings, and keep Adhkar, Tasbeeh, and Khatmah neatly organized."
       }
     }
   ],
   "guideSteps": [
     {
       "title": {
-        "ar": "حمّل موصول لهاتفك",
-        "en": "Download Mawsool"
+        "ar": "حمّل موصول بضغطة واحدة",
+        "en": "Download in One Tap"
       },
       "description": {
-        "ar": "اضغط على زر تحميل نسخة الهواتف الحديثة (v3.0.0 — بحجم 101.26 MB) لتحميل ملف APK الرسمي مباشرة من GitHub.",
-        "en": "Click the download button to grab the official modern Android APK (v3.0.0 — 101.26 MB) directly from GitHub."
+        "ar": "اضغط على زر التحميل فوق وهينزل معاك التطبيق مباشرةً ومجاناً على تليفونك.",
+        "en": "Tap the download button above to save Mawsool directly onto your phone for free."
       }
     },
     {
       "title": {
-        "ar": "ثبّت واسمح بالأذان في الخلفية",
-        "en": "Install & Enable 24/7 Adhan"
+        "ar": "ثبّته وفعّل تنبيه الأذان",
+        "en": "Install & Enable Adhan"
       },
       "description": {
-        "ar": "افتح الملف لتثبيته على هواتف Android 7.0 أو أحدث، واسمح بالإشعارات واستثناء البطارية ليعمل الأذان والإشعار الدائم بدقة طوال اليوم.",
-        "en": "Open the APK on Android 7.0+ phones and grant Notifications & Battery Optimization exemption so Adhan & the prayer bar stay reliable 24/7."
+        "ar": "افتح التطبيق واسمح بالإشعارات عشان الأذان يشتغل في معاده بدقة حتى والموبايل مقفول.",
+        "en": "Open the app and allow notifications so Adhan alerts arrive on time even when locked."
       }
     },
     {
       "title": {
-        "ar": "تحقق من بصمة SHA-256",
-        "en": "Verify SHA-256 Checksum"
+        "ar": "اختار الويدجت والمصحف المفضلين",
+        "en": "Personalize Your Space"
       },
       "description": {
-        "ar": "يمكنك مطابقة بصمة SHA-256 الموضحة أسفل زر التحميل للتأكد من سلامة الملف الأصلي.",
-        "en": "Match the SHA-256 digest shown under the download button to confirm file integrity."
+        "ar": "ضيف الويدجت اللي تعجبك لشاشة موبايلك واختار المصحف والمظهر اللي يريح عينك وابدأ فوراً.",
+        "en": "Place your favorite widget on your home screen, pick your Mushaf & theme, and enjoy."
       }
     }
   ],
   "faqs": [
     {
       "question": {
-        "ar": "هل تطبيق موصول مجاني وبدون إعلانات فعلاً؟",
-        "en": "Is Mawsool truly free and ad-free?"
+        "ar": "هل موصول مجاني فعلاً ومفيش فيه إعلانات؟",
+        "en": "Is Mawsool really free with zero ads?"
       },
       "answer": {
-        "ar": "نعم، موصول مجاني بالكامل مدى الحياة، خالٍ تماماً من الإعلانات والنوافذ المزعجة، ولا يطلب منك إنشاء حساب لاستخدام أي ميزة.",
-        "en": "Yes. Mawsool is free for life, 100% ad-free, and requires zero account sign-up to unlock any feature."
+        "ar": "أيوة، مجاني بالكامل مدى الحياة، ومفيش فيه أي إعلانات مزعجة أو اشتراكات شهرية عشان تفضل عبادتك في هدوء وخشوع.",
+        "en": "Yes. It is completely free forever, with zero interrupting ads or monthly subscriptions."
       }
     },
     {
       "question": {
-        "ar": "هل جميع الكتب الـ 101 داخل المكتبة الرقمية قابلة للتحميل؟",
-        "en": "Are all 101 books in the Digital Library directly downloadable?"
+        "ar": "هل التطبيق بيشتغل بدون إنترنت؟",
+        "en": "Does it work without internet?"
       },
       "answer": {
-        "ar": "نعم، تم فحص والتحقق الحي من روابط جميع الـ 101 كتاب بصيغة PDF حقيقية، كما يضم التطبيق باحث مرايا احتياطي تلقائي عبر Archive.org في حال تعذّر الرابط الأساسي.",
-        "en": "Yes, all 101 books are live-verified real %PDF- files, and Mawsool includes an automatic Archive.org backup mirror resolver if any primary link is temporarily unavailable."
+        "ar": "طبعاً. مواقيت الصلاة والأذان والقبلة والأذكار والسبحة بتشتغل معاك بدون نت، وكمان تقدر تحمّل المصحف والكتب والدروس وتستخدمها في أي وقت أوفلاين.",
+        "en": "Yes. Prayer times, Adhan, Qibla, Adhkar, and Tasbeeh work offline — and you can save books, Mushaf pages, and lessons for anytime access."
       }
     },
     {
       "question": {
-        "ar": "كيف يعمل محرك التاريخ الهجري حسب الدولة؟",
-        "en": "How does the country-based Hijri calendar engine work?"
+        "ar": "هل الأذان هيشتغل في وقته لو الموبايل مقفول؟",
+        "en": "Will Adhan play when my phone is locked?"
       },
       "answer": {
-        "ar": "عند تواجدك في مصر تتم المزامنة تلقائياً عبر HTTPS مع الموقع الرسمي لدار الإفتاء المصرية مع بديل فلكي أوفلاين عند انقطاع الإنترنت، وفي السعودية يُعتمد تقويم أم القرى المدمج تلقائياً.",
-        "en": "Users in Egypt sync automatically over HTTPS with the official Dar Al-Ifta Egypt website (with offline fallback), while users in Saudi Arabia use built-in Umm Al-Qura."
+        "ar": "أيوة، بمجرد ما تسمح للتطبيق بالإشعارات وتستثنيه من وضع توفير البطارية أثناء الإعداد، هيرفع الأذان في معاده بوضوح حتى والشاشة مقفولة.",
+        "en": "Yes. Simply allow notifications and background permission during setup and Adhan plays reliably even with the screen locked."
       }
     },
     {
       "question": {
-        "ar": "على أي هواتف يعمل هذا الإصدار؟",
-        "en": "Which phones does this release support?"
+        "ar": "هل لازم أعمل حساب أو أسجل بالإيميل؟",
+        "en": "Do I need to create an account?"
       },
       "answer": {
-        "ar": "الإصدار الحالي (v3.0.0) مخصّص لأغلب هواتف أندرويد الحديثة بمعالج 64-bit (arm64-v8a) بنظام Android 7.0 أو أحدث، وتصلك التحديثات القادمة تلقائياً من داخل التطبيق أو من هذه الصفحة.",
-        "en": "This release (v3.0.0) supports modern 64-bit Android phones (arm64-v8a) running Android 7.0 or later, with smooth updates delivered via the built-in updater or this page."
+        "ar": "لأ خالص. بتفتح موصول وتستخدم كل حاجة فوراً بدون تسجيل دخول وبدون جمع أي بيانات شخصية.",
+        "en": "Not at all. Open Mawsool and use everything immediately with zero sign-up or tracking."
       }
     }
   ],
   "supportLinks": [
     {
       "label": {
-        "ar": "صفحة الإصدار v3.0.0 على GitHub",
-        "en": "GitHub v3.0.0 Release Page"
+        "ar": "صفحة التحديث على GitHub",
+        "en": "View Release on GitHub"
       },
       "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v3.0.0"
-    },
-    {
-      "label": {
-        "ar": "ملف التحقق SHA256SUMS.txt",
-        "en": "SHA256SUMS.txt"
-      },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v3.0.0/SHA256SUMS.txt"
     }
   ],
   "releasesFile": "./products/islamic-life/releases.json",

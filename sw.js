@@ -1,11 +1,11 @@
 /* DMM Software Ecosystem — Extreme-Speed Stale-While-Revalidate Service Worker */
-const SW_VERSION = "dmm-sw-v13";
+const SW_VERSION = "dmm-sw-v14";
 const PRECACHE_URLS = [
-  "./shared/tokens.css?v=13",
-  "./shared/shell.js?v=13",
-  "./shared/data-loader.js?v=13",
-  "./shared/asset-map.js?v=13",
-  "./shared/home-bundle.json?v=13",
+  "./shared/tokens.css?v=14",
+  "./shared/shell.js?v=14",
+  "./shared/data-loader.js?v=14",
+  "./shared/asset-map.js?v=14",
+  "./shared/home-bundle.json?v=14",
 ];
 
 self.addEventListener("install", (event) => {
@@ -29,7 +29,7 @@ self.addEventListener("activate", (event) => {
 function isCacheFirstAsset(url) {
   const p = url.pathname;
   if (p.includes("/assets/opt/")) return true;
-  if (url.searchParams.get("v") === "13" && !p.endsWith(".json")) return true;
+  if (url.searchParams.get("v") === "14" && !p.endsWith(".json")) return true;
   return /\.(png|webp|jpg|jpeg|ico|woff2)$/i.test(p);
 }
 
@@ -46,23 +46,17 @@ self.addEventListener("fetch", (event) => {
   if (url.origin !== self.location.origin) return;
   if (url.pathname.includes("/updates/")) return;
 
-  // 1. HTML navigations: instant Cache-first with background SWR refresh
+  // 1. HTML navigations: Network-First so new releases appear immediately (offline fallback to cache)
   if (req.mode === "navigate" || req.destination === "document" || url.pathname.endsWith(".html") || url.pathname === "/") {
     event.respondWith(
       caches.open(SW_VERSION).then(async (cache) => {
-        const cached = await cache.match(req, { ignoreSearch: false });
-        const netPromise = fetch(new Request(req.url, { cache: "no-cache" }))
-          .then((res) => {
-            if (res && res.ok) cache.put(req, res.clone());
-            return res;
-          })
-          .catch(() => null);
-        if (cached) {
-          event.waitUntil(netPromise);
-          return cached;
+        try {
+          const netRes = await fetch(new Request(req.url, { cache: "no-cache" }));
+          if (netRes && netRes.ok) cache.put(req, netRes.clone());
+          return netRes;
+        } catch {
+          return (await cache.match(req)) || (await cache.match("./index.html")) || Response.error();
         }
-        const netRes = await netPromise;
-        return netRes || (await cache.match("./index.html")) || Response.error();
       })
     );
     return;
