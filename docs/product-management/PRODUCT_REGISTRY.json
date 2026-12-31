@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0.0",
-  "updatedAt": "2026-12-27",
+  "updatedAt": "2026-12-31",
   "ecosystem": {
     "name": {
       "ar": "منظومة برامج د. محمد مصطفى (DMM)",
@@ -154,10 +154,10 @@
     },
     {
       "id": "islamic-life",
-      "name": "موصول",
+      "name": "موصول 3",
       "navLabel": {
-        "ar": "موصول",
-        "en": "موصول"
+        "ar": "موصول 3",
+        "en": "موصول 3"
       },
       "status": "active",
       "route": "./mawsool.html",
@@ -177,7 +177,7 @@
         "name": null,
         "integrationStatus": "local-only",
         "agentsTemplate": "./templates/repos/islamic-life/AGENTS.md",
-        "notes": "موصول (Android mobile v2.1.0+14 — نسخة الهاتف) built from local workspace d:\\islamic_app; Windows desktop build pending Visual Studio 2022 C++ Build Tools (OD-010)."
+        "notes": "موصول 3 (Android mobile v3.0.0+20 — نسخة الهاتف) built from local workspace d:\\islamic_app; Dar Al-Ifta/Umm Al-Qura Hijri, 101 verified downloadable PDFs, 38 live widgets."
       }
     }
   ]

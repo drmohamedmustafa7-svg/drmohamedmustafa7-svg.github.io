@@ -1,30 +1,41 @@
 {
   "schemaVersion": "1.0.0",
   "id": "islamic-life",
-  "name": "موصول",
+  "name": "موصول 3",
   "status": "active",
   "route": "./mawsool.html",
-  "legacyRoutes": ["./islamic-life.html"],
+  "legacyRoutes": [
+    "./islamic-life.html"
+  ],
   "tagline": {
     "ar": "مواقيت الصلاة، القبلة، قرآن، أذكار، مكتبة إسلامية، سبحة — نسخة الهاتف (أندرويد)",
     "en": "Prayer Times, Qibla, Quran, Adhkar, Islamic Library & Tasbeeh — Android Mobile Edition"
   },
   "shortDescription": {
-    "ar": "نسخة الهاتف (أندرويد v2.2.0) من تطبيق موصول: محرّك ويدجت WYSIWYG موحّد (19 تصميماً) بنظام ألوان ثلاثي الطبقات وصفر ألوان ثابتة، تقويم هجري ديناميكي حسب البلد، تجربة أذان كاملة، 24 قناة دعاة يوتيوب رسمية عبر RSS وتبويب التحميلات والملفات.",
-    "en": "Android mobile edition (v2.2.0) of موصول: unified WYSIWYG widget engine (19 approved designs) with 3-layer color system, country-based offline Hijri calendar, full-length Adhan preview, 24 verified official scholar YouTube RSS channels, and direct/local Downloads tab."
+    "ar": "نسخة الهاتف (موصول 3 — v3.0.0) للأندرويد: تقويم هجري رسمي حسب الدولة (دار الإفتاء المصرية وأم القرى)، 101 كتاب PDF قابل للتحميل المباشر، المصحف المصري والسعودي، 39 داعية بكاش محلي، مشغّل مدمج مع PiP، و38 ويدجت حية.",
+    "en": "Android mobile edition (Mawsool 3 — v3.0.0): official country-based Hijri calendar (Dar Al-Ifta Egypt & Umm Al-Qura), 101 directly downloadable PDF books, Egyptian & Saudi Mushafs, 39 cached video scholars, browser-free player with PiP & 38 live widgets."
   },
   "longDescription": {
-    "ar": "تطبيق موصول — نسخة الهاتف (Android v2.2.0+15) منظومة إسلامية متكاملة تعمل دون إنترنت ودون حساب إجباري. يتضمّن هذا الإصدار: محرّك رسم ويدجت موحّداً (100% WYSIWYG) عبر Canvas + Typeface بتطابق كامل بين المعاينة والشاشة الرئيسية، نظام ألوان ثلاثي الطبقات وصفر ألوان ثابتة (الخلفية من 8 عائلات × 7 درجات + الشفافية، لون المربع والتمييز والخط تلقائي ذكي بـ WCAG أو يدوي)، 19 ويدجت منزلياً معتمداً مرقّماً (1–19) بتحجيم ذكي مانع للتداخل حتى 150% والتاريخ الهجري يميناً والميلادي يساراً وإشارة المؤقّت يساراً، تقويماً هجرياً ديناميكياً حسب البلد (المصري/هيئة المساحة، أم القرى، الرؤية المحلية Odeh، Diyanet) مع تعديل يدوي (-2..+2)، تجربة الأذان الكاملة بلا حد 12 ثانية بنفس مسار AdhanPlaybackService، حذف مصحفَي 5 و6 وتبسيط شاشة الإعدادات، واستبدال المكتبة المرئية القديمة بـ 24 قناة يوتيوب رسمية وموثّقة لأشهر الدعاة عبر خلاصات RSS الرسمية مع تبويب التحميلات والملفات للروابط المباشرة المفتوحة والملفات المحلية.",
-    "en": "موصول — Android Mobile Edition (v2.2.0+15) is a complete offline-first Islamic companion with no mandatory account. This release delivers a unified 100% WYSIWYG widget engine (Canvas + Typeface) matching gallery previews pixel-for-pixel with home launcher widgets, a 3-layer zero-hardcoded color system (8×7 background shades + opacity, auto WCAG/manual accent and font), exactly 19 approved numbered widgets (1–19) with overlap-free 150% scaling, right-side Hijri / left-side Gregorian dates and left-side timer signs, a country-based offline Hijri astronomical engine (Egyptian Survey, Umm Al-Qura, Odeh sighting, Diyanet) with -2..+2 manual offset, full-length Adhan preview via the real AdhanPlaybackService, streamlined Settings & Mushaf hub (keeping the 4 core Mushafs), and a new Video Hub featuring 24 verified official scholar YouTube RSS channels plus a Downloads & Files tab for open direct media and local files."
+    "ar": "تطبيق موصول 3 — نسخة الهاتف (Android v3.0.0+20) منظومة إسلامية متكاملة تعمل دون إنترنت ودون حساب إجباري. يتضمّن هذا الإصدار: محرك التاريخ الهجري الرسمي حسب الدولة (مزامنة حية عبر HTTPS مع دار الإفتاء المصرية لمصر مع بديل فلكي أوفلاين واعتماد تقويم أم القرى للسعودية)؛ المكتبة الرقمية الموسّعة بـ 101 كتاب تم التحقق الحي من روابطها جميعاً (101/101 بصيغة PDF حقيقية) مع باحث مرايا احتياطي تلقائي؛ المصحفين المصري (الشمرلي 522 ص) والسعودي (المدينة ١٤٤٠هـ 604 ص) بتباين وهوامش واضحة؛ 39 داعية في المرئيات بكاش محلي ذكي وتحديث تلقائي يومي وعارض حلقات داخلي وتحميل سريع MP4/MP3؛ مشغّل فيديو مدمج بلا متصفح مع إخفاء تلقائي للأزرار وتدوير الشاشة الكاملة وإصلاح كامل لوضع PiP؛ إعادة تنظيم الرئيسية وتنقية شاملة للمحتوى العربي؛ ويدجت مطابق 100% لبطاقة الرئيسية ومحدد المناسبة الإسلامية و38 ويدجت حية تشمل القبة الذهبية وتكبير خط خطي حتى 160% وحجم صف واحد حقيقي وتضمين الشروق في جميع المواقيت؛ وإصلاح التحديث التلقائي للموقع كل 5 دقائق وSafeArea.",
+    "en": "Mawsool 3 — Android Mobile Edition (v3.0.0+20) is a complete offline-first Islamic companion with no mandatory account. This release delivers the official country-based Hijri calendar engine (live HTTPS sync with Dar Al-Ifta Egypt for EG with offline astronomical fallback, plus Umm Al-Qura for SA); 101 live-verified directly downloadable PDF books (101/101 valid %PDF- links) with automatic Archive.org backup mirror resolution; Egyptian Shamarly (522p) & Saudi Madinah 1440H (604p) Mushafs with crisp light & dark contrast; 39 scholars in Videos with smart local caching, daily auto-refresh, internal episode viewer & quick MP4/MP3 downloads; a browser-free built-in player with auto-hide controls, auto-rotate fullscreen & fixed pure-video PiP; reorganized Home with Arabic-only catalog; a 100% exact Home-card replica widget, Islamic occasion selector & 38 live native widgets incl. Golden Dome, linear font scaling up to 160%, true 1-row sizing & Sunrise in all prayer-times widgets; plus 5-min auto-location and SafeArea fixes."
   },
   "category": {
     "ar": "التطبيقات الإسلامية",
     "en": "Islamic Companion"
   },
   "badges": [
-    { "ar": "نسخة الهاتف (أندرويد)", "en": "Android Mobile Edition" },
-    { "ar": "يعمل بدون إنترنت", "en": "Offline-First" },
-    { "ar": "بدون حساب إجباري", "en": "No Mandatory Account" }
+    {
+      "ar": "نسخة الهاتف (أندرويد)",
+      "en": "Android Mobile Edition"
+    },
+    {
+      "ar": "يعمل بدون إنترنت",
+      "en": "Offline-First"
+    },
+    {
+      "ar": "بدون حساب إجباري",
+      "en": "No Mandatory Account"
+    }
   ],
   "assets": {
     "logo": "./assets/islamic-life-logo.png",
@@ -146,8 +157,14 @@
   "platforms": [
     {
       "id": "android",
-      "label": { "ar": "نسخة الهاتف (أندرويد)", "en": "Android Mobile" },
-      "shortLabel": { "ar": "Android", "en": "Android" },
+      "label": {
+        "ar": "نسخة الهاتف (أندرويد)",
+        "en": "Android Mobile"
+      },
+      "shortLabel": {
+        "ar": "Android",
+        "en": "Android"
+      },
       "requirements": {
         "ar": "هواتف Android 7.0 (API 24) أو أحدث — وليست نسخة الكمبيوتر (Windows)",
         "en": "Android 7.0 (API 24)+ phones — not Windows desktop"
@@ -196,157 +213,196 @@
   ],
   "highlights": [
     {
-      "ar": "محرّك ويدجت موحّد (100% WYSIWYG) عبر Canvas + Typeface بالخطوط العربية الحقيقية المضمّنة وبلا قوالب احتياطية.",
-      "en": "Unified 100% WYSIWYG widget engine (Canvas + Typeface) using real bundled Arabic fonts with zero fallback layouts."
+      "ar": "محرك التاريخ الهجري الرسمي حسب الدولة: مزامنة حية مع موقع دار الإفتاء المصرية لمصر (EG) مع بديل فلكي أوفلاين، وتقويم أم القرى للسعودية (SA) وتحديث تلقائي عند منتصف الليل.",
+      "en": "Official country-based Hijri engine: live HTTPS sync with Dar Al-Ifta Egypt for EG (offline fallback), Umm Al-Qura for SA, and automatic midnight rollover."
     },
     {
-      "ar": "نظام ألوان ثلاثي الطبقات وصفر ألوان ثابتة: الخلفية (8 عائلات × 7 درجات + الشفافية)، لون المربع والتمييز، ولون الخط العام (تلقائي ذكي بـ WCAG أو يدوي).",
-      "en": "3-layer zero-hardcoded color system: Background (8×7 shades + opacity), Accent/card fill, and global Font (auto WCAG or manual)."
+      "ar": "101 كتاب قابل للتحميل المباشر بصيغة PDF (101/101 محققة الروابط حياً مع باحث مرايا احتياطي تلقائي للقراءة أوفلاين)، مع تنقية كاملة للمحتوى العربي.",
+      "en": "101 directly downloadable PDF books (101/101 live-verified %PDF- links with automatic backup mirror resolution for offline reading), plus Arabic-only catalog."
     },
     {
-      "ar": "19 ويدجت منزلياً معتمداً مرقّماً (1–19) بتحجيم مانع للتداخل حتى 150%، التاريخ الهجري يميناً والميلادي يساراً، وإشارة المؤقّت (-/+) يساراً.",
-      "en": "19 approved numbered widgets (1–19) with overlap-free 150% scaling, Hijri right / Gregorian left, and left-side timer signs."
+      "ar": "38 ويدجت حية + ويدجت مطابق 100% لبطاقة الرئيسية ومحدد المناسبة الإسلامية، تشمل القبة الذهبية بالأخضر والذهبي، تكبير خط خطي حتى 160%، وحجم صف واحد حقيقي مع الشروق في جميع المواقيت.",
+      "en": "38 live native widgets + 100% exact Home-card replica & Islamic occasion selector, incl. Royal Emerald & Gold Golden Dome, linear 160% font scaling, true 1-row sizing & Sunrise everywhere."
     },
     {
-      "ar": "تقويم هجري ديناميكي حسب البلد (المصري/هيئة المساحة، أم القرى، الرؤية المحلية Odeh، Diyanet) مع تعديل يدوي (-2..+2) ومزامنة كاملة.",
-      "en": "Country-based offline Hijri engine (Egyptian Survey, Umm Al-Qura, Odeh local sighting, Diyanet) with -2..+2 manual offset."
+      "ar": "المصحفان المصري (الشمرلي 522 ص) والسعودي (المدينة ١٤٤٠هـ 604 ص) بتباين وهوامش واضحة في الوضعين الفاتح والداكن.",
+      "en": "Egyptian Shamarly (522p) & Saudi Madinah 1440H (604p) Mushafs with crisp light & dark contrast and margins."
     },
     {
-      "ar": "24 قناة يوتيوب رسمية وموثّقة لأشهر الدعاة عبر خلاصات RSS الرسمية (مع مشغّل يوتيوب الرسمي) + تبويب التحميلات والملفات المباشرة والمحلية، وتجربة أذان كاملة.",
-      "en": "24 verified official scholar YouTube RSS channels (played via official YouTube) + open direct/local Downloads tab, and full-length Adhan preview."
+      "ar": "39 داعية في المرئيات بكاش محلي ذكي وعارض حلقات داخلي وتحميل سريع MP4/MP3، ومشغّل مدمج بلا متصفح مع إصلاح وضع PiP وتدوير الشاشة الكاملة.",
+      "en": "39 scholars in Videos with smart local cache, internal episode viewer & quick MP4/MP3 downloads, plus browser-free player with fixed pure-video PiP & auto-rotate fullscreen."
     }
   ],
   "quickBenefits": [
     {
-      "icon": "🧩",
-      "title": { "ar": "19 ويدجت WYSIWYG", "en": "19 WYSIWYG Widgets" },
-      "description": {
-        "ar": "تطابق تام بين المعاينة والشاشة الرئيسية، خطوط عربية حقيقية، ومنع تداخل عند 150%.",
-        "en": "Pixel-exact gallery previews, real Arabic fonts & overlap-free 150% scaling."
-      }
-    },
-    {
-      "icon": "🎨",
-      "title": { "ar": "3 طبقات ألوان ذكية", "en": "3-Layer Smart Colors" },
-      "description": {
-        "ar": "8×7 درجات خلفية + شفافية، وتمييز وخط تلقائي بتباين WCAG أو يدوي بالكامل.",
-        "en": "8×7 background shades + opacity, with auto-WCAG or manual accent & font colors."
-      }
-    },
-    {
-      "icon": "📺",
-      "title": { "ar": "24 قناة دعاة رسمية", "en": "24 Official Channels" },
-      "description": {
-        "ar": "خلاصات يوتيوب RSS موثّقة مع بحث وتثبيت وتبويب تحميلات للروابط المباشرة والملفات.",
-        "en": "Verified YouTube RSS feeds with search/pinning plus direct/local Downloads tab."
-      }
-    },
-    {
       "icon": "🌙",
-      "title": { "ar": "هجري حسب البلد + أذان كامل", "en": "Country Hijri & Full Adhan" },
+      "title": {
+        "ar": "دار الإفتاء وأم القرى",
+        "en": "Official Hijri Sync"
+      },
       "description": {
-        "ar": "محرك فلكي أوفلاين (4 معايير) وتجربة الأذان كاملة بلا حد 12 ثانية.",
-        "en": "Offline astronomical Hijri (4 standards) & full-length Adhan preview without 12s cap."
+        "ar": "تاريخ هجري رسمي تلقائي حسب الدولة مع بديل فلكي أوفلاين.",
+        "en": "Country-based live Dar Al-Ifta & Umm Al-Qura Hijri engine."
+      }
+    },
+    {
+      "icon": "📚",
+      "title": {
+        "ar": "101 كتاب PDF محقق",
+        "en": "101 Verified PDFs"
+      },
+      "description": {
+        "ar": "جميع الكتب قابلة للتحميل المباشر مع باحث مرايا احتياطي تلقائي.",
+        "en": "All 101 books directly downloadable with automatic mirror fallback."
+      }
+    },
+    {
+      "icon": "🧩",
+      "title": {
+        "ar": "38 ويدجت + الرئيسية",
+        "en": "38 Live Widgets"
+      },
+      "description": {
+        "ar": "بطاقة رئيسية مطابقة 100%، القبة الذهبية، خط 160%، والشروق بكل المواقيت.",
+        "en": "Exact Home-card widget, Golden Dome, 160% scale & Sunrise everywhere."
+      }
+    },
+    {
+      "icon": "🎬",
+      "title": {
+        "ar": "39 داعية + كاش + PiP",
+        "en": "39 Scholars + PiP"
+      },
+      "description": {
+        "ar": "قوائم وحلقات محفوظة محلياً، تشغيل وتحميل MP4/MP3، وصورة داخل صورة.",
+        "en": "Cached playlists & episodes, quick MP4/MP3 downloads & pure-video PiP."
       }
     }
   ],
   "features": [
     {
-      "id": "v22-wysiwyg-widgets",
-      "icon": "🧩",
-      "tag": { "ar": "جديد v2.2.0", "en": "New in v2.2.0" },
-      "title": {
-        "ar": "محرّك ويدجت موحّد (WYSIWYG) و19 تصميماً معتمداً",
-        "en": "Unified WYSIWYG Widget Engine & 19 Approved Designs"
-      },
-      "description": {
-        "ar": "رسم الويدجت عبر Canvas + Typeface بالخطوط العربية الحقيقية المضمّنة وسقف أمان لذاكرة Binder، مع تحجيم ذكي مانع للتداخل حتى 150%، التاريخ الهجري يميناً والميلادي يساراً، إشارة المؤقّت يساراً، وتحسينات التصميم 1 و5.",
-        "en": "Canvas + Typeface Bitmap rendering with bundled Arabic TTF fonts, Binder-safe memory cap, overlap-free 150% text fitting, right-side Hijri / left-side Gregorian dates, left-side timer signs, and refined designs #1 and #5."
-      }
-    },
-    {
-      "id": "v22-color-system",
-      "icon": "🎨",
-      "tag": { "ar": "نظام ألوان جديد", "en": "3-Layer Colors" },
-      "title": {
-        "ar": "3 بطاقات ألوان بصرية وصفر ألوان ثابتة",
-        "en": "3 Visual Color Cards & Zero Hardcoded Colors"
-      },
-      "description": {
-        "ar": "تحكم واضح في لون الخلفية (8 عائلات × 7 درجات + شريط الشفافية)، لون المربع والتمييز (تلقائي ذكي أو يدوي)، ولون الخط العام (تلقائي بتباين WCAG أو يدوي) مع قائمة 10 خطوط عربية ومعاينة حية.",
-        "en": "Clean 3-card picker for Background (8 families × 7 shades + opacity), Card/Accent (Auto WCAG or Manual), and global Font color (Auto WCAG or Manual), paired with 10 bundled Arabic fonts and live WYSIWYG preview."
-      }
-    },
-    {
-      "id": "v22-official-channels",
-      "icon": "📺",
-      "tag": { "ar": "جديد v2.2.0", "en": "New in v2.2.0" },
-      "title": {
-        "ar": "24 قناة دعاة يوتيوب رسمية + تبويب التحميلات والملفات",
-        "en": "24 Verified Scholar YouTube Channels & Downloads Tab"
-      },
-      "description": {
-        "ar": "استبدال المكتبة المرئية القديمة بـ 24 قناة رسمية وموثّقة لأشهر الدعاة والعلماء عبر خلاصات YouTube Atom RSS الرسمية (تثبيت، إخفاء، إضافة قناة، وبحث)، وتشغيل فيديوهات يوتيوب عبر مشغّل يوتيوب الرسمي، مع تبويب تحميلات للروابط المباشرة المفتوحة والملفات المحلية.",
-        "en": "Replaces the legacy video list with 24 verified official scholar channels via YouTube Atom RSS (pin, hide, custom add & search), playback via official YouTube, plus a Downloads & Files tab for open direct HTTPS/HTTP media and local files."
-      }
-    },
-    {
-      "id": "v22-hijri-engine",
+      "id": "v30-official-hijri",
       "icon": "🌙",
-      "tag": { "ar": "التقويم الفلكي", "en": "Hijri Engine" },
+      "tag": {
+        "ar": "جديد موصول 3",
+        "en": "New in Mawsool 3"
+      },
       "title": {
-        "ar": "تقويم هجري ديناميكي أوفلاين حسب البلد",
-        "en": "Country-Based Offline Hijri Astronomical Engine"
+        "ar": "محرك التاريخ الهجري الرسمي (دار الإفتاء المصرية وأم القرى)",
+        "en": "Official Hijri Engine (Dar Al-Ifta Egypt & Umm Al-Qura)"
       },
       "description": {
-        "ar": "يدعم المعيار المصري (هيئة المساحة / دار الإفتاء)، تقويم أم القرى، الرؤية المحلية (Odeh)، وتقويم Diyanet دون إنترنت مع جدول تصحيح مرن وإبقاء التعديل اليدوي (-2 إلى +2) وتعميم التاريخ على الرئيسية والصلاة والويدجت.",
-        "en": "Supports Egyptian Survey/Dar al-Ifta, Umm Al-Qura, Odeh local sighting, and Diyanet offline with override table support and -2..+2 manual offset synced across Home, Prayer, Ramadan, and Widgets."
+        "ar": "مزامنة خفيفة وموثوقة عبر HTTPS مع موقع دار الإفتاء المصرية لمصر مع التحقق من زوج التاريخ الميلادي والهجري، واعتماد تقويم أم القرى للسعودية، مع تحديث تلقائي عند منتصف الليل وفي الويدجت.",
+        "en": "Lightweight verified HTTPS sync with Dar Al-Ifta Egypt (anchor-pair validated) for EG, built-in Umm Al-Qura for SA, offline fallback, and midnight rollover across app & widgets."
       }
     },
     {
-      "id": "v22-adhan-preview",
-      "icon": "🕌",
-      "tag": { "ar": "الأذان والإشعار", "en": "Adhan & Bar" },
+      "id": "v30-arabic-sufi-library",
+      "icon": "📚",
+      "tag": {
+        "ar": "101 كتاب محقق",
+        "en": "101 Verified PDFs"
+      },
       "title": {
-        "ar": "تجربة الأذان الكاملة (25 صوتاً) وإشعار دائم بالثواني",
-        "en": "Full-Length Adhan Test (25 Voices) & Live-Seconds Bar"
+        "ar": "المكتبة الرقمية الموسّعة (101 كتاب قابل للتحميل المباشر)",
+        "en": "Expanded Digital Library (101 Live-Verified PDF Books)"
       },
       "description": {
-        "ar": "إلغاء حد 12 ثانية لتشغيل الأذان كاملاً بنفس مسار AdhanPlaybackService مع زر «إيقاف التجربة» ومنع التداخل وإظهار أي خطأ فوراً، إضافةً إلى إشعار دائم من سطرين بعدّاد ثوانٍ حي (+/-) والمدينة المختصرة.",
-        "en": "Removes the 12s cutoff to play full Adhans via the real AdhanPlaybackService with Stop toggle, overlap guard, and visible error feedback, plus the 2-line ongoing notification with live (+/-) seconds."
+        "ar": "101 كتاب من أمهات التصوف السني الوسطي والتزكية والرقائق محققة الروابط بصيغة PDF حقيقية مع باحث مرايا احتياطي تلقائي عبر Archive.org وتنقية شاملة للمحتوى العربي.",
+        "en": "101 classic Sunni Sufi & Tazkiyah books with 101/101 live-verified %PDF- URLs, automatic Archive.org mirror fallback, and Arabic-only audio/radio/TV catalog."
       }
     },
     {
-      "id": "four-mushafs-clean",
+      "id": "v30-home-card-widgets",
+      "icon": "🧩",
+      "tag": {
+        "ar": "38 ويدجت",
+        "en": "38 Widgets"
+      },
+      "title": {
+        "ar": "ويدجت مطابق 100% للرئيسية و38 تصميماً حياً",
+        "en": "100% Home-Card Replica & 38 Live Native Widgets"
+      },
+      "description": {
+        "ar": "بطاقة رئيسية مطابقة 100%، بطاقة القبة الذهبية بالأخضر والذهبي، مسار النقاط، شبكة البطاقات الست، تكبير خط خطي حتى 160%، حجم صف واحد حقيقي (40dp)، وتضمين الشروق في جميع المواقيت مع محدد المناسبة الإسلامية.",
+        "en": "Exact Home-card replica, Royal Emerald & Gold Golden Dome, Timeline Dots, Six Cards Grid, linear 160% font scaling, true 1-row sizing (40dp), Sunrise in all prayer-times widgets & occasion selector."
+      }
+    },
+    {
+      "id": "v30-core-mushafs",
       "icon": "📖",
-      "tag": { "ar": "واجهة أنظف", "en": "Cleaner UI" },
+      "tag": {
+        "ar": "مصحفان معتمدان",
+        "en": "Core Mushafs"
+      },
       "title": {
-        "ar": "المصاحف الأربعة الأساسية وإعدادات مبسّطة",
-        "en": "4 Core Mushafs & Streamlined Settings"
+        "ar": "المصحف المصري والسعودي بهوامش وتباين واضح",
+        "en": "Egyptian & Saudi Mushafs with Clear Contrast & Margins"
       },
       "description": {
-        "ar": "إزالة مصحفَي 5 و6 الإضافيين مع الإبقاء على المصاحف الأربعة الأساسية (ضبط مصري وسعودي مع دليل التجويد)، وإزالة إعدادات الويدجت المكررة من نافذة الأذان وتنظيف شاشة الإعدادات.",
-        "en": "Removes extra Mushaf 5 & 6 packs while keeping the 4 core Mushafs (Egyptian & Saudi editions with Tajweed legend), deduplicates widget controls from the Adhan sheet, and simplifies Settings."
+        "ar": "المصحف المصري الحقيقي (الشمرلي 522 ص) أولاً والمصحف السعودي الحقيقي (المدينة المنورة ١٤٤٠هـ 604 ص) ثانياً، مع تنسيق الهوامش وتحسين التباين في الفاتح والداكن.",
+        "en": "Real Egyptian Shamarly (522p) #1 and Real Saudi Madinah 1440H (604p) #2, with balanced margins and sharp light/dark toolbar contrast."
+      }
+    },
+    {
+      "id": "v30-scholars-cache",
+      "icon": "📺",
+      "tag": {
+        "ar": "39 داعية",
+        "en": "39 Scholars"
+      },
+      "title": {
+        "ar": "مكتبة مرئيات ذكية بكاش محلي وعارض حلقات داخلي",
+        "en": "Smart Cached Scholar Playlists & Internal Episode Viewer"
+      },
+      "description": {
+        "ar": "39 داعية وعالماً بكاش محلي ذكي وتحديث تلقائي يومي وصفحة داعية وعارض حلقات داخلي مع تشغيل وتحميل سريع MP4/MP3.",
+        "en": "39 scholars with smart local caching, daily auto-refresh, searchable scholar pages & internal episode viewer with quick MP4/MP3 downloads."
+      }
+    },
+    {
+      "id": "v30-media-pip",
+      "icon": "🎬",
+      "tag": {
+        "ar": "مشغّل مدمج",
+        "en": "Built-in Player"
+      },
+      "title": {
+        "ar": "مشغّل مدمج بلا متصفح + إصلاح الشاشة الكاملة وPiP والموقع",
+        "en": "Browser-Free Player, Pure-Video PiP & Auto-Location"
+      },
+      "description": {
+        "ar": "تشغيل وتحميل مباشر داخل موصول، إخفاء تلقائي للأزرار، تدوير تلقائي للشاشة الكاملة، إصلاح كامل لوضع PiP، والتحديث التلقائي للموقع كل 5 دقائق وضبط SafeArea.",
+        "en": "Inline playback & downloads, auto-hide controls, auto-rotate fullscreen, fixed pure-video PiP, 5-min auto-location, and SafeArea polish."
       }
     }
   ],
   "guideSteps": [
     {
-      "title": { "ar": "اختر ملف APK الخاص بالهاتف", "en": "Choose Your Phone APK" },
+      "title": {
+        "ar": "اختر ملف APK الخاص بالهاتف",
+        "en": "Choose Your Phone APK"
+      },
       "description": {
-        "ar": "حمّل نسخة الهاتف arm64-v8a (56.67 MB) لأغلب الهواتف الحديثة، أو النسخة الشاملة Universal (108.21 MB) للأجهزة الأقدم.",
-        "en": "Download arm64-v8a (56.67 MB) for modern Android phones, or Universal (108.21 MB) for older architectures."
+        "ar": "حمّل موصول 3 نسخة الهواتف الحديثة arm64-v8a (101.26 MB). للأجهزة الأقدم تتوفر النسخة الشاملة v2.2.0 (108.21 MB).",
+        "en": "Download Mawsool 3 modern phone build arm64-v8a (101.26 MB). Older architectures remain available on Universal v2.2.0 (108.21 MB)."
       }
     },
     {
-      "title": { "ar": "ثبّت التطبيق واسمح بالعمل في الخلفية", "en": "Install & Allow 24/7 Background" },
+      "title": {
+        "ar": "ثبّت التطبيق واسمح بالعمل في الخلفية",
+        "en": "Install & Allow 24/7 Background"
+      },
       "description": {
         "ar": "افتح ملف APK لتثبيته على هواتف Android 7.0 أو أحدث، ومن شاشة الصلاحيات اسمح بالإشعارات واستثناء البطارية لعمل الأذان والإشعار الدائم 24 ساعة.",
         "en": "Open the APK on Android 7.0+ phones; grant Notifications & Battery Optimization exemption for 24/7 Adhan & prayer bar."
       }
     },
     {
-      "title": { "ar": "تحقق من بصمة SHA-256", "en": "Verify SHA-256 Checksum" },
+      "title": {
+        "ar": "تحقق من بصمة SHA-256",
+        "en": "Verify SHA-256 Checksum"
+      },
       "description": {
         "ar": "قارن بصمة الملف الموضحة أسفل زر التحميل للتأكد من سلامة النسخة وعدم تعديلها.",
         "en": "Compare the SHA-256 digest below each download button to verify file integrity."
@@ -356,47 +412,55 @@
   "faqs": [
     {
       "question": {
+        "ar": "هل جميع الكتب الـ 101 داخل المكتبة الرقمية قابلة للتحميل؟",
+        "en": "Are all 101 books in the Digital Library directly downloadable?"
+      },
+      "answer": {
+        "ar": "نعم، تم فحص والتحقق الحي من روابط جميع الـ 101 كتاب (101/101 بصيغة PDF حقيقية). كما يضم التطبيق باحث مرايا احتياطي تلقائي يبحث عن رابط بديل على Archive.org إذا تعذّر الرابط الأساسي.",
+        "en": "Yes, all 101 books have been live-verified as real %PDF- files (101/101). Mawsool 3 also includes an automatic Archive.org backup mirror resolver if a primary URL is ever unavailable."
+      }
+    },
+    {
+      "question": {
+        "ar": "كيف يعمل محرك التاريخ الهجري حسب الدولة؟",
+        "en": "How does the country-based Hijri calendar engine work?"
+      },
+      "answer": {
+        "ar": "عند تواجد المستخدم في مصر تتم المزامنة تلقائياً عبر HTTPS مع الموقع الرسمي لدار الإفتاء المصرية مع بديل فلكي أوفلاين، وفي السعودية يُعتمد تقويم أم القرى تلقائياً.",
+        "en": "Users in Egypt sync automatically over HTTPS with the official Dar Al-Ifta Egypt website (with offline fallback), while users in Saudi Arabia use built-in Umm Al-Qura."
+      }
+    },
+    {
+      "question": {
         "ar": "هل هذا التحميل لنسخة الهاتف أم الكمبيوتر؟",
         "en": "Is this download for Android phones or Windows PC?"
       },
       "answer": {
-        "ar": "هذا الإصدار (v2.2.0) خاص بنسخة الهاتف (أندرويد — Android 7.0+) فقط. نسخة الكمبيوتر (Windows 10/11) مؤجلة حالياً لحين تثبيت Visual Studio 2022 C++ Build Tools.",
-        "en": "This v2.2.0 release is strictly for Android phones (Android 7.0+). The Windows 10/11 desktop build is pending Visual Studio 2022 C++ Build Tools."
-      }
-    },
-    {
-      "question": {
-        "ar": "كيف تعمل قنوات الدعاة الرسمية وتبويب التحميلات في v2.2.0؟",
-        "en": "How do the official scholar channels and Downloads tab work in v2.2.0?"
-      },
-      "answer": {
-        "ar": "يجلب التطبيق أحدث الدروس من 24 قناة يوتيوب رسمية وموثّقة عبر خلاصات YouTube Atom RSS الرسمية (مع التثبيت والإخفاء والإضافة المخصّصة والبحث)، وتُفتح فيديوهات يوتيوب في مشغّل يوتيوب الرسمي. أما تبويب «التحميلات والملفات» فمخصّص لتحميل وإدارة الروابط المباشرة المفتوحة (HTTP/HTTPS) والملفات المحلية على الجهاز ولا يدعم تنزيل روابط يوتيوب.",
-        "en": "The app fetches latest videos from 24 verified official YouTube channels via public Atom RSS feeds (pin, hide, custom add & search) and plays YouTube videos via the official YouTube player. The Downloads & Files tab manages open direct HTTP/HTTPS media links and local device files only (YouTube URLs are intentionally not downloaded)."
-      }
-    },
-    {
-      "question": {
-        "ar": "ما مصدر الخطوط وأصوات الأذان الـ 25 وتصاميم الويدجت الـ 19؟",
-        "en": "What are the sources for the fonts, 25 Adhan voices, and 19 WYSIWYG widgets?"
-      },
-      "answer": {
-        "ar": "جميع الخطوط المضمّنة (Cairo, Amiri, Tajawal, Almarai, Readex Pro, Rubik, IBM Plex Sans Arabic, Noto Naskh Arabic, Noto Kufi Arabic) مرخّصة رسمياً بـ SIL OFL 1.1 وتُستخدم مباشرةً داخل التطبيق وداخل محرّك رسم الويدجت الـ 19 الموحّد (WYSIWYG). أما مكتبة الـ 25 أذاناً نقياً فمأخوذة من مصادر مفتوحة (CC0 / ملكية عامة) مع تجربة الأذان كاملة بلا حد زمني وإمكانية استيراد ملف صوتي خاص لكل صلاة.",
-        "en": "All bundled fonts are official Google Fonts licensed under SIL OFL 1.1 and rendered directly inside both the app and the unified 19-design WYSIWYG widget engine. The 25 normalized OGG Vorbis Adhans come from CC0/Public Domain sources with full-length preview and per-prayer custom local import."
+        "ar": "هذا الإصدار (موصول 3 — v3.0.0) خاص بنسخة الهاتف (أندرويد — Android 7.0+) فقط، ويُحدَّث تلقائياً من داخل التطبيق أو من هذه الصفحة.",
+        "en": "This Mawsool 3 (v3.0.0) release is strictly for Android phones (Android 7.0+), updatable via the built-in updater or this page."
       }
     }
   ],
   "supportLinks": [
     {
-      "label": { "ar": "صفحة إصدار الهاتف على GitHub", "en": "GitHub Mobile Release Page" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v2.2.0"
+      "label": {
+        "ar": "صفحة إصدار موصول 3 على GitHub",
+        "en": "GitHub Mawsool 3 Release Page"
+      },
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/tag/islamic-life-v3.0.0"
     },
     {
-      "label": { "ar": "ملف التحقق SHA256SUMS.txt", "en": "SHA256SUMS.txt" },
-      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v2.2.0/SHA256SUMS.txt"
+      "label": {
+        "ar": "ملف التحقق SHA256SUMS.txt",
+        "en": "SHA256SUMS.txt"
+      },
+      "url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v3.0.0/SHA256SUMS.txt"
     }
   ],
   "releasesFile": "./products/islamic-life/releases.json",
-  "legacyUpdateManifests": ["./updates/islamic-life.json"],
+  "legacyUpdateManifests": [
+    "./updates/islamic-life.json"
+  ],
   "repository": {
     "url": null,
     "name": null,

@@ -45,14 +45,14 @@ async function boot() {
       const lang = getLang();
       const theme = getTheme();
       const isAr = lang === "ar";
-      const displayName = "موصول";
+      const displayName = isAr ? "موصول 3" : "Mawsool 3";
       document.title = `${displayName} — ${isAr ? "نسخة الهاتف (أندرويد)" : "Android Mobile Edition"} — ${t(product.tagline, lang)} | DMM`;
 
       const groups = getLatestReleasesByPlatform(product, releases);
       const primaryItem = groups
         .flatMap((g) => g.items)
         .find((i) => i.edition.recommended && i.release);
-      const latestVer = primaryItem?.release?.version || "2.2.0";
+      const latestVer = primaryItem?.release?.version || "3.0.0";
       const heroImg = getHeroImageForContext(product, theme, lang);
       const benefits = product.quickBenefits || [];
       const features = product.features || [];
@@ -111,7 +111,7 @@ async function boot() {
               <div class="il-emblem-meta">
                 <span class="il-emblem-ver">${isAr ? `نسخة الهاتف (أندرويد) · v${escapeHtml(latestVer)} · API 24–36` : `Android Mobile · v${escapeHtml(latestVer)} · API 24–36`}</span>
                 <span>${isAr ? "تطبيق هاتف فقط (نسخة الكمبيوتر Windows مؤجلة)" : "Mobile only (Windows build pending)"}</span>
-                <span>${isAr ? "31 ويدجت (المميزة 5) · 407 محاضرة مفتوحة بلا إعلانات · 28 لوناً و10 خطوط · الأوراد اليومية" : "31 Widgets (Featured 5) · 407 Open Ad-Free Lectures · 28 Colors & 10 Fonts · Daily Wirds"}</span>
+                <span>${isAr ? "38 ويدجت حية · تقويم دار الإفتاء وأم القرى · 101 كتاب PDF محقق · 39 داعية بكاش محلي" : "38 Live Widgets · Dar Al-Ifta & Umm Al-Qura Hijri · 101 Verified PDFs · 39 Cached Scholars"}</span>
               </div>
             </div>
           </div>
@@ -144,7 +144,7 @@ async function boot() {
           <section class="il-section" id="gallery">
             <div class="il-section-head">
               <h2>${isAr ? "جولة مصوّرة داخل تطبيق موصول" : "Inside موصول — Screenshots Showcase"}</h2>
-              <p>${isAr ? `معاينة واجهات موصول (الإصدار v${escapeHtml(latestVer)}): الشاشة الرئيسية المضغوطة (6 صفوف) ومجلداتها، المصاحف المصوّرة والتجويد، 31 ويدجت بالتاريخ أسفل البطاقة وخط 150%، الأوراد اليومية، السبحة بلا إطار، ومكتبة المحاضرات المفتوحة بلا إعلانات.` : `Preview of موصول (v${escapeHtml(latestVer)}): compact 6-row home screen with folders, Tajweed & scanned Mushafs, 31 widgets with bottom dates & 150% scale, Daily Wirds, frameless Tasbeeh, and open ad-free lectures.`}</p>
+              <p>${isAr ? `معاينة واجهات موصول (الإصدار v${escapeHtml(latestVer)}): الشاشة الرئيسية المضغوطة (6 صفوف) ومجلداتها، المصاحف المصوّرة والتجويد، 38 ويدجت حية بخط حتى 160% وتقويم دار الإفتاء وأم القرى و101 كتاب PDF، الأوراد اليومية، السبحة بلا إطار، ومكتبة المحاضرات المفتوحة بلا إعلانات.` : `Preview of موصول (v${escapeHtml(latestVer)}): compact 6-row home screen with folders, Tajweed & scanned Mushafs, 38 live widgets with up to 160% scaling, official Hijri sync & 101 verified PDFs, Daily Wirds, frameless Tasbeeh, and open ad-free lectures.`}</p>
             </div>
             <div class="il-gallery-grid">
               ${screenshots
