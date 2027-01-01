@@ -1,17 +1,17 @@
 {
-  "version": "3.2.0",
-  "apk_version": "3.2.0",
-  "build_code": 23,
+  "version": "3.3.0",
+  "apk_version": "3.3.0",
+  "build_code": 24,
   "release_date": "2027-01-01",
-  "apk_url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v3.2.0/mawsool-v3.2.0-android-arm64-v8a.apk",
-  "arm64_url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v3.2.0/mawsool-v3.2.0-android-arm64-v8a.apk",
+  "apk_url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v3.3.0/mawsool-v3.3.0-android-arm64-v8a.apk",
+  "arm64_url": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v3.3.0/mawsool-v3.3.0-android-arm64-v8a.apk",
   "universal_url": "",
-  "apk_sha256": "d53b68f3248d0f9efd36319acf0e0e01d3b70ed383af77f30155e18c550a9c2b",
-  "arm64_sha256": "d53b68f3248d0f9efd36319acf0e0e01d3b70ed383af77f30155e18c550a9c2b",
+  "apk_sha256": "da45553584f0d1e2125a1f1e5a5f2832d7d175f505349aeb959523ff534fbae6",
+  "arm64_sha256": "da45553584f0d1e2125a1f1e5a5f2832d7d175f505349aeb959523ff534fbae6",
   "universal_sha256": "",
-  "apk_size_mb": 101.74,
-  "arm64_size_mb": 101.74,
+  "apk_size_mb": 102.03,
+  "arm64_size_mb": 102.03,
   "universal_size_mb": 0,
-  "notes_ar": "موصول (v3.2.0) — نسخة الهواتف الحديثة (أندرويد arm64-v8a): فصل كامل بين سمات مظهر التطبيق وسمات الأدوات المصغّرة مع زر تعميم متبادل ومطابقة 100% لمعاينات أندرويد 15 الحية، إظهار «الجمعة» تلقائياً بدلاً من «الظهر» في كل الشاشات والأدوات والإشعار الدائم والأذان، توحيد وقت الضحى وصلاة العيد (الشروق + 20 د) واستبدال الضحى تلقائياً بصلاة العيد والتكبيرات يومَي العيد، إضافة اسم اليوم قبل التاريخ الهجري وتلوين عدّاد الإشعار الدائم بالأحمر في أول وآخر 30 دقيقة والأخضر فيما عدا ذلك بدون اقتصاص، إطار وزخرفة أصيلة للمصحف مع 15 موضع سجدة و239 ربع حزب وزر العين لإخفاء ومراجعة الآيات، تنبيهات أذكار صوتية دورية أوفلاين وتنبيهات ذكية تلقائية ومنبّه الساعة القرصي، إلغاء حد الـ 60 قائمة تشغيل في المرئيات وتحميل قائمة كاملة وكاش دائم للصور وإضافة 8 مشايخ ومنشدين صوفيين مع المفضلة وترتيب القنوات ونقل التدبر للمرئيات، وتنظيف الصوتيات لـ 3 تبويبات مع تحميل المصحف الصوتي كاملاً، وترتيب التقويم وفلتر البث المباشر.",
-  "notes_en": "Mawsool (v3.2.0) — Modern Android Mobile Edition (arm64-v8a): decoupled App Appearance vs Home Screen Widgets theme pickers with explicit sync-both toggles & 100% Android 15 live widget previews, automatic Friday Jumu'ah naming across all screens/38 widgets/notifications, unified Duha & Eid Prayer timing (Sunrise + 20m) with automatic Eid Prayer & Takbeerat replacing Duha on Eid days, weekday prefix before Arabic Hijri dates everywhere, red/green 30-min urgency color on unclipped ongoing prayer notification timer, ornate 4-sided Mushaf frame with 15 Sajdah & 239 Hizb margin medallions + Eye-button memorization veil, offline periodic voice Dhikr & smart Islamic reminders with circular alarm picker, unlimited playlists in Videos (180-290+/channel) with full-playlist download, persistent disk image cache, 8 newly added verified Sufi scholars/munshideen with favorites & drag-reorder, Tadabor moved to Videos, cleaner 3-tab Audio with full-Mushaf reciter download, organized Live TV filter, and reordered Calendar grid."
+  "notes_ar": "موصول (v3.3.0) — نسخة الهواتف الحديثة (أندرويد arm64-v8a): إصلاح جذري لظهور إطار وزخرفة المصحف في جميع الخلفيات الأربع (الكريمي والأبيض والأخضر والليلي) افتراضياً مع خيار إخفاء يدوي، ودمج علامات الأرباع والأحزاب والسجدة داخل شريط الإطار خارج النص تماماً وبأرقام عربية مشرقية ١٠٠٪، إزالة الصوت الآلي (TTS) نهائياً واستبداله بـ 8 تسجيلات بشرية حقيقية صافية (منها الصلاة على سيدنا محمد ﷺ بصوت الشيخ النقشبندي و3 آيات كاملة بتلاوة الشيخ الحصري تكتمل لآخر حرف)، إضافة عدّاد صلاة العيد والتهاني المتبدّلة كل 4 ثوانٍ والتذكير اليومي بصلاة الضحى (من الشروق للضحى ثم 15 دقيقة تهنئة والعودة التلقائية للمناسبة)، إضافة حرف «م» بعد التاريخ الميلادي العربي، تحديث دعاء ما بعد الأذان بالتشكيل الكامل (آتِ سَيِّدَنَا مُحَمَّدًا...)، شاشة مخصصة لإعدادات الحساب والأذان من الإعدادات، إزالة تبويب العبادة المكرر من رمضان، عرض أسماء الكتب كاملة وأغلفتها الحقيقية المخبأة أوفلاين مع إمكانية حذف واستعادة أي كتاب أو قناة داعية.",
+  "notes_en": "Mawsool (v3.3.0) — Modern Android Mobile Edition (arm64-v8a): root-cause fix making the ornate Mushaf border always visible across all 4 paper themes (Creamy, White, Soft Green, Night) with integrated non-overlapping border medallions, 100% Eastern Arabic numerals, and user toggle; completely replaced robotic TTS with 8 verified bundled human audio recordings (Sheikh Al-Naqshabandi Salawat on Sayyidina Muhammad, 4 human Dhikr clips, and 3 complete Al-Husary Ayahs that play to the final word without cutoff); live Eid Prayer countdown & rotating greetings + daily Duha countdown/15-min rotating reminder reverting to the active occasion on Home & Android Widgets; Arabic Gregorian date suffix (م); updated fully vocalized Post-Adhan Dua; dedicated Prayer Calculation & Adhan Settings screen; cleaned Ramadan screen; real cached book covers with multi-line titles; and delete/hide + restore support for any book or scholar channel."
 }
