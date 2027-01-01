@@ -3,7 +3,7 @@
   "productId": "islamic-life",
   "updatedAt": "2027-01-01",
   "latestByEdition": {
-    "android-arm64": "islamic-life-3.3.0-android-arm64",
+    "android-arm64": "islamic-life-3.3.1-android-arm64",
     "android-universal": "islamic-life-2.2.0-android-universal"
   },
   "releases": [
@@ -11,6 +11,27 @@
       "channel": "stable",
       "status": "current",
       "isLatestForEdition": true,
+      "releaseId": "islamic-life-3.3.1-android-arm64",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v3.3.1",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "3.3.1",
+      "releaseDate": "2027-01-01",
+      "fileName": "mawsool-v3.3.1-android-arm64-v8a.apk",
+      "fileSizeBytes": 106975350,
+      "fileSizeLabel": "102.02 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v3.3.1/mawsool-v3.3.1-android-arm64-v8a.apk",
+      "sha256": "ce8eacddb7792c9d5ac071205d961184fff202afdb708b75d2a4d810fd9c0b57",
+      "changelog": {
+        "ar": "موصول (v3.3.1) — نسخة الهواتف الحديثة (أندرويد arm64-v8a): إضافة 3 خيارات لقناة صوت الأذان (صوت الوسائط المتصل مباشرةً بأزرار رفع وخفض الصوت بالهاتف كخيار افتراضي مع احترام الوضع الصامت، صوت الرنين والإشعارات، وقناة المنبّه القوية لمن يريد سماع الأذان حتى والهاتف صامت)، شاملةً كافة تحسينات v3.3.0: إطار وزخرفة المصحف في الخلفيات الأربع بأرقام عربية مشرقية ١٠٠٪، 8 تسجيلات بشرية نقية للتذكير الدوري بالذكر (بدون TTS) وآيات كاملة بتلاوة الحصري، دعاء ما بعد الأذان بالتشكيل الكامل، عدّاد صلاة العيد والتهنئة المتبدلة والتذكير اليومي بصلاة الضحى، وحرف «م» بعد التاريخ الميلادي العربي.",
+        "en": "Mawsool (v3.3.1) — Modern Android Mobile Edition (arm64-v8a): adds 3 flexible Adhan audio channel choices (Media volume following hardware side Volume buttons by default with optional Silent-mode guard, Ringtone/Notification volume, and loud Alarm stream for ringing even on Silent), plus all v3.3.0 upgrades: 4-theme ornate Mushaf border with 100% Eastern Arabic numerals, 8 pure-Vorbis human Dhikr & complete Al-Husary Ayah recordings (no TTS), canonical vocalized Post-Adhan Dua, Eid & daily Duha live rotating banners, Arabic Gregorian date suffix (م), real cached book covers, and delete/restore support."
+      }
+    },
+    {
+      "channel": "stable",
+      "status": "archived",
+      "isLatestForEdition": false,
       "releaseId": "islamic-life-3.3.0-android-arm64",
       "productId": "islamic-life",
       "tag": "islamic-life-v3.3.0",
