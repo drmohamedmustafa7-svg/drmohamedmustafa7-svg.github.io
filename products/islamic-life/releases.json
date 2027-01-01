@@ -19,10 +19,10 @@
       "version": "3.3.0",
       "releaseDate": "2027-01-01",
       "fileName": "mawsool-v3.3.0-android-arm64-v8a.apk",
-      "fileSizeBytes": 106985278,
-      "fileSizeLabel": "102.03 MB",
+      "fileSizeBytes": 106970654,
+      "fileSizeLabel": "102.02 MB",
       "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v3.3.0/mawsool-v3.3.0-android-arm64-v8a.apk",
-      "sha256": "da45553584f0d1e2125a1f1e5a5f2832d7d175f505349aeb959523ff534fbae6",
+      "sha256": "bd678dd65c6d1dc5d53284495421eca52a93c9f7cbea0e9e93a1760ad29ff09d",
       "changelog": {
         "ar": "موصول (v3.3.0) — نسخة الهواتف الحديثة (أندرويد arm64-v8a): إصلاح جذري لظهور إطار وزخرفة المصحف في جميع الخلفيات الأربع (الكريمي والأبيض والأخضر والليلي) افتراضياً مع خيار إخفاء يدوي، ودمج علامات الأرباع والأحزاب والسجدة داخل شريط الإطار خارج النص تماماً وبأرقام عربية مشرقية ١٠٠٪، إزالة الصوت الآلي (TTS) نهائياً واستبداله بـ 8 تسجيلات بشرية حقيقية صافية (منها الصلاة على سيدنا محمد ﷺ بصوت الشيخ النقشبندي و3 آيات كاملة بتلاوة الشيخ الحصري تكتمل لآخر حرف)، إضافة عدّاد صلاة العيد والتهاني المتبدّلة كل 4 ثوانٍ والتذكير اليومي بصلاة الضحى (من الشروق للضحى ثم 15 دقيقة تهنئة والعودة التلقائية للمناسبة)، إضافة حرف «م» بعد التاريخ الميلادي العربي، تحديث دعاء ما بعد الأذان بالتشكيل الكامل (آتِ سَيِّدَنَا مُحَمَّدًا...)، شاشة مخصصة لإعدادات الحساب والأذان من الإعدادات، إزالة تبويب العبادة المكرر من رمضان، عرض أسماء الكتب كاملة وأغلفتها الحقيقية المخبأة أوفلاين مع إمكانية حذف واستعادة أي كتاب أو قناة داعية.",
         "en": "Mawsool (v3.3.0) — Modern Android Mobile Edition (arm64-v8a): root-cause fix making the ornate Mushaf border always visible across all 4 paper themes (Creamy, White, Soft Green, Night) with integrated non-overlapping border medallions, 100% Eastern Arabic numerals, and user toggle; completely replaced robotic TTS with 8 verified bundled human audio recordings (Sheikh Al-Naqshabandi Salawat on Sayyidina Muhammad, 4 human Dhikr clips, and 3 complete Al-Husary Ayahs that play to the final word without cutoff); live Eid Prayer countdown & rotating greetings + daily Duha countdown/15-min rotating reminder reverting to the active occasion on Home & Android Widgets; Arabic Gregorian date suffix (م); updated fully vocalized Post-Adhan Dua; dedicated Prayer Calculation & Adhan Settings screen; cleaned Ramadan screen; real cached book covers with multi-line titles; and delete/hide + restore support for any book or scholar channel."
