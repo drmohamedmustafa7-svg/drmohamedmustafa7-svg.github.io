@@ -1,9 +1,9 @@
 {
   "schemaVersion": "1.0.0",
   "productId": "islamic-life",
-  "updatedAt": "2027-01-01",
+  "updatedAt": "2027-01-02",
   "latestByEdition": {
-    "android-arm64": "islamic-life-3.3.1-android-arm64",
+    "android-arm64": "islamic-life-3.4.0-android-arm64",
     "android-universal": "islamic-life-2.2.0-android-universal"
   },
   "releases": [
@@ -11,6 +11,27 @@
       "channel": "stable",
       "status": "current",
       "isLatestForEdition": true,
+      "releaseId": "islamic-life-3.4.0-android-arm64",
+      "productId": "islamic-life",
+      "tag": "islamic-life-v3.4.0",
+      "platform": "android",
+      "edition": "android-arm64",
+      "version": "3.4.0",
+      "releaseDate": "2027-01-02",
+      "fileName": "mawsool-v3.4.0-android-arm64-v8a.apk",
+      "fileSizeBytes": 106942846,
+      "fileSizeLabel": "101.99 MB",
+      "downloadUrl": "https://github.com/drmohamedmustafa7-svg/drmohamedmustafa7-svg.github.io/releases/download/islamic-life-v3.4.0/mawsool-v3.4.0-android-arm64-v8a.apk",
+      "sha256": "8644fd7eda31a2a065e33dd740ff35c0ffce469856ae33e3ee43bb7884be9ddb",
+      "changelog": {
+        "ar": "موصول (v3.4.0) — نسخة الهواتف الحديثة (أندرويد arm64-v8a): توحيد هيكلة الأقسام الثلاثة ومنع التكرار («القراء والتلاوات»: القراء ← التدبر ← التحميلات، «البث المباشر»: القنوات ← الراديو، «الدروس والبرامج»: البرامج ← أحدث الدروس ← التحميلات)، شريط علوي موحّد ونظيف (بحث + فلتر + ★ المفضلة) مع ترتيب الإذاعات (السعودية والحرمين أولاً ← مصر ← الدول العربية ← القراء ← الأخرى)، صندوق علوي مضغوط من سطرين في البرامج مع 3 أوضاع عرض (3 أعمدة / عمودان / قائمة)، محوّل جودات تلقائي داخل مشغّل البث المباشر (تلقائي / 360p..1080p) مع إصلاح قناتَي الرسالة والإرث النبوي، ومراعاة ارتفاع المدينة من GPS لحساب الشروق والمغرب بدقة فلكية أعلى.",
+        "en": "Mawsool (v3.4.0) — Modern Android Mobile Edition (arm64-v8a): unified section hierarchy eliminating duplication (\"Reciters & Recitations\": Reciters -> Tadabor -> Downloads; \"Live Broadcast\": Channels -> Radio; \"Lessons & Programs\": Programs -> Latest Lessons -> Downloads), clean single-row top bars (Search + Filter + ★ Favorites) with 5-tier Radio ordering (Saudi/Haramain -> Egypt -> Arab Countries -> Reciters -> Other), compact 2-row Lessons header with 3 view modes (3-col / 2-col / list), automatic HLS master.m3u8 multi-quality switcher (Auto / 360p..1080p) with repaired Al-Resalah & Al-Irth Al-Nabawi streams, and GPS elevation horizon-dip correction for Sunrise & Maghrib."
+      }
+    },
+    {
+      "channel": "stable",
+      "status": "archived",
+      "isLatestForEdition": false,
       "releaseId": "islamic-life-3.3.1-android-arm64",
       "productId": "islamic-life",
       "tag": "islamic-life-v3.3.1",
